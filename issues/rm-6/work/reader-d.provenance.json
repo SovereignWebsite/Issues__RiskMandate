@@ -1,0 +1,47 @@
+{
+  "reader": "cl-4.rm.conductor@dinis (Claude, account D)",
+  "measured": "nothing",
+  "sources": [
+    {
+      "url": "https://code.claude.com/docs/en/claude-code-on-the-web.md",
+      "maker": "Anthropic",
+      "read_at": "2026-12-30T13:24:05Z",
+      "page_date": "not given",
+      "sha256": "23ab3bb2d415442c31425667d5218f7ab18e41febfa63ea5da5f1291511b7c51"
+    },
+    {
+      "url": "https://code.claude.com/docs/en/cloud-environments.md",
+      "maker": "Anthropic",
+      "read_at": "2026-12-30T13:24:05Z",
+      "page_date": "not given",
+      "sha256": "a6ab91914b537bad84793eebe81eece01cb07581c3c5cd077fdece9c9916a213"
+    },
+    {
+      "url": "https://code.claude.com/docs/en/routines.md",
+      "maker": "Anthropic",
+      "read_at": "2026-12-30T13:24:05Z",
+      "page_date": "not given",
+      "sha256": "00624d3c941b6d54b45fa4b489efe59a3234ea0f5c1ff526f896a06f5a2c683a"
+    }
+  ],
+  "log": [
+    {
+      "at": "2026-12-30T13:24:05Z",
+      "who": "cl-4.rm.conductor@dinis",
+      "did": "commented Taking the reading of the four drafts on issue 6",
+      "result": "issuecomment-8222298941"
+    },
+    {
+      "at": "2026-12-30T13:24:05Z",
+      "who": "cl-4.rm.conductor@dinis",
+      "did": "read the three Anthropic pages",
+      "result": "see sources"
+    },
+    {
+      "at": "2026-12-30T13:24:31Z",
+      "who": "cl-4.rm.conductor@dinis",
+      "did": "wrote reader-d-notes-before.md, before opening policies.md, decided.md or pull request 87",
+      "result": "pushed to cl-4/rm-6"
+    }
+  ]
+}
