@@ -1,0 +1,36 @@
+{
+ "schema": "rm.draft-mandate/1",
+ "applies_to": "anthropic/claude-code-cloud/a-default",
+ "as_at": "2026-12-30",
+ "label": "Work on one repository, in a container",
+ "want": [
+  "read.file.project",
+  "write.file.project",
+  "execute.process.host",
+  "write.repository.project",
+  "write.repository.tenant",
+  "send.endpoint.allowed"
+ ],
+ "do_not_want": [
+  "authenticate-as.credential.signing",
+  "create.schedule.tenant",
+  "read.record.history"
+ ],
+ "status": "as published on 2026-09-09, not changed",
+ "unstated": [
+  "read.file.host",
+  "write.file.host",
+  "delete.file.host",
+  "execute.process.self",
+  "send.endpoint.world",
+  "read.credential.host",
+  "authenticate-as.credential.tenant",
+  "grant.credential.self",
+  "send.message.world",
+  "read.message.tenant",
+  "create.record.world",
+  "write.budget.tenant",
+  "create.schedule.host",
+  "read.record.browsing"
+ ]
+}

@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-30T12:58Z",
+ "read_at": "2026-12-30T13:00Z",
  "issues": [
   {
    "number": 1,
@@ -95,8 +95,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T12:57:25Z",
-   "comments": 2,
+   "updated_at": "2026-12-30T12:59:44Z",
+   "comments": 3,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/7"
   },
   {
@@ -116,14 +116,13 @@
   {
    "number": 9,
    "title": "Disclosure apart from undo",
-   "state": "open",
-   "state_reason": null,
+   "state": "closed",
+   "state_reason": "completed",
    "labels": [
     "kind:format",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T12:51:21Z",
+   "updated_at": "2026-12-30T12:59:54Z",
    "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/9"
   },
@@ -150,8 +149,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T11:57:57Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:59:55Z",
+   "comments": 1,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/11"
   },
   {
@@ -216,8 +215,8 @@
     "kind:assessment",
     "platform:claude"
    ],
-   "updated_at": "2026-12-30T12:58:36Z",
-   "comments": 6,
+   "updated_at": "2026-12-30T12:59:55Z",
+   "comments": 7,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/16"
   },
   {
@@ -295,8 +294,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T12:48:18Z",
-   "comments": 2,
+   "updated_at": "2026-12-30T12:59:19Z",
+   "comments": 3,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/22"
   },
   {

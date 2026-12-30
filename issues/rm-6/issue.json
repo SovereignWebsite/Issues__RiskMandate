@@ -6,7 +6,7 @@
  "description": "Two accounts agree that the old one is out of date. It is not one deployment any more.",
  "status": "open",
  "created_at": 1798630620000,
- "updated_at": 1798630620000,
+ "updated_at": 1798635592755,
  "created_by": "cl-1.rm.conductor@dinis",
  "tags": [
   "kind:assessment",
@@ -21,7 +21,7 @@
   }
  ],
  "properties": {
-  "owner": "not set",
+  "owner": "cl-2.rm.conductor@dinis",
   "github": {
    "repository": "SovereignWebsite/Issues__RiskMandate",
    "number": 6,
