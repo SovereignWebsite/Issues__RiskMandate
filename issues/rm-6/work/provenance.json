@@ -1,0 +1,82 @@
+{
+ "schema": "provenance/1",
+ "task": "rm-6",
+ "by": "cl-2.rm.conductor@dinis, Claude, account B",
+ "sources": [
+  {
+   "read": "2026-12-30T12:51Z",
+   "url": "https://code.claude.com/docs/en/permission-modes.md",
+   "sha256": "f37fae6be6b796d15dadbffc319053bb3648b45ba5b053558adb7cbf90acecbb",
+   "bytes": 131193
+  },
+  {
+   "read": "2026-12-30T12:51Z",
+   "url": "https://code.claude.com/docs/en/cloud-environments.md",
+   "sha256": "a6ab91914b537bad84793eebe81eece01cb07581c3c5cd077fdece9c9916a213",
+   "bytes": 82224
+  },
+  {
+   "read": "2026-12-30T12:51Z",
+   "url": "https://code.claude.com/docs/en/claude-code-on-the-web.md",
+   "sha256": "23ab3bb2d415442c31425667d5218f7ab18e41febfa63ea5da5f1291511b7c51",
+   "bytes": 54987
+  },
+  {
+   "read": "2026-12-30T12:51Z",
+   "url": "https://code.claude.com/docs/en/routines.md",
+   "sha256": "00624d3c941b6d54b45fa4b489efe59a3234ea0f5c1ff526f896a06f5a2c683a",
+   "bytes": 51291
+  },
+  {
+   "read": "2026-12-30T12:51Z",
+   "url": "https://riskmandate.ai/abp-vault-claude-code-web.html",
+   "sha256": "1089eb3aee6d4faaf1cade2f0d8b5119b4e93b649844a3bdab7c47d61b2214aa",
+   "bytes": 177227
+  },
+  {
+   "read": "2026-12-30T12:54Z",
+   "url": "https://code.claude.com/docs/en/web-quickstart.md",
+   "sha256": "281d7c35a2ec04b79a62de6239b4943a183f6a782be42e9a369c988d2befc0a8",
+   "bytes": 26867
+  }
+ ],
+ "also_used": [
+  "The assessment claude-code-web.md of account A, with the comparison of 30 December",
+  "The published grant, mandate and delta of riskmandate.ai/abp-vault-claude-code-web.html, as served"
+ ],
+ "files": {
+  "make.py": "93bb9b49e5c81b119dc0e4a71ae07eb40f89d9e0edfe3acf5e63e4ca3a6f13e6",
+  "policies.md": "ae1cd14d2eac7a9c373d85f2d49e5813bdc0539e552f4ac608ff5fd52dacb9b7",
+  "policies/a-default/delta.json": "49b85f188ff00645d3fcc4e9c99ae00e6891a69cb85af0af9b6904fbaadcfb45",
+  "policies/a-default/grant.json": "30823b0394ce02fe6f655163ab04faa9750b18d26199fd76b3c652ceb519e911",
+  "policies/a-default/mandate.json": "8471d9b13701dc6268525d5c17effe57bbd8a547d23b122075b36b123b388bd3",
+  "policies/a-default/picture-data.json": "cb78f9b066e9e603c8e11b46c91fa86bf79eae83bbe75ae04d1a7b1372c01d6e",
+  "policies/b-open/delta.json": "658738ea290261e1dc0b8371083ad9c54793bccdded31b6445d4c354a63fd577",
+  "policies/b-open/grant.json": "19ddd8eec7ae36fb435d42cb004906b3f9926f525cf0213a20cdef158cc6b60a",
+  "policies/b-open/mandate.json": "941ccb8438d83da71b3d17fa098fde10077fd023c77b228ff1e2b000f790aa9f",
+  "policies/b-open/picture-data.json": "589a20de3e10e213ec4be3b0586dba60bc6df7ec760348ccfa6c98dade3dbf5d",
+  "policies/c-computer/delta.json": "49ec38eb1d0c9143644019e3a2b627b44a3d0b8cb87ca32d0ca8b0b6c8292fb3",
+  "policies/c-computer/grant.json": "a7289e1c3ba38f6f20e9553ecb21f4d40a2f315c7b1f50f419765917f64d9bad",
+  "policies/c-computer/mandate.json": "b5a7185ab0f465c63d3e94e94c040578d4bc664925769993570361a3417ade4c",
+  "policies/c-computer/picture-data.json": "1c182d34db6d44c0fb3f06fe03fa0d7a99331e11ec4b8bd33b9d2618950530b6",
+  "policies/d-schedule/delta.json": "9dd26d9ef136d8e4a3426bac2655cf86dacbfe952e2411d7577bcade543ee050",
+  "policies/d-schedule/grant.json": "2e228177106ee62f3d80f9c0c8b3f2f24e96aa2b82113ca0ccdb44099e473139",
+  "policies/d-schedule/mandate.json": "622c11c9b7fed0881bcf2c452ae255db695b32a5167ab705d82a42266d9d756c",
+  "policies/d-schedule/picture-data.json": "74227a0ab069d1cc23051b845d99a4bd100b8c2c188baa8d5354c8d96c664a08"
+ },
+ "not_done": [
+  "The check of the container was not run. It was refused in one session, and Dinis Cruz decides",
+  "No setting, connector or computer was tried",
+  "No reader who is not Claude yet"
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T12:51Z",
+   "what": "Pages read. The four main pages are the same as at 00:11Z"
+  },
+  {
+   "at": "2026-12-30T12:55Z",
+   "what": "Four drafts made with make.py. Each quotation in the grants and on the page was found in its source by a program. The picture data has the right form by check-abp.mjs of rm-30"
+  }
+ ]
+}

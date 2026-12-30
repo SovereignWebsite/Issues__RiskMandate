@@ -1,0 +1,37 @@
+{
+ "schema": "rm.draft-mandate/1",
+ "applies_to": "anthropic/claude-code-cloud/c-computer",
+ "as_at": "2026-12-30",
+ "label": "Work on one repository, and use one folder of my computer",
+ "want": [
+  "read.file.project",
+  "write.file.project",
+  "execute.process.host",
+  "write.repository.project",
+  "write.repository.tenant",
+  "send.endpoint.allowed",
+  "read.file.host",
+  "write.file.host"
+ ],
+ "do_not_want": [
+  "authenticate-as.credential.signing",
+  "create.schedule.tenant",
+  "read.record.history",
+  "read.credential.host",
+  "delete.file.host"
+ ],
+ "status": "a draft by an agent, to argue with",
+ "note": "The want is one folder. The name in the vocabulary is every file the account can reach, so the match is wider than the want.",
+ "unstated": [
+  "execute.process.self",
+  "send.endpoint.world",
+  "authenticate-as.credential.tenant",
+  "grant.credential.self",
+  "send.message.world",
+  "read.message.tenant",
+  "create.record.world",
+  "write.budget.tenant",
+  "create.schedule.host",
+  "read.record.browsing"
+ ]
+}

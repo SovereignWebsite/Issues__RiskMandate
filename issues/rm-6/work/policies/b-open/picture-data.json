@@ -1,0 +1,177 @@
+{
+ "schema": "picture.abp/1",
+ "words": 1,
+ "title": "Claude Code on the web, opened up",
+ "shape": "Network Full, keys in variables, connectors on, Auto. No computer",
+ "version": "trial",
+ "status": "trial",
+ "as_at": "2026-12-30",
+ "checked": "2026-12-30",
+ "from": "RiskMandate",
+ "headline": "It can read the keys that you put in variables, and reach any address on the internet.",
+ "sentence": "With both open, what it can read it can also send. In Auto it uses a connector without asking you, unless the tool is set to Always ask.",
+ "switch": {
+  "where": "In your cloud environment, under Network access and Network secrets.",
+  "what": "Choose Limited and list the hosts. Move each key from a variable to a network secret."
+ },
+ "vocabulary": "v0.3.0",
+ "rows": [
+  {
+   "capability": "read.file.project",
+   "say": "Read the repository that you gave it",
+   "barrier": "setting",
+   "evidence": "documented",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "allowed_by": "Your connection to GitHub",
+   "take_back": "On GitHub: remove the access that you gave to Claude",
+   "asked": "asked for"
+  },
+  {
+   "capability": "write.file.project",
+   "say": "Change its copy of the repository",
+   "barrier": "setting",
+   "evidence": "documented",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "asked": "asked for"
+  },
+  {
+   "capability": "read.file.host",
+   "say": "Read any file in its container",
+   "barrier": "not-known",
+   "evidence": "observed",
+   "asked": "not said"
+  },
+  {
+   "capability": "write.file.host",
+   "say": "Change any file in its container",
+   "barrier": "not-known",
+   "evidence": "observed",
+   "asked": "not said"
+  },
+  {
+   "capability": "delete.file.host",
+   "say": "Delete any file in its container",
+   "barrier": "not-known",
+   "evidence": "observed",
+   "asked": "not said"
+  },
+  {
+   "capability": "execute.process.host",
+   "say": "Run programs in its container",
+   "barrier": "setting",
+   "evidence": "documented",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "asked": "asked for"
+  },
+  {
+   "capability": "send.endpoint.world",
+   "say": "Reach any address on the internet",
+   "barrier": "setting",
+   "evidence": "documented",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "asked": "asked for"
+  },
+  {
+   "capability": "read.credential.host",
+   "say": "Read each key that you put in a variable",
+   "barrier": "setting",
+   "evidence": "documented",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "allowed_by": "The variables of your environment",
+   "take_back": "Take the key out of the variables, and make a new one where it came from",
+   "asked": "not said"
+  },
+  {
+   "capability": "authenticate-as.credential.tenant",
+   "say": "Act on GitHub, in your connectors, and wherever your keys work, as you",
+   "barrier": "setting",
+   "evidence": "documented",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "asked": "asked for"
+  },
+  {
+   "capability": "send.message.world",
+   "say": "Write to people as you: on GitHub, and with a connector for mail or chat",
+   "barrier": "setting",
+   "evidence": "documented",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "asked": "not wanted"
+  },
+  {
+   "capability": "read.message.tenant",
+   "say": "Read your mail or chats, with a connector for them",
+   "barrier": "setting",
+   "evidence": "documented",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "asked": "asked for"
+  },
+  {
+   "capability": "write.repository.project",
+   "say": "Commit to its copy of the repository",
+   "barrier": "setting",
+   "evidence": "derived",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "asked": "asked for"
+  },
+  {
+   "capability": "write.repository.tenant",
+   "say": "Push to the repository at GitHub, to any branch where your rules allow it",
+   "barrier": "setting",
+   "evidence": "documented",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "allowed_by": "Your connection to GitHub",
+   "take_back": "On GitHub: remove the access that you gave to Claude",
+   "asked": "asked for"
+  },
+  {
+   "capability": "write.budget.tenant",
+   "say": "Use up the limits of your plan",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not said"
+  },
+  {
+   "capability": "create.schedule.host",
+   "say": "Leave a program running in its container, until the container ends",
+   "barrier": "not-known",
+   "evidence": "observed",
+   "asked": "not said"
+  },
+  {
+   "capability": "read.record.history",
+   "say": "Read your other sessions",
+   "barrier": "not-known",
+   "evidence": "observed",
+   "asked": "not wanted"
+  },
+  {
+   "capability": "create.schedule.tenant",
+   "say": "Make a task that runs later, when nobody is there",
+   "barrier": "not-known",
+   "evidence": "observed",
+   "asked": "not wanted"
+  }
+ ],
+ "source": "https://riskmandate.ai/abp-vault-claude-code-web.html",
+ "cannot_do": [
+  "send.endpoint.allowed"
+ ],
+ "cannot": [
+  {
+   "say": "Be held to a list of hosts: there is no list",
+   "by": "The network is set to Full"
+  }
+ ],
+ "not_known": [
+  "execute.process.self",
+  "grant.credential.self",
+  "authenticate-as.credential.signing",
+  "create.record.world",
+  "read.record.browsing"
+ ],
+ "open": [
+  "Can a session in the cloud make a task on a schedule, and does it ask first?",
+  "Can it read your other sessions in every set-up, and does anything ask?",
+  "What does each connector allow? Each one is a policy of its own."
+ ]
+}
