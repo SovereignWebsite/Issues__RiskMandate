@@ -1,0 +1,250 @@
+{
+ "schema": "rm.provenance/1",
+ "about": "issues/rm-14/work/reading.md",
+ "by": "cl-2.rm.conductor@dinis",
+ "method": "v0.3",
+ "sha256_note": "SHA-256 of the bytes that were served to us. Some pages give another value at each visit.",
+ "not_used": "No account was opened. The reader is Claude: nothing here rests on what it believes about itself.",
+ "sources": [
+  {
+   "letter": "the policy",
+   "address": "vault claude-web-connectors, data/grant.json, version 2026-09-05",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T00:10Z",
+   "sha256": "2399a5b549bbcd529f7e2fad470d2e6abd7a15b64cc6e0061a18aa5105236e04"
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://support.claude.com/en/collections/4078531-claude",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:44Z",
+   "http": 200,
+   "sha256": "7691e9964694ebc02ac85241be89c04fa96d52a6593557a3e47cb8fb6e3fd833",
+   "bytes": 219212
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://support.claude.com/en/collections/15399129-connectors",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:44Z",
+   "http": 200,
+   "sha256": "df388b797f997e86ce3269aec7233b14af23182546c0aeb98692fedc65485019",
+   "bytes": 194258
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://support.claude.com/en/collections/18031719-features-and-capabilities",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:44Z",
+   "http": 200,
+   "sha256": "c687e3c493b3d6cf1a0c522d81100f3e000f2195f2fd6425cc11d68f89e704bd",
+   "bytes": 264773
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://support.claude.com/en/collections/18031818-personalization-and-settings",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:44Z",
+   "http": 200,
+   "sha256": "efd9c42f46782837f07697d1192f9ecdaa75576dbb101cdfb55b55345743eaf0",
+   "bytes": 197928
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://support.claude.com/en/collections/17879307-pre-built-connectors",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:44Z",
+   "http": 200,
+   "sha256": "c01f1db3ccef36cd3920eb39419f42921a3c423ac02329a4413d99d98490c7b5",
+   "bytes": 202450
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://support.claude.com/en/collections/17879426-general",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:44Z",
+   "http": 200,
+   "sha256": "8093596e63870799340444efa83cbff4a6753e840f53f7b345f74b263c2e8bd6",
+   "bytes": 204910
+  },
+  {
+   "letter": "B9",
+   "address": "https://support.claude.com/en/articles/14730684-how-claude-suggests-connected-apps",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:44Z",
+   "http": 200,
+   "sha256": "0e327c12179173b2fa1cf343bf08ad8810fe62b5f0c176c5b2b152adf0a51f5b",
+   "bytes": 214109
+  },
+  {
+   "letter": "B11",
+   "address": "https://support.claude.com/en/articles/10167454-use-the-github-integration",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:44Z",
+   "http": 200,
+   "sha256": "3d547c7da04a1d20d6b89cebfe1de204c5cceb020975411e1afee1bed4104a95",
+   "bytes": 232845
+  },
+  {
+   "letter": "the policy's page",
+   "address": "https://riskmandate.ai/abp-vault-claude-web-connectors.html",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T12:44Z",
+   "http": 200,
+   "sha256": "c282520415d12d92e15eae298cd176966cdc12d97bb6ea0d9c688180f1fdbf25",
+   "bytes": 177380
+  },
+  {
+   "letter": "B1",
+   "address": "https://support.claude.com/en/articles/13364135-use-claude-cowork-safely",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:44Z",
+   "http": 200,
+   "sha256": "0927e8ccfc76978e8bbf833354a5153ba198841043e30f1c0f6b4ea22cb0199b",
+   "bytes": 273684
+  },
+  {
+   "letter": "B12",
+   "address": "https://support.claude.com/en/articles/10684626-enable-and-use-web-search",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:44Z",
+   "http": 200,
+   "sha256": "dd639cb338e0d8e348e02782f1dc2a9ae0976b17f79b2f1f6544b6598d3ec303",
+   "bytes": 234668
+  },
+  {
+   "letter": "B8",
+   "address": "https://support.claude.com/en/articles/9547008-share-artifacts",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:44Z",
+   "http": 200,
+   "sha256": "71fba7afe5f9c52c0732ba4ff640f95013208648b90dd5681059fd3facaa1878",
+   "bytes": 299133
+  },
+  {
+   "letter": "B4",
+   "address": "https://support.claude.com/en/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:44Z",
+   "http": 200,
+   "sha256": "63240330d9756a29ea1fd48796c7f64380b9195fd9162a4b298698a975ac994d",
+   "bytes": 251828
+  },
+  {
+   "letter": "B2",
+   "address": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:44Z",
+   "http": 200,
+   "sha256": "71f58e02f264207adf5236044a00b24f610913f9b1a783392ed03fcf6c71adf3",
+   "bytes": 248033
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://support.claude.com/en/articles/18534325-send-files-to-connected-apps-and-save-files-from-them",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:44Z",
+   "http": 200,
+   "sha256": "3e778a3b84785ab5e59de57ace007f6bdb23e82c0b60b128d2541fe944583de9",
+   "bytes": 242766
+  },
+  {
+   "letter": "B3",
+   "address": "https://support.claude.com/en/articles/19073289-save-logins-so-claude-can-sign-in-for-you",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:44Z",
+   "http": 200,
+   "sha256": "6069d4f233b06b6b2bb3e006ff456edec86a5b7bb42262c041edab653b87bcfd",
+   "bytes": 248302
+  },
+  {
+   "letter": "B5",
+   "address": "https://support.claude.com/en/articles/18442783-use-the-cloud-browser-in-claude",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:44Z",
+   "http": 200,
+   "sha256": "297c8681d237c78a8509367f12b4d2e76e67d5612b0cbd7de2a39a32026ea246",
+   "bytes": 221953
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://support.claude.com/en/articles/13730515-manage-claude-s-tool-access",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:44Z",
+   "http": 200,
+   "sha256": "8ba5c305c64d4b8e16109cbceb9f78636fc3ccffacf335ec33fc59e318677424",
+   "bytes": 218740
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://support.claude.com/en/articles/10185728-use-claude-s-personalization-features",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:44Z",
+   "http": 200,
+   "sha256": "d36eb661bd3ab16001988a42976070ac16c5a14b1c611fa4e3841af7a73d67e5",
+   "bytes": 215983
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://support.claude.com/en/articles/13454812-use-interactive-connectors-in-claude",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:44Z",
+   "http": 200,
+   "sha256": "8120c1bcbd1a130f5c7410866be905338174a45e7a94e93a36459406e45cba91",
+   "bytes": 238617
+  },
+  {
+   "letter": "B10",
+   "address": "https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:44Z",
+   "http": 200,
+   "sha256": "eb8f1bc226566d58438b6d2fe2569ee2cd79a963f63f1ddf4faf9bb18cc73f53",
+   "bytes": 308564
+  },
+  {
+   "letter": "B6",
+   "address": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:44Z",
+   "http": 200,
+   "sha256": "de724e906eac50ca17db6edbcd2ddc14972571a36ae47be8649049e0456816e6",
+   "bytes": 280798
+  },
+  {
+   "letter": "B7",
+   "address": "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:44Z",
+   "http": 200,
+   "sha256": "a92692bc0d3c25462267ea2f479ebbc0d8763518c3f0c3c193c1561a42aae914",
+   "bytes": 279904
+  },
+  {
+   "letter": "B13",
+   "address": "https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:45Z",
+   "http": 200,
+   "sha256": "00c3f8de793a4e98283c1d425984dfcc84dbc4eff94cf7cf2ab2d1003a6a1b47",
+   "bytes": 232814
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T12:44Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "task 14 taken; the lists of help articles read, seventeen pages fetched"
+  },
+  {
+   "at": "2026-12-30T12:45Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "one page more, on scheduled tasks"
+  },
+  {
+   "at": "2026-12-30, before the first commit of this branch",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "four articles read whole, the others in part or searched by words; reading written; each quotation checked by a program against the pages as they were fetched; front.json passes check-abp.mjs of rm-30"
+  }
+ ]
+}
