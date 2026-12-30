@@ -3,7 +3,7 @@
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../rm-26/README.md) / **rm-102**<br>
 > **[Comment on issue #102](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/102)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-102/)<br>
-> Pages: [work/README.md](work/README.md)
+> Pages: [work/README.md](work/README.md) · [work/film-brief.md](work/film-brief.md)
 <!-- /nav -->
 
 **In one line:** Try the starter picture, write down where it goes wrong, change one thing, and try again.

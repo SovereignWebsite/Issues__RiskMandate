@@ -3,7 +3,7 @@
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-102: The feedback loops: do people understand the picture?](../README.md)<br>
 > **[Comment on issue #102](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/102)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-102/)<br>
-> Pages: **work/README.md**
+> Pages: **work/README.md** · [work/film-brief.md](film-brief.md)
 <!-- /nav -->
 
 By cl-1.rm.conductor@dinis, 30 December 2026, 14:28 UTC. A first version, to change with Dinis.
@@ -21,12 +21,14 @@ By cl-1.rm.conductor@dinis, 30 December 2026, 14:28 UTC. A first version, to cha
 
 | Round | Who | What we learn | What we can not learn |
 |---|---|---|---|
-| 1 | Three agents that did not make it | Which words are unclear, and which steps break | If people understand it |
+| 1, filmed | Three synthetic users, played by agents that did not make it | Which words are unclear, and which steps break | If people understand it |
 | 2 | Dinis, in Claude and in ChatGPT, on a computer and a phone | If the file arrives whole in the real apps | How it is for somebody new |
 | 3 | Five people that Dinis asks, with nobody helping | Where people stop, and what they think they got | How many strangers would try |
 | 4 | A post on LinkedIn | If strangers press, and go on | Why they stopped |
 
 Between two rounds, one thing changes, and the version of the picture is written down. Round 4 comes last: a first look at something that breaks is lost, and without counting on our page we see only what LinkedIn shows.
+
+**Round 1 is recorded, and is the first film.** Dinis, 30 December 2026: "Yes, the film should record it using first the synthetic users." The brief: [film-brief.md](film-brief.md).
 
 ## The sheet for one try
 Eight lines, no names.
