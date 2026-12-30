@@ -2,14 +2,14 @@
  "schema": "picture.abp/1",
  "words": 1,
  "title": "Claude Desktop, chat and Cowork in one",
- "shape": "Pro plan, on a Mac, in Auto, one folder connected, nothing else added",
+ "shape": "Pro plan, on a Mac, in Auto, one folder connected, computer use off",
  "version": "trial",
  "status": "trial",
  "as_at": "2026-12-30",
  "checked": "2026-12-30",
  "from": "RiskMandate",
  "headline": "It can change every file in a folder that you connect, and in Auto it does not ask first.",
- "sentence": "The files that it opens are processed on Anthropic's servers. It asks before it deletes files in that folder for good, and before it uses an app on your computer.",
+ "sentence": "The files that it opens are processed on Anthropic's servers. It asks before it deletes files in that folder for good. If you allow computer use, it can go beyond the folder.",
  "switch": {
   "where": "In the message box: choose Manual in place of Auto.",
   "what": "Connect a folder that you made for this work, and never the folder that holds all your files."
@@ -43,36 +43,6 @@
    "asked": "not said",
    "allowed_by": "The folder that you connected",
    "take_back": "Settings, Trusted folders: take the folder away"
-  },
-  {
-   "capability": "read.file.host",
-   "say": "Read other files, through an app that you let it use",
-   "barrier": "setting",
-   "by": "It asks for each app. A yes holds for the session, 24 hours at most",
-   "evidence": "documented",
-   "asked": "not said",
-   "allowed_by": "Computer use, and your yes for an app",
-   "take_back": "Settings: switch Enable computer use off"
-  },
-  {
-   "capability": "write.file.host",
-   "say": "Change or delete other files, through such an app",
-   "barrier": "setting",
-   "by": "It asks for each app. A yes holds for the session, 24 hours at most",
-   "evidence": "documented",
-   "asked": "not wanted",
-   "allowed_by": "Computer use, and your yes for an app",
-   "take_back": "Settings: switch Enable computer use off"
-  },
-  {
-   "capability": "execute.process.host",
-   "say": "Use your apps, by clicking and typing as you",
-   "barrier": "setting",
-   "by": "It asks for each app. A yes holds for the session, 24 hours at most",
-   "evidence": "documented",
-   "asked": "not wanted",
-   "allowed_by": "Computer use, and your yes for an app",
-   "take_back": "Settings: switch Enable computer use off"
   },
   {
    "capability": "authenticate-as.credential.tenant",
@@ -130,6 +100,9 @@
   "grant.credential.self"
  ],
  "cannot_do": [
+  "read.file.host",
+  "write.file.host",
+  "execute.process.host",
   "send.endpoint.allowed",
   "write.repository.project",
   "write.repository.tenant",
@@ -139,10 +112,14 @@
  ],
  "open": [
   "Does it always ask you before it plans a task?",
-  "With a connector or an extension it can do more. That is another behaviour policy.",
+  "With a connector, an extension or computer use it can do more. Those are other behaviour policies.",
   "The Code tab runs on your computer, as you. That is another behaviour policy."
  ],
  "cannot": [
+  {
+   "say": "Reach files outside that folder, or use your apps",
+   "by": "The app, until you allow computer use or add an extension"
+  },
   {
    "say": "Run commands on your computer, from a chat",
    "by": "Its maker: this work runs in the cloud"

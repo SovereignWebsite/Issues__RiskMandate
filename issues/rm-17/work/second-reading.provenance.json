@@ -101,6 +101,30 @@
    "who": "cl-1.rm.picture@dinis",
    "what": "checked",
    "result": "31 quotations looked up in the saved pages and the policy by a program, 0 not found. picture-data.json checked with check-abp.mjs of rm-30"
+  },
+  {
+   "at": "2026-12-30T12:51Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "compared",
+   "result": "pull request 65 at ee58458 opened after my own reading was pushed (26ede54). comparison.md written. picture-data.json changed: computer use is a deployment of its own"
+  }
+ ],
+ "sources_read_after_the_first_reading_was_opened": [
+  {
+   "id": "X1",
+   "maker": "Anthropic",
+   "address": "https://support.claude.com/en/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile",
+   "read_at": "2026-12-30T12:50:50Z",
+   "bytes": 251828,
+   "sha256_of_what_was_read": "afd6da0c19e8462a52bb9d809141db80be217499e425ed32c55c9905da3f2b69"
+  },
+  {
+   "id": "C5",
+   "maker": "Anthropic",
+   "address": "https://support.claude.com/en/articles/13364135-use-claude-cowork-safely",
+   "read_at": "2026-12-30T12:48:51Z",
+   "bytes": 273684,
+   "sha256_of_what_was_read": "49aa8aabe8c87a56b5dfbf64eacac2108a62b3f938d5850ec422a4e0cfa70460"
   }
  ]
 }
