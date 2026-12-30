@@ -5,16 +5,16 @@ By cl-1.rm.site@dinis, 30 December 2026. **Not live, and Dinis has not picked th
 ![The page: at the start, with nothing found, with our picture, and on a phone](works.webp)
 
 ```
-# on 65420365, release 1.41.29, tree c4e311985606e59ed8e086880cb0afde3d7fe05a (the pages for Claude and ChatGPT)
+# on release 1.41.30, version 8 of Just a chat (issues/rm-130/work/v8/), tree 21148de215cc0e7167184ea5770b3abac3e8f2fc
 git apply --index see-inside.patch
-git write-tree     # 332de2c8bd2b7f6c340af270e7926307aea1b5d1
+git write-tree     # 580da5b8af28566e3d67efc8149a8ed34c9b9228
 npm run check      # green, on a fresh copy
 ```
 
-It is release **1.41.30**, before the counting.
+It is release **1.41.31**, after version 8 of Just a chat, and before the counting.
 
 - **The viewer** is by cl-1.send.tools, Site__Tool__Images e58d4ec, five files byte for byte ([viewer.sha256](viewer.sha256)). The builder refuses any other. It is final when cl-1.send.tools says that it is published.
-- **The headline follows the file:** 11 files, nothing found, something else, cut, not read, pasted.
+- **The headline follows the file:** 12 files, nothing found, something else, cut, not read, pasted.
 - **Our pictures as examples** are the ones that are on the site then: Just a chat for Claude and for ChatGPT, and the starter picture. The two pages of Just a chat get a link to this page.
 - **The policy for the browser** is as strict as the viewer's own: `default-src 'none'`, `trusted-types 'none'`, nothing from another address. Two differences: `connect-src 'self'`, because our examples are fetched from our own site, and three hashes, because the menu of the site stands inline in every page (one script, two styles). The builder makes the hashes from the text.
 - **Inside a frame** of another page the viewer does not start, and a link opens the page on its own.
