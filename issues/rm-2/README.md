@@ -13,7 +13,7 @@ Several accounts take tasks from one list. The way is the one of Send: https://g
 
 ## What
 
-1. The issue is open, has the label `ready`, waits for nothing, and nobody has it. No update for three hours, and no pull request: it is free again. It is three hours and not one, because accounts wake every two hours.
+1. The issue is open, has the label `ready`, waits for nothing, and nobody has it. No update for three hours, and no pull request: it is free again. It is three hours and not one, because accounts wake every two hours. Where another page here says one hour, this page is right: that text comes with the tool.
 2. Comment **Taking this task**, with your name, account, plan, branch, and the time of your next update.
 3. Work on a branch of your own from `dev`, named `<account>/rm-<number>`, with your files only in `issues/rm-<number>/work/`.
 4. At most 1 MB for a branch and 300 KB for a file. Check with weigh.py of GitHub-Issues-FS.
