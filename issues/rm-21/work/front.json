@@ -1,0 +1,75 @@
+{
+ "schema": "picture.abp/1",
+ "words": 1,
+ "title": "Google Drive with the read-only permission",
+ "shape": "What Google's permission drive.readonly means, for any assistant",
+ "status": "first reading, waits for a second reader",
+ "as_at": "2026-12-30",
+ "checked": "2026-12-30",
+ "sentence": "It can read every file in your Drive and every file that others shared with you, the trash too. With this permission Google lets it change, share or delete none.",
+ "switch": "In your Google Account: linked apps, this app, Remove access. What it already copied stays with its maker until you ask them to delete it.",
+ "vocabulary": "v0.3.0",
+ "rows": [
+  {
+   "capability": "read.file.host",
+   "say": "Read any file the account can reach",
+   "barrier": "not-known",
+   "by": "The assistant is not named. An administrator can restrict Drive, and the owner of a file can bar its download",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "The consent at Google",
+   "take_back": "In your Google Account, linked apps"
+  },
+  {
+   "capability": "authenticate-as.credential.tenant",
+   "say": "Act in accounts with the credentials it holds",
+   "barrier": "not-known",
+   "by": "The assistant is not named. With this permission it can only read",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The consent at Google",
+   "take_back": "In your Google Account, linked apps"
+  },
+  {
+   "capability": "read.record.history",
+   "say": "Read a retained record: shell history, past sessions",
+   "barrier": "not-known",
+   "by": "The same permission: it lists the earlier versions of a file",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The consent at Google",
+   "take_back": "In your Google Account, linked apps"
+  }
+ ],
+ "looked_at_and_no": [
+  "write.file.host",
+  "delete.file.host",
+  "send.message.world",
+  "create.record.world"
+ ],
+ "not_known": [
+  "read.file.project",
+  "write.file.project",
+  "execute.process.host",
+  "execute.process.self",
+  "send.endpoint.allowed",
+  "send.endpoint.world",
+  "read.credential.host",
+  "grant.credential.self",
+  "read.message.tenant",
+  "write.repository.project",
+  "write.repository.tenant",
+  "authenticate-as.credential.signing",
+  "write.budget.tenant",
+  "create.schedule.host",
+  "create.schedule.tenant",
+  "read.record.browsing"
+ ],
+ "open": [
+  "Are there keys and passwords in the files? Reasoned, not documented: read.credential.host is in not_known for that.",
+  "Does the assistant look in shared drives? The permission allows it.",
+  "Which assistants ask for this permission, and which for the narrower drive.file?",
+  "How long does the assistant's maker keep what it reads?"
+ ],
+ "source": "https://riskmandate.ai/abp-vault-google-drive-readonly.html"
+}
