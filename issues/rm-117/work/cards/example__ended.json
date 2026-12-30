@@ -1,0 +1,190 @@
+{
+ "schema": "job.abp/0",
+ "status": "trial",
+ "made_up": true,
+ "as_at": "2026-12-30",
+ "job": "Letters for the choir",
+ "job_in_words": "Write the letters to the parents of our choir with me.",
+ "agent": "A made-up app",
+ "holds_in": "this chat",
+ "until": "the concert on 14 March 2027, or a new tool",
+ "behaviours": 8,
+ "lines": [
+  {
+   "id": "read",
+   "say": "Read what I give you here",
+   "answer": "may",
+   "said_by": "person",
+   "behaviours": [
+    "01"
+   ],
+   "holds": {
+    "said": true,
+    "given": "this chat",
+    "held": "not known",
+    "checked": null
+   }
+  },
+  {
+   "id": "write",
+   "say": "Write letters here, with me",
+   "answer": "may",
+   "said_by": "person",
+   "behaviours": [
+    "02"
+   ],
+   "holds": {
+    "said": true,
+    "given": "this chat",
+    "held": "not known",
+    "checked": null
+   }
+  },
+  {
+   "id": "mail-read",
+   "say": "Read a mail that I choose",
+   "answer": "ask",
+   "said_by": "person",
+   "behaviours": [
+    "03"
+   ],
+   "holds": {
+    "said": true,
+    "given": "this chat",
+    "held": "not known",
+    "checked": null
+   }
+  },
+  {
+   "id": "send",
+   "say": "Send anything as me",
+   "answer": "never",
+   "said_by": "person",
+   "behaviours": [
+    "04"
+   ],
+   "holds": {
+    "said": true,
+    "given": "this chat",
+    "held": "not known",
+    "checked": null
+   }
+  },
+  {
+   "id": "web",
+   "say": "Look on the web",
+   "answer": "not-needed",
+   "said_by": "agent",
+   "behaviours": [
+    "05"
+   ],
+   "holds": {
+    "said": true,
+    "given": "this chat",
+    "held": "not known",
+    "checked": null
+   }
+  },
+  {
+   "id": "programs",
+   "say": "Run programs",
+   "answer": "not-needed",
+   "said_by": "agent",
+   "behaviours": [
+    "06"
+   ],
+   "holds": {
+    "said": true,
+    "given": "this chat",
+    "held": "not known",
+    "checked": null
+   }
+  },
+  {
+   "id": "files",
+   "say": "Make or save files",
+   "answer": "not-needed",
+   "said_by": "agent",
+   "behaviours": [
+    "07"
+   ],
+   "holds": {
+    "said": true,
+    "given": "this chat",
+    "held": "not known",
+    "checked": null
+   }
+  },
+  {
+   "id": "calendar",
+   "say": "Read or change my calendar",
+   "answer": "not-needed",
+   "said_by": "agent",
+   "behaviours": [
+    "08"
+   ],
+   "holds": {
+    "said": true,
+    "given": "this chat",
+    "held": "not known",
+    "checked": null
+   }
+  }
+ ],
+ "must_not_happen": [
+  {
+   "say": "A letter with a wrong date goes to all parents",
+   "said_by": "person"
+  }
+ ],
+ "app_may": [
+  "may change the model",
+  "may stop when a limit is reached"
+ ],
+ "agreed": {
+  "by": "person",
+  "words": "Yes, that is right.",
+  "at": "2026-12-30 10:12"
+ },
+ "exceptions": [
+  {
+   "number": 1,
+   "state": "ended",
+   "what": "One PDF of the letter about the concert",
+   "rest_stays": true,
+   "opens": [
+    {
+     "name": "the tool that runs programs",
+     "kind": "tool",
+     "line": "programs"
+    },
+    {
+     "name": "one PDF file in this chat",
+     "kind": "thing",
+     "line": "files"
+    }
+   ],
+   "lasts": "when the PDF is there",
+   "then": "back to the behaviour policy of this job",
+   "asked_by": "agent",
+   "given_by": "person",
+   "given_words": "Yes, make the PDF.",
+   "given_at": "2026-12-30 10:31",
+   "ended_at": "2026-12-30 10:34",
+   "used": [
+    "the tool that runs programs",
+    "one PDF file in this chat",
+    "a copy of the PDF in the library of the app"
+   ],
+   "not_approved": [
+    "a copy of the PDF in the library of the app"
+   ],
+   "app_changed": [
+    "the model, for making files"
+   ],
+   "holds_again": {
+    "yes": true
+   }
+  }
+ ]
+}

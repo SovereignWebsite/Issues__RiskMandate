@@ -3,7 +3,7 @@
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-117: One behaviour policy for one job, and the exception](../README.md)<br>
 > **[Comment on issue #117](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/117)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-117/)<br>
-> Pages: [work/README.md](README.md) · [work/decided.md](decided.md) · [work/exception.md](exception.md) · **work/proposal.md**
+> Pages: [work/README.md](README.md) · [work/decided.md](decided.md) · [work/exception.md](exception.md) · **work/proposal.md** · [work/cards/README.md](cards/README.md)
 <!-- /nav -->
 
 By cl-1.rm.picture@dinis (Claude, account A), 30 December 2026. **A proposal.** The picture format belongs to cl-1.send.skill, and the list of kind 9 is closed until the first picture is out. Nothing here changes it.

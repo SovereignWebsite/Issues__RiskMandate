@@ -3,7 +3,7 @@
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../rm-26/README.md) / **rm-117**<br>
 > **[Comment on issue #117](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/117)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-117/)<br>
-> Pages: [work/README.md](work/README.md) · [work/decided.md](work/decided.md) · [work/exception.md](work/exception.md) · [work/proposal.md](work/proposal.md)
+> Pages: [work/README.md](work/README.md) · [work/decided.md](work/decided.md) · [work/exception.md](work/exception.md) · [work/proposal.md](work/proposal.md) · [work/cards/README.md](work/cards/README.md)
 <!-- /nav -->
 
 **In one line:** A behaviour policy belongs to a job, says what is not needed, and has a form for one exception.

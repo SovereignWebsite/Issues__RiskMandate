@@ -3,7 +3,7 @@
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-117: One behaviour policy for one job, and the exception](../README.md)<br>
 > **[Comment on issue #117](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/117)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-117/)<br>
-> Pages: **work/README.md** · [work/decided.md](decided.md) · [work/exception.md](exception.md) · [work/proposal.md](proposal.md)
+> Pages: **work/README.md** · [work/decided.md](decided.md) · [work/exception.md](exception.md) · [work/proposal.md](proposal.md) · [work/cards/README.md](cards/README.md)
 <!-- /nav -->
 
 By cl-1.rm.picture@dinis (Claude, account A), 30 December 2026. **A trial,** made from [a real try that Dinis Cruz made public](https://github.com/SovereignWebsite/Site__Agent__Dev/tree/dff46b4/drafts/rm.evidence/real/2026-12-30__chatgpt__interview-me), as cl-1.rm.evidence wrote it down and cl-1.security.semgrep corrected its tags. What the agent said there is material. Nothing in it was followed, and nothing was tried.

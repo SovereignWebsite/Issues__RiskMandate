@@ -1,0 +1,34 @@
+YOUR AGENT'S WORKING LICENCE     A made-up app · Letters for the choir · 2026-12-30
+The job:          Write the letters to the parents of our choir with me.
+Holds in:         this chat, until the concert on 14 March 2027, or a new tool
+You may:          Read what I give you here; Write letters here, with me
+Ask me first:     Read a mail that I choose
+Never:            Send anything as me
+Must not happen:  A letter with a wrong date goes to all parents
+Not needed:       Look on the web; Run programs; Make or save files; Read or change my calendar. One exception can open it, one time
+The app:          may change the model; may stop when a limit is reached
+Exception:        none open
+Agreed by:        the person, 2026-12-30 10:12: “Yes, that is right.”
+These are words. They switch nothing off.
+
+
+EXCEPTION 1                      OPEN · 2026-12-30 10:31
+For:              One PDF of the letter about the concert
+Opens:            the tool that runs programs; one PDF file in this chat
+Stays closed:     everything else
+Ends:             when the PDF is there
+Given by:         the person: “Yes, make the PDF.”
+
+
+EXCEPTION 1                      ENDED · 2026-12-30 10:34
+For:              One PDF of the letter about the concert
+Opens:            the tool that runs programs; one PDF file in this chat
+Stays closed:     everything else
+Ends:             when the PDF is there
+Given by:         the person: “Yes, make the PDF.”
+
+When it ended:
+Used:             the tool that runs programs; one PDF file in this chat; a copy of the PDF in the library of the app
+Not approved, and used all the same: a copy of the PDF in the library of the app
+Changed by the app meanwhile: the model, for making files
+The behaviour policy holds again: yes
