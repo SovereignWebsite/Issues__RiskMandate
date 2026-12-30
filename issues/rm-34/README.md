@@ -13,7 +13,7 @@ The site counts nothing today, and its privacy page says so. Without a count we 
 
 ## What
 
-Use sg-obs, which the newsroom and SGit Send use: https://github.com/SovereignWebsite/Site__Template__Observability . Write one page: the name of each event, on which page and at which moment; what is in the note; how agents, tests and our own visits are taken out; how two visits of one person are joined, and how that ends. The five steps are in section 4 of the plan: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/rm/site-plan.md .
+Use sg-obs, which the newsroom and SGit Send use: https://github.com/SovereignWebsite/Site__Template__Observability . Write one page: the name of each event, on which page and at which moment; what is in the note; how agents, tests and our own visits are taken out; Design it with no mark in the browser: we count steps, and not people. Beside it, say what one random number in the browser would add, and what it would cost a visitor. That one needs the yes of Dinis first. The five steps are in section 4 of the plan: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/rm/site-plan.md .
 
 **Never in a note:** what somebody answers, what their agent can reach, the name of a file, or anything from inside a picture.
 
