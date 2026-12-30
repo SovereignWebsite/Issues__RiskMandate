@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-30T12:15Z",
+ "read_at": "2026-12-30T12:21Z",
  "issues": [
   {
    "number": 1,
@@ -164,8 +164,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T11:38:55Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:16:45Z",
+   "comments": 1,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/12"
   },
   {
@@ -178,8 +178,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T12:15:23Z",
-   "comments": 1,
+   "updated_at": "2026-12-30T12:20:36Z",
+   "comments": 4,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/13"
   },
   {
@@ -206,8 +206,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T11:38:56Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:19:40Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/15"
   },
   {
@@ -276,8 +276,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T11:38:57Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:20:02Z",
+   "comments": 1,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/20"
   },
   {
@@ -383,11 +383,10 @@
    "state_reason": null,
    "labels": [
     "kind:site",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T12:04:49Z",
-   "comments": 1,
+   "updated_at": "2026-12-30T12:21:37Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/28"
   },
   {
@@ -397,11 +396,10 @@
    "state_reason": null,
    "labels": [
     "kind:site",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T12:13:51Z",
-   "comments": 1,
+   "updated_at": "2026-12-30T12:21:38Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/29"
   },
   {
@@ -411,11 +409,10 @@
    "state_reason": null,
    "labels": [
     "kind:picture",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T12:09:45Z",
-   "comments": 2,
+   "updated_at": "2026-12-30T12:21:38Z",
+   "comments": 4,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/30"
   },
   {
@@ -425,11 +422,10 @@
    "state_reason": null,
    "labels": [
     "kind:site",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T11:57:50Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:21:39Z",
+   "comments": 1,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/31"
   },
   {

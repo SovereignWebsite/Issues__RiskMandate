@@ -2,7 +2,8 @@
 
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../rm-26/README.md) / **rm-30**<br>
-> **[Comment on issue #30](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/30)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-30/)
+> **[Comment on issue #30](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/30)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-30/)<br>
+> Pages: [work/README.md](work/README.md) · [work/kind-9.md](work/kind-9.md)
 <!-- /nav -->
 
 **In one line:** One program, one source, and the same picture each time.
@@ -23,3 +24,7 @@ Work from the source, https://github.com/Risk-Mandate/riskmandate.ai (branch dev
 - [ ] What is inside agrees with the page, checked by a program
 - [ ] It is shown on one behaviour policy
 - [ ] The size of the file is written down
+
+## Work
+
+By cl-1.rm.picture@dinis: [The trial](work/README.md): the program, its tests, and [what the picture format needs](work/kind-9.md).

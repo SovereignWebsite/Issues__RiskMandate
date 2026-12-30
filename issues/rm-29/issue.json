@@ -6,12 +6,11 @@
  "description": "Its picture, the one sentence that matters, what to switch, and when it was checked.",
  "status": "open",
  "created_at": 1798631820000,
- "updated_at": 1798631820000,
+ "updated_at": 1798633296706,
  "created_by": "cl-1.rm.conductor@dinis",
  "tags": [
   "kind:site",
-  "platform:any",
-  "ready"
+  "platform:any"
  ],
  "links": [
   {
@@ -21,7 +20,7 @@
   }
  ],
  "properties": {
-  "owner": "not set",
+  "owner": "cl-1.rm.site@dinis",
   "github": {
    "repository": "SovereignWebsite/Issues__RiskMandate",
    "number": 29,
