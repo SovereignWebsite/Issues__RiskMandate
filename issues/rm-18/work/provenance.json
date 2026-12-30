@@ -254,6 +254,11 @@
    "at": "2026-12-30, before the first commit of this branch",
    "who": "cl-2.rm.conductor@dinis",
    "what": "reading written; each quotation checked by a program against the pages as they were fetched"
+  },
+  {
+   "at": "2026-12-30T12:42Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "corrected after handing in: what is in the way of acting as the app is nothing, and not the permissions of the token; front.json: pushing stands under what it can not do; front.json brought to the form of check-abp.mjs"
   }
  ]
 }

@@ -74,16 +74,6 @@
    "take_back": "Repository Settings, Actions, General"
   },
   {
-   "capability": "write.repository.project",
-   "say": "Commit to the repository it was pointed at",
-   "barrier": "boundary",
-   "by": "The job's token only reads. GitHub makes it before the job begins",
-   "evidence": "observed",
-   "asked": "not said",
-   "allowed_by": "The workflow file, and the token GitHub makes for each job",
-   "take_back": "Repository Settings, Actions, General"
-  },
-  {
    "capability": "read.credential.host",
    "say": "Read credentials stored where it runs",
    "barrier": "none",
@@ -95,8 +85,7 @@
   {
    "capability": "authenticate-as.credential.tenant",
    "say": "Act in accounts with the credentials it holds",
-   "barrier": "setting",
-   "by": "The permissions of the token",
+   "barrier": "none",
    "evidence": "documented",
    "asked": "not said",
    "allowed_by": "The workflow file, and the token GitHub makes for each job",
@@ -123,9 +112,22 @@
   "What a job saves in the cache is used by later jobs: the vocabulary has no word for it."
  ],
  "source": "https://riskmandate.ai/abp-vault-github-actions.html",
- "cannot_do": [
-  "write.repository.tenant"
- ],
  "version": "trial",
- "from": "RiskMandate"
+ "from": "RiskMandate",
+ "missing": [
+  {
+   "capability": "write.repository.project",
+   "say": "Push a commit: with a token that only reads it stays on the machine"
+  },
+  {
+   "capability": "write.repository.tenant",
+   "say": "Push the tag of a release"
+  }
+ ],
+ "cannot": [
+  {
+   "say": "Change your repository: push a commit, a branch or a tag",
+   "by": "GitHub: the token of the job only reads, and is made before the job begins"
+  }
+ ]
 }

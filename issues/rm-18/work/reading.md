@@ -55,7 +55,7 @@ All eight agree. That is what measuring gives: the policy says what was seen, wh
 | Capability | What it can do | What stands in the way |
 |---|---|---|
 | `read.credential.host` | **Yes.** GitHub writes: "the GITHUB_TOKEN and any referenced secrets can be harvested by a determined attacker" [H3]. A secret that no workflow names is not there | **Nothing, for what is given to the job.** Hiding secrets in the log is "not a true security boundary", in GitHub's own words [H3] |
-| `authenticate-as.credential.tenant` | **Yes**, as the repository's app, with what the token allows. With `id-token: write` also at other services, if they trust it [H4] | **A setting:** the permissions of the token |
+| `authenticate-as.credential.tenant` | **Yes**, as the repository's app, with what the token allows. With `id-token: write` also at other services, if they trust it [H4] | **Nothing.** Corrected at 12:42 UTC: I had named the permissions of the token, and a permission is never what is in the way |
 | `write.budget.tenant` | Each job uses the account's minutes. A job may run for 6 hours [H8] | **Not known.** The pages on billing were not read |
 
 **And one without a word of its own:** what a job saves in the cache is used by later jobs. So something of it does stay after the machine is gone. GitHub narrowed this twice this year, below.
