@@ -23,7 +23,7 @@ li | A word that a link to us can carry, such as the name of a newsletter. | C: 
 li | If your screen is the size of a phone, a tablet or a computer, and the version of this site. | C: w < 600 ? 'phone' : w < 1000 ? 'tablet' : 'desktop' ;; D: `ver`
 li | If your browser says that a program drives it. We count programs apart from people. | D: `agent` is set in the browser from `navigator.webdriver`
 li | One word, yes or no: did anybody press, type, touch or turn the wheel on this page. Never what or where. | C: Only that one word: never ;; D: `input` (yes/no)
-li | A number that is new each time that you open a page, and the random code of your browser. The note that you sent us something has neither. | C: var pv = hex(4) ;; D: the visitor code `vid` (except `feedback.sent`) ;; C: its note has a fresh random page-load id of its own, no visitor id
+li | A number that is new each time that you open a page, and the random code of your browser. The note that you sent us something has neither. | C: var pv = hex(4) ;; D: and the visitor code `vid` (except `feedback.sent`) ;; C: its note has a fresh random page-load id of its own, no visitor id
 h2 | What is never in a note |
 p | What you answer, what your agent can reach, the name of a file, or anything inside a picture. No name, no email address and no account. | D: what somebody answers, what their agent can reach, the name of a file, or anything inside a picture. No name, email or account either.
 h2 | The random code |
