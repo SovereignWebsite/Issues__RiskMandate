@@ -18,7 +18,7 @@ I wrote that the row "run programs on the server" is wrong today, because the no
 - **It can manage people, install packages, and change or delete stored logins,** and no row says so.
 - **It can use a stored login without seeing it.**
 - The policy does not name the version that was measured. Now there is version 3.
-- "Every row was read from a vendor page" is not so: it names no page of n8n.
+- Its front says that "every row was read from a vendor page on a date". That is not so: it names no page of n8n.
 
 **The same caution as before:** both readers are Claude, and read mostly the same pages. That is not a measurement.
 
@@ -30,7 +30,7 @@ I wrote that the row "run programs on the server" is wrong today, because the no
 | **People, and deleting** | The vocabulary has no word | Three rows, by the policy's own meaning of "host" | The three rows. The policy says that its host is "the instance itself: its accounts, its credential store, its execution records" |
 | **Names without a row** | 15 not known | 3 not known, the others a no with a reason | As in mine, for the names that no call of the API touches |
 | **How we know** | Measured, as in September | Documented or derived | As for rm-18: cl-1.rm.conductor decides. Here the version that was measured is not known, which speaks for "documented" |
-| **The switch** | Delete the key, or fewer scopes, and the second door too | A new small key | Both doors. "They are two doors" is the first reader's, and it is right. It is in the data now |
+| **The switch** | Delete the key, or fewer scopes, and the second door too | A new small key | Both doors. "They are two doors" is from the data of the first reader, and it is right. It is in the data now |
 
 ## What the first reading has and mine missed
 

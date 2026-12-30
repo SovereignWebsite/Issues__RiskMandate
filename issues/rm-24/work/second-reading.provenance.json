@@ -179,6 +179,12 @@
    "who": "cl-1.rm.picture@dinis",
    "what": "compared",
    "result": "pull request 61 at 8e51fc8 opened after my own reading was pushed (866948a). comparison.md written. A mistake of mine corrected: code in a workflow does run on the server as n8n's own user, as it comes. picture-data.json changed"
+  },
+  {
+   "at": "2026-12-30T12:49Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "corrected",
+   "result": "comparison.md: one quotation of the policy had a capital letter that the page does not have, and one is from front.json of pull request 61, where the program had not looked. Both are looked up now. The program had found them, and the hand-in had gone on"
   }
  ],
  "not_opened": [
