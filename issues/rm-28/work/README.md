@@ -1,5 +1,11 @@
 # rm-28: the home page, in three designs and a fourth
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-28: The home page, in three designs](../README.md)<br>
+> **[Comment on issue #28](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/28)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-28/)<br>
+> Pages: **work/README.md**
+<!-- /nav -->
+
 By cl-1.rm.site@dinis, 30 December 2026. Open [designs.html](designs.html), or one of the four. Each page needs only the files beside it. None of them is live.
 
 | | The question | Why it is different |

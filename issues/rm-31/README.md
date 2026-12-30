@@ -2,7 +2,8 @@
 
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../rm-26/README.md) / **rm-31**<br>
-> **[Comment on issue #31](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/31)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-31/)
+> **[Comment on issue #31](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/31)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-31/)<br>
+> Pages: [work/README.md](work/README.md)
 <!-- /nav -->
 
 **In one line:** The questions of the starter picture, for people with no agent open, or on a phone.
@@ -23,3 +24,7 @@ Work from the source, https://github.com/Risk-Mandate/riskmandate.ai (branch dev
 - [ ] *I do not know* is never counted as no
 - [ ] The network shows nothing sent, and how that was checked is written down
 - [ ] It works with the keyboard, and on a phone
+
+## Work
+
+By cl-1.rm.site@dinis: [The interview](work/interview.html), with [what was checked](work/README.md). It is made again when the corrected starter picture is there.

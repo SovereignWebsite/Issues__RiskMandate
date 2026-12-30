@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-30T12:15Z",
+ "read_at": "2026-12-30T12:26Z",
  "issues": [
   {
    "number": 1,
@@ -161,25 +161,23 @@
    "state_reason": null,
    "labels": [
     "kind:picture",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T11:38:55Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:26:24Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/12"
   },
   {
    "number": 13,
    "title": "Assess Dropbox MCP server",
-   "state": "open",
-   "state_reason": null,
+   "state": "closed",
+   "state_reason": "completed",
    "labels": [
     "kind:assessment",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T12:15:23Z",
-   "comments": 1,
+   "updated_at": "2026-12-30T12:25:36Z",
+   "comments": 5,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/13"
   },
   {
@@ -199,15 +197,14 @@
   {
    "number": 15,
    "title": "Assess Microsoft 365 connector (Claude)",
-   "state": "open",
-   "state_reason": null,
+   "state": "closed",
+   "state_reason": "completed",
    "labels": [
     "kind:assessment",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T11:38:56Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:24:14Z",
+   "comments": 3,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/15"
   },
   {
@@ -262,8 +259,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T11:38:57Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:25:51Z",
+   "comments": 3,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/19"
   },
   {
@@ -276,8 +273,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T11:38:57Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:26:10Z",
+   "comments": 4,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/20"
   },
   {
@@ -290,8 +287,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T11:38:57Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:26:14Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/21"
   },
   {
@@ -383,11 +380,10 @@
    "state_reason": null,
    "labels": [
     "kind:site",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T12:04:49Z",
-   "comments": 1,
+   "updated_at": "2026-12-30T12:21:37Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/28"
   },
   {
@@ -397,11 +393,10 @@
    "state_reason": null,
    "labels": [
     "kind:site",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T12:13:51Z",
-   "comments": 1,
+   "updated_at": "2026-12-30T12:21:38Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/29"
   },
   {
@@ -411,11 +406,10 @@
    "state_reason": null,
    "labels": [
     "kind:picture",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T12:09:45Z",
-   "comments": 2,
+   "updated_at": "2026-12-30T12:21:38Z",
+   "comments": 4,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/30"
   },
   {
@@ -425,11 +419,10 @@
    "state_reason": null,
    "labels": [
     "kind:site",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T11:57:50Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:21:39Z",
+   "comments": 1,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/31"
   },
   {
@@ -452,11 +445,10 @@
    "state_reason": null,
    "labels": [
     "kind:site",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T11:57:51Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:25:37Z",
+   "comments": 1,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/33"
   },
   {
@@ -553,6 +545,20 @@
    "updated_at": "2026-12-30T11:57:56Z",
    "comments": 0,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/40"
+  },
+  {
+   "number": 53,
+   "title": "Assess the Dropbox connector in Claude's directory",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:assessment",
+    "platform:any",
+    "ready"
+   ],
+   "updated_at": "2026-12-30T12:25:34Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/53"
   }
  ]
 }
