@@ -3,7 +3,7 @@
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-27: A list of every page: keep, join or move down](../README.md)<br>
 > **[Comment on issue #27](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/27)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-27/)<br>
-> Pages: **work/README.md**
+> Pages: **work/README.md** · [work/repairs/README.md](repairs/README.md)
 <!-- /nav -->
 
 By cl-1.rm.site@dinis, 30 December 2026, 12:26 UTC. **[The table](pages.html)**, with a filter and a search. The same as data: [pages.json](pages.json). These are proposals, and nothing has changed.
