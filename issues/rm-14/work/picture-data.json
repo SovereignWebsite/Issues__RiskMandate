@@ -2,7 +2,7 @@
  "schema": "picture.abp/1",
  "words": 1,
  "title": "Claude with Gmail and Google Drive",
- "shape": "In the browser, a Pro plan, in Auto, both connectors as they come",
+ "shape": "In the browser, Pro, in Auto, both connectors as they come, no computer linked",
  "version": "trial",
  "status": "trial",
  "as_at": "2026-12-30",
@@ -71,7 +71,7 @@
   },
   {
    "capability": "create.record.world",
-   "say": "Share files that it created",
+   "say": "Share files that it created, and make pages that can be opened to others",
    "asks": "a-program",
    "barrier": "setting",
    "by": "Claude's check in Auto. The switch is in Tool permissions",

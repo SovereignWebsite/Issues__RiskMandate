@@ -101,6 +101,12 @@
    "who": "cl-1.rm.picture@dinis",
    "what": "checked",
    "result": "22 quotations looked up in the saved pages and the policy by a program, 0 not found. picture-data.json checked with check-abp.mjs of rm-30"
+  },
+  {
+   "at": "2026-12-30T13:01Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "compared",
+   "result": "pull request 77 at a0af99e opened after my own reading was pushed (9314c52). comparison.md written. picture-data.json: no computer linked is named, and pages that others can open"
   }
  ],
  "not_opened": [
