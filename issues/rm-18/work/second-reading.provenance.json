@@ -214,6 +214,32 @@
    "who": "cl-1.rm.picture@dinis",
    "what": "checked",
    "result": "21 quotations looked up in the saved pages and the policy by a program, 0 not found. picture-data.json checked with check-abp.mjs of rm-30"
+  },
+  {
+   "at": "2026-12-30T12:44Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "compared",
+   "result": "pull request 59 at f48375f opened after my own reading was pushed (474a20c). comparison.md written. In picture-data.json corrected: the headline and the first row said the whole internet, and a list on the machine blocks some addresses; the push that was asked for stands in missing"
+  }
+ ],
+ "sources_read_after_the_first_reading_was_opened": [
+  {
+   "id": "X1",
+   "maker": "GitHub",
+   "address": "https://docs.github.com/en/actions/concepts/security/compromised-runners",
+   "read_at": "2026-12-30T12:44:06Z",
+   "page_says_updated": "not given",
+   "bytes": 321932,
+   "sha256_of_what_was_read": "2a7a001788119c4bfeb577aa135f1b48c683bd59c5ef7a6851b585552286951a"
+  },
+  {
+   "id": "X2",
+   "maker": "GitHub",
+   "address": "https://docs.github.com/en/organizations/managing-organization-settings/disabling-or-limiting-github-actions-for-your-organization",
+   "read_at": "2026-12-30T12:44:06Z",
+   "page_says_updated": "not given",
+   "bytes": 508646,
+   "sha256_of_what_was_read": "f6a11c5767fb0fc005f122b378a7f37a76083dc4e4aa79e3de3791091db9afc0"
   }
  ]
 }

@@ -8,7 +8,7 @@
  "as_at": "2026-12-30",
  "checked": "2026-12-30",
  "from": "RiskMandate",
- "headline": "Any program in the job can reach the whole internet, and read the key that GitHub gives the job.",
+ "headline": "Any program in the job can use the internet, and read the key that GitHub gives the job.",
  "sentence": "In this set-up that key can read your code and can not change it. The workflow file decides that, and everyone who can write to the repository can edit the file.",
  "switch": {
   "where": "In the workflow file, at the top, and at each step that gets a secret.",
@@ -18,7 +18,7 @@
  "rows": [
   {
    "capability": "send.endpoint.world",
-   "say": "Reach any address on the internet",
+   "say": "Reach nearly every address on the internet",
    "barrier": "none",
    "evidence": "documented",
    "asked": "asked for"
@@ -105,12 +105,17 @@
   "send.message.world",
   "read.message.tenant",
   "write.repository.project",
-  "write.repository.tenant",
   "authenticate-as.credential.signing",
   "create.record.world",
   "create.schedule.host",
   "create.schedule.tenant",
   "read.record.browsing"
+ ],
+ "missing": [
+  {
+   "capability": "write.repository.tenant",
+   "say": "Push the tag of a release. The job that does it needs contents: write"
+  }
  ],
  "open": [
   "Is the repository private? Then each minute counts against your plan.",
