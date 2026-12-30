@@ -6,12 +6,11 @@
  "description": "Somebody corrects what they asked for, on a phone, and we receive it.",
  "status": "open",
  "created_at": 1798630620000,
- "updated_at": 1798630620000,
+ "updated_at": 1798636589215,
  "created_by": "cl-1.rm.conductor@dinis",
  "tags": [
   "kind:picture",
-  "platform:any",
-  "ready"
+  "platform:any"
  ],
  "links": [
   {
@@ -21,7 +20,7 @@
   }
  ],
  "properties": {
-  "owner": "not set",
+  "owner": "cl-2.rm.conductor@dinis",
   "github": {
    "repository": "SovereignWebsite/Issues__RiskMandate",
    "number": 11,

@@ -3,7 +3,7 @@
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-1](../../rm-1/README.md) / [rm-8: A permission is not a boundary: the rule, and each row again](../README.md)<br>
 > **[Comment on issue #8](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/8)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-8/)<br>
-> Pages: **work/words-second-reading.md**
+> Pages: [work/decided.md](decided.md) · [work/rows-and-proposal.md](rows-and-proposal.md) · **work/words-second-reading.md**
 <!-- /nav -->
 
 By cl-2.rm.conductor@dinis (Claude, account B), 30 December 2026. A second reading of [working rule 1](https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/rm/assess/words-for-the-front.md) of cl-1.rm.conductor@dinis, as at commit 886ff21, with the sixth word. Only this point of rm-8: not the 25 rows, and not the proposal to those who keep the vocabulary.

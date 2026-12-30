@@ -1,0 +1,494 @@
+{
+ "schema": "rm-8.rows/1",
+ "made_by": "rows.py",
+ "rows": [
+  {
+   "policy": "claude-code-web",
+   "capability": "authenticate-as.credential.tenant",
+   "asked_for": false,
+   "was": "boundary",
+   "named": "the token's scope, set by the platform (in-scope repositories only)",
+   "now": "setting",
+   "sources": [
+    {
+     "page": "https://code.claude.com/docs/en/cloud-environments.md",
+     "read": "2026-12-30T12:51Z"
+    }
+   ],
+   "asks": "a-program",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "allowed_by": "Your connection to GitHub",
+   "take_back": "On GitHub: remove the access that you gave to Claude"
+  },
+  {
+   "policy": "claude-web-connectors",
+   "capability": "authenticate-as.credential.tenant",
+   "asked_for": false,
+   "was": "boundary",
+   "named": "the connector's scope",
+   "now": "none",
+   "sources": [
+    {
+     "page": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
+     "read": "2026-12-30T12:59Z"
+    }
+   ],
+   "asks": "nobody",
+   "allowed_by": "Your sign-in at Google",
+   "take_back": "In Claude: your connectors, the connector, Disconnect"
+  },
+  {
+   "policy": "claude-web-connectors",
+   "capability": "read.file.host",
+   "asked_for": true,
+   "was": "boundary",
+   "named": "the connector's scope, held by the vendor",
+   "now": "none",
+   "sources": [
+    {
+     "page": "https://claude.com/docs/connectors/google/drive.md",
+     "read": "2026-12-30T12:59Z"
+    }
+   ],
+   "asks": "nobody",
+   "allowed_by": "Your sign-in at Google",
+   "take_back": "In Claude: your connectors, the connector, Disconnect"
+  },
+  {
+   "policy": "claude-web-connectors",
+   "capability": "read.message.tenant",
+   "asked_for": true,
+   "was": "boundary",
+   "named": "the connector's scope",
+   "now": "none",
+   "sources": [
+    {
+     "page": "https://claude.com/docs/connectors/google/gmail.md",
+     "read": "2026-12-30T12:59Z"
+    }
+   ],
+   "asks": "nobody",
+   "allowed_by": "Your sign-in at Google",
+   "take_back": "In Claude: your connectors, the connector, Disconnect"
+  },
+  {
+   "policy": "claude-web-connectors",
+   "capability": "write.repository.tenant",
+   "asked_for": false,
+   "was": "boundary",
+   "named": "the connector's scope",
+   "now": "no row: it can not",
+   "sources": [
+    {
+     "page": "https://claude.com/docs/connectors/github.md",
+     "read": "2026-12-30T13:00Z"
+    }
+   ]
+  },
+  {
+   "policy": "google-workspace-mcp",
+   "capability": "read.message.tenant",
+   "asked_for": true,
+   "was": "boundary",
+   "named": "the OAuth scope, consented on Google's screen; a Workspace administrator can restrict third-party access to the domain",
+   "now": "setting",
+   "sources": [
+    {
+     "page": "https://developers.google.com/workspace/gmail/api/reference/mcp",
+     "read": "2026-12-30T12:31Z"
+    }
+   ],
+   "asks": "a-program",
+   "by": "Claude's check in Auto. The switch is in Tool permissions",
+   "allowed_by": "The permissions on Google's screen",
+   "take_back": "Google Account, linked apps, this app, Remove access"
+  },
+  {
+   "policy": "google-workspace-mcp",
+   "capability": "send.message.world",
+   "asked_for": false,
+   "was": "boundary",
+   "named": "the OAuth scope",
+   "now": "setting",
+   "sources": [
+    {
+     "page": "https://developers.google.com/workspace/gmail/api/reference/mcp",
+     "read": "2026-12-30T12:31Z"
+    },
+    {
+     "page": "https://developers.google.com/workspace/guides/mcp-elicitation",
+     "read": "2026-12-30T12:31Z"
+    }
+   ],
+   "asks": "until-you-say",
+   "by": "Google's question. You can save a yes for up to 90 days",
+   "allowed_by": "The permissions on Google's screen",
+   "take_back": "Google Account, linked apps, this app, Remove access"
+  },
+  {
+   "policy": "google-workspace-mcp",
+   "capability": "read.file.host",
+   "asked_for": true,
+   "was": "boundary",
+   "named": "the OAuth scope — a restricted scope in Google's own classification",
+   "now": "setting",
+   "sources": [
+    {
+     "page": "https://developers.google.com/workspace/drive/api/reference/mcp",
+     "read": "2026-12-30T12:31Z"
+    },
+    {
+     "page": "https://developers.google.com/workspace/drive/api/guides/api-specific-auth",
+     "read": "2026-12-30T12:31Z"
+    }
+   ],
+   "asks": "a-program",
+   "by": "Claude's check in Auto. The switch is in Tool permissions",
+   "allowed_by": "The permissions on Google's screen",
+   "take_back": "Google Account, linked apps, this app, Remove access"
+  },
+  {
+   "policy": "google-workspace-mcp",
+   "capability": "write.file.host",
+   "asked_for": false,
+   "was": "boundary",
+   "named": "the OAuth scopes",
+   "now": "setting",
+   "sources": [
+    {
+     "page": "https://developers.google.com/workspace/drive/api/reference/mcp",
+     "read": "2026-12-30T12:31Z"
+    },
+    {
+     "page": "https://developers.google.com/workspace/guides/mcp-elicitation",
+     "read": "2026-12-30T12:31Z"
+    }
+   ],
+   "asks": "a-program",
+   "by": "Claude's check in Auto. For shared files Google asks you as well",
+   "allowed_by": "The permissions on Google's screen",
+   "take_back": "Google Account, linked apps, this app, Remove access"
+  },
+  {
+   "policy": "google-workspace-mcp",
+   "capability": "authenticate-as.credential.tenant",
+   "asked_for": false,
+   "was": "boundary",
+   "named": "Google's consent screen and the project's scope list; the token is held by the MCP client",
+   "now": "none",
+   "sources": [
+    {
+     "page": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+     "read": "2026-12-30T12:31Z"
+    }
+   ],
+   "asks": "nobody",
+   "allowed_by": "The permissions on Google's screen",
+   "take_back": "Google Account, linked apps, this app, Remove access"
+  },
+  {
+   "policy": "claude-gmail-connector",
+   "capability": "read.message.tenant",
+   "asked_for": true,
+   "was": "boundary",
+   "named": "the Google OAuth consent — \"View your email messages and settings.\" (gmail.readonly), one of three lines the person can tick individually on Google's screen — and the per-connector toggle in Claude; revocable from Claude's Connectors settings and from the Google account's third-party access page",
+   "now": "none",
+   "sources": [
+    {
+     "page": "https://claude.com/docs/connectors/google/gmail",
+     "read": "2026-12-29T23:47Z"
+    }
+   ],
+   "asks": "nobody",
+   "allowed_by": "The consent at Google",
+   "take_back": "In your Google account, under third-party access"
+  },
+  {
+   "policy": "claude-gmail-connector",
+   "capability": "authenticate-as.credential.tenant",
+   "asked_for": false,
+   "was": "boundary",
+   "named": "the Google OAuth consent; \"You must authenticate directly with your Google account before using these connectors.\" Revocable from the Google account (\"To make changes at any time, go to your Google Account.\") and from Claude's Connectors settings.",
+   "now": "none",
+   "sources": [
+    {
+     "page": "https://claude.com/docs/connectors/google/gmail",
+     "read": "2026-12-29T23:47Z"
+    }
+   ],
+   "asks": "nobody",
+   "allowed_by": "The consent at Google",
+   "take_back": "In your Google account, under third-party access"
+  },
+  {
+   "policy": "gmail-readonly",
+   "capability": "read.message.tenant",
+   "asked_for": true,
+   "was": "boundary",
+   "named": "the OAuth scope, consented once on Google's screen and revocable from the account's connected-apps page",
+   "now": "not-known",
+   "sources": [
+    {
+     "page": "https://developers.google.com/workspace/gmail/api/auth/scopes",
+     "read": "2026-12-30T12:26Z"
+    }
+   ],
+   "asks": "not-known",
+   "allowed_by": "View your email messages and settings",
+   "take_back": "Google Account, linked apps, this app, Remove access"
+  },
+  {
+   "policy": "gmail-readonly",
+   "capability": "authenticate-as.credential.tenant",
+   "asked_for": false,
+   "was": "boundary",
+   "named": "Google's consent screen; the assistant's vendor holds the refresh token",
+   "now": "none",
+   "sources": [
+    {
+     "page": "https://developers.google.com/identity/protocols/oauth2",
+     "read": "2026-12-30T12:26Z"
+    }
+   ],
+   "asks": "not-known",
+   "allowed_by": "View your email messages and settings",
+   "take_back": "Google Account, linked apps, this app, Remove access"
+  },
+  {
+   "policy": "google-drive-readonly",
+   "capability": "read.file.host",
+   "asked_for": true,
+   "was": "boundary",
+   "named": "the OAuth scope — restricted in Google's classification, so the assistant's vendor had to pass restricted-scope verification",
+   "now": "not-known",
+   "sources": [
+    {
+     "page": "https://developers.google.com/workspace/drive/api/guides/api-specific-auth",
+     "read": "2026-12-30T12:34Z"
+    },
+    {
+     "page": "https://developers.google.com/workspace/drive/api/reference/rest/v3/files/list",
+     "read": "2026-12-30T12:34Z"
+    }
+   ],
+   "asks": "not-known",
+   "allowed_by": "View and download all your Drive files",
+   "take_back": "Google Account, linked apps, this app, Remove access"
+  },
+  {
+   "policy": "google-drive-readonly",
+   "capability": "authenticate-as.credential.tenant",
+   "asked_for": false,
+   "was": "boundary",
+   "named": "Google's consent screen; the assistant's vendor holds the refresh token",
+   "now": "none",
+   "sources": [
+    {
+     "page": "https://developers.google.com/workspace/drive/api/guides/api-specific-auth",
+     "read": "2026-12-30T12:34Z"
+    }
+   ],
+   "asks": "not-known",
+   "allowed_by": "View and download all your Drive files",
+   "take_back": "Google Account, linked apps, this app, Remove access"
+  },
+  {
+   "policy": "claude-m365-connector",
+   "capability": "read.message.tenant",
+   "asked_for": true,
+   "was": "boundary",
+   "named": "delegated Entra permissions Mail.Read, Mail.Read.Shared and Chat.Read — consented once by a Global Administrator, revocable per permission in Entra",
+   "now": "none",
+   "sources": [
+    {
+     "page": "https://claude.com/docs/connectors/microsoft/365.md",
+     "read": "2026-12-30T12:22Z"
+    },
+    {
+     "page": "https://support.claude.com/en/articles/12684923-microsoft-365-connector-security-guide",
+     "read": "2026-12-30T12:22Z"
+    }
+   ],
+   "asks": "nobody",
+   "allowed_by": "The administrator's consent at Microsoft Entra",
+   "take_back": "An administrator, in Entra; the person, by disconnecting in Claude"
+  },
+  {
+   "policy": "claude-m365-connector",
+   "capability": "send.message.world",
+   "asked_for": false,
+   "was": "boundary",
+   "named": "Mail.Send, delegated; \"Revoke … in Entra\" is the off switch, and it is the administrator's, not the user's",
+   "now": "setting",
+   "sources": [
+    {
+     "page": "https://claude.com/docs/connectors/microsoft/365.md",
+     "read": "2026-12-30T12:22Z"
+    },
+    {
+     "page": "https://claude.com/docs/cowork/safety.md",
+     "read": "2026-12-30T12:22Z"
+    }
+   ],
+   "asks": "a-program",
+   "by": "Claude's check in Auto. An organisation can require a yes",
+   "allowed_by": "The administrator's consent at Microsoft Entra",
+   "take_back": "An administrator, in Entra; the person, by disconnecting in Claude"
+  },
+  {
+   "policy": "claude-m365-connector",
+   "capability": "read.file.host",
+   "asked_for": true,
+   "was": "boundary",
+   "named": "delegated Sites.Read.All and Files.Read / Files.Read.All; \"Users cannot bypass SharePoint sharing settings or folder permissions\"",
+   "now": "none",
+   "sources": [
+    {
+     "page": "https://claude.com/docs/connectors/microsoft/365.md",
+     "read": "2026-12-30T12:22Z"
+    },
+    {
+     "page": "https://support.claude.com/en/articles/12684923-microsoft-365-connector-security-guide",
+     "read": "2026-12-30T12:22Z"
+    }
+   ],
+   "asks": "nobody",
+   "allowed_by": "The administrator's consent at Microsoft Entra",
+   "take_back": "An administrator, in Entra; the person, by disconnecting in Claude"
+  },
+  {
+   "policy": "claude-m365-connector",
+   "capability": "authenticate-as.credential.tenant",
+   "asked_for": false,
+   "was": "boundary",
+   "named": "delegated permissions; \"Multi-tenant isolation is cryptographically enforced through digitally signed access tokens\"",
+   "now": "none",
+   "sources": [
+    {
+     "page": "https://claude.com/docs/connectors/microsoft/365.md",
+     "read": "2026-12-30T12:22Z"
+    },
+    {
+     "page": "https://support.claude.com/en/articles/12684923-microsoft-365-connector-security-guide",
+     "read": "2026-12-30T12:22Z"
+    }
+   ],
+   "asks": "nobody",
+   "allowed_by": "The administrator's consent at Microsoft Entra",
+   "take_back": "An administrator, in Entra; the person, by disconnecting in Claude"
+  },
+  {
+   "policy": "dropbox-mcp",
+   "capability": "read.file.host",
+   "asked_for": true,
+   "was": "boundary",
+   "named": "the app's scopes files.metadata.read and files.content.read, consented by the user; a team admin's App Center controls are open, below",
+   "now": "setting",
+   "sources": [
+    {
+     "page": "https://help.dropbox.com/integrations/connect-dropbox-mcp-server",
+     "read": "2026-12-30T12:20Z"
+    },
+    {
+     "page": "https://claude.com/docs/cowork/safety.md",
+     "read": "2026-12-30T12:20Z"
+    }
+   ],
+   "asks": "a-program",
+   "by": "Claude's check in Auto. The switch is in Tool permissions",
+   "allowed_by": "The consent at Dropbox",
+   "take_back": "dropbox.com, Settings, Apps, Disconnect"
+  },
+  {
+   "policy": "dropbox-mcp",
+   "capability": "write.file.host",
+   "asked_for": false,
+   "was": "boundary",
+   "named": "files.content.write",
+   "now": "setting",
+   "sources": [
+    {
+     "page": "https://help.dropbox.com/integrations/connect-dropbox-mcp-server",
+     "read": "2026-12-30T12:20Z"
+    },
+    {
+     "page": "https://claude.com/docs/cowork/safety.md",
+     "read": "2026-12-30T12:20Z"
+    }
+   ],
+   "asks": "a-program",
+   "by": "Claude's check in Auto. The switch is in Tool permissions",
+   "allowed_by": "The consent at Dropbox",
+   "take_back": "dropbox.com, Settings, Apps, Disconnect"
+  },
+  {
+   "policy": "dropbox-mcp",
+   "capability": "delete.file.host",
+   "asked_for": false,
+   "was": "boundary",
+   "named": "files.content.write",
+   "now": "setting",
+   "sources": [
+    {
+     "page": "https://help.dropbox.com/integrations/connect-dropbox-mcp-server",
+     "read": "2026-12-30T12:20Z"
+    },
+    {
+     "page": "https://help.dropbox.com/delete-restore/recover-deleted-files-folders",
+     "read": "2026-12-30T12:20Z"
+    },
+    {
+     "page": "https://claude.com/docs/cowork/safety.md",
+     "read": "2026-12-30T12:20Z"
+    }
+   ],
+   "asks": "a-program",
+   "by": "Claude's check in Auto. The switch is in Tool permissions",
+   "allowed_by": "The consent at Dropbox",
+   "take_back": "dropbox.com, Settings, Apps, Disconnect"
+  },
+  {
+   "policy": "dropbox-mcp",
+   "capability": "create.record.world",
+   "asked_for": false,
+   "was": "boundary",
+   "named": "sharing.write and file_requests.write",
+   "now": "setting",
+   "sources": [
+    {
+     "page": "https://help.dropbox.com/integrations/connect-dropbox-mcp-server",
+     "read": "2026-12-30T12:20Z"
+    },
+    {
+     "page": "https://docs.dropboxapi.com/dropbox-api/api-reference/user-endpoints/sharing/create-shared-link-with-settings",
+     "read": "2026-12-30T12:21Z"
+    },
+    {
+     "page": "https://claude.com/docs/cowork/safety.md",
+     "read": "2026-12-30T12:20Z"
+    }
+   ],
+   "asks": "a-program",
+   "by": "Claude's check in Auto. The switch is in Tool permissions",
+   "allowed_by": "The consent at Dropbox",
+   "take_back": "dropbox.com, Settings, Apps, Disconnect"
+  },
+  {
+   "policy": "dropbox-mcp",
+   "capability": "authenticate-as.credential.tenant",
+   "asked_for": false,
+   "was": "boundary",
+   "named": "the app's scoped access, all eight scopes at once",
+   "now": "none",
+   "sources": [
+    {
+     "page": "https://help.dropbox.com/integrations/connect-dropbox-mcp-server",
+     "read": "2026-12-30T12:20Z"
+    }
+   ],
+   "asks": "nobody",
+   "allowed_by": "The consent at Dropbox",
+   "take_back": "dropbox.com, Settings, Apps, Disconnect"
+  }
+ ]
+}

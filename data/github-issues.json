@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-30T13:13Z",
+ "read_at": "2026-12-30T13:16Z",
  "issues": [
   {
    "number": 1,
@@ -101,14 +101,13 @@
   {
    "number": 8,
    "title": "A permission is not a boundary: the rule, and each row again",
-   "state": "open",
-   "state_reason": null,
+   "state": "closed",
+   "state_reason": "completed",
    "labels": [
     "kind:format",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T13:13:07Z",
+   "updated_at": "2026-12-30T13:16:31Z",
    "comments": 7,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/8"
   },
@@ -145,10 +144,9 @@
    "state_reason": null,
    "labels": [
     "kind:picture",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T13:04:47Z",
+   "updated_at": "2026-12-30T13:16:32Z",
    "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/11"
   },
