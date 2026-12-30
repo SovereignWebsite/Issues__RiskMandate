@@ -63,7 +63,7 @@ The last one is what the reader should know most: **not seeing a password is not
 
 ## The two contradictions
 
-1. **"The key is a gate" or "the key is the grant":** settled by the method. The permission is what allows it, not what stops it. **But the scopes of the key are a real limit**, if somebody chose them: then the smaller key is another deployment.
+1. **The key as "the technical gate", or "the key is the grant":** settled by the method. The permission is what allows it, not what stops it. **But the scopes of the key are a real limit**, if somebody chose them: then the smaller key is another deployment.
 2. **Passwords:** settled by n8n's page, as above.
 
 ## What is "not reachable"
