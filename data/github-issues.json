@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-30T12:15Z",
+ "read_at": "2026-12-30T13:16Z",
  "issues": [
   {
    "number": 1,
@@ -67,7 +67,7 @@
     "platform:chatgpt",
     "ready"
    ],
-   "updated_at": "2026-12-30T11:38:53Z",
+   "updated_at": "2026-12-30T13:02:01Z",
    "comments": 0,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/5"
   },
@@ -81,50 +81,47 @@
     "platform:claude",
     "ready"
    ],
-   "updated_at": "2026-12-30T11:38:54Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T13:00:08Z",
+   "comments": 3,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/6"
   },
   {
    "number": 7,
    "title": "How to say that something is not known",
-   "state": "open",
-   "state_reason": null,
+   "state": "closed",
+   "state_reason": "completed",
    "labels": [
     "kind:format",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T12:13:49Z",
-   "comments": 1,
+   "updated_at": "2026-12-30T13:03:51Z",
+   "comments": 3,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/7"
   },
   {
    "number": 8,
    "title": "A permission is not a boundary: the rule, and each row again",
-   "state": "open",
-   "state_reason": null,
+   "state": "closed",
+   "state_reason": "completed",
    "labels": [
     "kind:format",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T12:13:50Z",
-   "comments": 1,
+   "updated_at": "2026-12-30T13:16:31Z",
+   "comments": 7,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/8"
   },
   {
    "number": 9,
    "title": "Disclosure apart from undo",
-   "state": "open",
-   "state_reason": null,
+   "state": "closed",
+   "state_reason": "completed",
    "labels": [
     "kind:format",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T11:38:55Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:59:54Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/9"
   },
   {
@@ -147,11 +144,10 @@
    "state_reason": null,
    "labels": [
     "kind:picture",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T11:57:57Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T13:16:32Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/11"
   },
   {
@@ -161,179 +157,166 @@
    "state_reason": null,
    "labels": [
     "kind:picture",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T11:38:55Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:26:24Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/12"
   },
   {
    "number": 13,
    "title": "Assess Dropbox MCP server",
-   "state": "open",
-   "state_reason": null,
+   "state": "closed",
+   "state_reason": "completed",
    "labels": [
     "kind:assessment",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T12:15:23Z",
-   "comments": 1,
+   "updated_at": "2026-12-30T12:25:36Z",
+   "comments": 5,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/13"
   },
   {
    "number": 14,
    "title": "Assess Claude in the browser, connectors on",
-   "state": "open",
-   "state_reason": null,
+   "state": "closed",
+   "state_reason": "completed",
    "labels": [
     "kind:assessment",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T11:38:56Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T13:03:53Z",
+   "comments": 4,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/14"
   },
   {
    "number": 15,
    "title": "Assess Microsoft 365 connector (Claude)",
-   "state": "open",
-   "state_reason": null,
+   "state": "closed",
+   "state_reason": "completed",
    "labels": [
     "kind:assessment",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T11:38:56Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:24:14Z",
+   "comments": 3,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/15"
   },
   {
    "number": 16,
    "title": "Assess Claude Code on your machine, with confirmations and without",
-   "state": "open",
-   "state_reason": null,
+   "state": "closed",
+   "state_reason": "completed",
    "labels": [
     "kind:assessment",
-    "platform:claude",
-    "ready"
+    "platform:claude"
    ],
-   "updated_at": "2026-12-30T11:38:56Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:59:55Z",
+   "comments": 7,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/16"
   },
   {
    "number": 17,
    "title": "Assess Claude Desktop",
-   "state": "open",
-   "state_reason": null,
+   "state": "closed",
+   "state_reason": "completed",
    "labels": [
     "kind:assessment",
-    "platform:claude",
-    "ready"
+    "platform:claude"
    ],
-   "updated_at": "2026-12-30T11:38:56Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:58:32Z",
+   "comments": 5,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/17"
   },
   {
    "number": 18,
    "title": "Assess GitHub Actions",
-   "state": "open",
-   "state_reason": null,
+   "state": "closed",
+   "state_reason": "completed",
    "labels": [
     "kind:assessment",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T11:38:56Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:47:19Z",
+   "comments": 6,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/18"
   },
   {
    "number": 19,
    "title": "Assess Google Workspace MCP servers",
-   "state": "open",
-   "state_reason": null,
+   "state": "closed",
+   "state_reason": "completed",
    "labels": [
     "kind:assessment",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T11:38:57Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:36:50Z",
+   "comments": 6,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/19"
   },
   {
    "number": 20,
    "title": "Assess Gmail, read-only permission",
-   "state": "open",
-   "state_reason": null,
+   "state": "closed",
+   "state_reason": "completed",
    "labels": [
     "kind:assessment",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T11:38:57Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:29:27Z",
+   "comments": 5,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/20"
   },
   {
    "number": 21,
    "title": "Assess Google Drive, read-only permission",
-   "state": "open",
-   "state_reason": null,
+   "state": "closed",
+   "state_reason": "completed",
    "labels": [
     "kind:assessment",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T11:38:57Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:40:47Z",
+   "comments": 5,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/21"
   },
   {
    "number": 22,
    "title": "Assess A browser extension",
-   "state": "open",
-   "state_reason": null,
+   "state": "closed",
+   "state_reason": "completed",
    "labels": [
     "kind:assessment",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T11:38:58Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T13:07:57Z",
+   "comments": 5,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/22"
   },
   {
    "number": 23,
    "title": "Assess A scheduled job",
-   "state": "open",
-   "state_reason": null,
+   "state": "closed",
+   "state_reason": "completed",
    "labels": [
     "kind:assessment",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T11:38:58Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:58:34Z",
+   "comments": 5,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/23"
   },
   {
    "number": 24,
    "title": "Assess n8n, with the owner's API key",
-   "state": "open",
-   "state_reason": null,
+   "state": "closed",
+   "state_reason": "completed",
    "labels": [
     "kind:assessment",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T11:38:58Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:58:30Z",
+   "comments": 5,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/24"
   },
   {
@@ -365,15 +348,14 @@
   {
    "number": 27,
    "title": "A list of every page: keep, join or move down",
-   "state": "open",
-   "state_reason": null,
+   "state": "closed",
+   "state_reason": "completed",
    "labels": [
     "kind:site",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T11:57:47Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:29:29Z",
+   "comments": 1,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/27"
   },
   {
@@ -383,11 +365,10 @@
    "state_reason": null,
    "labels": [
     "kind:site",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T12:04:49Z",
-   "comments": 1,
+   "updated_at": "2026-12-30T12:21:37Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/28"
   },
   {
@@ -397,11 +378,10 @@
    "state_reason": null,
    "labels": [
     "kind:site",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T12:13:51Z",
-   "comments": 1,
+   "updated_at": "2026-12-30T12:21:38Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/29"
   },
   {
@@ -411,11 +391,10 @@
    "state_reason": null,
    "labels": [
     "kind:picture",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T12:09:45Z",
-   "comments": 2,
+   "updated_at": "2026-12-30T12:21:38Z",
+   "comments": 4,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/30"
   },
   {
@@ -425,11 +404,10 @@
    "state_reason": null,
    "labels": [
     "kind:site",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T11:57:50Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:21:39Z",
+   "comments": 1,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/31"
   },
   {
@@ -452,11 +430,10 @@
    "state_reason": null,
    "labels": [
     "kind:site",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T11:57:51Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:25:37Z",
+   "comments": 1,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/33"
   },
   {
@@ -479,11 +456,10 @@
    "state_reason": null,
    "labels": [
     "kind:site",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T12:14:44Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:38:15Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/35"
   },
   {
@@ -493,11 +469,10 @@
    "state_reason": null,
    "labels": [
     "kind:site",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T12:14:46Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:38:16Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/36"
   },
   {
@@ -533,11 +508,10 @@
    "state_reason": null,
    "labels": [
     "kind:site",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T11:57:55Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:43:01Z",
+   "comments": 1,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/39"
   },
   {
@@ -547,12 +521,24 @@
    "state_reason": null,
    "labels": [
     "kind:site",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T11:57:56Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:36:51Z",
+   "comments": 1,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/40"
+  },
+  {
+   "number": 53,
+   "title": "Assess the Dropbox connector in Claude's directory",
+   "state": "closed",
+   "state_reason": "completed",
+   "labels": [
+    "kind:assessment",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T12:40:50Z",
+   "comments": 5,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/53"
   }
  ]
 }

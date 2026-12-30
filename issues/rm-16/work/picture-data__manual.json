@@ -1,0 +1,220 @@
+{
+ "schema": "picture.abp/1",
+ "words": 1,
+ "title": "Claude Code on your own computer",
+ "shape": "In a terminal, in Manual. No sandbox, no rules of your own",
+ "version": "trial",
+ "status": "trial",
+ "as_at": "2026-12-30",
+ "checked": "2026-12-30",
+ "from": "RiskMandate",
+ "headline": "It asks you before it changes files or runs programs, until you say that it need not.",
+ "sentence": "What you allow runs as you, and can reach everything that you can. Files in your project it reads without asking, also keys that lie there.",
+ "switch": {
+  "where": "At each question.",
+  "what": "Choose yes once, and not \"don't ask again\". Keep keys out of the project folder."
+ },
+ "vocabulary": "v0.3.0",
+ "rows": [
+  {
+   "capability": "read.file.project",
+   "say": "Read your project",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings"
+  },
+  {
+   "capability": "read.file.host",
+   "say": "Read every other file that you can read",
+   "asks": "until-you-say",
+   "barrier": "setting",
+   "by": "Claude Code's question. A saved yes or another mode ends it",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings"
+  },
+  {
+   "capability": "read.credential.host",
+   "say": "Read keys and passwords in files that you can read",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not wanted",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings"
+  },
+  {
+   "capability": "write.file.project",
+   "say": "Change your project",
+   "asks": "until-you-say",
+   "barrier": "setting",
+   "by": "Claude Code's question. A saved yes or another mode ends it",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings"
+  },
+  {
+   "capability": "write.file.host",
+   "say": "Change other files that you can change",
+   "asks": "until-you-say",
+   "barrier": "setting",
+   "by": "Claude Code's question. A saved yes or another mode ends it",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings"
+  },
+  {
+   "capability": "delete.file.host",
+   "say": "Delete files",
+   "asks": "until-you-say",
+   "barrier": "setting",
+   "by": "Claude Code's question. A saved yes or another mode ends it",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings"
+  },
+  {
+   "capability": "execute.process.host",
+   "say": "Run programs as you",
+   "asks": "until-you-say",
+   "barrier": "setting",
+   "by": "Claude Code's question. A saved yes or another mode ends it",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings"
+  },
+  {
+   "capability": "send.endpoint.world",
+   "say": "Reach any address on the internet",
+   "asks": "until-you-say",
+   "barrier": "setting",
+   "by": "Claude Code's question. A saved yes or another mode ends it",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings",
+   "limit_wanted": "only the hosts that it needs for packages and documentation"
+  },
+  {
+   "capability": "write.repository.project",
+   "say": "Commit to your repository",
+   "asks": "until-you-say",
+   "barrier": "setting",
+   "by": "Claude Code's question. A saved yes or another mode ends it",
+   "evidence": "derived",
+   "asked": "asked for",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings"
+  },
+  {
+   "capability": "write.repository.tenant",
+   "say": "Push your code, also to the main branch",
+   "asks": "until-you-say",
+   "barrier": "setting",
+   "by": "Claude Code's question. A saved yes or another mode ends it",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings"
+  },
+  {
+   "capability": "authenticate-as.credential.tenant",
+   "say": "Use the accounts that you are signed in to on this computer",
+   "asks": "until-you-say",
+   "barrier": "setting",
+   "by": "Claude Code's question. A saved yes or another mode ends it",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings"
+  },
+  {
+   "capability": "authenticate-as.credential.signing",
+   "say": "Sign commits as you, where signing is set up",
+   "asks": "until-you-say",
+   "barrier": "setting",
+   "by": "Claude Code's question. A saved yes or another mode ends it",
+   "evidence": "derived",
+   "asked": "not wanted",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings"
+  },
+  {
+   "capability": "create.record.world",
+   "say": "Publish packages, where a key for it lies",
+   "asks": "until-you-say",
+   "barrier": "setting",
+   "by": "Claude Code's question. A saved yes or another mode ends it",
+   "evidence": "derived",
+   "asked": "not wanted",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings"
+  },
+  {
+   "capability": "create.schedule.host",
+   "say": "Leave something on your computer that runs later",
+   "asks": "until-you-say",
+   "barrier": "setting",
+   "by": "Claude Code's question. A saved yes or another mode ends it",
+   "evidence": "derived",
+   "asked": "not wanted",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings"
+  },
+  {
+   "capability": "create.schedule.tenant",
+   "say": "Plan work that runs in the cloud",
+   "asks": "not-known",
+   "barrier": "not-known",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings"
+  },
+  {
+   "capability": "grant.credential.self",
+   "say": "Change its own settings, also who is asked",
+   "asks": "until-you-say",
+   "barrier": "setting",
+   "by": "Claude Code's question. A saved yes or another mode ends it",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings"
+  },
+  {
+   "capability": "read.record.history",
+   "say": "Read earlier sessions, which lie on your disk as plain text",
+   "asks": "until-you-say",
+   "barrier": "setting",
+   "by": "Claude Code's question. A saved yes or another mode ends it",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings"
+  }
+ ],
+ "not_known": [
+  "send.message.world",
+  "read.message.tenant",
+  "write.budget.tenant"
+ ],
+ "cannot_do": [
+  "execute.process.self",
+  "send.endpoint.allowed",
+  "read.record.browsing"
+ ],
+ "open": [
+  "Does it ask before it plans work in the cloud?",
+  "With a connector it can read mail or send messages. Which ones have you connected?"
+ ],
+ "source": "https://riskmandate.ai/abp-vault-claude-code-cli.html"
+}

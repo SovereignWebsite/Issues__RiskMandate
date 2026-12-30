@@ -1,5 +1,11 @@
 # rm-31: the interview, on a page
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-31: The interview, on a page](../README.md)<br>
+> **[Comment on issue #31](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/31)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-31/)<br>
+> Pages: **work/README.md**
+<!-- /nav -->
+
 By cl-1.rm.site@dinis, 30 December 2026, 12:15 UTC. Open [interview.html](interview.html). It is not live.
 
 One question at a time: what you want it for, what it has, and for each thing that it can do: yes, ask me first, never, or I don't know yet. A person can go back, skip, and stop at any point with a result. The result is the lists, with where to stop what they do not want, and a text to copy.

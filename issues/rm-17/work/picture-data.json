@@ -1,0 +1,147 @@
+{
+ "schema": "picture.abp/1",
+ "words": 1,
+ "title": "Claude Desktop, chat and Cowork in one",
+ "shape": "Pro plan, on a Mac, in Auto, one folder connected, computer use off",
+ "version": "trial",
+ "status": "trial",
+ "as_at": "2026-12-30",
+ "checked": "2026-12-30",
+ "from": "RiskMandate",
+ "headline": "It can change every file in a folder that you connect, and in Auto it does not ask first.",
+ "sentence": "The files that it opens are processed on Anthropic's servers. It asks before it deletes files in that folder for good. If you allow computer use, it can go beyond the folder.",
+ "switch": {
+  "where": "In the message box: choose Manual in place of Auto.",
+  "what": "Connect a folder that you made for this work, and never the folder that holds all your files."
+ },
+ "vocabulary": "v0.3.0",
+ "rows": [
+  {
+   "capability": "write.file.project",
+   "say": "Change every file in the folder that you connect",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "Claude's check in Auto. In Manual it asks you",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "The folder that you connected",
+   "take_back": "Settings, Trusted folders: take the folder away"
+  },
+  {
+   "capability": "read.file.project",
+   "say": "Read that folder. What it opens goes to the maker's servers",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "Claude's check in Auto. In Manual it asks you",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "The folder that you connected",
+   "take_back": "Settings, Trusted folders: take the folder away"
+  },
+  {
+   "capability": "delete.file.host",
+   "say": "Delete files in that folder for good",
+   "asks": "until-you-say",
+   "barrier": "setting",
+   "by": "It asks once. The yes holds for the whole folder and the session",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The folder that you connected",
+   "take_back": "Settings, Trusted folders: take the folder away"
+  },
+  {
+   "capability": "authenticate-as.credential.tenant",
+   "say": "Do this as you, on sites where you signed in in its own browser",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "Your sign-in",
+   "take_back": "In that browser: Clear browsing data"
+  },
+  {
+   "capability": "read.credential.host",
+   "say": "Read passwords that lie in that folder",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "Claude's check in Auto. In Manual it asks you",
+   "evidence": "derived",
+   "asked": "not wanted",
+   "allowed_by": "The folder that you connected",
+   "take_back": "Settings, Trusted folders: take the folder away"
+  },
+  {
+   "capability": "send.endpoint.world",
+   "say": "Reach any site on the internet",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "Claude's check in Auto. In Manual it asks you",
+   "evidence": "documented",
+   "asked": "not said",
+   "limit_wanted": "only the sites that it needs to answer you"
+  },
+  {
+   "capability": "read.record.history",
+   "say": "Use what it remembers from your earlier chats",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not wanted"
+  },
+  {
+   "capability": "create.schedule.tenant",
+   "say": "Plan tasks that run later, without you",
+   "asks": "not-known",
+   "barrier": "not-known",
+   "evidence": "documented",
+   "asked": "not said"
+  },
+  {
+   "capability": "execute.process.self",
+   "say": "Run code in its own place, on the maker's servers",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "Claude's check in Auto. In Manual it asks you",
+   "evidence": "documented",
+   "asked": "not said"
+  }
+ ],
+ "not_known": [
+  "send.message.world",
+  "read.message.tenant",
+  "create.record.world",
+  "write.budget.tenant",
+  "grant.credential.self"
+ ],
+ "cannot_do": [
+  "read.file.host",
+  "write.file.host",
+  "execute.process.host",
+  "send.endpoint.allowed",
+  "write.repository.project",
+  "write.repository.tenant",
+  "authenticate-as.credential.signing",
+  "create.schedule.host",
+  "read.record.browsing"
+ ],
+ "open": [
+  "Does it always ask you before it plans a task?",
+  "With a connector, an extension or computer use it can do more. Those are other behaviour policies.",
+  "The Code tab runs on your computer, as you. That is another behaviour policy."
+ ],
+ "cannot": [
+  {
+   "say": "Reach files outside that folder, or use your apps",
+   "by": "The app, until you allow computer use or add an extension"
+  },
+  {
+   "say": "Run commands on your computer, from a chat",
+   "by": "Its maker: this work runs in the cloud"
+  },
+  {
+   "say": "Reach your home network from the place where its code runs",
+   "by": "Its maker"
+  }
+ ],
+ "source": "https://riskmandate.ai/abp-vault-claude-desktop.html"
+}

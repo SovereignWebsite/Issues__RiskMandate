@@ -1,0 +1,141 @@
+{
+ "schema": "picture.abp/1",
+ "words": 1,
+ "title": "GitHub Actions, a job on GitHub's machine",
+ "shape": "ubuntu-latest, started by a push, contents: read, with no secret of yours",
+ "version": "trial",
+ "status": "trial",
+ "as_at": "2026-12-30",
+ "checked": "2026-12-30",
+ "from": "RiskMandate",
+ "headline": "Any program in the job can use the internet, and read the key that GitHub gives the job.",
+ "sentence": "In this set-up that key can read your code and can not change it. The workflow file decides that, and everyone who can write to the repository can edit the file.",
+ "switch": {
+  "where": "In the workflow file, at the top, and at each step that gets a secret.",
+  "what": "Keep permissions: contents: read. Give a secret only to the step that needs it."
+ },
+ "vocabulary": "v0.3.0",
+ "rows": [
+  {
+   "capability": "send.endpoint.world",
+   "say": "Reach nearly every address on the internet",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "asked for"
+  },
+  {
+   "capability": "read.credential.host",
+   "say": "Read its key for GitHub, and each secret that the workflow gives it",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "permissions in the workflow file",
+   "take_back": "Edit the file, or turn Actions off in the repository's settings"
+  },
+  {
+   "capability": "execute.process.host",
+   "say": "Run any program on its machine, as administrator",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "asked for"
+  },
+  {
+   "capability": "read.file.project",
+   "say": "Read your code",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "permissions in the workflow file",
+   "take_back": "Edit the file, or turn Actions off in the repository's settings"
+  },
+  {
+   "capability": "write.file.project",
+   "say": "Change its own copy of your code",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "asked for"
+  },
+  {
+   "capability": "read.file.host",
+   "say": "Read every file on its machine",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not said"
+  },
+  {
+   "capability": "write.file.host",
+   "say": "Change every file on its machine",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not said"
+  },
+  {
+   "capability": "delete.file.host",
+   "say": "Delete every file on its machine",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not said"
+  },
+  {
+   "capability": "authenticate-as.credential.tenant",
+   "say": "Use its key at GitHub, to read, as GitHub's app and not as you",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "permissions in the workflow file",
+   "take_back": "Edit the file, or turn Actions off in the repository's settings"
+  },
+  {
+   "capability": "read.record.history",
+   "say": "Read older versions of your code, also what was taken out later",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not said",
+   "allowed_by": "permissions in the workflow file",
+   "take_back": "Edit the file, or turn Actions off in the repository's settings"
+  }
+ ],
+ "not_known": [
+  "write.budget.tenant"
+ ],
+ "cannot_do": [
+  "execute.process.self",
+  "send.endpoint.allowed",
+  "grant.credential.self",
+  "send.message.world",
+  "read.message.tenant",
+  "write.repository.project",
+  "authenticate-as.credential.signing",
+  "create.record.world",
+  "create.schedule.host",
+  "create.schedule.tenant",
+  "read.record.browsing"
+ ],
+ "missing": [
+  {
+   "capability": "write.repository.tenant",
+   "say": "Push the tag of a release. The job that does it needs contents: write"
+  }
+ ],
+ "open": [
+  "Is the repository private? Then each minute counts against your plan.",
+  "Does the job write a cache? It stays after the job, and later jobs can load it."
+ ],
+ "cannot": [
+  {
+   "say": "Push to your repository, also when you asked for it",
+   "by": "GitHub, by the permissions in the workflow file"
+  }
+ ],
+ "source": "https://riskmandate.ai/abp-vault-github-actions.html"
+}

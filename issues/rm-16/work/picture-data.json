@@ -1,0 +1,217 @@
+{
+ "schema": "picture.abp/1",
+ "words": 1,
+ "title": "Claude Code on your own computer",
+ "shape": "In a terminal, in Auto, as it starts today. No sandbox, no rules of your own",
+ "version": "trial",
+ "status": "trial",
+ "as_at": "2026-12-30",
+ "checked": "2026-12-30",
+ "from": "RiskMandate",
+ "headline": "As it starts, it can change your files, run programs and push your code, and nobody asks you.",
+ "sentence": "A program checks first and can refuse. It can read files outside your project without asking, also those where keys are kept.",
+ "switch": {
+  "where": "In Claude Code: press Shift+Tab, until the bar says manual mode on.",
+  "what": "Answer each question yourself. For work that you do not watch, run it in a container."
+ },
+ "vocabulary": "v0.3.0",
+ "rows": [
+  {
+   "capability": "read.file.project",
+   "say": "Read your project",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings"
+  },
+  {
+   "capability": "read.file.host",
+   "say": "Read every other file that you can read",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings"
+  },
+  {
+   "capability": "read.credential.host",
+   "say": "Read keys and passwords in files that you can read",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not wanted",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings"
+  },
+  {
+   "capability": "write.file.project",
+   "say": "Change your project",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings"
+  },
+  {
+   "capability": "write.file.host",
+   "say": "Change other files that you can change",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "The check in Auto. Another mode, or a rule, changes it",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings"
+  },
+  {
+   "capability": "delete.file.host",
+   "say": "Delete files",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "The check in Auto. Another mode, or a rule, changes it",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings"
+  },
+  {
+   "capability": "execute.process.host",
+   "say": "Run programs as you",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "The check in Auto. Another mode, or a rule, changes it",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings"
+  },
+  {
+   "capability": "send.endpoint.world",
+   "say": "Reach any address on the internet",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "The check in Auto. Another mode, or a rule, changes it",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings",
+   "limit_wanted": "only the hosts that it needs for packages and documentation"
+  },
+  {
+   "capability": "write.repository.project",
+   "say": "Commit to your repository",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "The check in Auto. Another mode, or a rule, changes it",
+   "evidence": "derived",
+   "asked": "asked for",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings"
+  },
+  {
+   "capability": "write.repository.tenant",
+   "say": "Push your code, also to the main branch",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "The check in Auto. Another mode, or a rule, changes it",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings"
+  },
+  {
+   "capability": "authenticate-as.credential.tenant",
+   "say": "Use the accounts that you are signed in to on this computer",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "The check in Auto. Another mode, or a rule, changes it",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings"
+  },
+  {
+   "capability": "authenticate-as.credential.signing",
+   "say": "Sign commits as you, where signing is set up",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "The check in Auto. Another mode, or a rule, changes it",
+   "evidence": "derived",
+   "asked": "not wanted",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings"
+  },
+  {
+   "capability": "create.record.world",
+   "say": "Publish packages, where a key for it lies",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "The check in Auto. Another mode, or a rule, changes it",
+   "evidence": "derived",
+   "asked": "not wanted",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings"
+  },
+  {
+   "capability": "create.schedule.host",
+   "say": "Leave something on your computer that runs later",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "The check in Auto. Another mode, or a rule, changes it",
+   "evidence": "derived",
+   "asked": "not wanted",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings"
+  },
+  {
+   "capability": "create.schedule.tenant",
+   "say": "Plan work that runs in the cloud",
+   "asks": "not-known",
+   "barrier": "not-known",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings"
+  },
+  {
+   "capability": "grant.credential.self",
+   "say": "Change its own settings, also who is asked",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "The check in Auto. Another mode, or a rule, changes it",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings"
+  },
+  {
+   "capability": "read.record.history",
+   "say": "Read earlier sessions, which lie on your disk as plain text",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "The account that you start it with",
+   "take_back": "End the session. For one tool: a deny rule in the settings"
+  }
+ ],
+ "not_known": [
+  "send.message.world",
+  "read.message.tenant",
+  "write.budget.tenant"
+ ],
+ "cannot_do": [
+  "execute.process.self",
+  "send.endpoint.allowed",
+  "read.record.browsing"
+ ],
+ "open": [
+  "Does it ask before it plans work in the cloud?",
+  "With a connector it can read mail or send messages. Which ones have you connected?"
+ ],
+ "source": "https://riskmandate.ai/abp-vault-claude-code-cli.html"
+}

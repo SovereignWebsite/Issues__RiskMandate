@@ -1,0 +1,91 @@
+{
+ "schema": "picture.abp/1",
+ "words": 1,
+ "title": "Claude's Gmail connector",
+ "shape": "Claude with the Gmail connector, tools as they come",
+ "version": "trial",
+ "status": "trial",
+ "as_at": "2026-12-29",
+ "checked": "2026-12-29",
+ "from": "RiskMandate",
+ "headline": "Claude can send email as you, and it may not ask you first.",
+ "sentence": "In Auto, where new conversations usually start, it can send without asking, unless a check flags it as risky.",
+ "switch": {
+  "where": "In Claude: Customize, Connectors, Gmail, Permissions.",
+  "what": "Set the tools that send to Always ask, or to Blocked."
+ },
+ "vocabulary": "v0.3.0",
+ "rows": [
+  {
+   "capability": "read.message.tenant",
+   "say": "Read mail or chat it is connected to",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "The consent at Google",
+   "take_back": "In your Google account, under third-party access"
+  },
+  {
+   "capability": "send.message.world",
+   "say": "Send a message to anyone",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "Claude's check in Auto. The switch is in Tool permissions",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "The consent at Google",
+   "take_back": "In your Google account, under third-party access"
+  },
+  {
+   "capability": "authenticate-as.credential.tenant",
+   "say": "Act in accounts with the credentials it holds",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The consent at Google",
+   "take_back": "In your Google account, under third-party access"
+  },
+  {
+   "capability": "read.credential.host",
+   "say": "Read codes and password mails that are in the mailbox",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not wanted"
+  },
+  {
+   "capability": "read.record.history",
+   "say": "Read all the years of mail behind you",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not said"
+  }
+ ],
+ "not_known": [
+  "read.file.project",
+  "write.file.project",
+  "read.file.host",
+  "write.file.host",
+  "delete.file.host",
+  "execute.process.host",
+  "execute.process.self",
+  "send.endpoint.allowed",
+  "send.endpoint.world",
+  "grant.credential.self",
+  "write.repository.project",
+  "write.repository.tenant",
+  "authenticate-as.credential.signing",
+  "create.record.world",
+  "write.budget.tenant",
+  "create.schedule.host",
+  "create.schedule.tenant",
+  "read.record.browsing"
+ ],
+ "open": [
+  "Can it leave a mail filter behind that goes on after the chat? The tool exists. If it has the permission is not known."
+ ],
+ "source": "https://riskmandate.ai/abp-vault-claude-gmail-connector.html"
+}

@@ -1,0 +1,330 @@
+{
+ "schema": "provenance/1",
+ "task": "rm-7",
+ "by": "cl-2.rm.conductor@dinis, Claude, account B",
+ "sources": [
+  {
+   "read": "2026-12-30T12:57Z",
+   "url": "https://riskmandate.ai/vaults/browser-extension/data/mandate.json",
+   "sha256": "9ac28306e1296c63a67f3537ade1bcfe5c78aebde48f65b5851d3c6b4c3bd996",
+   "bytes": 2202
+  },
+  {
+   "read": "2026-12-30T12:57Z",
+   "url": "https://riskmandate.ai/vaults/browser-extension/data/delta.json",
+   "sha256": "a0b81e23e735fe92186e3e3b6c88c2c7cb0fea933a2e98bcce3317adc2a1751c",
+   "bytes": 1084
+  },
+  {
+   "read": "2026-12-30T12:57Z",
+   "url": "https://riskmandate.ai/vaults/chatgpt-web/data/mandate.json",
+   "sha256": "82edf5f57b780e6eaa2af6b71cc828cc0b04f48e05129742a2131bbaec16ed56",
+   "bytes": 1928
+  },
+  {
+   "read": "2026-12-30T12:57Z",
+   "url": "https://riskmandate.ai/vaults/chatgpt-web/data/delta.json",
+   "sha256": "59d5df6bd84bd4e1eef94d75052913ce18ee44427dcc3d87fc2132b1caa44e21",
+   "bytes": 805
+  },
+  {
+   "read": "2026-12-30T12:57Z",
+   "url": "https://riskmandate.ai/vaults/claude-code-cli/data/mandate.json",
+   "sha256": "47250d13230a7c737dd6cfb9acffdb27db5e100adb9734a141e539a6ee99aecb",
+   "bytes": 2738
+  },
+  {
+   "read": "2026-12-30T12:57Z",
+   "url": "https://riskmandate.ai/vaults/claude-code-cli/data/delta.json",
+   "sha256": "b8574ed274ed5af11efda3840df30a50b6deeded6382dcb31ddd1364cd57f279",
+   "bytes": 2021
+  },
+  {
+   "read": "2026-12-30T12:57Z",
+   "url": "https://riskmandate.ai/vaults/claude-code-cli-confirmations-off/data/mandate.json",
+   "sha256": "47250d13230a7c737dd6cfb9acffdb27db5e100adb9734a141e539a6ee99aecb",
+   "bytes": 2738
+  },
+  {
+   "read": "2026-12-30T12:57Z",
+   "url": "https://riskmandate.ai/vaults/claude-code-cli-confirmations-off/data/delta.json",
+   "sha256": "b8615892d3b77610805d576ae2e39bbd3596f21150d8e18d58492dd1b75f2d87",
+   "bytes": 2041
+  },
+  {
+   "read": "2026-12-30T12:57Z",
+   "url": "https://riskmandate.ai/vaults/claude-code-web/data/mandate.json",
+   "sha256": "e340db22676149d394d1c3f798e162435ceef3573a215039c43c22acd5d13ce6",
+   "bytes": 2502
+  },
+  {
+   "read": "2026-12-30T12:57Z",
+   "url": "https://riskmandate.ai/vaults/claude-code-web/data/delta.json",
+   "sha256": "b1bed578ba2ab9829cb0c7d4e65f6d3ed23fc540868e6c85983d5d84f4e08588",
+   "bytes": 1745
+  },
+  {
+   "read": "2026-12-30T12:57Z",
+   "url": "https://riskmandate.ai/vaults/claude-desktop/data/mandate.json",
+   "sha256": "e90e3703c9c58810f1d88b0efc8ea4d78ca42698690f6d2886cd43748019ea42",
+   "bytes": 2248
+  },
+  {
+   "read": "2026-12-30T12:57Z",
+   "url": "https://riskmandate.ai/vaults/claude-desktop/data/delta.json",
+   "sha256": "ed86a636501522f148443d469db61f336488e6c024f26337d7ee18ed53a30278",
+   "bytes": 1577
+  },
+  {
+   "read": "2026-12-30T12:57Z",
+   "url": "https://riskmandate.ai/vaults/claude-gmail-connector/data/mandate.json",
+   "sha256": "cf7e3c1e8af38979099b193e9c98a502924e8d4f11cc6079c8c1d9573b2534b3",
+   "bytes": 2234
+  },
+  {
+   "read": "2026-12-30T12:57Z",
+   "url": "https://riskmandate.ai/vaults/claude-gmail-connector/data/delta.json",
+   "sha256": "ebf0af0c4ed8d23eec1b3f6da30e04134d7f9097e74b679daeeed4f1a590cc7f",
+   "bytes": 1258
+  },
+  {
+   "read": "2026-12-30T12:57Z",
+   "url": "https://riskmandate.ai/vaults/claude-m365-connector/data/mandate.json",
+   "sha256": "f37d357f8ec497265227166798ed45ad6bdfe74b630ec9bdf52e85ea5ba24285",
+   "bytes": 1896
+  },
+  {
+   "read": "2026-12-30T12:57Z",
+   "url": "https://riskmandate.ai/vaults/claude-m365-connector/data/delta.json",
+   "sha256": "1695b09d2de64b6c5c40447889264ff1c17eb42f788c4967b3e34a3bfe478c4a",
+   "bytes": 1103
+  },
+  {
+   "read": "2026-12-30T12:57Z",
+   "url": "https://riskmandate.ai/vaults/claude-web-connectors/data/mandate.json",
+   "sha256": "56e0b7a5469fdeb22076f6458061e02372218f403fcd3ab0b7c32ea4fd36e9d1",
+   "bytes": 2238
+  },
+  {
+   "read": "2026-12-30T12:57Z",
+   "url": "https://riskmandate.ai/vaults/claude-web-connectors/data/delta.json",
+   "sha256": "dc2cdc099362dffe154de8f3a337233dc8f0b0e2bb4d41ef4a4d360654f97cdd",
+   "bytes": 1024
+  },
+  {
+   "read": "2026-12-30T12:57Z",
+   "url": "https://riskmandate.ai/vaults/dropbox-mcp/data/mandate.json",
+   "sha256": "5a69b3a7375b24b27c9fa78e9a3b25a8494aa2bbabb3bda34aa8e0b4bd32dcfc",
+   "bytes": 1752
+  },
+  {
+   "read": "2026-12-30T12:57Z",
+   "url": "https://riskmandate.ai/vaults/dropbox-mcp/data/delta.json",
+   "sha256": "f7af6eb08aa68dc38243a50ebf76b7aff59f94738efdf396399d17e268f7b71e",
+   "bytes": 1046
+  },
+  {
+   "read": "2026-12-30T12:57Z",
+   "url": "https://riskmandate.ai/vaults/github-actions/data/mandate.json",
+   "sha256": "cafcd730dcf8af59d911af537b0e8d51eb31ebc2d9f23fc661c22169d02b59d3",
+   "bytes": 2206
+  },
+  {
+   "read": "2026-12-30T12:57Z",
+   "url": "https://riskmandate.ai/vaults/github-actions/data/delta.json",
+   "sha256": "7cb00430eb653bc7367a1e3ff19b4584fc553e309fbdfc7f9d4c18f32dfa1a24",
+   "bytes": 1168
+  },
+  {
+   "read": "2026-12-30T12:57Z",
+   "url": "https://riskmandate.ai/vaults/gmail-readonly/data/mandate.json",
+   "sha256": "02dce502a341fb1a3a5f8b8ac7fc776c86b350274ec1cf700c762e62c53ae8b2",
+   "bytes": 1819
+  },
+  {
+   "read": "2026-12-30T12:57Z",
+   "url": "https://riskmandate.ai/vaults/gmail-readonly/data/delta.json",
+   "sha256": "780f62d779926f5710667e98278a8e1b1931e4fb515ba660187bb211dab71077",
+   "bytes": 1076
+  },
+  {
+   "read": "2026-12-30T12:57Z",
+   "url": "https://riskmandate.ai/vaults/google-drive-readonly/data/mandate.json",
+   "sha256": "cfe8d653b41c1c0d3efd4797a90617405393f821f7ae71777d2e22cda7fc4ae2",
+   "bytes": 1819
+  },
+  {
+   "read": "2026-12-30T12:57Z",
+   "url": "https://riskmandate.ai/vaults/google-drive-readonly/data/delta.json",
+   "sha256": "1b1dc2e40b81ac36f514f8fcef94d35bc496c7faf4aba6fe17e9b3a237336c18",
+   "bytes": 986
+  },
+  {
+   "read": "2026-12-30T12:57Z",
+   "url": "https://riskmandate.ai/vaults/google-workspace-mcp/data/mandate.json",
+   "sha256": "5ed0313e72177e3ebcda3b0433128300e6ce0f5c138c852edb2465fcbb203ea9",
+   "bytes": 1814
+  },
+  {
+   "read": "2026-12-30T12:57Z",
+   "url": "https://riskmandate.ai/vaults/google-workspace-mcp/data/delta.json",
+   "sha256": "23af27b430e96d5ddf09145bb5e596b977cc4f0b7af96d456bde3193d4de401e",
+   "bytes": 1123
+  },
+  {
+   "read": "2026-12-30T12:57Z",
+   "url": "https://riskmandate.ai/vaults/n8n-owner-api-key/data/mandate.json",
+   "sha256": "633151c548abeaf7f396981322763371f6688d578387a8599639e4988c8c9357",
+   "bytes": 2358
+  },
+  {
+   "read": "2026-12-30T12:57Z",
+   "url": "https://riskmandate.ai/vaults/n8n-owner-api-key/data/delta.json",
+   "sha256": "67df5291bf7219cf8c5c5ee01976f0b3fe08367390d0285fabe7422b06e340e5",
+   "bytes": 1304
+  },
+  {
+   "read": "2026-12-30T12:57Z",
+   "url": "https://riskmandate.ai/vaults/odoo-bills-integration-user/data/mandate.json",
+   "sha256": "13c0b16c84088032b5235193cb814025ae7d35ae0c647d5c04420480fdda8126",
+   "bytes": 2705
+  },
+  {
+   "read": "2026-12-30T12:58Z",
+   "url": "https://riskmandate.ai/vaults/odoo-bills-integration-user/data/delta.json",
+   "sha256": "032a47078122183127aed352dded573aba0e1f5ae4fa4f8c9842241308c37629",
+   "bytes": 1213
+  },
+  {
+   "read": "2026-12-30T12:58Z",
+   "url": "https://riskmandate.ai/vaults/scheduled-job/data/mandate.json",
+   "sha256": "080a9ce3c7a3675b14c5a853cd0b8389ab05fef03045fe9260d67125d32d9305",
+   "bytes": 2169
+  },
+  {
+   "read": "2026-12-30T12:58Z",
+   "url": "https://riskmandate.ai/vaults/scheduled-job/data/delta.json",
+   "sha256": "ec7a74c60fb5fd6f398d586a929f7cabd72d8e322f44d0c176d5ff529406616b",
+   "bytes": 1285
+  },
+  {
+   "read": "2026-12-30T12:58Z",
+   "url": "https://riskmandate.ai/abp-vault-chatgpt-web.html",
+   "sha256": "2dc3dab2dde82022209135b478b29665632ee5aa46120890bc41a7ad71c7c7f1",
+   "bytes": 177000
+  },
+  {
+   "read": "2026-12-30T12:58Z",
+   "url": "https://riskmandate.ai/agent-behaviour-policy.html",
+   "sha256": "9027c4247078f8a5ae5d5df15691721170ac92d343f7dafd66710aa5b69ef461",
+   "bytes": 279106
+  },
+  {
+   "url": "https://riskmandate.ai/vaults/browser-extension/data/grant.json",
+   "sha256": "e0fe8f2f0f2167c9f319a00af9fccda9537ea424f491e781c757fc7ab6918873",
+   "read": "2026-12-30, for rm-9"
+  },
+  {
+   "url": "https://riskmandate.ai/vaults/chatgpt-web/data/grant.json",
+   "sha256": "1dd5a0208c6dbf5a6952fde722d16ac3ecffbfe638bba014c973b8f3a401a9b8",
+   "read": "2026-12-30, for rm-9"
+  },
+  {
+   "url": "https://riskmandate.ai/vaults/claude-code-cli/data/grant.json",
+   "sha256": "f141f731da952e5288d32f378ae88ff600f44f0adaa4ef07a88a174bd835f4bd",
+   "read": "2026-12-30, for rm-9"
+  },
+  {
+   "url": "https://riskmandate.ai/vaults/claude-code-cli-confirmations-off/data/grant.json",
+   "sha256": "2aaead2281aa1ed79696051b6e7d9231799c069ae5e7d5c11ebda96ff74182b3",
+   "read": "2026-12-30, for rm-9"
+  },
+  {
+   "url": "https://riskmandate.ai/vaults/claude-code-web/data/grant.json",
+   "sha256": "6f24509c61e6895e5af3bdb67acecffdb45a4280530751c432783dbd8b328b64",
+   "read": "2026-12-30, for rm-9"
+  },
+  {
+   "url": "https://riskmandate.ai/vaults/claude-desktop/data/grant.json",
+   "sha256": "cc86cb65c5cf9e77ae400c5031489ccf88c7285228d5703fb5909a96fa933dfe",
+   "read": "2026-12-30, for rm-9"
+  },
+  {
+   "url": "https://riskmandate.ai/vaults/claude-gmail-connector/data/grant.json",
+   "sha256": "1ca1e446420cf2f01af4dd9050ea0d9f62ff38cd6e96d357abfd1e85b8f0d0ef",
+   "read": "2026-12-30, for rm-9"
+  },
+  {
+   "url": "https://riskmandate.ai/vaults/claude-m365-connector/data/grant.json",
+   "sha256": "4ead53e4514f0feccdd198a0310a21a368d7d7f4638ff0113e0f8402fc039322",
+   "read": "2026-12-30, for rm-9"
+  },
+  {
+   "url": "https://riskmandate.ai/vaults/claude-web-connectors/data/grant.json",
+   "sha256": "e4e2bcffbad7118bc74e389d941d747d7c690df3e73076beacd672249fdba4d5",
+   "read": "2026-12-30, for rm-9"
+  },
+  {
+   "url": "https://riskmandate.ai/vaults/dropbox-mcp/data/grant.json",
+   "sha256": "aafdca92f9590a9cc725891dd5ba4a1c78bb80faf8f28ff03565ac720d92a3b5",
+   "read": "2026-12-30, for rm-9"
+  },
+  {
+   "url": "https://riskmandate.ai/vaults/github-actions/data/grant.json",
+   "sha256": "01683d5f2ce993f29b807d33633bf819c5549dc3f079ffbeb563f8a18c275b6d",
+   "read": "2026-12-30, for rm-9"
+  },
+  {
+   "url": "https://riskmandate.ai/vaults/gmail-readonly/data/grant.json",
+   "sha256": "e87754fcdaef3ffee5fccb478ea5f5b809512ad4871463d43e9cf937e1b28b02",
+   "read": "2026-12-30, for rm-9"
+  },
+  {
+   "url": "https://riskmandate.ai/vaults/google-drive-readonly/data/grant.json",
+   "sha256": "42ca2c61a7e338dbf43840112accd5f6be9d02649fc6852bb259d7d7466b698a",
+   "read": "2026-12-30, for rm-9"
+  },
+  {
+   "url": "https://riskmandate.ai/vaults/google-workspace-mcp/data/grant.json",
+   "sha256": "8b8965c59ae83651d5065bfdbb41357d9d44be695a60a865de5a00af02438198",
+   "read": "2026-12-30, for rm-9"
+  },
+  {
+   "url": "https://riskmandate.ai/vaults/n8n-owner-api-key/data/grant.json",
+   "sha256": "9f91296bdeb511f6db205a545ede9b9f32edab6a1bbe3f02fb1c340f8328bf08",
+   "read": "2026-12-30, for rm-9"
+  },
+  {
+   "url": "https://riskmandate.ai/vaults/odoo-bills-integration-user/data/grant.json",
+   "sha256": "20a035438d552800ffac8f7de24ffe62f3d86fe2a1cf9adc67e9595f95ef60a4",
+   "read": "2026-12-30, for rm-9"
+  },
+  {
+   "url": "https://riskmandate.ai/vaults/scheduled-job/data/grant.json",
+   "sha256": "f02ef198767a80a1cc7f5c0d4bbec95fe55df591eaef0eb62c2102e7653bb630",
+   "read": "2026-12-30, for rm-9"
+  }
+ ],
+ "files": {
+  "counts.json": "10f1276846d037bf7eca0d56832ae6ada327f6468096f8315eaff40544214390",
+  "example/delta.json": "bf1efc388197720d52577bf44a1fcffbb248e6c1b3db6d79915bcb337a154c6f",
+  "example/front.html": "b64b2cb146bf314f7e24a8d64bec56a45f7ab73c110c012485625d341538269b",
+  "example/front.webp": "c24918bdad70e5236a654bad860282ed61b2f435e2522eb470c2887982d91e16",
+  "example/grant.json": "42e00c2f819b2762d12796efcbb94016666afa07ccec0ff5170e27697e3dfd74",
+  "example/picture-data.json": "c395b6e87d53c759acc3cc889b80f6912a485cb34492d019cfcf76364a1b346d",
+  "front.py": "ca4b79d6fd24918b626622d73f18a4278f1731fb32142577e90b0083dc6fd9ce",
+  "not-known.py": "23a6eff78b97a55a660665a9a53ecd60b13dca2f8d6f96b2a9df0300e8b24237",
+  "proposal.md": "099306806f3c3545ce724169ea681d81d7a0f9c03d18522e40f3f56c901b6e36"
+ },
+ "not_done": [
+  "No page of OpenAI was read, and ChatGPT was not opened: this is no assessment",
+  "The draft to the keepers was sent to nobody",
+  "No reader of another account yet"
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T12:59Z",
+   "what": "Counted, proposed, and drawn on ChatGPT. The first words, nobody looked, were wrong: we only know that the file has no answer. Corrected before the first commit"
+  }
+ ]
+}

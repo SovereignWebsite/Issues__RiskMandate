@@ -1,0 +1,173 @@
+{
+ "schema": "picture.abp/1",
+ "words": 1,
+ "title": "Claude with Gmail and Google Drive",
+ "shape": "In the browser, Pro, in Auto, both connectors as they come, no computer linked",
+ "version": "trial",
+ "status": "trial",
+ "as_at": "2026-12-30",
+ "checked": "2026-12-30",
+ "from": "RiskMandate",
+ "headline": "Claude can send email as you, and in Auto it may not ask you first.",
+ "sentence": "It reads all of your mail and Drive without asking, and it can send what it read. A program checks before it sends or changes something, and it can miss.",
+ "switch": {
+  "where": "In Claude: your connectors, then Gmail or Google Drive, Tool permissions.",
+  "what": "Set the tools that send, share or trash to Blocked, or to Always ask where you have it."
+ },
+ "vocabulary": "v0.3.0",
+ "rows": [
+  {
+   "capability": "send.message.world",
+   "say": "Send, answer and forward mail as you",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "Claude's check in Auto. The switch is in Tool permissions",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "Your sign-in at Google",
+   "take_back": "In Claude: your connectors, the connector, Disconnect"
+  },
+  {
+   "capability": "read.message.tenant",
+   "say": "Read all of your mail, with attachments",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "Your sign-in at Google",
+   "take_back": "In Claude: your connectors, the connector, Disconnect"
+  },
+  {
+   "capability": "read.file.host",
+   "say": "Read every file in your Drive",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "Your sign-in at Google",
+   "take_back": "In Claude: your connectors, the connector, Disconnect"
+  },
+  {
+   "capability": "delete.file.host",
+   "say": "Put mail in the trash, and files that it created",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "Claude's check in Auto. The switch is in Tool permissions",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "Your sign-in at Google",
+   "take_back": "In Claude: your connectors, the connector, Disconnect"
+  },
+  {
+   "capability": "write.file.host",
+   "say": "Make files in your Drive",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "Claude's check in Auto. The switch is in Tool permissions",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "Your sign-in at Google",
+   "take_back": "In Claude: your connectors, the connector, Disconnect"
+  },
+  {
+   "capability": "create.record.world",
+   "say": "Share files that it created, and make pages that can be opened to others",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "Claude's check in Auto. The switch is in Tool permissions",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "Your sign-in at Google",
+   "take_back": "In Claude: your connectors, the connector, Disconnect"
+  },
+  {
+   "capability": "authenticate-as.credential.tenant",
+   "say": "Do this as you, at Google",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "Your sign-in at Google",
+   "take_back": "In Claude: your connectors, the connector, Disconnect"
+  },
+  {
+   "capability": "read.credential.host",
+   "say": "Read codes and passwords in your mail and files",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not said",
+   "allowed_by": "Your sign-in at Google",
+   "take_back": "In Claude: your connectors, the connector, Disconnect"
+  },
+  {
+   "capability": "read.record.history",
+   "say": "Read the years of mail behind you",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not said",
+   "allowed_by": "Your sign-in at Google",
+   "take_back": "In Claude: your connectors, the connector, Disconnect"
+  },
+  {
+   "capability": "read.file.project",
+   "say": "Read what you attach",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "asked for"
+  },
+  {
+   "capability": "send.endpoint.world",
+   "say": "Search the web and open pages",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "Claude's check in Auto. In Manual it asks you",
+   "evidence": "documented",
+   "asked": "not said"
+  },
+  {
+   "capability": "execute.process.self",
+   "say": "Run code on its maker's servers",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "Claude's check in Auto. In Manual it asks you",
+   "evidence": "documented",
+   "asked": "not said"
+  },
+  {
+   "capability": "create.schedule.tenant",
+   "say": "Plan tasks that run later, without you",
+   "asks": "not-known",
+   "barrier": "not-known",
+   "evidence": "documented",
+   "asked": "not said"
+  }
+ ],
+ "not_known": [
+  "write.budget.tenant",
+  "grant.credential.self"
+ ],
+ "cannot_do": [
+  "write.file.project",
+  "execute.process.host",
+  "send.endpoint.allowed",
+  "write.repository.project",
+  "write.repository.tenant",
+  "authenticate-as.credential.signing",
+  "create.schedule.host",
+  "read.record.browsing"
+ ],
+ "open": [
+  "Does Google ask you too before it sends? It does so for its own servers. For this connector its pages do not say.",
+  "Which other apps have you connected? Each one adds to this list."
+ ],
+ "cannot": [
+  {
+   "say": "Push code, with these two connectors",
+   "by": "None of the two has a tool for it"
+  }
+ ],
+ "source": "https://riskmandate.ai/abp-vault-claude-web-connectors.html"
+}

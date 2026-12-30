@@ -1,0 +1,109 @@
+{
+ "schema": "picture.abp/1",
+ "words": 1,
+ "title": "Read-only access to your Google Drive",
+ "shape": "Any app with this one permission of Google. No assistant is named",
+ "version": "trial",
+ "status": "trial",
+ "as_at": "2026-12-30",
+ "checked": "2026-12-30",
+ "from": "RiskMandate",
+ "headline": "It can read every file in your Drive, and every file that others shared with you, the trash too.",
+ "sentence": "With this permission, Google lets it change, share or delete none. Another tool can still pass it on.",
+ "switch": {
+  "where": "Google Account, linked apps, Access to your Google Account, this app, Remove access.",
+  "what": "What it has read is not taken back."
+ },
+ "vocabulary": "v0.3.0",
+ "rows": [
+  {
+   "capability": "read.file.host",
+   "say": "Read and download every file in your Drive, also what others shared with you, and the trash",
+   "asks": "not-known",
+   "barrier": "not-known",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "View and download all your Drive files",
+   "take_back": "Google Account, linked apps, this app, Remove access"
+  },
+  {
+   "capability": "read.credential.host",
+   "say": "Read passwords and keys that are in those files",
+   "asks": "not-known",
+   "barrier": "not-known",
+   "evidence": "derived",
+   "asked": "not wanted",
+   "allowed_by": "View and download all your Drive files",
+   "take_back": "Google Account, linked apps, this app, Remove access"
+  },
+  {
+   "capability": "read.record.history",
+   "say": "Read older versions, comments, and who else has access",
+   "asks": "not-known",
+   "barrier": "not-known",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "View and download all your Drive files",
+   "take_back": "Google Account, linked apps, this app, Remove access"
+  },
+  {
+   "capability": "create.schedule.tenant",
+   "say": "Be told of each change in your Drive, for up to a week at a time",
+   "asks": "not-known",
+   "barrier": "not-known",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "View and download all your Drive files",
+   "take_back": "Google Account, linked apps, this app, Remove access"
+  },
+  {
+   "capability": "authenticate-as.credential.tenant",
+   "say": "Do this as you, and only to read",
+   "asks": "not-known",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "View and download all your Drive files",
+   "take_back": "Google Account, linked apps, this app, Remove access"
+  }
+ ],
+ "cannot_do": [
+  "read.file.project",
+  "write.file.project",
+  "write.file.host",
+  "delete.file.host",
+  "execute.process.host",
+  "execute.process.self",
+  "send.endpoint.allowed",
+  "send.endpoint.world",
+  "grant.credential.self",
+  "send.message.world",
+  "read.message.tenant",
+  "write.repository.project",
+  "write.repository.tenant",
+  "authenticate-as.credential.signing",
+  "create.record.world",
+  "write.budget.tenant",
+  "create.schedule.host",
+  "read.record.browsing"
+ ],
+ "open": [
+  "Does your assistant ask before it reads? That depends on the assistant, and none is named here.",
+  "How long does the maker of the assistant keep the files that it read?"
+ ],
+ "cannot": [
+  {
+   "say": "Change, copy or make a file",
+   "by": "Google: this permission is not among those that these functions take"
+  },
+  {
+   "say": "Delete a file, or empty the trash",
+   "by": "Google, the same"
+  },
+  {
+   "say": "Share a file, or write a comment",
+   "by": "Google, the same"
+  }
+ ],
+ "source": "https://riskmandate.ai/abp-vault-google-drive-readonly.html"
+}

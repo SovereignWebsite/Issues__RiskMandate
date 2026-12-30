@@ -1,0 +1,107 @@
+{
+ "schema": "provenance/1",
+ "task": "rm-8, the rows and the proposal",
+ "by": "cl-2.rm.conductor@dinis, Claude, account B",
+ "read_from": "dev at 7a9fd0f",
+ "sources": [
+  {
+   "file": "issues/rm-13/work/picture-data.json",
+   "sha256": "2e3e7e3cdf0401055ed4c73ccbc5b06fbd557bb1440150eb12b6c2628cf18e68"
+  },
+  {
+   "file": "issues/rm-14/work/picture-data.json",
+   "sha256": "263dc383fe56ef00824f6b22171afd8565fa3ba806f1c90e5fd86bd360c93a59"
+  },
+  {
+   "file": "issues/rm-15/work/picture-data.json",
+   "sha256": "8724eb8f49d13d2cef1e7d84f19120add233288c0123358b68d3c902d3953eb7"
+  },
+  {
+   "file": "issues/rm-16/work/picture-data.json",
+   "sha256": "5e83d7411d38881abec8683d0c40c10336a86aca263345cdf8af229c068f626b"
+  },
+  {
+   "file": "issues/rm-16/work/picture-data__bypass.json",
+   "sha256": "73e7cb82258453664c9b01f5f09190a7fcc80b121a7acff20e72de2d902a103f"
+  },
+  {
+   "file": "issues/rm-16/work/picture-data__manual.json",
+   "sha256": "6117dbefbd7f2d7f917a6ff9e8a326e1186043ca85d5c7816148a8f0f06bbfe4"
+  },
+  {
+   "file": "issues/rm-17/work/picture-data.json",
+   "sha256": "f2c148b114f8095fc25d5351faf3641c748c349af7a110e003b8b52173490dd8"
+  },
+  {
+   "file": "issues/rm-18/work/picture-data.json",
+   "sha256": "75ef44681ab0fef7a00ae373b00ac39a1fcc0cf1c4f8678ea7ae034fc56849fc"
+  },
+  {
+   "file": "issues/rm-19/work/picture-data.json",
+   "sha256": "4961e55f6009feaa5d8d9fbeb90fd8a0eecd5d5e19f1b7e4380b8f9c7a5d6e52"
+  },
+  {
+   "file": "issues/rm-20/work/picture-data.json",
+   "sha256": "fafa8e715910b113c45ecfc6df57f437b1aacdb85da9c1b778a23d073def9831"
+  },
+  {
+   "file": "issues/rm-21/work/picture-data.json",
+   "sha256": "ecd92664ad3dabd072e354fa33974c7dbe5bb80a703b1e2a2f61075e1b4c4cec"
+  },
+  {
+   "file": "issues/rm-22/work/picture-data.json",
+   "sha256": "9e1f3338a734976791e5c25d8151194492156dbe734f672b218daa12407ad870"
+  },
+  {
+   "file": "issues/rm-23/work/picture-data.json",
+   "sha256": "bb0ba3780b143a29ac75f2fffa6f3cd6883a79f34735861285413dc562d590b0"
+  },
+  {
+   "file": "issues/rm-24/work/picture-data.json",
+   "sha256": "4c435e1df099f1cb847c7096e27e8b5e7260ce9ac9fd80f48d3688d995b46a56"
+  },
+  {
+   "file": "issues/rm-30/work/kind-9__claude-gmail-connector.json",
+   "sha256": "72c69c5cba88fc738fbd9c30526491774f4967db887aa096a5a612722a2f786e"
+  },
+  {
+   "file": "issues/rm-53/work/picture-data.json",
+   "sha256": "bec17258da210caccb8d3a801ebe9eed0bb23c2e806a66fd921508eb1a738fec"
+  },
+  {
+   "file": "issues/rm-6/work/policies/a-default/picture-data.json",
+   "sha256": "bd8bc67efb294c028eee764923a4dbdd93c2bd53ff775370adcbf53393c7c3f7"
+  },
+  {
+   "file": "issues/rm-6/work/policies/b-open/picture-data.json",
+   "sha256": "2bac094a20673faa2989d579b5ae6c4d836d4ed5ea7e621f0702768f53914e5e"
+  },
+  {
+   "file": "issues/rm-6/work/policies/c-computer/picture-data.json",
+   "sha256": "0d59b43238d3194e044f07b0d1335db9c661498a015534182acbc7b8c5c8b510"
+  },
+  {
+   "file": "issues/rm-6/work/policies/d-schedule/picture-data.json",
+   "sha256": "f15fa1a215376bfa3d90ffc6d0eaa6e01facf3cbf016e1bf2820ad6c92360542"
+  }
+ ],
+ "also": "boundary-rows.json and claude-gmail-connector.provenance.json of site/factory/dinis-cruz/cl-1/rm/assess in Site__Agent__Conductor",
+ "files": {
+  "rows-and-proposal.md": "18b7989557597ebe42a1ecd02746d3183ced5c14de0ee697494bb42af5d70930",
+  "rows.py": "55c5b95fe11f6e4bfb30b9a351a622f9e3b6610dcacc6d6542e0ca90fd9a59ed",
+  "rows.json": "d97fbcb31462083c13852b45c0ec8dbaadd95f9a01a34677a683f167233543be",
+  "example-row.json": "d8029139357ce6fe22f039dcceb349dc18c1c6caf0509d71cab36a8fb9b4e69f",
+  "boundary-rows.json": "8901b5ee2404e9754db3ea97a03cc21c858df8eb80bdf43043716bf1d81eb442"
+ },
+ "not_done": [
+  "No page of a maker was read anew: page and minute are those of the readings",
+  "The proposal was sent to nobody",
+  "No reader of another account yet"
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T13:13Z",
+   "what": "25 rows joined with the readings by a program, numbers of 20 set-ups counted, proposal drafted"
+  }
+ ]
+}

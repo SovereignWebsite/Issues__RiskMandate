@@ -1,0 +1,201 @@
+{
+ "schema": "rm.provenance/1",
+ "about": "issues/rm-23/work/reading.md",
+ "by": "cl-2.rm.conductor@dinis",
+ "method": "v0.3",
+ "sha256_note": "SHA-256 of the bytes that were served to us. Some pages give another value at each visit.",
+ "not_used": "No job was made or run.",
+ "sources": [
+  {
+   "letter": "the policy",
+   "address": "vault scheduled-job, data/grant.json, version 2026-09-05",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T00:10Z",
+   "sha256": "2f23ee6ab561d8a933de788c4bc95423689131cc10179b5542dba619eb7cf2dc"
+  },
+  {
+   "letter": "J8",
+   "address": "https://code.claude.com/docs/en/routines.md",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:32Z",
+   "http": 200,
+   "sha256": "00624d3c941b6d54b45fa4b489efe59a3234ea0f5c1ff526f896a06f5a2c683a",
+   "bytes": 51291
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://code.claude.com/docs/en/scheduled-tasks.md",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:32Z",
+   "http": 200,
+   "sha256": "8ecaa4d88b03368c9224018309985c947f7cee7d94854fc617e1bdba6920d511",
+   "bytes": 20298
+  },
+  {
+   "letter": "J11",
+   "address": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/group-managed-service-accounts/group-managed-service-accounts/group-managed-service-accounts-overview",
+   "maker": "Microsoft",
+   "read": "2026-12-30T12:32Z",
+   "http": 200,
+   "sha256": "8f5e22fee264bca420e3d1afee4264456023c96803d4ef20468d51ac2be934dc",
+   "bytes": 54925
+  },
+  {
+   "letter": "J10",
+   "address": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html",
+   "maker": "Amazon",
+   "read": "2026-12-30T12:32Z",
+   "http": 200,
+   "sha256": "5835fb2d2ff0818ce69cef1211050e459a1a04001acfa47b328a39af72be1c87",
+   "bytes": 36247
+  },
+  {
+   "letter": "J6",
+   "address": "https://kubernetes.io/docs/concepts/services-networking/network-policies/",
+   "maker": "Kubernetes",
+   "read": "2026-12-30T12:32Z",
+   "http": 200,
+   "sha256": "85f19968dffc64b39c88a79baa0ea98097ee04ea1a9fb46f8223260ceb8c2c30",
+   "bytes": 568039
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://learn.microsoft.com/en-us/windows/win32/taskschd/security-contexts-for-running-tasks",
+   "maker": "Microsoft",
+   "read": "2026-12-30T12:32Z",
+   "http": 200,
+   "sha256": "6f4831349acaae6c04bb8dcd182a80ea3118f687b3c0570d40b0e3a0424454ef",
+   "bytes": 60790
+  },
+  {
+   "letter": "J7",
+   "address": "https://kubernetes.io/docs/concepts/security/service-accounts/",
+   "maker": "Kubernetes",
+   "read": "2026-12-30T12:32Z",
+   "http": 200,
+   "sha256": "c3298d9fb87db8360a85a48c136dafbf593661e6a0e1b4db9af67ecadebc640a",
+   "bytes": 531478
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://kubernetes.io/docs/tasks/configure-pod-container/security-context/",
+   "maker": "Kubernetes",
+   "read": "2026-12-30T12:32Z",
+   "http": 200,
+   "sha256": "5e4ad784f958da2588e1f4f300b65b479b8032576e676f64ab14e021be47d91d",
+   "bytes": 597949
+  },
+  {
+   "letter": "J5",
+   "address": "https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/",
+   "maker": "Kubernetes",
+   "read": "2026-12-30T12:32Z",
+   "http": 200,
+   "sha256": "dd90a2ba7210f1ccd0fa432e143b9a33f92c038350387e71ac33708e86968f76",
+   "bytes": 530389
+  },
+  {
+   "letter": "the policy's page",
+   "address": "https://riskmandate.ai/abp-vault-scheduled-job.html",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T12:32Z",
+   "http": 200,
+   "sha256": "ada4eb83589d1e4147c82ceb3b0d7f6d1fe27c72e67a4e1f3ebd056da840acab",
+   "bytes": 177107
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://docs.cloud.google.com/iam/docs/service-account-overview",
+   "maker": "Google",
+   "read": "2026-12-30T12:32Z",
+   "http": 200,
+   "sha256": "8f35f65222c619297c89724ee08ddafeeb33c6eec734cbfa79c1dbb0045bae8a",
+   "bytes": 205752
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://man7.org/linux/man-pages/man8/cron.8.html",
+   "maker": "Linux manual pages",
+   "read": "2026-12-30T12:32Z",
+   "http": 200,
+   "sha256": "2cc7d53e368a578b5ca044abef596860dc64d5a185bfc555c8d6d4b12ce7a135",
+   "bytes": 17836
+  },
+  {
+   "letter": "J1",
+   "address": "https://man7.org/linux/man-pages/man5/crontab.5.html",
+   "maker": "Linux manual pages",
+   "read": "2026-12-30T12:32Z",
+   "http": 200,
+   "sha256": "8b6756ea8ce4420e824efd9212b7d78b2322a827befb5783b4f7ea295e5659d9",
+   "bytes": 24293
+  },
+  {
+   "letter": "J2",
+   "address": "https://man7.org/linux/man-pages/man1/crontab.1.html",
+   "maker": "Linux manual pages",
+   "read": "2026-12-30T12:32Z",
+   "http": 200,
+   "sha256": "35667da95a2febfeeb9996b0657c905b8e8eae5d71a079cb4a02ccfab78d1340",
+   "bytes": 15369
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://man7.org/linux/man-pages/man5/systemd.timer.5.html",
+   "maker": "Linux manual pages",
+   "read": "2026-12-30T12:32Z",
+   "http": 200,
+   "sha256": "c9d09ee3778dd33afc079ed984232442ecd6baaa4d22dc280c5fe3c7c81ee820",
+   "bytes": 33020
+  },
+  {
+   "letter": "J4",
+   "address": "https://man7.org/linux/man-pages/man5/systemd.resource-control.5.html",
+   "maker": "Linux manual pages",
+   "read": "2026-12-30T12:32Z",
+   "http": 200,
+   "sha256": "d2158a082be220b8f63b92378030b81bd5b6c7a32b8f8b744179892e7aac590b",
+   "bytes": 100339
+  },
+  {
+   "letter": "J3",
+   "address": "https://man7.org/linux/man-pages/man5/systemd.exec.5.html",
+   "maker": "Linux manual pages",
+   "read": "2026-12-30T12:32Z",
+   "http": 200,
+   "sha256": "b0f2c839fd08ccd9f31ada9e5dd484c7a2cab1548ddbe1330b36b6285f485340",
+   "bytes": 380369
+  },
+  {
+   "letter": "J9",
+   "address": "https://docs.cloud.google.com/iam/docs/best-practices-for-managing-service-account-keys",
+   "maker": "Google",
+   "read": "2026-12-30T12:32Z",
+   "http": 200,
+   "sha256": "f56b37835ed0e1ca0b0dea7fccd6fe7f838f0ba6e3faa3fbcf6530b53a5153fc",
+   "bytes": 217746
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T12:32Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "task 23 taken; the makers' pages of cron, systemd, Kubernetes, Windows, Google Cloud, Amazon and Claude Code fetched; long pages searched by words, not read from end to end"
+  },
+  {
+   "at": "2026-12-30, before the first commit of this branch",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "reading written, then corrected on two points: the vocabulary's own words for reading files and for a permitted list, and Google's advice to rotate keys that do not expire"
+  },
+  {
+   "at": "2026-12-30, before the first commit of this branch",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "each quotation checked by a program against the pages as they were fetched"
+  },
+  {
+   "at": "2026-12-30T12:43Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "checked again after handing in: each quotation found on its page as fetched; front.json: two capabilities that nobody knows if it has are no longer rows and stand in not_known, as reading.md says"
+  }
+ ]
+}

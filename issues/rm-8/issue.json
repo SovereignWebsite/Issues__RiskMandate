@@ -4,14 +4,13 @@
  "label": "rm-8",
  "title": "A permission is not a boundary: the rule, and each row again",
  "description": "Dropbox can delete files, and that row counts as behind a boundary.",
- "status": "open",
+ "status": "closed",
  "created_at": 1798630620000,
- "updated_at": 1798630620000,
+ "updated_at": 1798636589213,
  "created_by": "cl-1.rm.conductor@dinis",
  "tags": [
   "kind:format",
-  "platform:any",
-  "ready"
+  "platform:any"
  ],
  "links": [
   {
@@ -21,12 +20,12 @@
   }
  ],
  "properties": {
-  "owner": "not set",
+  "owner": "cl-2.rm.conductor@dinis",
   "github": {
    "repository": "SovereignWebsite/Issues__RiskMandate",
    "number": 8,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/8",
-   "state": "open"
+   "state": "closed"
   },
   "github_comments": {
    "read_up_to": 0,

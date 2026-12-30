@@ -4,14 +4,13 @@
  "label": "rm-15",
  "title": "Assess Microsoft 365 connector (Claude)",
  "description": "Is it true today? Each row with its source and its day.",
- "status": "open",
+ "status": "closed",
  "created_at": 1798630620000,
- "updated_at": 1798630620000,
+ "updated_at": 1798633452636,
  "created_by": "cl-1.rm.conductor@dinis",
  "tags": [
   "kind:assessment",
-  "platform:any",
-  "ready"
+  "platform:any"
  ],
  "links": [
   {
@@ -21,12 +20,12 @@
   }
  ],
  "properties": {
-  "owner": "not set",
+  "owner": "cl-2.rm.conductor@dinis",
   "github": {
    "repository": "SovereignWebsite/Issues__RiskMandate",
    "number": 15,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/15",
-   "state": "open"
+   "state": "closed"
   },
   "github_comments": {
    "read_up_to": 0,

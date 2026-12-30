@@ -1,0 +1,367 @@
+{
+ "schema": "rm.provenance/1",
+ "about": "issues/rm-24/work/reading.md",
+ "by": "cl-2.rm.conductor@dinis",
+ "method": "v0.3",
+ "sha256_note": "SHA-256 of the bytes that were served to us.",
+ "not_used": "No n8n was started or reached.",
+ "sources": [
+  {
+   "letter": "the policy",
+   "address": "vault n8n-owner-api-key, data/grant.json, version 2026-09-13",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T00:10Z",
+   "sha256": "2beb2ba3dd5223074f7163c0ffd1c5c1001c661ee92cdf45fa3a05cebe2738e7"
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://docs.n8n.io/llms.txt",
+   "maker": "n8n",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "313ccb503872a642bcf13d941812a48a01f66de90db2ebfbb20909ccf8c37e84",
+   "bytes": 87819
+  },
+  {
+   "letter": "the policy's page",
+   "address": "https://riskmandate.ai/abp-vault-n8n-owner-api-key.html",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "ad6310e6b0b62eaa59413e6ec0c7ad5dedfce15fbf12b4138d832541c629b929",
+   "bytes": 177390
+  },
+  {
+   "letter": "N1",
+   "address": "https://docs.n8n.io/connect/n8n-api/authentication.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "ae25013b8e2c1f8e746d5a29faff3d863e0395e277907ca462616c396f2eb15e",
+   "bytes": 15531
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://docs.n8n.io/connect/n8n-api/instance-settings/security-policy.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "174b6fc2557d317a8a95a48dc81166676b0ed6ccb99acb392f6aa455f1df8d4a",
+   "bytes": 10737
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://docs.n8n.io/deploy/host-n8n/configure-n8n/security/manage-security-policies.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "29fa1ce1de77149befdc50fe9f4d533be045c3d008dccd6766a622eda023f16c",
+   "bytes": 13352
+  },
+  {
+   "letter": "N14",
+   "address": "https://docs.n8n.io/deploy/host-n8n/configure-n8n/basic-configuration/use-environment-variables/nodes.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "cae30d17349a825508cdb327798e32b54a266fdda170eebc12d994ad0567aac0",
+   "bytes": 14744
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://docs.n8n.io/deploy/host-n8n/configure-n8n/security/block-specific-nodes.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "8879314361e1a5bc54ffdadb389b94d85b38614349d0efce7b1c7e76034d194c",
+   "bytes": 4290
+  },
+  {
+   "letter": "N6",
+   "address": "https://docs.n8n.io/deploy/host-n8n/configure-n8n/set-up-task-runners.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "3d4922bdf45bdc6a888e3357ce1c0cfff58195d596ca560df09687978e7c8c60",
+   "bytes": 13820
+  },
+  {
+   "letter": "N10",
+   "address": "https://docs.n8n.io/connect/n8n-api/build-and-run/executions.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "7bdd3955ce6ee362f1c37d4b88fba3aa0917152ee7d7c2e36d75742f1d53ba37",
+   "bytes": 43304
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://docs.n8n.io/connect/n8n-api/instance-operations/discover.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "efee1e3d1dc4de859f88fab973714937d61be177ea1820354af368400f96ab8d",
+   "bytes": 5022
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://docs.n8n.io/deploy/host-n8n/configure-n8n/security/security-checklist.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "cbe1fb022fc0653f393432c01c0a4009b5dfc43a2d65b923843107db03c6f8ac",
+   "bytes": 8180
+  },
+  {
+   "letter": "N9",
+   "address": "https://docs.n8n.io/connect/n8n-api/build-and-run/credentials.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "2ee0f12351a086c28c0c5de1972ebaad564c2466e243ed781ac90919f5fe53ae",
+   "bytes": 33455
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://docs.n8n.io/deploy/host-n8n/configure-n8n/security/disable-the-public-api.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "00d6fa927eec68da50667d5b5304fbc05660085f0cba5547a16f605d2d69b39c",
+   "bytes": 1860
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://docs.n8n.io/deploy/host-n8n/configure-n8n/security/enable-ssrf-protection.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "5ad9884ec28d2362551130d9a94662673ee8d53a0ecbe7286837fa4519af4cbd",
+   "bytes": 4561
+  },
+  {
+   "letter": "N5",
+   "address": "https://docs.n8n.io/connect/n8n-api/execution-limits.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "e67c17c9ef12ccb944e05dd31d8114237b660c89aeea00481e4293511ddfd1db",
+   "bytes": 17847
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://docs.n8n.io/deploy/host-n8n/configure-n8n/security/run-security-audits.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "c543e080a3ee62d6acf97d9d20aeb13e80d7149dfe59e2e95204dbc21f1456a7",
+   "bytes": 2574
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://docs.n8n.io/deploy/host-n8n/configure-n8n/security/harden-task-runners.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "c58d80ad328145dd85d6b2f454a90256688c6f23a8324c14e3211184b23ebbe2",
+   "bytes": 3665
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://docs.n8n.io/deploy/host-n8n/configure-n8n/basic-configuration/use-environment-variables/security.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "82e450760e3f33f221a38b034c4c63567692bb2705b51a46546e29209dbce054",
+   "bytes": 16346
+  },
+  {
+   "letter": "N12",
+   "address": "https://docs.n8n.io/connect/n8n-api/access-and-organization/users.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "aae47d0a8e59497bfa217aef6c688a806684d37c97426e1969d745ec059395c0",
+   "bytes": 18120
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://docs.n8n.io/connect/n8n-api/build-and-run/variables.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "07ea24194006cc85d7bb6854c79b4c158a70932969b90f459ee9241222c484c4",
+   "bytes": 13691
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://docs.n8n.io/build/ways-of-building-workflows/connect-to-n8n-mcp-server.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "10b0223d9395784e99d8851851de8a9aebfc0e773e7f19bd098b7563162d5052",
+   "bytes": 5179
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://docs.n8n.io/connect/n8n-api/instance-settings/credential-type-policy.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "babbcb9875bd68f208f61eac2a0806c9fb0872cb783cfddc95c225183659f77e",
+   "bytes": 67760
+  },
+  {
+   "letter": "N11",
+   "address": "https://docs.n8n.io/build/code-in-n8n/using-the-code-node.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "4627c9ba30ba3bc8f9949b8336ef45ba8f8c90216c1aae6c914f5383f5143e53",
+   "bytes": 10524
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://docs.n8n.io/deploy/host-n8n/configure-n8n/basic-configuration/use-environment-variables/deployment.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "7ac6ca391c3126ba3544ce71c88b6b2ff039dff494397c8f0ad363b490fe5f31",
+   "bytes": 40632
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://docs.n8n.io/deploy/host-n8n/configure-n8n/basic-configuration/use-environment-variables/task-runners.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "2c0d7bb34381563e3e8bc939aa745d46d48dec432e9f3b3415f26579a741e2e4",
+   "bytes": 30230
+  },
+  {
+   "letter": "N8",
+   "address": "https://docs.n8n.io/deploy/host-n8n/configure-n8n/basic-configuration/use-environment-variables/ssrf-protection.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "c6fb93dd8f92b4b798e29fb5d8826ac5c82a1405de73ffe70b9e83f938c5fd6b",
+   "bytes": 7391
+  },
+  {
+   "letter": "N13",
+   "address": "https://docs.n8n.io/connect/n8n-api/instance-operations/community-packages.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "92665643f8a9325e88d36252570df923c954d101e85cdf94b2b757d84917695d",
+   "bytes": 16041
+  },
+  {
+   "letter": "N7",
+   "address": "https://docs.n8n.io/connect/n8n-api/build-and-run/workflows.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "696598e53aa50d6b706bc125ea22ad2593575c5b3c6e21ac88fdc2fedc6f7e78",
+   "bytes": 215244
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://docs.n8n.io/connect/n8n-api/instance-settings/node-type-policy.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "23aa2d8e9d5938310bccba5ed4659388d07dfe78fef072c80ca67d50d0b6790b",
+   "bytes": 62584
+  },
+  {
+   "letter": "N2",
+   "address": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "d4f9ffe1cc87f85e0e188e1dc6b692e4532493a726bcee17b1f62ff431dd3332",
+   "bytes": 27928
+  },
+  {
+   "letter": "N16",
+   "address": "https://docs.n8n.io/changelog/release-notes.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "720d40c06aec2e37aeb84a58cb55b610bd1a1c4fbc3b8c511066c970702ff3bc",
+   "bytes": 371078
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://docs.n8n.io/changelog/release-notes-2.x.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "2f42dd451465e7a82264a3792b57426ac107ff6b5607542e9c9690622b9e0419",
+   "bytes": 96896
+  },
+  {
+   "letter": "N15",
+   "address": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server/mcp-server-tools-reference.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:29Z",
+   "http": 200,
+   "sha256": "6597645ca0ed49812e2564766a663a231b30b8e53adc2b48a667529fea5ba6bf",
+   "bytes": 343125
+  },
+  {
+   "letter": "N17",
+   "address": "https://docs.n8n.io/changelog/v30-breaking-changes.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:30Z",
+   "http": 200,
+   "sha256": "9ee49d32948f4b1849fab55dd392b7fc7de47f56b2d88ed1d6623b9175b5593f",
+   "bytes": 32975
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://docs.n8n.io/connect/n8n-api/access-and-organization/roles.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:30Z",
+   "http": 200,
+   "sha256": "b216b99c233fdcdebb036a4fa3b46759b65ddf40a0aeee3ef74e03b65e407d0a",
+   "bytes": 19339
+  },
+  {
+   "letter": "N4",
+   "address": "https://docs.n8n.io/deploy/host-n8n/configure-n8n/security/redact-execution-data.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:30Z",
+   "http": 200,
+   "sha256": "d0c8c7e8ce092060bbab8e67a9980226cd99523205d9ea0f48097addfbb08ae9",
+   "bytes": 20833
+  },
+  {
+   "letter": "N3",
+   "address": "https://docs.n8n.io/administer/policies-and-limits/control-node-availability.md",
+   "maker": "n8n",
+   "read": "2026-12-30T12:30Z",
+   "http": 200,
+   "sha256": "9cf25b77f12afb475f2ce156d514947f0e8d18f1aa1d6a039cbba2297749d572",
+   "bytes": 21286
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T12:29Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "task 24 taken; n8n's index of its documentation read, then the pages about keys, scopes, both doors, passwords, code and the protection for internal addresses"
+  },
+  {
+   "at": "2026-12-30T12:30Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "release notes and the breaking changes of 3.0 read; pages longer than a screen were searched by words, not read from end to end"
+  },
+  {
+   "at": "2026-12-30, before the first commit of this branch",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "reading written; each quotation checked by a program against the pages as they were fetched"
+  }
+ ]
+}

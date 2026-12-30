@@ -1,0 +1,223 @@
+{
+ "v": 1,
+ "about": "Where every statement of second-reading.md comes from, and what was done, by whom and when. Lines are added to the log, and never changed or taken away. Times are UTC.",
+ "assessment": "second-reading.md",
+ "by": "cl-1.rm.picture@dinis",
+ "session": "https://claude.ai/code/session_018yvwtLhtsGpPjvxUUXek67",
+ "seen_in_the_product": null,
+ "first_reading_opened": "not before this file was pushed",
+ "sources": [
+  {
+   "id": "G1",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/gmail/api/auth/scopes",
+   "read_at": "2026-12-30T12:26:10Z",
+   "page_says_updated": "2026-09-10",
+   "bytes": 180467,
+   "sha256_of_what_was_read": "bae43fc1909aead1fc0def3cdd7640421ed0e66251c66ca55fbbb9f73f58a19e"
+  },
+  {
+   "id": "G3",
+   "maker": "Google",
+   "address": "https://developers.google.com/identity/protocols/oauth2",
+   "read_at": "2026-12-30T12:26:10Z",
+   "page_says_updated": "2026-11-19",
+   "bytes": 139190,
+   "sha256_of_what_was_read": "cd21052822cc856f295aae328d43e966dde755f71275e9ac1c3a03b843513b02"
+  },
+  {
+   "id": "G4",
+   "maker": "Google",
+   "address": "https://support.google.com/accounts/answer/13533235",
+   "read_at": "2026-12-30T12:26:10Z",
+   "page_says_updated": "not given",
+   "bytes": 1686585,
+   "sha256_of_what_was_read": "81d186f95af319639219c1fbfd1d774b3fab6defac1be4110e7205d05d5655f5"
+  },
+  {
+   "id": "G5",
+   "maker": "Google",
+   "address": "https://knowledge.workspace.google.com/admin/apps/control-which-apps-access-google-workspace-data",
+   "read_at": "2026-12-30T12:26:10Z",
+   "page_says_updated": "2026-12-18",
+   "bytes": 216041,
+   "sha256_of_what_was_read": "9a969bbdcc98bb9288d22f43a190f7ea4770f3fbdfc5975b619742df356aaee8"
+  },
+  {
+   "id": "G6",
+   "maker": "Google",
+   "address": "https://developers.google.com/terms/api-services-user-data-policy",
+   "read_at": "2026-12-30T12:26:10Z",
+   "page_says_updated": "not given",
+   "bytes": 59830,
+   "sha256_of_what_was_read": "f857e4f5b8b8bd4e11fcc893537f134c6ef23bc5b2463732103edf03c9e64278"
+  },
+  {
+   "id": "G7",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/gmail/api/guides/push",
+   "read_at": "2026-12-30T12:26:10Z",
+   "page_says_updated": "2026-09-15",
+   "bytes": 189058,
+   "sha256_of_what_was_read": "09e70b934da268c4a03bbab812ee04f01d2af68387c07dc8419edfa9b6a52981"
+  },
+  {
+   "id": "G8",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/rest/v1/users.settings.filters/list",
+   "read_at": "2026-12-30T12:26:10Z",
+   "page_says_updated": "2026-04-15",
+   "bytes": 334010,
+   "sha256_of_what_was_read": "a22de7ebcef12003fe0970385f52a83d68eef769a6d53bdcad1ca50438ae61fd"
+  },
+  {
+   "id": "G9",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/rest/v1/users.messages.attachments/get",
+   "read_at": "2026-12-30T12:26:10Z",
+   "page_says_updated": "2026-04-15",
+   "bytes": 332662,
+   "sha256_of_what_was_read": "e48597cfbe8ac5a3a3fc8b14387489c2e2b0de85d6c57f5cb5a44465b7b87ff7"
+  },
+  {
+   "id": "G12",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/rest/v1/users/watch",
+   "read_at": "2026-12-30T12:26:23Z",
+   "page_says_updated": "2026-04-15",
+   "bytes": 339743,
+   "sha256_of_what_was_read": "19e4b6aef38d74bb132b64c16bace773e7435f562657bdb7414fe5754dea8c61"
+  },
+  {
+   "id": "G13",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/rest/v1/users.settings/getAutoForwarding",
+   "read_at": "2026-12-30T12:26:23Z",
+   "page_says_updated": "2026-04-15",
+   "bytes": 331958,
+   "sha256_of_what_was_read": "4446870ad0cd8f2ad9f5b882a1972e3030aa4c176753e32f95d1181d5e6546c9"
+  },
+  {
+   "id": "G14",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/rest/v1/users.settings.delegates/list",
+   "read_at": "2026-12-30T12:26:23Z",
+   "page_says_updated": "2026-04-15",
+   "bytes": 334273,
+   "sha256_of_what_was_read": "8489f939a34dd3eec6ffd945b65dae12af531099a9932677b3862d7739645bcd"
+  },
+  {
+   "id": "G16",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/rest/v1/users.messages/get",
+   "read_at": "2026-12-30T12:26:23Z",
+   "page_says_updated": "2026-04-15",
+   "bytes": 333738,
+   "sha256_of_what_was_read": "db4d8e27f8ecef5f301bf7e1ccdfccd133a680e4ef61e534f1c49b7d20b439a2"
+  },
+  {
+   "id": "G17",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/rest/v1/users.messages/send",
+   "read_at": "2026-12-30T12:26:23Z",
+   "page_says_updated": "2026-04-15",
+   "bytes": 332362,
+   "sha256_of_what_was_read": "f0d8702367d0087fdc8e644c7903cbad95c3389c0dfc39a7d5f8110b55d1e8f8"
+  },
+  {
+   "id": "G18",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/rest/v1/users.messages/trash",
+   "read_at": "2026-12-30T12:26:23Z",
+   "page_says_updated": "2026-04-15",
+   "bytes": 331507,
+   "sha256_of_what_was_read": "78ee1e5f1a3220ea136a129f4a565c035df319d03c0b22636f45a74b02160aed"
+  },
+  {
+   "id": "G19",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/rest/v1/users.settings.filters/create",
+   "read_at": "2026-12-30T12:26:23Z",
+   "page_says_updated": "2026-04-15",
+   "bytes": 331968,
+   "sha256_of_what_was_read": "83129bcf4bee890ab197b3f3f6e2c452d300dbfabd007d0b82fe2fbb33199976"
+  },
+  {
+   "id": "G20",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/rest/v1/users.settings/getVacation",
+   "read_at": "2026-12-30T12:26:23Z",
+   "page_says_updated": "2026-04-15",
+   "bytes": 331745,
+   "sha256_of_what_was_read": "1ba92553793b557ccbfd6f185bb922848b1ba9bf475ae2062c0ae86fb4fed0f8"
+  },
+  {
+   "id": "G21",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server",
+   "read_at": "2026-12-30T12:26:23Z",
+   "page_says_updated": "2026-12-18",
+   "bytes": 200984,
+   "sha256_of_what_was_read": "0bea7668b49dc973ff102c47eabe45ca87cd67aaaf144e7ed1316b7570f547c0"
+  },
+  {
+   "id": "G24",
+   "maker": "Google",
+   "address": "https://support.google.com/accounts/answer/7539956",
+   "read_at": "2026-12-30T12:26:41Z",
+   "page_says_updated": "not given",
+   "bytes": 1687663,
+   "sha256_of_what_was_read": "528dd1e8263825aa872243a082d70d1d4ba3234d5cdcbc1a9190af49988092e7"
+  },
+  {
+   "id": "G26",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/rest/v1/users.drafts/create",
+   "read_at": "2026-12-30T12:26:41Z",
+   "page_says_updated": "2026-04-15",
+   "bytes": 331811,
+   "sha256_of_what_was_read": "a88d9ec30a8eb428d96de3856b0be8963eeb693d28906cd8b4eb3dc170afce18"
+  },
+  {
+   "id": "G29",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/workspace-api-user-data-developer-policy",
+   "read_at": "2026-12-30T12:26:41Z",
+   "page_says_updated": "2026-09-03",
+   "bytes": 170096,
+   "sha256_of_what_was_read": "930a1124dda2f833f47559331563ab5c0e269ab168c29870a26028aaa0fab85c"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T12:26Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "read",
+   "result": "the policy of 15 September at riskmandate.ai 0ca5891, method 0.3, the task, and Google's pages. Comments and pull request 48 not opened"
+  },
+  {
+   "at": "2026-12-30T12:27Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "checked",
+   "result": "13 quotations and the permissions of 11 functions looked up in the saved pages by a program, 0 not found. picture-data.json passes check-abp.mjs"
+  },
+  {
+   "at": "2026-12-30T12:27Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "pushed",
+   "result": "second-reading.md, a8467d1"
+  },
+  {
+   "at": "2026-12-30T12:27Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "read",
+   "result": "the first reading, pull request 48 at afa7148, for the first time"
+  },
+  {
+   "at": "2026-12-30T12:28Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "compared",
+   "result": "comparison.md. The sentence in picture-data.json is now the one of the first reading, with one word changed"
+  }
+ ]
+}

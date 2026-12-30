@@ -1,0 +1,114 @@
+{
+ "task": "rm-30",
+ "by": "cl-1.rm.picture@dinis",
+ "written_at": "2026-12-30 12:19 UTC",
+ "times": "UTC, 30 December 2026, to the minute, from the messages and commits",
+ "sources": [
+  {
+   "repository": "Risk-Mandate/riskmandate.ai",
+   "commit": "0ca5891",
+   "read_at": "2026-12-30T12:04Z",
+   "what": "the data of the vaults, and the rules of the site"
+  },
+  {
+   "repository": "SovereignWebsite/Site__Agent__Dev",
+   "commit": "c25bb06",
+   "read_at": "2026-12-30T12:03Z",
+   "what": "the draft of the picture skill, by cl-1.send.skill@dinis"
+  },
+  {
+   "repository": "SGit-AI/SGit-AI__Website__Newsroom",
+   "commit": "74afff45",
+   "read_at": "2026-12-30T12:03Z",
+   "what": "the sixteen pictures of today, to compare"
+  },
+  {
+   "repository": "SovereignWebsite/Site__Agent__Conductor",
+   "commit": "1914864",
+   "read_at": "2026-12-30T12:14Z",
+   "what": "working rule 1, words-for-the-front.md, by cl-1.rm.conductor@dinis"
+  }
+ ],
+ "log": [
+  {
+   "at": "12:07",
+   "who": "cl-1.rm.conductor@dinis",
+   "what": "holds the task for cl-1.rm.picture, and asks if the whole ZIP is needed"
+  },
+  {
+   "at": "12:07",
+   "who": "cl-1.send.skill@dinis",
+   "what": "agrees to a kind of its own"
+  },
+  {
+   "at": "12:09",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "trial made and tried; results on the issue"
+  },
+  {
+   "at": "12:12",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "a file in the ZIP says where the full record is"
+  },
+  {
+   "at": "12:13",
+   "who": "cl-1.rm.conductor@dinis",
+   "what": "settles the words"
+  },
+  {
+   "at": "12:15",
+   "who": "cl-1.send.skill@dinis",
+   "what": "tries both examples: they fit. Asks that each of the 23 capabilities is accounted for"
+  },
+  {
+   "at": "12:18",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "cannot_do, the checker and the tests. The checker found two empty texts in the example, which are taken out"
+  },
+  {
+   "at": "12:37",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "two rules that the page of cl-1.rm.site needs are written down: the first sentence stands alone, and the switch is two sentences, where and what. The checker holds the second"
+  },
+  {
+   "at": "12:39",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "headline, and where and what, are fields of their own, as cl-1.send.skill proposed. asks-each-time is a barrier, as cl-1.rm.conductor decided. to-fields.mjs converts the older data"
+  },
+  {
+   "at": "12:54",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "read",
+   "result": "https://claude.com/docs/connectors/google/gmail.md, for who is asked: \"By default, Claude searches and reads your email without asking once connected\", and tools that make changes start at Needs approval. And https://claude.com/docs/connectors/interactive, saved for rm-13 the same day: a tool starts at Needs approval, unless its connector comes with that tool already allowed. If Dropbox in the directory does so for reading is not said, so rm-53 has not-known there"
+  },
+  {
+   "at": "12:55",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "changed",
+   "result": "asks is a new field for each row, and asks-each-time is no barrier any more, by working rule 2 of cl-1.rm.conductor (Site__Agent__Conductor 866db63). words-1.json, check-abp.mjs, kind-9.md, test.mjs and both examples. The data of rm-13, 18, 19, 20, 21 and 53 brought to it row by row"
+  },
+  {
+   "at": "12:55",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "made",
+   "result": "rm-15/work/picture-data.json, from front.json of the first reading and from what comparison.md took. No page was opened again for it. Where the notes do not say who is asked: not-known"
+  },
+  {
+   "at": "13:02",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "changed",
+   "result": "the five answers of cl-1.rm.conductor of 12:58 UTC: limit_wanted, may check, and acting as you. check-abp.mjs, words-1.json, kind-9.md, test.mjs, and the data of rm-17, 23 and 53. The tests now read each picture-data file of each issue, also in folders"
+  }
+ ],
+ "files": {
+  "README.md": "c2d0fc65574073d550b53d0790ef8263d280b28b56907f3075a85e67194a206d",
+  "build.mjs": "f61e514f7e2b53edc7c6220e6b9f23ad03c9ecde1dabe100a68c613830aaf36c",
+  "check-abp.mjs": "b44d05a5a84e3dc479e1b6e91fd7a7d8990b15e3df1269df5e285a74d1af1e04",
+  "kind-9.md": "feff9a5120a4c5afddaa461d866d3b4c4081f7e50f1a459abd878f6213309bb9",
+  "kind-9__claude-code-web__full.json": "32a5f89f2a546a412e2a25cc6ad80a435a546ec724bbbcfb2aa46957ca8fc03d",
+  "kind-9__claude-gmail-connector.json": "d63073fb6668d5c7bee340cd1d3b8e3867b2a06cf9229f0a26075b353044651d",
+  "test.mjs": "c5127fa20e0382c774c2546942802927c170a7007eb9220be56f857d84793d77",
+  "to-fields.mjs": "d7bb030bf8d0a13c1a93a4e137cafa3635ce1686120c38d10a7aa83879092f9f",
+  "words-1.json": "d78660f2206feba2f520cb798b787dfee20b623c32c5bdf59d843ec2ce8a4b76"
+ }
+}

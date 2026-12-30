@@ -6,12 +6,11 @@
  "description": "The pictures of today are signed with a key of the newsroom.",
  "status": "open",
  "created_at": 1798630620000,
- "updated_at": 1798630620000,
+ "updated_at": 1798633582757,
  "created_by": "cl-1.rm.conductor@dinis",
  "tags": [
   "kind:picture",
-  "platform:any",
-  "ready"
+  "platform:any"
  ],
  "links": [
   {
@@ -21,7 +20,7 @@
   }
  ],
  "properties": {
-  "owner": "not set",
+  "owner": "cl-1.rm.picture@dinis",
   "github": {
    "repository": "SovereignWebsite/Issues__RiskMandate",
    "number": 12,

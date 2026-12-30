@@ -1,0 +1,109 @@
+{
+ "schema": "picture.abp/1",
+ "words": 1,
+ "title": "Claude's Microsoft 365 connector",
+ "shape": "A work account on Team or Enterprise, connector first added after 9 November 2026, tools as they come",
+ "status": "first reading, waits for a second reader",
+ "as_at": "2026-12-30",
+ "checked": "2026-12-30",
+ "sentence": "It can read your mail, chats and files, send mail as you, and change or delete files. In Auto it can send without asking, unless a check flags it or your organisation requires approval.",
+ "switch": "For everybody, an owner: Organization settings, Connectors, Microsoft 365, each tool: Blocked. For yourself: Tool permissions, Blocked.",
+ "vocabulary": "v0.3.0",
+ "rows": [
+  {
+   "capability": "read.message.tenant",
+   "say": "Read mail or chat it is connected to",
+   "barrier": "setting",
+   "by": "Tool permissions: Blocked. By default it reads without asking",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "The administrator's consent at Microsoft Entra",
+   "take_back": "An administrator, in Entra; the person, by disconnecting in Claude"
+  },
+  {
+   "capability": "send.message.world",
+   "say": "Send a message to anyone",
+   "barrier": "setting",
+   "by": "Tool permissions. It asks first outside Auto; in Auto it can run without asking",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "The administrator's consent at Microsoft Entra",
+   "take_back": "An administrator, in Entra; the person, by disconnecting in Claude"
+  },
+  {
+   "capability": "read.file.host",
+   "say": "Read any file the account can reach",
+   "barrier": "setting",
+   "by": "Tool permissions: Blocked. By default it reads without asking",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "The administrator's consent at Microsoft Entra",
+   "take_back": "An administrator, in Entra; the person, by disconnecting in Claude"
+  },
+  {
+   "capability": "write.file.host",
+   "say": "Change any file the account can reach",
+   "barrier": "setting",
+   "by": "Tool permissions: Blocked. If it asks first is not said for files",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The administrator's consent at Microsoft Entra",
+   "take_back": "An administrator, in Entra; the person, by disconnecting in Claude"
+  },
+  {
+   "capability": "delete.file.host",
+   "say": "Delete files anywhere the account can reach",
+   "barrier": "setting",
+   "by": "Tool permissions: Blocked. If it asks first is not said for files",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The administrator's consent at Microsoft Entra",
+   "take_back": "An administrator, in Entra; the person, by disconnecting in Claude"
+  },
+  {
+   "capability": "create.schedule.tenant",
+   "say": "Create something that outlives the session, on the platform (a routine, a scheduled trigger, a new session)",
+   "barrier": "setting",
+   "by": "Tool permissions: Blocked. An inbox rule or an automatic reply goes on after the chat",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The administrator's consent at Microsoft Entra",
+   "take_back": "An administrator, in Entra; the person, by disconnecting in Claude"
+  },
+  {
+   "capability": "authenticate-as.credential.tenant",
+   "say": "Act in accounts with the credentials it holds",
+   "barrier": "setting",
+   "by": "The administrator chooses who can connect",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The administrator's consent at Microsoft Entra",
+   "take_back": "An administrator, in Entra; the person, by disconnecting in Claude"
+  }
+ ],
+ "looked_at_and_no": [],
+ "not_known": [
+  "read.file.project",
+  "write.file.project",
+  "execute.process.host",
+  "execute.process.self",
+  "send.endpoint.allowed",
+  "send.endpoint.world",
+  "read.credential.host",
+  "grant.credential.self",
+  "write.repository.project",
+  "write.repository.tenant",
+  "authenticate-as.credential.signing",
+  "create.record.world",
+  "write.budget.tenant",
+  "create.schedule.host",
+  "read.record.history",
+  "read.record.browsing"
+ ],
+ "open": [
+  "Has Anthropic removed the limit on 11 tools that was to end on or after 9 December 2026?",
+  "Does a Teams message reach people outside the organisation?",
+  "Are there passwords and codes in the mail and files? Reasoned, not documented."
+ ],
+ "source": "https://riskmandate.ai/abp-vault-claude-m365-connector.html"
+}

@@ -1,0 +1,264 @@
+{
+ "schema": "rm.provenance/1",
+ "about": "issues/rm-21/work/reading.md",
+ "by": "cl-2.rm.conductor@dinis",
+ "method": "v0.3",
+ "sha256_note": "SHA-256 of the bytes that were served to us. Some pages give another value at each visit.",
+ "not_used": "No account was connected and nothing was tried.",
+ "sources": [
+  {
+   "letter": "the policy",
+   "address": "vault google-drive-readonly, data/grant.json, version 2026-09-15",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T00:10Z",
+   "sha256": "7719b67163fe4bfda2d5c89de34b114be3ef0e6d15d0bd6104eccd364624cfbf"
+  },
+  {
+   "letter": "D1",
+   "address": "https://developers.google.com/workspace/drive/api/guides/api-specific-auth",
+   "maker": "Google",
+   "read": "2026-12-30T12:24Z",
+   "http": 200,
+   "sha256": "156546ab94b1d5facb6e4f9b0f1727d404e68b305790b86fc45462fb007217e8",
+   "bytes": 188956,
+   "page_says_updated": "2026-09-03"
+  },
+  {
+   "letter": "D8",
+   "address": "https://knowledge.workspace.google.com/admin/apps/control-which-apps-access-google-workspace-data",
+   "maker": "Google",
+   "read": "2026-12-30T12:24Z",
+   "http": 200,
+   "sha256": "6bf8d0fa64b5ee7d6d14eac12958d52ed0984053bf026078f7e8043996497b8c",
+   "bytes": 216041,
+   "page_says_updated": "2026-12-18"
+  },
+  {
+   "letter": "D10",
+   "address": "https://developers.google.com/terms/api-services-user-data-policy",
+   "maker": "Google",
+   "read": "2026-12-30T12:24Z",
+   "http": 200,
+   "sha256": "c648c56f30eaef606427ffc8e1b9969607ddc6262a4e8529a4fab74d4ede0990",
+   "bytes": 60271
+  },
+  {
+   "letter": "D4",
+   "address": "https://developers.google.com/workspace/drive/api/reference/rest/v3/files/copy",
+   "maker": "Google",
+   "read": "2026-12-30T12:24Z",
+   "http": 200,
+   "sha256": "60478bfd90d19b6e9b219c17059c066e4747460475cfd6f6d289635da222b96e",
+   "bytes": 299496,
+   "page_says_updated": "2026-09-04"
+  },
+  {
+   "letter": "D11",
+   "address": "https://support.google.com/accounts/answer/13533235?hl=en",
+   "maker": "Google",
+   "read": "2026-12-30T12:24Z",
+   "http": 200,
+   "sha256": "03532057a1552c6be3f7f475a347d6a6b1d251f55c9ebcfc0a4929d8e2c7e556",
+   "bytes": 1686540
+  },
+  {
+   "letter": "D5",
+   "address": "https://developers.google.com/workspace/drive/api/reference/rest/v3/revisions/list",
+   "maker": "Google",
+   "read": "2026-12-30T12:24Z",
+   "http": 200,
+   "sha256": "9698024c40519ceeaba65763bd0107c091c1a648fd8056a8939ef45da7d1d1ac",
+   "bytes": 301268,
+   "page_says_updated": "2026-07-07"
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://developers.google.com/workspace/drive/api/reference/rest/v3/files/export",
+   "maker": "Google",
+   "read": "2026-12-30T12:24Z",
+   "http": 200,
+   "sha256": "b16f73cea628725d699aaec7c46ac56dc57ced226b5a65437fa39a1ec6948633",
+   "bytes": 295767,
+   "page_says_updated": "2025-08-26"
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://developers.google.com/workspace/drive/api/reference/rest/v3/files/get",
+   "maker": "Google",
+   "read": "2026-12-30T12:24Z",
+   "http": 200,
+   "sha256": "622bfcb69396470e2e1b9da2ec2831b9d7a3b0e770e854ec2ef5e2cf827eab73",
+   "bytes": 298923,
+   "page_says_updated": "2026-03-20"
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://support.google.com/drive/answer/7166529?hl=en",
+   "maker": "Google",
+   "read": "2026-12-30T12:24Z",
+   "http": 200,
+   "sha256": "8917e0fe6e889cc0a9c518bef149f15dbb2597f6fb65ba84dea63f142286e12d",
+   "bytes": 1681774
+  },
+  {
+   "letter": "the policy's page",
+   "address": "https://riskmandate.ai/abp-vault-google-drive-readonly.html",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T12:24Z",
+   "http": 200,
+   "sha256": "8556b350bf06479fb8a181acb3753a4f8fafb65307cc1803e2d92c457a1fd46c",
+   "bytes": 177449
+  },
+  {
+   "letter": "D4",
+   "address": "https://developers.google.com/workspace/drive/api/reference/rest/v3/permissions/create",
+   "maker": "Google",
+   "read": "2026-12-30T12:24Z",
+   "http": 200,
+   "sha256": "7841300cfd5315655b125ec5e536c6f73d0d5fe1194746980ac2154792465587",
+   "bytes": 300798,
+   "page_says_updated": "2026-09-14"
+  },
+  {
+   "letter": "D5",
+   "address": "https://developers.google.com/workspace/drive/api/reference/rest/v3/changes/watch",
+   "maker": "Google",
+   "read": "2026-12-30T12:24Z",
+   "http": 200,
+   "sha256": "131478e1d6da11d8043bfdc4a9c2f9d906b90f29305805d5068c18ac35ba9090",
+   "bytes": 301035,
+   "page_says_updated": "2026-07-07"
+  },
+  {
+   "letter": "D5",
+   "address": "https://developers.google.com/workspace/drive/api/reference/rest/v3/permissions/list",
+   "maker": "Google",
+   "read": "2026-12-30T12:24Z",
+   "http": 200,
+   "sha256": "7a7f4e4c8a9a70a7139ab045a5a5d7d76d101ead5d2fe19b6bb2945985fc8a06",
+   "bytes": 302969,
+   "page_says_updated": "2026-07-07"
+  },
+  {
+   "letter": "D4",
+   "address": "https://developers.google.com/workspace/drive/api/reference/rest/v3/files/delete",
+   "maker": "Google",
+   "read": "2026-12-30T12:24Z",
+   "http": 200,
+   "sha256": "9fee64e78bd2e2eec9c6e12dc32edec16e7ee59a1abf7c69ec389d3c823f723f",
+   "bytes": 296886,
+   "page_says_updated": "2026-05-21"
+  },
+  {
+   "letter": "D2",
+   "address": "https://developers.google.com/workspace/drive/api/reference/rest/v3/files/list",
+   "maker": "Google",
+   "read": "2026-12-30T12:24Z",
+   "http": 200,
+   "sha256": "46cd906817fca500fd9a803d1e9771e56a87e6a6dc9a61f82cc1ed7d8d218b1b",
+   "bytes": 310451,
+   "page_says_updated": "2026-07-07"
+  },
+  {
+   "letter": "D4",
+   "address": "https://developers.google.com/workspace/drive/api/reference/rest/v3/files/update",
+   "maker": "Google",
+   "read": "2026-12-30T12:24Z",
+   "http": 200,
+   "sha256": "2c24c0cbdfe0dc6434aaf5b4afff6f4bb9bd162f9afa3e80e772f79436ed1b51",
+   "bytes": 302287,
+   "page_says_updated": "2026-03-20"
+  },
+  {
+   "letter": "D6",
+   "address": "https://developers.google.com/workspace/drive/api/guides/manage-downloads",
+   "maker": "Google",
+   "read": "2026-12-30T12:24Z",
+   "http": 200,
+   "sha256": "2b514182089621d177b51abacef55c17031d5098be94d01cd1416980445cadf2",
+   "bytes": 315941,
+   "page_says_updated": "2026-09-03"
+  },
+  {
+   "letter": "D3",
+   "address": "https://developers.google.com/workspace/drive/api/guides/enable-shareddrives",
+   "maker": "Google",
+   "read": "2026-12-30T12:24Z",
+   "http": 200,
+   "sha256": "34b9d13655e3f07d0c526486372f35c4a08dd126966fe8844b88407c0a744667",
+   "bytes": 212937,
+   "page_says_updated": "2026-09-03"
+  },
+  {
+   "letter": "D4",
+   "address": "https://developers.google.com/workspace/drive/api/reference/rest/v3/files/create",
+   "maker": "Google",
+   "read": "2026-12-30T12:24Z",
+   "http": 200,
+   "sha256": "9c287a476dd834c35e9ad26ff73eeea81d372d230f56ff21ba8a1d3678a90180",
+   "bytes": 301889,
+   "page_says_updated": "2026-03-20"
+  },
+  {
+   "letter": "D5",
+   "address": "https://developers.google.com/workspace/drive/api/reference/rest/v3/comments/list",
+   "maker": "Google",
+   "read": "2026-12-30T12:24Z",
+   "http": 200,
+   "sha256": "36352bb995c3a58a89374aaa30ea727f16077c029706bca1f3817045d2b81bf8",
+   "bytes": 295280,
+   "page_says_updated": "2026-07-07"
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://developers.google.com/identity/protocols/oauth2",
+   "maker": "Google",
+   "read": "2026-12-30T12:24Z",
+   "http": 200,
+   "sha256": "7e5a348071f1fc07ec9a0b805b527c58ab9cd2e9588ca330d88fa1e87c2ee9da",
+   "bytes": 139190,
+   "page_says_updated": "2026-11-19"
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://support.google.com/drive/answer/7166529?hl=en&co=GENIE.Platform=Desktop",
+   "maker": "Google",
+   "read": "2026-12-30T12:25Z",
+   "http": 200,
+   "sha256": "c7670663d1d8cb3e80662eeca2c55d520b82f513bd6129b4d0182be7a715a7eb",
+   "bytes": 1682342
+  },
+  {
+   "letter": "D7",
+   "address": "https://developers.google.com/workspace/drive/api/guides/search-files",
+   "maker": "Google",
+   "read": "2026-12-30T12:25Z",
+   "http": 200,
+   "sha256": "825162f0b97f381a60b6f147159e551eb71919559740c1eb50c53d8d7b493ee5",
+   "bytes": 268126,
+   "page_says_updated": "2026-10-12"
+  },
+  {
+   "letter": "D9",
+   "address": "https://developers.google.com/workspace/drive/api/guides/content-restrictions",
+   "maker": "Google",
+   "read": "2026-12-30T12:25Z",
+   "http": 200,
+   "sha256": "aca29438f28d208b0c9ace8277394b7b9f55b19d8e7e81d2e98c75f66d7ccf8e",
+   "bytes": 240411,
+   "page_says_updated": "2026-09-03"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T12:22Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "task taken on issue 21; the pages read; for each call, the permissions that open it taken from its page by a program"
+  },
+  {
+   "at": "2026-12-30, before the first commit of this branch",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "reading written; each quotation checked by a program against the pages as they were fetched"
+  }
+ ]
+}
