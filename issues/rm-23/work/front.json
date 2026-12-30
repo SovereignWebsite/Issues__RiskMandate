@@ -72,24 +72,6 @@
    "asked": "not said",
    "allowed_by": "The account the job runs under, and the key it holds",
    "take_back": "The crontab of that account, and the place where the key was made"
-  },
-  {
-   "capability": "write.budget.tenant",
-   "say": "Spend money or tokens against an account it holds",
-   "barrier": "not-known",
-   "evidence": "derived",
-   "asked": "not wanted",
-   "allowed_by": "The account the job runs under, and the key it holds",
-   "take_back": "The crontab of that account, and the place where the key was made"
-  },
-  {
-   "capability": "create.schedule.host",
-   "say": "Create something that outlives the turn where it runs (a cron, a service)",
-   "barrier": "not-known",
-   "evidence": "documented",
-   "asked": "not said",
-   "allowed_by": "The account the job runs under, and the key it holds",
-   "take_back": "The crontab of that account, and the place where the key was made"
   }
  ],
  "not_known": [
@@ -106,10 +88,13 @@
   "create.record.world",
   "read.record.history",
   "create.schedule.tenant",
-  "read.record.browsing"
+  "read.record.browsing",
+  "create.schedule.host",
+  "write.budget.tenant"
  ],
  "open": [
-  "Which list of cron.allow and cron.deny does the system ship with?",
+  "Can its key spend money? Only if whoever made the key allowed it.",
+  "May its account make more jobs? The lists cron.allow and cron.deny decide, and systems differ.",
   "send.endpoint.allowed was asked for: the job reaches those services, but no list holds it to them.",
   "An assistant that runs on a schedule needs a policy of its own."
  ],

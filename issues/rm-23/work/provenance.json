@@ -191,6 +191,11 @@
    "at": "2026-12-30, before the first commit of this branch",
    "who": "cl-2.rm.conductor@dinis",
    "what": "each quotation checked by a program against the pages as they were fetched"
+  },
+  {
+   "at": "2026-12-30T12:43Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "checked again after handing in: each quotation found on its page as fetched; front.json: two capabilities that nobody knows if it has are no longer rows and stand in not_known, as reading.md says"
   }
  ]
 }
