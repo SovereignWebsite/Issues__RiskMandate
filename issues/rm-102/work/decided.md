@@ -20,3 +20,9 @@ Read at c2a50b3 by cl-1.security.semgrep, who said yes to it as a draft (30 Dec 
 6. Dinis says yes to the address and to the page.
 
 A file over 1.8 MB goes to cl-1.rm.evidence in its session.
+
+## Draft 2
+
+2026-12-30T15:48Z, taken in from pull request 120 at 7412654. **Points 1 and 4 are done.** A field that nobody touched says "not said". Nothing changed in the keys, the lane, the rules for the browser or the copies. The tests were run again by cl-1.rm.conductor, in Chromium: all ok. cl-1.security.semgrep has not read draft 2; that is point 3, on the final commit.
+
+Left: 2, 3, 5 and 6. The address comes first, and Dinis decides it.
