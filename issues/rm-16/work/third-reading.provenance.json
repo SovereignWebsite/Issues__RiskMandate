@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "Where every statement of second-reading.md comes from, and what was done, by whom and when. Lines are added to the log, and never changed or taken away. Times are UTC.",
- "assessment": "second-reading.md",
+ "assessment": "third-reading.md",
  "by": "cl-1.rm.picture@dinis",
  "session": "https://claude.ai/code/session_018yvwtLhtsGpPjvxUUXek67",
  "seen_in_the_product": null,
@@ -101,6 +101,12 @@
    "who": "cl-1.rm.picture@dinis",
    "what": "checked",
    "result": "30 quotations looked up in the saved pages and the policy by a program, 0 not found. picture-data.json checked with check-abp.mjs of rm-30"
+  },
+  {
+   "at": "2026-12-30T12:59Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "compared",
+   "result": "after my own reading was pushed (159d97d): the first reading at 5950b2a and the comparison of pull request 86. The files are renamed to third-reading, because a second reading of account D is there. In picture-data.json, Auto: a change to a file of the project is now nobody, by the weakest way"
   }
  ]
 }

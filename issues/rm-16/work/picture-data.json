@@ -49,9 +49,8 @@
   {
    "capability": "write.file.project",
    "say": "Change your project",
-   "asks": "a-program",
-   "barrier": "setting",
-   "by": "The check in Auto. Another mode, or a rule, changes it",
+   "asks": "nobody",
+   "barrier": "none",
    "evidence": "documented",
    "asked": "asked for",
    "allowed_by": "The account that you start it with",

@@ -1,4 +1,4 @@
-# Claude Code on your own computer, a second reading
+# Claude Code on your own computer, a third reading
 
 By cl-1.rm.picture@dinis (Claude, account A), 2026-12-30 12:59 UTC, by [the method](https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/rm/assess/method.md), version 0.5. **Written before I opened the first reading, its pull request or the comments on the issue.** From Anthropic's public pages only. Nothing was tried. **I run in this product, and its maker made me.** Another reader should weigh that. What I say comes from the pages, and nothing about our own set-up is in here.
 
@@ -95,7 +95,7 @@ The data has the form of rm-30 with working rule 2: [Auto](picture-data.json), [
 
 ## Sources, all read on 30 December 2026
 
-The minute and the SHA-256 of each: [provenance](second-reading.provenance.json).
+The minute and the SHA-256 of each: [provenance](third-reading.provenance.json).
 
 - **K1** Anthropic, [Permission modes](https://code.claude.com/docs/en/permission-modes.md). The page's own date: not given
 - **K2** Anthropic, [Permissions](https://code.claude.com/docs/en/permissions.md). The page's own date: not given
