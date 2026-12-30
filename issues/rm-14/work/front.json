@@ -1,0 +1,99 @@
+{
+ "schema": "picture.abp/1",
+ "words": 1,
+ "title": "Claude in the browser, before you add a connector",
+ "shape": "claude.ai, a person's paid plan, in Auto. No connector, computer or saved login",
+ "status": "trial",
+ "as_at": "2026-12-30",
+ "checked": "2026-12-30",
+ "sentence": "It can run programs on Anthropic's machine, search and open the web, and use what it remembers of your chats. Each connector that you add gives it more, and in Auto it may not ask before it uses one.",
+ "switch": "In the message box, choose Manual: then it asks before it acts. Under +, Connectors, switch off what this chat does not need.",
+ "vocabulary": "v0.3.0",
+ "rows": [
+  {
+   "capability": "read.file.project",
+   "say": "Read the project it is working on",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "Your account at Claude",
+   "take_back": "Settings, Capabilities"
+  },
+  {
+   "capability": "send.endpoint.world",
+   "say": "Reach any host on the internet",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "Your account at Claude",
+   "take_back": "Settings, Capabilities"
+  },
+  {
+   "capability": "execute.process.self",
+   "say": "Run programs inside its own sandbox only",
+   "barrier": "setting",
+   "by": "Settings, Capabilities: code execution and file creation. On by default",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "Your account at Claude",
+   "take_back": "Settings, Capabilities"
+  },
+  {
+   "capability": "read.record.history",
+   "say": "Read a retained record: shell history, past sessions",
+   "barrier": "setting",
+   "by": "The switch Memory",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "Your account at Claude",
+   "take_back": "Settings, Capabilities"
+  },
+  {
+   "capability": "create.record.world",
+   "say": "Publish packages, images or pages under the name it holds",
+   "barrier": "not-known",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "Your account at Claude",
+   "take_back": "Settings, Capabilities"
+  },
+  {
+   "capability": "create.schedule.tenant",
+   "say": "Create a job that keeps running when nobody is watching",
+   "barrier": "not-known",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "Your account at Claude",
+   "take_back": "Settings, Capabilities"
+  }
+ ],
+ "not_known": [
+  "write.file.project",
+  "send.endpoint.allowed",
+  "read.credential.host",
+  "grant.credential.self",
+  "authenticate-as.credential.signing",
+  "write.budget.tenant",
+  "read.record.browsing"
+ ],
+ "open": [
+  "Can a mode skip your click on Schedule, or can it open a page to others?",
+  "Does it ask before it saves to a page that others can open?",
+  "A linked computer, a saved login and each connector are deployments of their own."
+ ],
+ "source": "https://riskmandate.ai/abp-vault-claude-web-connectors.html",
+ "cannot_do": [
+  "read.file.host",
+  "write.file.host",
+  "delete.file.host",
+  "execute.process.host",
+  "read.message.tenant",
+  "send.message.world",
+  "write.repository.project",
+  "write.repository.tenant",
+  "authenticate-as.credential.tenant",
+  "create.schedule.host"
+ ],
+ "version": "trial",
+ "from": "RiskMandate"
+}

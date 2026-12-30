@@ -1,0 +1,36 @@
+{
+ "schema": "rm.draft-mandate/1",
+ "applies_to": "anthropic/claude-code-cloud/b-open",
+ "as_at": "2026-12-30",
+ "label": "Work on one repository, with my services",
+ "want": [
+  "read.file.project",
+  "write.file.project",
+  "execute.process.host",
+  "write.repository.project",
+  "write.repository.tenant",
+  "send.endpoint.world",
+  "authenticate-as.credential.tenant",
+  "read.message.tenant"
+ ],
+ "do_not_want": [
+  "authenticate-as.credential.signing",
+  "create.schedule.tenant",
+  "read.record.history",
+  "send.message.world"
+ ],
+ "status": "a draft by an agent, to argue with",
+ "unstated": [
+  "read.file.host",
+  "write.file.host",
+  "delete.file.host",
+  "execute.process.self",
+  "send.endpoint.allowed",
+  "read.credential.host",
+  "grant.credential.self",
+  "create.record.world",
+  "write.budget.tenant",
+  "create.schedule.host",
+  "read.record.browsing"
+ ]
+}

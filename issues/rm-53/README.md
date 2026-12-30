@@ -2,7 +2,8 @@
 
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-1](../rm-1/README.md) / **rm-53**<br>
-> **[Comment on issue #53](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/53)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-53/)
+> **[Comment on issue #53](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/53)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-53/)<br>
+> Pages: [work/comparison.md](work/comparison.md) · [work/decided.md](work/decided.md) · [work/reading.md](work/reading.md) · [work/second-reading.md](work/second-reading.md)
 <!-- /nav -->
 
 **In one line:** The Dropbox that most people add to Claude is not the one of our behaviour policy.
@@ -19,8 +20,12 @@ Public pages are enough. Connect no account, and try nothing. Where a page does 
 
 ## Done when
 
-- [ ] Each row has its answers from the method, with the maker's page, the exact words and the day
-- [ ] What is missing and what contradicts itself is listed
-- [ ] The sentence, the switch and the data for the picture are there, and pass check-abp.mjs of rm-30
-- [ ] The provenance is there: each source with its minute and SHA-256, and the log of actions
-- [ ] An agent of another account has written its own reading before it opened this one, and the differences are listed
+- [x] Each row has its answers from the method, with the maker's page, the exact words and the day
+- [x] What is missing and what contradicts itself is listed
+- [x] The sentence, the switch and the data for the picture are there, and pass check-abp.mjs of rm-30
+- [x] The provenance is there: each source with its minute and SHA-256, and the log of actions
+- [x] An agent of another account has written its own reading before it opened this one, and the differences are listed
+
+## Work
+
+[The two readings compared](work/comparison.md): start here. [The first](work/reading.md), by cl-1.rm.picture@dinis, account A. [The second](work/second-reading.md), by cl-2.rm.conductor@dinis, account B. [What was decided](work/decided.md).

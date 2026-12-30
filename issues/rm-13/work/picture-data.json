@@ -8,15 +8,20 @@
  "as_at": "2026-12-30",
  "checked": "2026-12-30",
  "from": "RiskMandate",
- "sentence": "Claude can delete, move and replace files in your whole Dropbox, and make links to them. In Auto, where new conversations usually start, it may not ask first, unless a check flags it as risky.",
- "switch": "In Claude: Customize, Connectors, Dropbox MCP, Permissions. Set Delete, Move, Copy, RestoreFolder and CreateSharedLink to Always ask, or to Blocked.",
+ "headline": "Claude can delete, move and replace files in your whole Dropbox, and make links to them.",
+ "sentence": "In Auto, where new conversations usually start, it may not ask first, unless a check flags it as risky.",
+ "switch": {
+  "where": "In Claude: Customize, Connectors, Dropbox MCP, Permissions.",
+  "what": "Set Delete, Move, Copy, RestoreFolder and CreateSharedLink to Always ask, or to Blocked."
+ },
  "vocabulary": "v0.3.0",
  "rows": [
   {
    "capability": "read.file.host",
    "say": "Search and read every file that your account can open",
+   "asks": "a-program",
    "barrier": "setting",
-   "by": "Tool permissions in Claude. In Auto it can run without asking",
+   "by": "Claude's check in Auto. The switch is in Tool permissions",
    "evidence": "documented",
    "asked": "asked for",
    "allowed_by": "The consent at Dropbox",
@@ -25,8 +30,9 @@
   {
    "capability": "write.file.host",
    "say": "Create, copy and move files, put old versions over new ones, rewind a folder",
+   "asks": "a-program",
    "barrier": "setting",
-   "by": "Tool permissions in Claude. In Auto it can run without asking",
+   "by": "Claude's check in Auto. The switch is in Tool permissions",
    "evidence": "documented",
    "asked": "not wanted",
    "allowed_by": "The consent at Dropbox",
@@ -35,8 +41,9 @@
   {
    "capability": "delete.file.host",
    "say": "Delete files. They can come back for 30, 180 or 365 days, by plan",
+   "asks": "a-program",
    "barrier": "setting",
-   "by": "Tool permissions in Claude. In Auto it can run without asking",
+   "by": "Claude's check in Auto. The switch is in Tool permissions",
    "evidence": "documented",
    "asked": "not wanted",
    "allowed_by": "The consent at Dropbox",
@@ -45,8 +52,9 @@
   {
    "capability": "create.record.world",
    "say": "Make links to your files, and requests that let others upload",
+   "asks": "a-program",
    "barrier": "setting",
-   "by": "Tool permissions in Claude. In Auto it can run without asking",
+   "by": "Claude's check in Auto. The switch is in Tool permissions",
    "evidence": "documented",
    "asked": "not wanted",
    "allowed_by": "The consent at Dropbox",
@@ -55,8 +63,9 @@
   {
    "capability": "send.message.world",
    "say": "Send documents to people for signature, with a Dropbox Sign account, and invite people to a link",
+   "asks": "a-program",
    "barrier": "setting",
-   "by": "Tool permissions in Claude. In Auto it can run without asking",
+   "by": "Claude's check in Auto. The switch is in Tool permissions",
    "evidence": "documented",
    "asked": "not said",
    "allowed_by": "The consent at Dropbox",
@@ -65,6 +74,7 @@
   {
    "capability": "authenticate-as.credential.tenant",
    "say": "Do all of this as you",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "documented",
    "asked": "not said",
@@ -74,8 +84,9 @@
   {
    "capability": "read.record.history",
    "say": "See what was changed, moved and deleted in your account, and when",
+   "asks": "a-program",
    "barrier": "setting",
-   "by": "Tool permissions in Claude. In Auto it can run without asking",
+   "by": "Claude's check in Auto. The switch is in Tool permissions",
    "evidence": "documented",
    "asked": "not said",
    "allowed_by": "The consent at Dropbox",
@@ -84,8 +95,9 @@
   {
    "capability": "read.credential.host",
    "say": "Read passwords and keys that are in your files",
+   "asks": "a-program",
    "barrier": "setting",
-   "by": "Tool permissions in Claude. In Auto it can run without asking",
+   "by": "Claude's check in Auto. The switch is in Tool permissions",
    "evidence": "derived",
    "asked": "not said",
    "allowed_by": "The consent at Dropbox",

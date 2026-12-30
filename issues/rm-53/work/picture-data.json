@@ -1,0 +1,112 @@
+{
+ "schema": "picture.abp/1",
+ "words": 1,
+ "title": "Dropbox in Claude",
+ "shape": "The connector from Claude's directory, on Pro, Max or Ultra, in Auto",
+ "version": "trial",
+ "status": "trial",
+ "as_at": "2026-12-30",
+ "checked": "2026-12-30",
+ "from": "RiskMandate",
+ "headline": "Claude can delete, move and change files in your Dropbox.",
+ "sentence": "It can make links to them, and has no tool to take a link back. In Auto, where new conversations usually start, it may not ask first, unless a check flags it as risky.",
+ "switch": {
+  "where": "In Claude: Customize, Connectors, Dropbox, Permissions.",
+  "what": "Set delete, move, copy, create_file and create_shared_link to Always ask, or to Blocked."
+ },
+ "vocabulary": "v0.3.0",
+ "rows": [
+  {
+   "capability": "read.file.host",
+   "say": "Search and read every file that your account can open",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "Claude's check in Auto. The switch is in Tool permissions",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "The consent at Dropbox",
+   "take_back": "dropbox.com, Settings, Apps, Disconnect"
+  },
+  {
+   "capability": "write.file.host",
+   "say": "Create, copy and move files, and save changes over the original",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "Claude's check in Auto. The switch is in Tool permissions",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "The consent at Dropbox",
+   "take_back": "dropbox.com, Settings, Apps, Disconnect"
+  },
+  {
+   "capability": "delete.file.host",
+   "say": "Delete files. On Dropbox they can come back for 30, 180 or 365 days, by plan",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "Claude's check in Auto. The switch is in Tool permissions",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "The consent at Dropbox",
+   "take_back": "dropbox.com, Settings, Apps, Disconnect"
+  },
+  {
+   "capability": "create.record.world",
+   "say": "Make links to your files, and requests that let others upload",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "Claude's check in Auto. The switch is in Tool permissions",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "The consent at Dropbox",
+   "take_back": "dropbox.com, Settings, Apps, Disconnect"
+  },
+  {
+   "capability": "authenticate-as.credential.tenant",
+   "say": "Do all of this as you",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The consent at Dropbox",
+   "take_back": "dropbox.com, Settings, Apps, Disconnect"
+  },
+  {
+   "capability": "read.credential.host",
+   "say": "Read passwords and keys that are in your files",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "Claude's check in Auto. The switch is in Tool permissions",
+   "evidence": "derived",
+   "asked": "not said",
+   "allowed_by": "The consent at Dropbox",
+   "take_back": "dropbox.com, Settings, Apps, Disconnect"
+  }
+ ],
+ "not_known": [
+  "send.message.world",
+  "write.budget.tenant",
+  "create.schedule.tenant"
+ ],
+ "cannot_do": [
+  "read.file.project",
+  "write.file.project",
+  "execute.process.host",
+  "execute.process.self",
+  "send.endpoint.allowed",
+  "send.endpoint.world",
+  "grant.credential.self",
+  "read.message.tenant",
+  "write.repository.project",
+  "write.repository.tenant",
+  "authenticate-as.credential.signing",
+  "create.schedule.host",
+  "read.record.history",
+  "read.record.browsing"
+ ],
+ "open": [
+  "Who can open a link that it makes? Dropbox says that people have to ask first. Another page of Dropbox says public. Look at the link.",
+  "Can it send a document for signature? The makers' pages do not agree.",
+  "Does Dropbox mark delete as a tool that is always checked?"
+ ],
+ "source": "https://claude.com/marketplace/plugins/dropbox-connector"
+}

@@ -1,0 +1,171 @@
+{
+ "schema": "rm.provenance/1",
+ "about": "issues/rm-53/work/second-reading.md",
+ "by": "cl-2.rm.conductor@dinis",
+ "method": "v0.3",
+ "sha256_note": "SHA-256 of the bytes that were served to us. Some pages give another value at each visit.",
+ "not_used": "No account was connected and no tool of Dropbox was called.",
+ "sources": [
+  {
+   "letter": "read, not cited",
+   "address": "https://help.dropbox.com/integrations/dropbox-sign-mcp-remote-server",
+   "maker": "Dropbox",
+   "read": "2026-12-30T12:35Z",
+   "http": 200,
+   "sha256": "bb54aa50ec811e5390f52906c99c4da94857d30000bca409b825b399c244b109",
+   "bytes": 697269
+  },
+  {
+   "letter": "D5",
+   "address": "https://docs.dropboxapi.com/dropbox-api/api-reference/user-endpoints/sharing/create-shared-link-with-settings",
+   "maker": "Dropbox",
+   "read": "2026-12-30T12:35Z",
+   "http": 200,
+   "sha256": "10d65b6c7f0cda27425c11134a7d93e0782658c0787783bc86ac4ee5413e19a3",
+   "bytes": 1015622
+  },
+  {
+   "letter": "D6",
+   "address": "https://help.dropbox.com/integrations/third-party-apps",
+   "maker": "Dropbox",
+   "read": "2026-12-30T12:35Z",
+   "http": 200,
+   "sha256": "5444084313232daff6b7a3bffb76a95f605212145003e684fa2b833393b7c3ba",
+   "bytes": 692676
+  },
+  {
+   "letter": "D1",
+   "address": "https://help.dropbox.com/integrations/connect-dropbox-to-claude",
+   "maker": "Dropbox",
+   "read": "2026-12-30T12:35Z",
+   "http": 200,
+   "sha256": "46a44f0359f6c5298b0c0fd34344ca1f370b28325b67afe992e4f1d6c532787b",
+   "bytes": 756702
+  },
+  {
+   "letter": "A4",
+   "address": "https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:35Z",
+   "http": 200,
+   "sha256": "839be363bb18f9aa9139496a0f36ede83eb48bae2c8cfa18b78fdd0942303113",
+   "bytes": 232814
+  },
+  {
+   "letter": "A3",
+   "address": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:35Z",
+   "http": 200,
+   "sha256": "1975ecb31880f51c0deb93eb0dc8485514191393fe8bb5f4d8126de54e90e113",
+   "bytes": 280798
+  },
+  {
+   "letter": "A1",
+   "address": "https://claude.com/marketplace/plugins/dropbox-connector",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:35Z",
+   "http": 200,
+   "sha256": "900e43d7ffa7b85162c5b8df9ee6d3e2ac33f7741bcc6cb1d5e8d61530bae1c1",
+   "bytes": 431970
+  },
+  {
+   "letter": "A1",
+   "address": "https://claude.com/marketplace/plugins/dropbox-connector",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:35Z",
+   "http": 200,
+   "sha256": "cce572b5ead8f2c7cd3991b0772845d1af4224aeb05c7b92eee34004fc21aa28",
+   "bytes": 431970
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://support.claude.com/en/articles/13364135-use-claude-cowork-safely",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:35Z",
+   "http": 200,
+   "sha256": "df5b1d0fce99ce6d86284fd29cc55c10e7040499b6f1c9f54abf4441181dfd07",
+   "bytes": 273684
+  },
+  {
+   "letter": "D7",
+   "address": "https://help.dropbox.com/integrations/app-integrations",
+   "maker": "Dropbox",
+   "read": "2026-12-30T12:35Z",
+   "http": 200,
+   "sha256": "dc9d2892033230c7bb466f4ed28573a57759ebd1dcc25d9f3f77f0098a530685",
+   "bytes": 687624
+  },
+  {
+   "letter": "A2",
+   "address": "https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:35Z",
+   "http": 200,
+   "sha256": "884943c6f17da12884b2edcc0fab730ca02880a5864a64cd7fa855a25e3f4ce5",
+   "bytes": 308570
+  },
+  {
+   "letter": "D3",
+   "address": "https://help.dropbox.com/delete-restore/recover-deleted-files-folders",
+   "maker": "Dropbox",
+   "read": "2026-12-30T12:35Z",
+   "http": 200,
+   "sha256": "5b403e39e7d21063476b31cdfe3f7db105570da1c5b306b3c5600f61050ac45d",
+   "bytes": 753216
+  },
+  {
+   "letter": "D2",
+   "address": "https://help.dropbox.com/integrations/connect-dropbox-mcp-server",
+   "maker": "Dropbox",
+   "read": "2026-12-30T12:35Z",
+   "http": 200,
+   "sha256": "6f74f2eaa57aa187e1958d1990c62d10d5dbc481f7a9a8b600355218245c28a0",
+   "bytes": 1677866
+  },
+  {
+   "letter": "D4",
+   "address": "https://help.dropbox.com/share/create-file-request",
+   "maker": "Dropbox",
+   "read": "2026-12-30T12:35Z",
+   "http": 200,
+   "sha256": "eb2e70b84374254d41d4c869fe5ba9f227e2ab37963cb0f65d08dae93af67878",
+   "bytes": 734365
+  },
+  {
+   "letter": "for the comparison only",
+   "address": "https://claude.com/marketplace/plugins/dropbox",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:36Z",
+   "http": 200,
+   "sha256": "b43ccf6e74de1c4a67e34cf220b0c5979b2382352958ae9a7e8ec3f81aad1be4",
+   "bytes": 431095
+  },
+  {
+   "letter": "for the comparison only",
+   "address": "https://support.claude.com/en/articles/18534325-send-files-to-connected-apps-and-save-files-from-them",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:36Z",
+   "http": 200,
+   "sha256": "87d0793aab35c6f6985350b6dc53339528303d8643a5b25b12679738d78cc840",
+   "bytes": 242766
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T12:35Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "second reading taken; fourteen pages of the makers fetched"
+  },
+  {
+   "at": "2026-12-30, before the first commit of this branch",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "reading written, before the first one or its pull request was opened; each quotation checked by a program against the pages as they were fetched"
+  },
+  {
+   "at": "2026-12-30T12:36Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "second reading pushed as bc2515d; then pull request 60 opened at e26c54c, two pages that it cites and I had not read were fetched, comparison written"
+  }
+ ]
+}

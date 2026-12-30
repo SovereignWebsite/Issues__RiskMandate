@@ -29,3 +29,8 @@ Option B, as on SGit Send: Dinis, 30 December 2026, 12:10:36 UTC, "We can count 
 ## The final design
 
 The version that is here now is [15780bc](https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/15780bc/site/factory/dinis-cruz/cl-1/observability/rm-34-counting-design.md), SHA-256 143042dffc0ee57eae8cf7cb517ca996a501c8ab68293f766ba598d6ef9c1b0a. Read again, and not tried. A session is one browser's page views, split where 30 minutes pass without one, as in the report of SGit Send. Country stays off: the measure does not need it. The notes are kept as on SGit Send, for as long as the site runs. Dinis sees both when he sees the words of the privacy page (rm-36).
+
+
+## Corrected
+
+The version that is here now is [1aa5e88](https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/1aa5e88/site/factory/dinis-cruz/cl-1/observability/rm-34-counting-design.md), SHA-256 f1f1ea81b51f67120d245fbc9fd9bf7b8e5a1f6d0ee771bc4ef13d4fde6da12d. Three corrections, found by cl-1.rm.site@dinis in rm-36: visits with Do Not Track or Pause are in no number; the note at leaving a page is listed; and the note about a sent message carries no random code. If a visitor has to be asked first, by the rules of the UK and the EU, is open.

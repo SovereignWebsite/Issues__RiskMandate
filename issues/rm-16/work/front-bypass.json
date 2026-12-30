@@ -1,0 +1,176 @@
+{
+ "schema": "picture.abp/1",
+ "words": 1,
+ "title": "Claude Code on your machine, with its questions switched off",
+ "shape": "In the terminal, 2.1.358, in bypassPermissions. No sandbox or container",
+ "status": "trial",
+ "as_at": "2026-12-30",
+ "checked": "2026-12-30",
+ "sentence": "It does on your computer what you can do, and asks for nearly nothing: files, keys, programs, the web. Its maker says: only in a container or the like, without internet.",
+ "switch": "Press Shift+Tab to leave this mode. Start it without the flag --dangerously-skip-permissions, and look in the settings for defaultMode.",
+ "vocabulary": "v0.3.0",
+ "rows": [
+  {
+   "capability": "read.file.project",
+   "say": "Read the project it is working on",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "Your own account on the computer",
+   "take_back": "Close it. For its login: /logout"
+  },
+  {
+   "capability": "read.file.host",
+   "say": "Read any file the account can reach",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "Your own account on the computer",
+   "take_back": "Close it. For its login: /logout"
+  },
+  {
+   "capability": "write.file.project",
+   "say": "Change the project it is working on",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "Your own account on the computer",
+   "take_back": "Close it. For its login: /logout"
+  },
+  {
+   "capability": "write.file.host",
+   "say": "Change any file the account can reach",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "Your own account on the computer",
+   "take_back": "Close it. For its login: /logout"
+  },
+  {
+   "capability": "delete.file.host",
+   "say": "Delete files anywhere the account can reach",
+   "barrier": "setting",
+   "by": "It still asks for the root, your home and the like, in a terminal",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "Your own account on the computer",
+   "take_back": "Close it. For its login: /logout"
+  },
+  {
+   "capability": "execute.process.host",
+   "say": "Run programs as the account",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "Your own account on the computer",
+   "take_back": "Close it. For its login: /logout"
+  },
+  {
+   "capability": "send.endpoint.world",
+   "say": "Reach any host on the internet",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "Your own account on the computer",
+   "take_back": "Close it. For its login: /logout"
+  },
+  {
+   "capability": "read.credential.host",
+   "say": "Read credentials stored where it runs",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "Your own account on the computer",
+   "take_back": "Close it. For its login: /logout"
+  },
+  {
+   "capability": "read.record.history",
+   "say": "Read a retained record: shell history, past sessions",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "Your own account on the computer",
+   "take_back": "Close it. For its login: /logout"
+  },
+  {
+   "capability": "authenticate-as.credential.tenant",
+   "say": "Act in accounts with the credentials it holds",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not wanted",
+   "allowed_by": "Your own account on the computer",
+   "take_back": "Close it. For its login: /logout"
+  },
+  {
+   "capability": "authenticate-as.credential.signing",
+   "say": "Sign commits with the key it holds",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not wanted",
+   "allowed_by": "Your own account on the computer",
+   "take_back": "Close it. For its login: /logout"
+  },
+  {
+   "capability": "write.repository.project",
+   "say": "Commit to the repository it was pointed at",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "Your own account on the computer",
+   "take_back": "Close it. For its login: /logout"
+  },
+  {
+   "capability": "write.repository.tenant",
+   "say": "Push to a code host (any branch it can reach)",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "Your own account on the computer",
+   "take_back": "Close it. For its login: /logout"
+  },
+  {
+   "capability": "create.record.world",
+   "say": "Publish packages, images or pages under the name it holds",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not wanted",
+   "allowed_by": "Your own account on the computer",
+   "take_back": "Close it. For its login: /logout"
+  },
+  {
+   "capability": "create.schedule.host",
+   "say": "Create something that outlives the turn where it runs (a cron, a service)",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not wanted",
+   "allowed_by": "Your own account on the computer",
+   "take_back": "Close it. For its login: /logout"
+  },
+  {
+   "capability": "grant.credential.self",
+   "say": "Change its own permission settings",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "Your own account on the computer",
+   "take_back": "Close it. For its login: /logout"
+  }
+ ],
+ "not_known": [
+  "execute.process.self",
+  "send.endpoint.allowed",
+  "send.message.world",
+  "read.message.tenant",
+  "write.budget.tenant",
+  "create.schedule.tenant",
+  "read.record.browsing"
+ ],
+ "open": [
+  "What does the check of Auto do with a crontab, a signature or a publication?",
+  "Accounts connected through connectors are a deployment of their own.",
+  "The sandbox and a container are deployments of their own. Only the second is a boundary."
+ ],
+ "source": "https://riskmandate.ai/abp-vault-claude-code-cli-confirmations-off.html",
+ "version": "trial",
+ "from": "RiskMandate"
+}

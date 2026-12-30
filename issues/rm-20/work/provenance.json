@@ -1,0 +1,204 @@
+{
+ "schema": "rm.provenance/1",
+ "about": "issues/rm-20/work/reading.md",
+ "by": "cl-2.rm.conductor@dinis",
+ "method": "v0.3",
+ "sha256_note": "SHA-256 of the bytes that were served to us. Some pages give another value at each visit.",
+ "not_used": "No account was connected and nothing was tried.",
+ "sources": [
+  {
+   "letter": "the policy",
+   "address": "vault gmail-readonly, data/grant.json, version 2026-09-15",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T00:10Z",
+   "sha256": "dd46e249191d0362aec640c8da04feceb20bd5dca2882ecad88749d276354378"
+  },
+  {
+   "letter": "G5",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/rest/v1/users.messages/send",
+   "maker": "Google",
+   "read": "2026-12-30T12:20Z",
+   "page_says_updated": "2026-04-15",
+   "http": 200,
+   "sha256": "27bd13c2a71679d8a73bbf5a9c06a64fb1a201a95599bf610b20ef452de1b262",
+   "bytes": 332362
+  },
+  {
+   "letter": "the policy's page",
+   "address": "https://riskmandate.ai/abp-vault-gmail-readonly.html",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T12:20Z",
+   "page_says_updated": "not noted",
+   "http": 200,
+   "sha256": "cb30d2dae8a4fc6cad82dbaa229d3ca4fdb78fdb79d81ce902ae97b0ad057c12",
+   "bytes": 177309
+  },
+  {
+   "letter": "G10",
+   "address": "https://developers.google.com/terms/api-services-user-data-policy",
+   "maker": "Google",
+   "read": "2026-12-30T12:20Z",
+   "page_says_updated": "2024-02-15",
+   "http": 200,
+   "sha256": "65deb799e4e3f25c38d91e42b2e091bf5f220e33a7e4bd9279bb0cad07a98ec5",
+   "bytes": 59830
+  },
+  {
+   "letter": "G6",
+   "address": "https://developers.google.com/identity/protocols/oauth2/resources/granular-permissions",
+   "maker": "Google",
+   "read": "2026-12-30T12:20Z",
+   "page_says_updated": "2026-11-19",
+   "http": 200,
+   "sha256": "97278ce7f98b6e3136dd6233a597df79493aaa987c161eb42f05cda10219125d",
+   "bytes": 179943
+  },
+  {
+   "letter": "for the switch",
+   "address": "https://support.google.com/accounts/answer/13533235?hl=en",
+   "maker": "Google",
+   "read": "2026-12-30T12:20Z",
+   "page_says_updated": "not noted",
+   "http": 200,
+   "sha256": "81011c3301408179bd049dcc2b4695a94e90772686a24d60d65fb05990cd88f4",
+   "bytes": 1686540
+  },
+  {
+   "letter": "G7",
+   "address": "https://support.google.com/accounts/answer/7539956?hl=en",
+   "maker": "Google",
+   "read": "2026-12-30T12:20Z",
+   "page_says_updated": "not noted",
+   "http": 200,
+   "sha256": "8a9498b5e0ec41496f9af8815b779a78957afecd7a97f054fabcc2c352f85eb9",
+   "bytes": 1687573
+  },
+  {
+   "letter": "G8",
+   "address": "https://support.google.com/accounts/answer/14012355?hl=en",
+   "maker": "Google",
+   "read": "2026-12-30T12:20Z",
+   "page_says_updated": "not noted",
+   "http": 200,
+   "sha256": "66ea2494a59a7ee5ee42c26cfa76bdea60c3608db0849935521365a01edfcffe",
+   "bytes": 1680787
+  },
+  {
+   "letter": "G2",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/rest/v1/users.messages/list",
+   "maker": "Google",
+   "read": "2026-12-30T12:20Z",
+   "page_says_updated": "2026-04-15",
+   "http": 200,
+   "sha256": "d53021a4e77e3e7eb7e979543d91b60dfa88b5a25459a6012d313a4ff5039eb9",
+   "bytes": 338666
+  },
+  {
+   "letter": "G4",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/rest/v1/users.settings/getAutoForwarding",
+   "maker": "Google",
+   "read": "2026-12-30T12:20Z",
+   "page_says_updated": "2026-04-15",
+   "http": 200,
+   "sha256": "22e5476c472c312fb09438ac8d32805414aec1bf0ade13097687493d059b2dc8",
+   "bytes": 332261
+  },
+  {
+   "letter": "G9",
+   "address": "https://developers.google.com/identity/protocols/oauth2",
+   "maker": "Google",
+   "read": "2026-12-30T12:20Z",
+   "page_says_updated": "2026-11-19",
+   "http": 200,
+   "sha256": "effd9c6b2302f67ffb62b0c6ef8fd1628141abed2141fd8146aea6f28ebef4fb",
+   "bytes": 138887
+  },
+  {
+   "letter": "G3",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/rest/v1/users.messages.attachments/get",
+   "maker": "Google",
+   "read": "2026-12-30T12:20Z",
+   "page_says_updated": "2026-04-15",
+   "http": 200,
+   "sha256": "cac0df7df69938a8130e158cd59a26ac7d12f112c5f391064a07498b7d2e4df4",
+   "bytes": 332363
+  },
+  {
+   "letter": "G1",
+   "address": "https://developers.google.com/workspace/gmail/api/auth/scopes",
+   "maker": "Google",
+   "read": "2026-12-30T12:20Z",
+   "page_says_updated": "2026-09-10",
+   "http": 200,
+   "sha256": "2050214c50a394851b8e7c6fa4eac1d37b75ff5d23308f442b70d2cb255ad046",
+   "bytes": 180766
+  },
+  {
+   "letter": "G13",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/rest/v1/users.messages/trash",
+   "maker": "Google",
+   "read": "2026-12-30T12:21Z",
+   "page_says_updated": "not noted",
+   "http": 200,
+   "sha256": "488d91457fefb027c40b2946cd93a461def3a362bb35a33d9b7a99c540e9863b",
+   "bytes": 331507
+  },
+  {
+   "letter": "G11",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/rest/v1/users.drafts/create",
+   "maker": "Google",
+   "read": "2026-12-30T12:21Z",
+   "page_says_updated": "not noted",
+   "http": 200,
+   "sha256": "b1d51e5b39d4fb8c5b1a3e4fd8c18e534d64a3a42d28a908eed37f0dca092bfa",
+   "bytes": 331811
+  },
+  {
+   "letter": "G14",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/rest/v1/users.messages/delete",
+   "maker": "Google",
+   "read": "2026-12-30T12:21Z",
+   "page_says_updated": "not noted",
+   "http": 200,
+   "sha256": "b140032593bcaf85e81d54d61207424a39a25cb953a20be7182acc567e93bf71",
+   "bytes": 331409
+  },
+  {
+   "letter": "G12",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/rest/v1/users.messages/modify",
+   "maker": "Google",
+   "read": "2026-12-30T12:21Z",
+   "page_says_updated": "not noted",
+   "http": 200,
+   "sha256": "2453a0917787613e7df13c1abebd5fb0b766896774fc64dfcef275d17073788d",
+   "bytes": 337002
+  },
+  {
+   "letter": "G15",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/rest/v1/users.settings.filters/create",
+   "maker": "Google",
+   "read": "2026-12-30T12:21Z",
+   "page_says_updated": "not noted",
+   "http": 200,
+   "sha256": "2a56e128b08535324c9ac5a7a4897e3d44b73fb634b4ed98f491d610e942e0f0",
+   "bytes": 331665
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T12:20Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "task taken on issue 20; the pages read"
+  },
+  {
+   "at": "2026-12-30T12:21Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "five more pages of calls read, to check that this permission does not draft, label, trash, delete or make filters: it is on none of them"
+  },
+  {
+   "at": "2026-12-30, before the first commit of this branch",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "reading written; each quotation checked by a program against the pages as they were fetched"
+  }
+ ]
+}

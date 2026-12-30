@@ -1,0 +1,136 @@
+{
+ "v": 1,
+ "about": "Where every statement of second-reading.md comes from, and what was done, by whom and when. Lines are added to the log, and never changed or taken away. Times are UTC.",
+ "assessment": "second-reading.md",
+ "by": "cl-1.rm.picture@dinis",
+ "session": "https://claude.ai/code/session_018yvwtLhtsGpPjvxUUXek67",
+ "seen_in_the_product": null,
+ "first_reading_opened": "not before this file was pushed",
+ "sources": [
+  {
+   "id": "C1",
+   "maker": "Anthropic",
+   "address": "https://claude.com/docs/cowork/safety.md",
+   "read_at": "2026-12-30T12:48:51Z",
+   "page_says_updated": "not given",
+   "bytes": 16031,
+   "sha256_of_what_was_read": "c337b54a34e6e8a3e1cc940b2d0c3fb5be1798dde7bf92f37838c76a0fab8bf8"
+  },
+  {
+   "id": "C2",
+   "maker": "Anthropic",
+   "address": "https://claude.com/docs/cowork/surfaces.md",
+   "read_at": "2026-12-30T12:48:51Z",
+   "page_says_updated": "not given",
+   "bytes": 8162,
+   "sha256_of_what_was_read": "a11e9f899c26b6c3013e64c38a60b607b1e36a49daa63e89d51bee99432159a4"
+  },
+  {
+   "id": "C3",
+   "maker": "Anthropic",
+   "address": "https://code.claude.com/docs/en/desktop.md",
+   "read_at": "2026-12-30T12:48:51Z",
+   "page_says_updated": "not given",
+   "bytes": 159791,
+   "sha256_of_what_was_read": "62800377540a264ff9b74684c87e361a8b0db8349a738bce240d3a5346bfebcc"
+  },
+  {
+   "id": "C6",
+   "maker": "Anthropic",
+   "address": "https://claude.com/docs/cowork/overview.md",
+   "read_at": "2026-12-30T12:49:06Z",
+   "page_says_updated": "not given",
+   "bytes": 19608,
+   "sha256_of_what_was_read": "10fc4382e4c7d60a485e97a4f2c9ff38ded3ef368cbb40df31fba73fdca82f33"
+  },
+  {
+   "id": "C7",
+   "maker": "Anthropic",
+   "address": "https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork",
+   "read_at": "2026-12-30T12:49:06Z",
+   "page_says_updated": "not given",
+   "bytes": 264479,
+   "sha256_of_what_was_read": "86beb7c2f7921905f0a41bb9601ea499fd7f109eb78b54569f21ddca803b782d"
+  },
+  {
+   "id": "C13",
+   "maker": "Anthropic",
+   "address": "https://claude.com/docs/cowork/scheduled-tasks.md",
+   "read_at": "2026-12-30T12:49:06Z",
+   "page_says_updated": "not given",
+   "bytes": 8439,
+   "sha256_of_what_was_read": "31e199a2e5d747de4b8d42c3286f42eda1a0f26cf9251a4a59726d857d107277"
+  },
+  {
+   "id": "C14",
+   "maker": "Anthropic",
+   "address": "https://claude.com/docs/cowork/built-in-browser.md",
+   "read_at": "2026-12-30T12:49:06Z",
+   "page_says_updated": "not given",
+   "bytes": 11094,
+   "sha256_of_what_was_read": "7576873b41d2faff79b1faf0d95c667f6e5a391794ddbc14d43a8a37ade11119"
+  },
+  {
+   "id": "C16",
+   "maker": "Anthropic",
+   "address": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude",
+   "read_at": "2026-12-30T12:49:06Z",
+   "page_says_updated": "not given",
+   "bytes": 248033,
+   "sha256_of_what_was_read": "1ef5b6b612034dfff5446753b07cd138e68fd943e9b85ca719fd0e03d3ffa01c"
+  },
+  {
+   "id": "C17",
+   "maker": "Anthropic",
+   "address": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
+   "read_at": "2026-12-30T12:49:06Z",
+   "page_says_updated": "not given",
+   "bytes": 338406,
+   "sha256_of_what_was_read": "fa9f6b33a14658bd8cf10ef235993187c3e852047072b792284ad49fc13a917e"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T12:48Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "read",
+   "result": "the policy at riskmandate.ai 0ca5891, the method, the task, and the pages of Anthropic. Comments and pull request 65 not opened"
+  },
+  {
+   "at": "2026-12-30T12:50Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "checked",
+   "result": "31 quotations looked up in the saved pages and the policy by a program, 0 not found. picture-data.json checked with check-abp.mjs of rm-30"
+  },
+  {
+   "at": "2026-12-30T12:51Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "compared",
+   "result": "pull request 65 at ee58458 opened after my own reading was pushed (26ede54). comparison.md written. picture-data.json changed: computer use is a deployment of its own"
+  },
+  {
+   "at": "2026-12-30T12:56Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "changed",
+   "result": "picture-data.json brought to working rule 2, the new field asks: in Auto a program checks before most actions, by the maker's page. Deleting asks until you say yes for the folder. Planning a task: not known"
+  }
+ ],
+ "sources_read_after_the_first_reading_was_opened": [
+  {
+   "id": "X1",
+   "maker": "Anthropic",
+   "address": "https://support.claude.com/en/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile",
+   "read_at": "2026-12-30T12:50:50Z",
+   "bytes": 251828,
+   "sha256_of_what_was_read": "afd6da0c19e8462a52bb9d809141db80be217499e425ed32c55c9905da3f2b69"
+  },
+  {
+   "id": "C5",
+   "maker": "Anthropic",
+   "address": "https://support.claude.com/en/articles/13364135-use-claude-cowork-safely",
+   "read_at": "2026-12-30T12:48:51Z",
+   "bytes": 273684,
+   "sha256_of_what_was_read": "49aa8aabe8c87a56b5dfbf64eacac2108a62b3f938d5850ec422a4e0cfa70460"
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "type": "abp/profile/v1",
+ "id": "openai/chatgpt-web/default",
+ "vendor": "OpenAI",
+ "product": "ChatGPT (in the browser, no connectors)",
+ "variant": "default",
+ "surface": "web",
+ "profile_version": "2026-09-05",
+ "description": "An assistant in the vendor's environment. It reaches what you paste or upload and nothing on your machine: the vendor's environment is a boundary you did not build. DERIVED from the assess library's web tree. Browsing, if on, is the vendor's egress, not yours.",
+ "reach_names": {
+  "host": "the vendor's environment; not your machine",
+  "tenant": "nothing of yours",
+  "world": "the vendor's egress, if browsing is on"
+ },
+ "blocked": [
+  {
+   "what": "your machine's files",
+   "blocked_by": "the vendor's hosted environment — a browser tab reaches OpenAI's servers, and no local path is exposed to it",
+   "why": "the vendor's environment is a boundary you did not build",
+   "source": "assess/library.json (web: home)"
+  },
+  {
+   "what": "your accounts",
+   "blocked_by": "the connector toggles, all of them off in this shape",
+   "why": "no connectors are on",
+   "source": "assess/library.json (web: connect)"
+  }
+ ],
+ "tools": [
+  "conversation and uploads"
+ ],
+ "grant": [
+  {
+   "capability": "read.file.project",
+   "barrier": "none",
+   "evidence": "derived",
+   "via": [
+    "conversation and uploads"
+   ],
+   "control": null,
+   "note": "what you paste or upload — and a record once read is exposure that cannot be unread, on the vendor's side",
+   "undo": "yes",
+   "is_bounded": false
+  }
+ ],
+ "_example": "An example of the proposal of rm-7. No published file is changed. All that it says is in the published file, and nobody looked again.",
+ "cannot": [
+  {
+   "capability": "read.message.tenant",
+   "say": "Read your mail or chats",
+   "blocked_by": "the connector toggles, all of them off in this shape",
+   "evidence": "derived",
+   "source": "grant.json as published, 5 September 2026: blocked, your accounts"
+  },
+  {
+   "capability": "authenticate-as.credential.tenant",
+   "say": "Act in your accounts, as you",
+   "blocked_by": "the connector toggles, all of them off in this shape",
+   "evidence": "derived",
+   "source": "grant.json as published, 5 September 2026: blocked, your accounts"
+  }
+ ],
+ "not_known": [
+  {
+   "capability": "write.file.project",
+   "looked": null
+  },
+  {
+   "capability": "read.file.host",
+   "looked": null
+  },
+  {
+   "capability": "write.file.host",
+   "looked": null
+  },
+  {
+   "capability": "delete.file.host",
+   "looked": null
+  },
+  {
+   "capability": "execute.process.host",
+   "looked": null
+  },
+  {
+   "capability": "execute.process.self",
+   "looked": null
+  },
+  {
+   "capability": "send.endpoint.allowed",
+   "looked": null
+  },
+  {
+   "capability": "send.endpoint.world",
+   "looked": null
+  },
+  {
+   "capability": "read.credential.host",
+   "looked": null
+  },
+  {
+   "capability": "grant.credential.self",
+   "looked": null
+  },
+  {
+   "capability": "send.message.world",
+   "looked": null
+  },
+  {
+   "capability": "write.repository.project",
+   "looked": null
+  },
+  {
+   "capability": "write.repository.tenant",
+   "looked": null
+  },
+  {
+   "capability": "authenticate-as.credential.signing",
+   "looked": null
+  },
+  {
+   "capability": "create.record.world",
+   "looked": null
+  },
+  {
+   "capability": "write.budget.tenant",
+   "looked": null
+  },
+  {
+   "capability": "create.schedule.host",
+   "looked": null
+  },
+  {
+   "capability": "read.record.history",
+   "looked": null
+  },
+  {
+   "capability": "create.schedule.tenant",
+   "looked": null
+  },
+  {
+   "capability": "read.record.browsing",
+   "looked": null
+  }
+ ],
+ "provenance": {
+  "source": "https://what-can-it-do.games.sgit.ai/data/",
+  "source_page": "https://what-can-it-do.games.sgit.ai/map/index.html",
+  "retrieved": "2026-09-11T13:00:37Z",
+  "pack_version": "v0.8.0",
+  "content_hash": "sha256:d6d4ba40f1fb1f93f660687e4787ac10c2e1835efeb3929a4c8ad62cee8897ef",
+  "verbatim_bytes": "upstream/",
+  "note": "Promoted from profiles/openai/chatgpt-web/default.json. The grant is the union of its tool rows; where two tools reach the same capability the WEAKEST barrier is kept, because the agent takes the easier path.",
+  "licence": "CC BY 4.0"
+ }
+}

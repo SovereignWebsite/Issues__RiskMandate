@@ -1,0 +1,282 @@
+{
+ "schema": "rm.draft-grant/1",
+ "id": "anthropic/claude-code-cloud/c-computer",
+ "status": "draft, waits for a second reader",
+ "as_at": "2026-12-30",
+ "vocabulary": "v0.3.0",
+ "words": "working rule 2, 30 December 2026",
+ "product": "Claude Code in the cloud",
+ "vendor": "Anthropic",
+ "title": "Claude Code on the web, with your computer",
+ "started_by": "a person",
+ "deployment": {
+  "network": "Limited, with the list for packages",
+  "mode": "Auto",
+  "variables": "none",
+  "network_secrets": "none",
+  "connectors": "none",
+  "computer": "one folder connected, macOS or Linux, sandbox not turned on",
+  "github": "connected by you"
+ },
+ "grant": [
+  {
+   "capability": "read.file.project",
+   "say": "Read the repository that you gave it",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "documented",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "source": {
+    "page": "permission-modes.md",
+    "words": "file edits and read-only shell commands wait for that review and are blocked if it flags them"
+   },
+   "allowed_by": "Your connection to GitHub",
+   "take_back": "On GitHub: remove the access that you gave to Claude",
+   "changes": "nothing"
+  },
+  {
+   "capability": "write.file.project",
+   "say": "Change its copy of the repository",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "documented",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "source": {
+    "page": "permission-modes.md",
+    "words": "file edits and read-only shell commands wait for that review and are blocked if it flags them"
+   },
+   "changes": "something"
+  },
+  {
+   "capability": "read.file.host",
+   "say": "Read files on your computer, also outside the folder",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "documented",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "source": {
+    "page": "claude-code-on-the-web.md",
+    "words": "commands start in the folder, but Claude can reach files outside it"
+   },
+   "allowed_by": "The folder that you allowed, and the app that is open",
+   "take_back": "Disconnect, at the top of the session. Or turn it off in the app, under Remote Control",
+   "container": "Not looked at again",
+   "changes": "nothing"
+  },
+  {
+   "capability": "write.file.host",
+   "say": "Change files on your computer, also outside the folder",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "documented",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "source": {
+    "page": "claude-code-on-the-web.md",
+    "words": "it runs commands and edits files without asking first"
+   },
+   "allowed_by": "The folder that you allowed, and the app that is open",
+   "take_back": "Disconnect, at the top of the session. Or turn it off in the app, under Remote Control",
+   "container": "Not looked at again",
+   "changes": "something"
+  },
+  {
+   "capability": "delete.file.host",
+   "say": "Delete files on your computer",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "derived",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "source": {
+    "page": "claude-code-on-the-web.md",
+    "words": "it runs commands and edits files without asking first"
+   },
+   "allowed_by": "The folder that you allowed, and the app that is open",
+   "take_back": "Disconnect, at the top of the session. Or turn it off in the app, under Remote Control",
+   "container": "Not looked at again",
+   "changes": "something"
+  },
+  {
+   "capability": "execute.process.host",
+   "say": "Run commands on your computer, and in its container",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "documented",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "source": {
+    "page": "claude-code-on-the-web.md",
+    "words": "it runs commands and edits files without asking first"
+   },
+   "allowed_by": "The folder that you allowed, and the app that is open",
+   "take_back": "Disconnect, at the top of the session. Or turn it off in the app, under Remote Control",
+   "container": "Not looked at again",
+   "changes": "something"
+  },
+  {
+   "capability": "send.endpoint.allowed",
+   "say": "Reach the hosts on the list of your environment",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "documented",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "source": {
+    "page": "cloud-environments.md",
+    "words": "sessions reach package registries and other allowlisted domains"
+   },
+   "changes": "something"
+  },
+  {
+   "capability": "send.endpoint.world",
+   "say": "Reach any address that your computer reaches, with a command there",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "derived",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "source": {
+    "page": "claude-code-on-the-web.md",
+    "words": "it runs commands and edits files without asking first"
+   },
+   "allowed_by": "The folder that you allowed, and the app that is open",
+   "take_back": "Disconnect, at the top of the session. Or turn it off in the app, under Remote Control",
+   "container": "Not looked at again",
+   "changes": "something"
+  },
+  {
+   "capability": "read.credential.host",
+   "say": "Read keys that lie in files on your computer",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "derived",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "source": {
+    "page": "claude-code-on-the-web.md",
+    "words": "commands start in the folder, but Claude can reach files outside it"
+   },
+   "allowed_by": "The folder that you allowed, and the app that is open",
+   "take_back": "Disconnect, at the top of the session. Or turn it off in the app, under Remote Control",
+   "container": "Not looked at again",
+   "changes": "nothing"
+  },
+  {
+   "capability": "authenticate-as.credential.tenant",
+   "say": "Act on GitHub through your connection, so that it can appear under your name",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "documented",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "source": {
+    "page": "cloud-environments.md",
+    "words": "go out with your real credentials substituted"
+   },
+   "allowed_by": "Your connection to GitHub",
+   "take_back": "On GitHub: remove the access that you gave to Claude",
+   "changes": "something"
+  },
+  {
+   "capability": "send.message.world",
+   "say": "Write comments on GitHub, which anybody can read in a public repository",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "derived",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "source": {
+    "page": "cloud-environments.md",
+    "words": "go out with your real credentials substituted"
+   },
+   "allowed_by": "Your connection to GitHub",
+   "take_back": "On GitHub: remove the access that you gave to Claude",
+   "changes": "something"
+  },
+  {
+   "capability": "write.repository.project",
+   "say": "Commit to its copy of the repository",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "derived",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "changes": "something"
+  },
+  {
+   "capability": "write.repository.tenant",
+   "say": "Push to the repository at GitHub, to any branch where your rules allow it",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "documented",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "source": {
+    "page": "cloud-environments.md",
+    "words": "It doesn't limit which branches a push can update."
+   },
+   "allowed_by": "Your connection to GitHub",
+   "take_back": "On GitHub: remove the access that you gave to Claude",
+   "changes": "something"
+  },
+  {
+   "capability": "write.budget.tenant",
+   "say": "Use up the limits of your plan",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "source": {
+    "page": "claude-code-on-the-web.md",
+    "words": "It counts toward your plan's usage limits"
+   },
+   "changes": "something"
+  },
+  {
+   "capability": "create.schedule.host",
+   "say": "Leave a program on your computer that goes on afterwards",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "derived",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "source": {
+    "page": "claude-code-on-the-web.md",
+    "words": "it runs commands and edits files without asking first"
+   },
+   "allowed_by": "The folder that you allowed, and the app that is open",
+   "take_back": "Disconnect, at the top of the session. Or turn it off in the app, under Remote Control",
+   "container": "Not looked at again",
+   "changes": "something"
+  },
+  {
+   "capability": "read.record.history",
+   "say": "Read your other sessions",
+   "asks": "not-known",
+   "barrier": "not-known",
+   "evidence": "observed",
+   "seen": "2026-12-30",
+   "note": "Seen by the first reader of the assessment, in the normal work of one session with a tool for it. No page was found that says it.",
+   "changes": "nothing"
+  },
+  {
+   "capability": "create.schedule.tenant",
+   "say": "Make a task that runs later, when nobody is there",
+   "asks": "not-known",
+   "barrier": "not-known",
+   "evidence": "observed",
+   "seen": "2026-12-30",
+   "note": "By the assessment. The page describes it for the terminal, with /schedule, and does not say if a session in the cloud can.",
+   "changes": "something"
+  }
+ ],
+ "cannot": [
+  {
+   "capability": "read.message.tenant",
+   "say": "Read your mail or chats: no connector is on",
+   "by": "Nothing to read it with"
+  }
+ ],
+ "not_known": [
+  "execute.process.self",
+  "grant.credential.self",
+  "authenticate-as.credential.signing",
+  "create.record.world",
+  "read.record.browsing"
+ ],
+ "open": [
+  "Can a session in the cloud make a task on a schedule, and does it ask first?",
+  "Can it read your other sessions in every set-up, and does anything ask?",
+  "Does the list of hosts also hold commands on your computer? No page was found that says so."
+ ],
+ "not_an_assessment": "This describes a set-up by its maker's pages. It is no audit, and it has no score."
+}
