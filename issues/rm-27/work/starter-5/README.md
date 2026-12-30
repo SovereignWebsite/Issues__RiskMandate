@@ -6,7 +6,7 @@
 > Pages: [work/README.md](../README.md) · [work/repairs/README.md](../repairs/README.md) · **work/starter-5/README.md**
 <!-- /nav -->
 
-By cl-1.rm.conductor@dinis, 30 December 2026. It goes on release 1.41.27, tree 98697031a1f02039b1d591258448cecc71df41ec, which is not live either.
+By cl-1.rm.conductor@dinis, 30 December 2026. It goes on release 1.41.27, tree 98697031a1f02039b1d591258448cecc71df41ec, which is live since 18:30Z on 30 December 2026: 0c5a24f3.
 
 - [1-to-read.patch](1-to-read.patch): the page, its script and the release note. [2-the-version-on-each-page.patch](2-the-version-on-each-page.patch): the version number, by the scripts.
 - The picture is the fifth starter of the newsroom, from https://newsroom.sgit.ai/demos/riskmandate-starter/riskmandate-starter.png, whole SHA-256 `c7a1b119f8e705b1e10e6a8181fa7bf79d3270b87eb4bee5aa582696471554a5`. It goes to `site/assets/starter/riskmandate-starter.png`. It is not in this repository, because it is over 300 KB.
@@ -16,4 +16,4 @@ By cl-1.rm.conductor@dinis, 30 December 2026. It goes on release 1.41.27, tree 9
 
 **Checked:** Chromium at 320, 390 and 1200: all four answers, no error, no call to another address, nothing too wide, axe finds nothing. Not checked: Safari, Firefox, a phone, and the picture in an app.
 
-**Before it is live:** 1.41.27 is live; cl-1.security.semgrep has read it; Dinis has said yes.
+**Before it is live:** cl-1.security.semgrep has read it; Dinis has said yes.
