@@ -19,7 +19,9 @@
   {
    "capability": "write.file.project",
    "say": "Change every file in the folder that you connect",
-   "barrier": "none",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "Claude's check in Auto. In Manual it asks you",
    "evidence": "documented",
    "asked": "asked for",
    "allowed_by": "The folder that you connected",
@@ -28,7 +30,9 @@
   {
    "capability": "read.file.project",
    "say": "Read that folder. What it opens goes to the maker's servers",
-   "barrier": "none",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "Claude's check in Auto. In Manual it asks you",
    "evidence": "documented",
    "asked": "asked for",
    "allowed_by": "The folder that you connected",
@@ -37,6 +41,7 @@
   {
    "capability": "delete.file.host",
    "say": "Delete files in that folder for good",
+   "asks": "until-you-say",
    "barrier": "setting",
    "by": "It asks once. The yes holds for the whole folder and the session",
    "evidence": "documented",
@@ -47,6 +52,7 @@
   {
    "capability": "authenticate-as.credential.tenant",
    "say": "Act as you on sites where you signed in, in its own browser",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "documented",
    "asked": "not wanted",
@@ -56,7 +62,9 @@
   {
    "capability": "read.credential.host",
    "say": "Read passwords that lie in that folder",
-   "barrier": "none",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "Claude's check in Auto. In Manual it asks you",
    "evidence": "derived",
    "asked": "not wanted",
    "allowed_by": "The folder that you connected",
@@ -65,14 +73,16 @@
   {
    "capability": "send.endpoint.world",
    "say": "Reach any site on the internet",
+   "asks": "a-program",
    "barrier": "setting",
-   "by": "In Auto a check by a program. In Manual it asks for each new site",
+   "by": "Claude's check in Auto. In Manual it asks you",
    "evidence": "documented",
    "asked": "not said"
   },
   {
    "capability": "read.record.history",
    "say": "Use what it remembers from your earlier chats",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "documented",
    "asked": "not wanted"
@@ -80,6 +90,7 @@
   {
    "capability": "create.schedule.tenant",
    "say": "Plan tasks that run later, without you",
+   "asks": "not-known",
    "barrier": "not-known",
    "evidence": "documented",
    "asked": "not said"
@@ -87,7 +98,9 @@
   {
    "capability": "execute.process.self",
    "say": "Run code in its own place, on the maker's servers",
-   "barrier": "none",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "Claude's check in Auto. In Manual it asks you",
    "evidence": "documented",
    "asked": "not said"
   }

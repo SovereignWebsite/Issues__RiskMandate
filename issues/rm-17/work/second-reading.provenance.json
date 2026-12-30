@@ -107,6 +107,12 @@
    "who": "cl-1.rm.picture@dinis",
    "what": "compared",
    "result": "pull request 65 at ee58458 opened after my own reading was pushed (26ede54). comparison.md written. picture-data.json changed: computer use is a deployment of its own"
+  },
+  {
+   "at": "2026-12-30T12:56Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "changed",
+   "result": "picture-data.json brought to working rule 2, the new field asks: in Auto a program checks before most actions, by the maker's page. Deleting asks until you say yes for the folder. Planning a task: not known"
   }
  ],
  "sources_read_after_the_first_reading_was_opened": [
