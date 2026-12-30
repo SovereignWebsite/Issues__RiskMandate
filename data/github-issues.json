@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-30T12:24Z",
+ "read_at": "2026-12-30T12:25Z",
  "issues": [
   {
    "number": 1,
@@ -164,21 +164,20 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T12:16:45Z",
-   "comments": 1,
+   "updated_at": "2026-12-30T12:25:16Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/12"
   },
   {
    "number": 13,
    "title": "Assess Dropbox MCP server",
-   "state": "open",
-   "state_reason": null,
+   "state": "closed",
+   "state_reason": "completed",
    "labels": [
     "kind:assessment",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T12:24:07Z",
+   "updated_at": "2026-12-30T12:25:36Z",
    "comments": 5,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/13"
   },
@@ -261,8 +260,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T12:22:15Z",
-   "comments": 1,
+   "updated_at": "2026-12-30T12:24:40Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/19"
   },
   {
@@ -289,8 +288,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T11:38:57Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:24:55Z",
+   "comments": 1,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/21"
   },
   {
@@ -447,10 +446,9 @@
    "state_reason": null,
    "labels": [
     "kind:site",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T12:22:34Z",
+   "updated_at": "2026-12-30T12:25:37Z",
    "comments": 1,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/33"
   },
@@ -548,6 +546,20 @@
    "updated_at": "2026-12-30T11:57:56Z",
    "comments": 0,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/40"
+  },
+  {
+   "number": 53,
+   "title": "Assess the Dropbox connector in Claude's directory",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:assessment",
+    "platform:any",
+    "ready"
+   ],
+   "updated_at": "2026-12-30T12:25:34Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/53"
   }
  ]
 }

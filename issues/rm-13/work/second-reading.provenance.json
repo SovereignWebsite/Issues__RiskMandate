@@ -1,0 +1,199 @@
+{
+ "v": 1,
+ "about": "Where every statement of second-reading.md comes from, and what was done, by whom and when. Lines are added to the log, and never changed or taken away. Times are UTC.",
+ "assessment": "second-reading.md",
+ "by": "cl-1.rm.picture@dinis",
+ "session": "https://claude.ai/code/session_018yvwtLhtsGpPjvxUUXek67",
+ "seen_in_the_product": null,
+ "first_reading_opened": "not before this file was pushed",
+ "sources": [
+  {
+   "id": "D1",
+   "maker": "Dropbox",
+   "address": "https://help.dropbox.com/integrations/connect-dropbox-mcp-server",
+   "asked_for": "https://help.dropbox.com/integrations/connect-dropbox-mcp-server",
+   "read_at": "2026-12-30T12:20:36Z",
+   "page_says_updated": "2026-09-30",
+   "bytes": 1677872,
+   "sha256_of_what_was_read": "5340012b157b33c359d4b1e668f5d3b4c66a744d155b326ef49ef8a1bb7391a6"
+  },
+  {
+   "id": "D3",
+   "maker": "Dropbox",
+   "address": "https://docs.dropboxapi.com/dropbox-api/docs/oauth",
+   "asked_for": "https://developers.dropbox.com/oauth-guide",
+   "read_at": "2026-12-30T12:20:36Z",
+   "page_says_updated": "not given",
+   "bytes": 273303,
+   "sha256_of_what_was_read": "2dc9172ab9e368019087b69654cba1f0a6ef9c826691fefe064432bf7d8e3be8"
+  },
+  {
+   "id": "D4",
+   "maker": "Dropbox",
+   "address": "https://help.dropbox.com/delete-restore/recover-deleted-files-folders",
+   "asked_for": "https://help.dropbox.com/delete-restore/recover-deleted-files-folders",
+   "read_at": "2026-12-30T12:20:36Z",
+   "page_says_updated": "2026-12-11",
+   "bytes": 753216,
+   "sha256_of_what_was_read": "5b403e39e7d21063476b31cdfe3f7db105570da1c5b306b3c5600f61050ac45d"
+  },
+  {
+   "id": "D6",
+   "maker": "Dropbox",
+   "address": "https://help.dropbox.com/integrations/app-integrations",
+   "asked_for": "https://help.dropbox.com/integrations/app-integrations",
+   "read_at": "2026-12-30T12:20:36Z",
+   "page_says_updated": "2025-10-22",
+   "bytes": 687622,
+   "sha256_of_what_was_read": "7bc7259eaa325d5763a983842ed6734505cf4a4d9e9c88dd9163e56ab3429563"
+  },
+  {
+   "id": "D9",
+   "maker": "Dropbox",
+   "address": "https://help.dropbox.com/integrations/connect-dropbox-to-claude",
+   "asked_for": "https://help.dropbox.com/integrations/connect-dropbox-to-claude",
+   "read_at": "2026-12-30T12:21:01Z",
+   "page_says_updated": "2026-12-17",
+   "bytes": 756702,
+   "sha256_of_what_was_read": "33d97c5b667e09fef167884461ee13f9a73a153eb480babebcec57431b3f49e4"
+  },
+  {
+   "id": "D13",
+   "maker": "Dropbox",
+   "address": "https://docs.dropboxapi.com/dropbox-api/api-reference/user-endpoints/sharing/create-shared-link-with-settings",
+   "asked_for": "https://docs.dropboxapi.com/dropbox-api/api-reference/user-endpoints/sharing/create-shared-link-with-settings",
+   "read_at": "2026-12-30T12:21:01Z",
+   "page_says_updated": "2026-12-17",
+   "bytes": 1015622,
+   "sha256_of_what_was_read": "10d65b6c7f0cda27425c11134a7d93e0782658c0787783bc86ac4ee5413e19a3"
+  },
+  {
+   "id": "D15",
+   "maker": "Dropbox",
+   "address": "https://help.dropbox.com/integrations/dropbox-sign-mcp-remote-server",
+   "asked_for": "https://help.dropbox.com/integrations/dropbox-sign-mcp-remote-server",
+   "read_at": "2026-12-30T12:21:14Z",
+   "page_says_updated": "2026-10-27",
+   "bytes": 697269,
+   "sha256_of_what_was_read": "bb54aa50ec811e5390f52906c99c4da94857d30000bca409b825b399c244b109"
+  },
+  {
+   "id": "D16",
+   "maker": "Dropbox",
+   "address": "https://help.dropbox.com/integrations/third-party-apps",
+   "asked_for": "https://help.dropbox.com/integrations/third-party-apps",
+   "read_at": "2026-12-30T12:21:14Z",
+   "page_says_updated": "2025-08-29",
+   "bytes": 692676,
+   "sha256_of_what_was_read": "5444084313232daff6b7a3bffb76a95f605212145003e684fa2b833393b7c3ba"
+  },
+  {
+   "id": "D17",
+   "maker": "Dropbox",
+   "address": "https://help.dropbox.com/integrations/chatGPT-app",
+   "asked_for": "https://help.dropbox.com/integrations/chatGPT-app",
+   "read_at": "2026-12-30T12:21:14Z",
+   "page_says_updated": "2026-12-10",
+   "bytes": 748567,
+   "sha256_of_what_was_read": "fe41ad5e7f1c65c919222e8e06ff4a30f19435922dd44efd3b808ab7c7763466"
+  },
+  {
+   "id": "A1",
+   "maker": "Anthropic",
+   "address": "https://claude.com/docs/cowork/safety.md",
+   "asked_for": "https://claude.com/docs/cowork/safety.md",
+   "read_at": "2026-12-30T12:20:36Z",
+   "page_says_updated": "not given",
+   "bytes": 16031,
+   "sha256_of_what_was_read": "c337b54a34e6e8a3e1cc940b2d0c3fb5be1798dde7bf92f37838c76a0fab8bf8"
+  },
+  {
+   "id": "A2",
+   "maker": "Anthropic",
+   "address": "https://claude.com/marketplace/plugins/dropbox-connector",
+   "asked_for": "https://claude.com/connectors/dropbox",
+   "read_at": "2026-12-30T12:20:36Z",
+   "page_says_updated": "not given",
+   "bytes": 431970,
+   "sha256_of_what_was_read": "7a137e44ea8253b7aecdfc8062eb7d1ffb1f80d95535e5a50d97785ee1297f8f"
+  },
+  {
+   "id": "A3",
+   "maker": "Anthropic",
+   "address": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
+   "asked_for": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
+   "read_at": "2026-12-30T12:20:36Z",
+   "page_says_updated": "\"Updated over a week ago\"",
+   "bytes": 280798,
+   "sha256_of_what_was_read": "5831916b618060b5d51bca5f895f5008bf69ba54c44505b2ce55922d1339ce0b"
+  },
+  {
+   "id": "A5",
+   "maker": "Anthropic",
+   "address": "https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp",
+   "asked_for": "https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp",
+   "read_at": "2026-12-30T12:21:14Z",
+   "page_says_updated": "\"Updated over a week ago\"",
+   "bytes": 273623,
+   "sha256_of_what_was_read": "f13fb25dbc5e44f9c10483158c0dff60f2824a5d0513a3e0d4d457b2f581b0de"
+  },
+  {
+   "id": "A6",
+   "maker": "Anthropic",
+   "address": "https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork",
+   "asked_for": "https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork",
+   "read_at": "2026-12-30T12:21:14Z",
+   "page_says_updated": "\"Updated over 2 weeks ago\"",
+   "bytes": 232814,
+   "sha256_of_what_was_read": "66da387093541c0fd9212da0883095100a620185c13cf0af083db8a91a9d95b3"
+  },
+  {
+   "id": "A7",
+   "maker": "Anthropic",
+   "address": "https://claude.com/docs/connectors/interactive",
+   "asked_for": "https://claude.com/docs/connectors/interactive",
+   "read_at": "2026-12-30T12:22:03Z",
+   "page_says_updated": "not given",
+   "bytes": 169807,
+   "sha256_of_what_was_read": "21e546d0272a1688127604735573fe63ddbcb32ccca6b8209e8a19042ecb7420"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T12:20Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "read",
+   "result": "the policy of 15 September at riskmandate.ai 0ca5891, method 0.3, and the task. Comments and pull request 42 not opened"
+  },
+  {
+   "at": "2026-12-30T12:20Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "read",
+   "result": "the makers' pages, until 12:22"
+  },
+  {
+   "at": "2026-12-30T12:23Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "checked",
+   "result": "19 quotations looked up in the saved pages by a program, 0 not found. picture-data.json passes check-abp.mjs of rm-30"
+  },
+  {
+   "at": "2026-12-30T12:23Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "pushed",
+   "result": "second-reading.md, 3a31478"
+  },
+  {
+   "at": "2026-12-30T12:23Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "read",
+   "result": "the first reading, pull request 42 at 90739de, for the first time"
+  },
+  {
+   "at": "2026-12-30T12:24Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "compared",
+   "result": "comparison.md. One mistake of mine found: the eight permissions are for an app of one's own. One question added to picture-data.json"
+  }
+ ]
+}

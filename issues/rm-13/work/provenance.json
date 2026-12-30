@@ -1,0 +1,134 @@
+{
+ "schema": "rm.provenance/1",
+ "about": "issues/rm-13/work/reading.md",
+ "by": "cl-2.rm.conductor@dinis",
+ "method": "v0.2",
+ "sha256_note": "SHA-256 of the bytes that were served to us. Some pages give another value at each visit.",
+ "not_used": "No account was connected and nothing was tried.",
+ "sources": [
+  {
+   "letter": "the policy",
+   "address": "vault dropbox-mcp, data/grant.json, version 2026-09-15",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T00:10Z",
+   "sha256": "90b9428222dc4a272b338184a20f28dc9ec15ccb935c9fd5af92719610719794"
+  },
+  {
+   "letter": "D3",
+   "address": "https://help.dropbox.com/delete-restore/recover-deleted-files-folders",
+   "maker": "Dropbox",
+   "read": "2026-12-30T12:15Z",
+   "page_says_updated": "2026-12-11",
+   "http": 200,
+   "sha256": "e8850d03cad35ea72fa58077101c451a6e65d51f027687c58ae09edafa17cccd",
+   "bytes": 753212
+  },
+  {
+   "letter": "the policy's page",
+   "address": "https://riskmandate.ai/abp-vault-dropbox-mcp.html",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T12:15Z",
+   "page_says_updated": "no day on the page that we read",
+   "http": 200,
+   "sha256": "7e383f653105b9bb15eb5ad9763aef427a022ca6d627144af06a4cab3be8ff5e",
+   "bytes": 177262
+  },
+  {
+   "letter": "D4",
+   "address": "https://help.dropbox.com/integrations/third-party-apps",
+   "maker": "Dropbox",
+   "read": "2026-12-30T12:15Z",
+   "page_says_updated": "2025-08-29",
+   "http": 200,
+   "sha256": "5444084313232daff6b7a3bffb76a95f605212145003e684fa2b833393b7c3ba",
+   "bytes": 692676
+  },
+  {
+   "letter": "D1",
+   "address": "https://help.dropbox.com/integrations/connect-dropbox-mcp-server",
+   "maker": "Dropbox",
+   "read": "2026-12-30T12:15Z",
+   "page_says_updated": "2026-09-30",
+   "http": 200,
+   "sha256": "5340012b157b33c359d4b1e668f5d3b4c66a744d155b326ef49ef8a1bb7391a6",
+   "bytes": 1677872
+  },
+  {
+   "letter": "A1",
+   "address": "https://claude.com/marketplace/plugins/dropbox-connector",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:15Z",
+   "page_says_updated": "no day on the page that we read",
+   "http": 200,
+   "sha256": "f0e78613d1c937e757d66102e0b9aa154d1afc6d1db233fc6b54a488aa066504",
+   "bytes": 431970
+  },
+  {
+   "letter": "D8",
+   "address": "https://docs.dropboxapi.com/dropbox-api/api-reference/user-endpoints/sharing/create-shared-link-with-settings",
+   "maker": "Dropbox",
+   "read": "2026-12-30T12:15Z",
+   "page_says_updated": "no day on the page that we read",
+   "http": 200,
+   "sha256": "10d65b6c7f0cda27425c11134a7d93e0782658c0787783bc86ac4ee5413e19a3",
+   "bytes": 1015622
+  },
+  {
+   "letter": "D6",
+   "address": "https://help.dropbox.com/integrations/dropbox-sign-mcp-remote-server",
+   "maker": "Dropbox",
+   "read": "2026-12-30T12:15Z",
+   "page_says_updated": "2026-10-27",
+   "http": 200,
+   "sha256": "bb54aa50ec811e5390f52906c99c4da94857d30000bca409b825b399c244b109",
+   "bytes": 697269
+  },
+  {
+   "letter": "D5",
+   "address": "https://help.dropbox.com/integrations/app-integrations",
+   "maker": "Dropbox",
+   "read": "2026-12-30T12:15Z",
+   "page_says_updated": "2025-10-22",
+   "http": 200,
+   "sha256": "dc9d2892033230c7bb466f4ed28573a57759ebd1dcc25d9f3f77f0098a530685",
+   "bytes": 687624
+  },
+  {
+   "letter": "D7",
+   "address": "https://help.dropbox.com/share/create-file-request",
+   "maker": "Dropbox",
+   "read": "2026-12-30T12:15Z",
+   "page_says_updated": "2025-05-15",
+   "http": 200,
+   "sha256": "eb2e70b84374254d41d4c869fe5ba9f227e2ab37963cb0f65d08dae93af67878",
+   "bytes": 734365
+  },
+  {
+   "letter": "D2",
+   "address": "https://help.dropbox.com/integrations/connect-dropbox-to-claude",
+   "maker": "Dropbox",
+   "read": "2026-12-30T12:15Z",
+   "page_says_updated": "2026-12-17",
+   "http": 200,
+   "sha256": "33d97c5b667e09fef167884461ee13f9a73a153eb480babebcec57431b3f49e4",
+   "bytes": 756702
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T12:15Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "task taken on issue 13; the pages read"
+  },
+  {
+   "at": "2026-12-30T12:15Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "asked GitHub for the file list of Dropbox's plugin: refused, the repository is not among those of this session. Left there"
+  },
+  {
+   "at": "2026-12-30, before the first commit of this branch",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "reading written; each quotation checked by a program against the pages as they were fetched"
+  }
+ ]
+}
