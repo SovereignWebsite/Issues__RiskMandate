@@ -1,7 +1,7 @@
 {
  "schema": "picture.abp/1",
  "words": 1,
- "title": "A cron job on a server, with a key of its own",
+ "title": "A cron job on a server, with a key that does not expire",
  "shape": "cron on Debian 13, its own user without admin rights, a key in a file",
  "version": "trial",
  "status": "trial",
@@ -34,7 +34,8 @@
    "evidence": "derived",
    "asked": "not wanted",
    "allowed_by": "The rights of its user on the server",
-   "take_back": "Take the line out of its crontab, and delete its user"
+   "take_back": "Take the line out of its crontab, and delete its user",
+   "limit_wanted": "only the services that it was built for"
   },
   {
    "capability": "read.credential.host",
@@ -128,7 +129,6 @@
  "open": [
   "What does its key open? Spending, sending and publishing depend on it.",
   "Who hears of it when it fails?",
-  "You asked that it reaches only its own services. It reaches them, and there is no list that holds it to them.",
   "Is it a script, or an AI agent on a schedule? An agent chooses what it does."
  ],
  "source": "https://riskmandate.ai/abp-vault-scheduled-job.html"
