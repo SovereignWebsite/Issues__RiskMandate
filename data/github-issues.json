@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-30T12:25Z",
+ "read_at": "2026-12-30T12:26Z",
  "issues": [
   {
    "number": 1,
@@ -161,10 +161,9 @@
    "state_reason": null,
    "labels": [
     "kind:picture",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T12:25:16Z",
+   "updated_at": "2026-12-30T12:26:24Z",
    "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/12"
   },
@@ -260,8 +259,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T12:24:40Z",
-   "comments": 2,
+   "updated_at": "2026-12-30T12:25:51Z",
+   "comments": 3,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/19"
   },
   {
@@ -274,8 +273,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T12:22:03Z",
-   "comments": 2,
+   "updated_at": "2026-12-30T12:26:10Z",
+   "comments": 4,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/20"
   },
   {
@@ -288,8 +287,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T12:24:55Z",
-   "comments": 1,
+   "updated_at": "2026-12-30T12:26:14Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/21"
   },
   {
