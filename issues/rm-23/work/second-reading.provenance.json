@@ -107,6 +107,12 @@
    "who": "cl-1.rm.picture@dinis",
    "what": "compared",
    "result": "pull request 63 at 11c2c31 opened after my own reading was pushed (bc63c2b). comparison.md written. picture-data.json changed: the name, how the key is taken back, and the wish for a list of addresses"
+  },
+  {
+   "at": "2026-12-30T12:56Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "changed",
+   "result": "picture-data.json brought to working rule 2, the new field asks: all rows nobody and none, as nobody is there"
   }
  ]
 }

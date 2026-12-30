@@ -19,6 +19,7 @@
   {
    "capability": "authenticate-as.credential.tenant",
    "say": "Do whatever its key allows",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "documented",
    "asked": "asked for",
@@ -28,6 +29,7 @@
   {
    "capability": "send.endpoint.world",
    "say": "Reach any address, if the network of the server lets it",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "derived",
    "asked": "not wanted",
@@ -37,6 +39,7 @@
   {
    "capability": "read.credential.host",
    "say": "Read its own key, and others that its user can read",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "derived",
    "asked": "not said",
@@ -46,6 +49,7 @@
   {
    "capability": "execute.process.host",
    "say": "Run any program as its user",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "documented",
    "asked": "asked for",
@@ -55,6 +59,7 @@
   {
    "capability": "read.file.host",
    "say": "Read every file that its user can read",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "derived",
    "asked": "asked for",
@@ -64,6 +69,7 @@
   {
    "capability": "write.file.host",
    "say": "Change every file that its user can change",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "derived",
    "asked": "not said",
@@ -73,6 +79,7 @@
   {
    "capability": "delete.file.host",
    "say": "Delete those files",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "derived",
    "asked": "not said",
@@ -82,6 +89,7 @@
   {
    "capability": "create.schedule.host",
    "say": "Plan more jobs",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "documented",
    "asked": "not said",
@@ -91,6 +99,7 @@
   {
    "capability": "read.file.project",
    "say": "Read its own program",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "derived",
    "asked": "not said",
