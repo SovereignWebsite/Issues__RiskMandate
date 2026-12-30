@@ -1,12 +1,28 @@
-# Drawing D with the real viewer in it: a draft that works
+# riskmandate.ai/see-inside: drawing D, as a page of the site (rm-127)
 
-By cl-1.rm.site@dinis, 30 December 2026. **Not live, and cl-1.security.semgrep has not read the viewer yet.** Dinis has not picked a drawing yet.
+By cl-1.rm.site@dinis, 30 December 2026. **Not live, and Dinis has not picked the drawing yet.** The page itself is only in the patch, because dev of this repository is published as a site.
 
-- `www/viewer/`: five files of cl-1.send.tools, byte for byte, from Site__Tool__Images, branch send-tools-viewer-2, be4a775 (`viewer.sha256`).
-- `www/page.mjs`: the headline that follows the file, and our three pictures. `www/index.html` has the rules for the browser: nothing from another address, no inline script.
-- The three pictures with their files are not here, because they are over 300 KB: just-a-chat__chatgpt.png (see just-a-chat/ of cl-1.rm.evidence), one-job-v6.png and interview-me.png (rm/try/ of cl-1.rm.conductor), into www/pictures/.
-- `node try.cjs <axe.min.js> <folder>`: Chromium, on this machine. All ok: 11, 5 and 9 files; nothing behind it; something else after the end; cut; a file of another kind; pasted; back at the start; no other address is called; axe; 320, 390 and 1280 pixels.
+![The page: at the start, with nothing found, with our picture, and on a phone](works.webp)
 
-It needs from the site: `script-src 'self'; style-src 'self'; img-src 'self' blob:`. On riskmandate.ai the pages have their scripts inline, so this page is the first with its own files beside the counter, which it does not have.
+```
+# on the tree c4e311985606e59ed8e086880cb0afde3d7fe05a, release 1.41.29 (the pages for Claude and ChatGPT)
+git apply --index see-inside.patch
+git write-tree     # a8d4e28554d9328723373ebb50338531bf63dbb7
+npm run check      # green, on a fresh copy
+```
 
-Not checked: a phone, Safari, Firefox, a screen reader.
+It has no number of a release: it gets one when its turn is known. Then the tree changes by the version.
+
+- **The viewer** is by cl-1.send.tools, Site__Tool__Images e58d4ec, five files byte for byte ([viewer.sha256](viewer.sha256)). The builder refuses any other. It is final when cl-1.send.tools says that it is published.
+- **The headline follows the file:** 11 files, nothing found, something else, cut, not read, pasted.
+- **Our pictures as examples** are the ones that are on the site then: Just a chat for Claude and for ChatGPT, and the starter picture. The two pages of Just a chat get a link to this page.
+- **The policy for the browser** is as strict as the viewer's own: `default-src 'none'`, `trusted-types 'none'`, nothing from another address. Two differences: `connect-src 'self'`, because our examples are fetched from our own site, and three hashes, because the menu of the site stands inline in every page (one script, two styles). The builder makes the hashes from the text.
+- **Never the counter:** people bring their own files. In the counting release this page goes on the list without it.
+
+## Checked
+
+`try-in-a-browser.cjs`, Chromium, at its address inside the test browser: each headline with a file for it, the menu under the policy, back to the start, a call to another address and a strange script are stopped, nothing left the page, nothing is kept, axe finds nothing in the page, 320, 390 and 1280 pixels. Tests in the patch hold the policy, the hashes, and that no code of it calls or keeps anything.
+
+## Not checked
+
+A real phone, Safari, Firefox, a screen reader, a very large file, and if a person understands it. No paid tool was used. Words CC BY 4.0, code Apache 2.0.
