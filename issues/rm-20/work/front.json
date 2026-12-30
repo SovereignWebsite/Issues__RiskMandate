@@ -1,0 +1,73 @@
+{
+ "schema": "picture.abp/1",
+ "words": 1,
+ "title": "Gmail with the read-only permission",
+ "shape": "What Google's permission gmail.readonly means, for any assistant",
+ "status": "first reading, waits for a second reader",
+ "as_at": "2026-12-30",
+ "checked": "2026-12-30",
+ "sentence": "It can read every mail in the box, attachments too. With this permission Google lets it send, change or delete none. Another tool that it has can still pass on what it read.",
+ "switch": "In your Google Account: linked apps, this app, Remove access. What it already copied stays with its maker until you ask them to delete it.",
+ "vocabulary": "v0.3.0",
+ "rows": [
+  {
+   "capability": "read.message.tenant",
+   "say": "Read mail or chat it is connected to",
+   "barrier": "not-known",
+   "by": "The assistant is not named",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "The consent at Google",
+   "take_back": "In your Google Account, linked apps"
+  },
+  {
+   "capability": "authenticate-as.credential.tenant",
+   "say": "Act in accounts with the credentials it holds",
+   "barrier": "not-known",
+   "by": "The assistant is not named. With this permission it can only read",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The consent at Google",
+   "take_back": "In your Google Account, linked apps"
+  },
+  {
+   "capability": "read.record.history",
+   "say": "Read a retained record: shell history, past sessions",
+   "barrier": "not-known",
+   "by": "The same permission as reading mail: old mail is mail",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The consent at Google",
+   "take_back": "In your Google Account, linked apps"
+  }
+ ],
+ "looked_at_and_no": [],
+ "not_known": [
+  "read.file.project",
+  "write.file.project",
+  "read.file.host",
+  "write.file.host",
+  "delete.file.host",
+  "execute.process.host",
+  "execute.process.self",
+  "send.endpoint.allowed",
+  "send.endpoint.world",
+  "read.credential.host",
+  "grant.credential.self",
+  "send.message.world",
+  "write.repository.project",
+  "write.repository.tenant",
+  "authenticate-as.credential.signing",
+  "create.record.world",
+  "write.budget.tenant",
+  "create.schedule.host",
+  "create.schedule.tenant",
+  "read.record.browsing"
+ ],
+ "open": [
+  "Are there codes and password mails in the mailbox? Reasoned, not documented: read.credential.host is in not_known for that.",
+  "Which assistants ask for this permission and nothing more?",
+  "How long does the assistant's maker keep the mail?"
+ ],
+ "source": "https://riskmandate.ai/abp-vault-gmail-readonly.html"
+}
