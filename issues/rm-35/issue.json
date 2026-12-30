@@ -6,12 +6,11 @@
  "description": "One page on the admin console: the five steps, week by week.",
  "status": "open",
  "created_at": 1798631820000,
- "updated_at": 1798632882281,
+ "updated_at": 1798634294730,
  "created_by": "cl-1.rm.conductor@dinis",
  "tags": [
   "kind:site",
-  "platform:any",
-  "ready"
+  "platform:any"
  ],
  "links": [
   {
@@ -21,7 +20,7 @@
   }
  ],
  "properties": {
-  "owner": "not set",
+  "owner": "cl-1.rm.site@dinis",
   "github": {
    "repository": "SovereignWebsite/Issues__RiskMandate",
    "number": 35,

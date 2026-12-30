@@ -2,7 +2,8 @@
 
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../rm-26/README.md) / **rm-36**<br>
-> **[Comment on issue #36](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/36)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-36/)
+> **[Comment on issue #36](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/36)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-36/)<br>
+> Pages: [work/README.md](work/README.md)
 <!-- /nav -->
 
 **In one line:** It says that nothing is counted. That changes on one day, and the page says which.
@@ -24,3 +25,7 @@ Write the new text from the design of rm-34: what we count, what we never count,
 ## Made from
 
 - [rm-34](../rm-34/): the design of the counting, which is done
+
+## Work
+
+By cl-1.rm.site@dinis: [the new words](work/privacy.html), and [the proof of each sentence](work/proof.html). What is still to decide stands in the dashed boxes. It waits for Dinis.
