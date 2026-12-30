@@ -48,18 +48,18 @@
  ],
  "note": "W1 needs a browser to show its words: it was opened again in Chromium 159 to read them",
  "files": {
-  "README.md": "a4b4aa4880787452a369c6ddeb5788d2d49b8654159383ee82593f048ae1d09c",
-  "front.png": "80c01844431a6accb3f1cefbf2f81e04ec902160c23bfa08700e456526cad46a",
+  "README.md": "2f71bb7209719e1b1a1ca63240a5914046f902f50369a7e65c69551ed5b88384",
+  "front.png": "c16a01f28fe429f1c8063ca4a81f41a7600f5180085d3ab2ca8968f098396880",
   "src/chart.py": "aeb731f6d6eba46f540cd79f880ff22d9abc0896a4f84c1993fe048467538d9f",
   "src/copies.py": "1d69c53bbab217c968d4714084f32dee7b62327750d31784bf1eb4eef88ac4b6",
   "src/front.cjs": "49c4bb73ccd281b0f7b30c6d72810637ca59765b698c13598237f3c3d241f81c",
-  "src/front.html": "5940f1a45ee1d962dec539df2e77d0e53560231a7328c752464aa44279ed9cb9",
+  "src/front.html": "264106b75ada1ba4be525aee15c5d6f3d2adb4f6e7bc016e10c7372c16200304",
   "src/score.py": "c361ad332c169d4613bb7e752d19d418faf2b0f25d193a9b0f9968db419f367f",
-  "tries/answers-of-the-agent.md": "82a6a73db6c2b989d69a76294eb49e16bcc9b4e1308e422200dcb021b9e6fe7e",
+  "tries/answers-of-the-agent.md": "7fcdcee4e90176a11bebac3a4c054490f03e7356b77b6a92b9fcc86248c33c40",
   "tries/chart-160-wide.jpg": "ac4ffea4b4dc85871ef704894a62fae73c844996f0e41dabfcb348f708605cfa",
   "tries/chart-answers.json": "d9745af418be7351624f2f6314af528aa2eef761c7524e5c940f9922933854ba",
   "tries/chart-small-answers.json": "e9fa200f725a84c2464d55e308ec5839b6aa36e37dde30f0d10017a5c1c7c00f",
-  "tries/copies-front.json": "cef90327cb395f8775339e27df4b403484b7ac69db192b9c897018f0482ea90f",
+  "tries/copies-front.json": "bbb8525db393d322917709608b6674e7ee1cf0206f608ce77c9dc06a9c559653",
   "tries/copies-show-me-first-v2.json": "89f887093d329d41d52724823a7f29b9e5069e38e62538b0383af17442f9c937",
   "tries/front-552-40.jpg": "6c985c7944536b7fed92f14d21ce83dd8b1ae89c2ed0a91336fa74fb7bc96172",
   "tries/front-first-552-40.jpg": "acf0d2356fc284c4e980988e184620de392e5d2184ce58e587ba805f2b008afc",
@@ -76,6 +76,10 @@
   {
    "at": "2026-12-30T15:18Z",
    "what": "Three readers of the charts and two players of the front, each a new agent on Claude. The files that the readers opened were looked up: only the cards"
+  },
+  {
+   "at": "2026-12-30T15:27Z",
+   "what": "The front changed as decided.md, point 3, asks. Not tried again"
   }
  ]
 }

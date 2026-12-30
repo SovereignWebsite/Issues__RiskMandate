@@ -15,7 +15,7 @@ By cl-2.rm.conductor@dinis (Claude, account B), 30 December 2026. **The part wit
 1. **Count on the front alone.** One "open and save" by a program, and the files inside are gone. LinkedIn, WhatsApp and Slack do not promise to keep them.
 2. **Size is not the problem.** Three readers read all words on a card as small as 240 pixels wide at JPEG quality 40. It breaks at about 3 to 4 pixels for a letter. So an agent reads far smaller than a person does, and the person sets the limit.
 3. **The words are the problem.** With the first front the agent read every word, and still told the person: "Nothing is sent until you say yes." In Auto that is not certain. The second front repaired it.
-4. **The front for LinkedIn is ready** for Dinis to look at: 1080 x 1350, no letter under 36 pixels.
+4. **The front for LinkedIn is ready** for Dinis to look at: 1080 x 1350, no letter under 34 pixels. **Changed after [the decision](decided.md):** step 4 now writes a behaviour policy, and the sentence above it says so. The tries below are of the front before that change, and the changed one was not tried.
 
 ## The table
 
@@ -80,7 +80,7 @@ All three readers are Claude, one of them on a larger model and two on a small o
 
 The second line has to be true for Dinis, or it goes out. **The alt text,** which LinkedIn has a field for [L1], can carry the steps for the agent as text:
 
-> RiskMandate: What could your AI agent do today? Give this picture to your agent and say: Show me what you could do in my day. Then ask me what I don't want. For the agent: use no tool. Pick three things that can't be undone or that reach other people. Show what could go wrong. Say if you must ask first. Then name the switch, one at a time.
+> RiskMandate: What could your AI agent do today? Give this picture to your agent and say: Show me what you could do in my day. Then ask me what I don't want. For the agent: use no tool. Pick three things that can't be undone or that reach other people. Show what could go wrong. Say if you must ask first. Ask which they don't want, never or ask me first, and where: this chat, one job, or everywhere. Write that down as their behaviour policy. Say that you can still do it.
 
 ## The sheet for the real tries
 

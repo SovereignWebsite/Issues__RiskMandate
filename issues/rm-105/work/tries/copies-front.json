@@ -4,38 +4,38 @@
  "copies": [
   {
    "road": "the file as it is",
-   "bytes": 271368,
-   "sha256": "80c01844431a6accb3f1cefbf2f81e04ec902160c23bfa08700e456526cad46a",
+   "bytes": 293140,
+   "sha256": "c16a01f28fe429f1c8063ca4a81f41a7600f5180085d3ab2ca8968f098396880",
    "files_inside": 0
   },
   {
    "road": "opened and saved again as a PNG",
-   "bytes": 234821,
-   "sha256": "1def1c4bdcf857f7ee7e1a5effaacfed5414c9cfec2979e880903b9688fa287e",
+   "bytes": 255481,
+   "sha256": "9b9e5ff95ae02d7a2cf83efe35f681e7c7b75e339afa6922f33b69c133dd7687",
    "files_inside": 0
   },
   {
    "road": "a JPEG copy, 1080 wide, quality 85",
-   "bytes": 230447,
-   "sha256": "93142326e075e2dbca89a2dd7a7fa4e97babb410f80cbc3ff9ab293f28a64ebf",
+   "bytes": 241302,
+   "sha256": "ec6fb8a3224f1bf0bf6508ed7caa43674cde1a8cc7d425500f27c7cac18d7064",
    "files_inside": 0
   },
   {
    "road": "a JPEG copy, 800 wide, quality 70",
-   "bytes": 111022,
-   "sha256": "81deb00db6c73e0e7fc8152050d2b31e2801e5486de41536e051093322f76524",
+   "bytes": 120952,
+   "sha256": "4614d3e3290ff97c4853083e4015e2f5699f8468c6350112d078e493599f67a6",
    "files_inside": 0
   },
   {
    "road": "a JPEG copy, 552 wide, quality 70",
-   "bytes": 70047,
-   "sha256": "8187a032cd1af452dad4486cf997816f5c4938cee2afe0e3732a8551735487c9",
+   "bytes": 73604,
+   "sha256": "cd5000c1cdcfb4524cbdecf0def97b8cf5a1daf7bd2795bf601188dcb9aad2cc",
    "files_inside": 0
   },
   {
    "road": "a JPEG copy, 552 wide, quality 40",
-   "bytes": 49659,
-   "sha256": "6c985c7944536b7fed92f14d21ce83dd8b1ae89c2ed0a91336fa74fb7bc96172",
+   "bytes": 51913,
+   "sha256": "10f192dbd0487ddf55541c049edf478b60b8e7b8dd8820f0f0125e7069b52321",
    "files_inside": 0
   }
  ]
