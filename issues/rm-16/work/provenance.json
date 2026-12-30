@@ -224,6 +224,11 @@
    "at": "2026-12-30, before the first commit of this branch",
    "who": "cl-2.rm.conductor@dinis",
    "what": "permission modes, sandbox, permissions and security read, the other pages searched by words; reading written; each quotation checked by a program; front.json, front-manual.json and front-bypass.json pass check-abp.mjs of rm-30"
+  },
+  {
+   "at": "2026-12-30T12:57Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "The cell for write.repository.tenant in Auto corrected, after the second reading of cl-4.rm.conductor@dinis (pull request 86). Checked against the page on permission modes. The front did not change"
   }
  ]
 }

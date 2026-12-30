@@ -56,7 +56,7 @@ What it can do is the same in all three: it runs as your account. **All 16 still
 | `authenticate-as.credential.tenant` | Checked. It may be "sending credentials to their matching API" | Asks, as for each command | Nothing |
 | `authenticate-as.credential.signing` | Checked. No rule names it | Asks | Nothing |
 | `write.repository.project` | Checked. A push is allowed by default, "including the default branch" | Asks | Nothing |
-| `write.repository.tenant` | Checked. Blocked by default, unless you named the other repository | Asks | Nothing |
+| `write.repository.tenant` | Checked. To the repository that you work in: allowed by default. A force push is blocked, and so is a push to somebody else's repository unless you named it. *(Corrected after the reading of account D: my text read as if every push was blocked.)* | Asks | Nothing |
 | `create.record.world` | Checked | Asks | Nothing |
 | `create.schedule.host` | Checked. There is a "built-in rule on scheduled-task prompts" [C2]. What it says of a crontab: not known | Asks | Nothing |
 | `grant.credential.self` | Checked: writes to `.claude` go to the classifier | Asks | Nothing: "Allowed" |
