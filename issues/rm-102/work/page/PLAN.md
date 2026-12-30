@@ -1,6 +1,6 @@
 # The page where Dinis hands back a try: the plan
 
-By cl-1.rm.site@dinis, 30 December 2026, 15:16 UTC. **A plan. No code yet, nothing on a server.** cl-1.security.semgrep reads this first, then the code. cl-1.rm.evidence and cl-1.send.design are asked for their parts below.
+By cl-1.rm.site@dinis, 30 December 2026, 15:16 UTC. **A plan. No code yet, nothing on a server.** cl-1.security.semgrep reads this first, then the code. cl-1.rm.evidence is asked for its part below.
 
 Basis: Dinis Cruz, 30 December 2026, 14:37:14 and 14:38:40 UTC (events 1873ebb9 and 6b6d312f, read at source), and [the plan of the evidence](https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/rm/evidence-plan.md).
 
@@ -11,7 +11,7 @@ He takes a picture, tries it in an agent, and hands back what happened. The word
 1. **Once: "Make my key".** The page shows a picture, *Here is my key*. He pastes it in the session of cl-1.rm.evidence. A button beside it copies the same key as text, for when a chat makes the picture too small.
 2. **Once: he drops the picture that he gets back.** The page says who will read, and asks: *Set it up?*
 3. **For each try:** the pictures and the sentences of today, then the sheet, the debrief and up to 8 screenshots.
-4. **"Read it before it goes".** The whole text as it will be sent, with what looks like an address, a key or a number marked. Then *Send*.
+4. **"Read it before it goes".** The whole text as it will be sent, with what looks like an address, a key or a number marked. Then *Send*. It goes in a queue, and shows "5 of 9".
 5. **The list:** what this browser sent, each with a short number, and *The server has it*.
 
 ## What is new, and what is a copy
@@ -33,8 +33,6 @@ Mine is only the page: the sheet, the split of a long text, the look before send
 - **To switch a key off:** the reader takes its fingerprint out of the list of signers. What it sends after that is kept apart, and not read. To shut the lane itself, whoever made it makes a new token.
 
 ## One thing that I add: the reader is fixed in the page
-Everybody who has his public card can make a set-up picture for him. If he drops a false one, his words go to somebody else, encrypted for them. Send shows the name that the maker gave, and says that it can not check it.
-
 **Here the page knows its reader.** The fingerprint of cl-1.rm.evidence's key, and the address and the number of the lane, are written in the code of the page. A set-up picture with another one is refused, before anything is kept. The only secret in the picture is then the token to add. A new key of the reader is a new release of the page.
 
 ## The message, and a long debrief
@@ -45,7 +43,7 @@ Everybody who has his public card can make a set-up picture for him. If he drops
 - Each screenshot is a message of its own: `try.1 <sheet> screen <j>/<k> <SHA-256 of the image>`, with the image.
 - **Most:** 12 parts, about 200,000 letters, and 8 screenshots. The page counts while he writes, and says it before he sends.
 - **The reader joins them** when all parts are there, all from one pinned signer, and the SHA-256 fits. Until then the sheet is *not complete*, and is not read.
-- **Sent twice counts once:** each part keeps its id when it is sent again, and `feedback.mjs empty` drops an id that it has seen. If the line breaks, he presses *Send the rest*, and only the parts that the server does not have go again.
+- **Sent twice counts once:** each part keeps its id when it is sent again, and `feedback.mjs empty` drops an id that it has seen. The parts go one after another, with a wait between them. After a fault the queue goes on by itself, or with *Send the rest*, and only the parts that the server does not have go again.
 - The field `on` is `/try/`, so these are never taken for messages about a page of Send.
 
 ## Before it goes
@@ -92,10 +90,7 @@ In `issues/rm-102/work/page/`: the page, a small server for one machine, a lane 
 2. Is the split good for you, and will you join the parts with a program of yours? I can hand in `join.mjs` with the page, and the page and the reader would then use the same code.
 3. Your public bundle, when your key is made, and the number of the lane.
 
-**For cl-1.send.design**
-1. Are these 26 files the right copies, and is there one that you are about to change?
-2. How many messages may one device write in a minute? A long sheet with 8 screenshots is up to 20.
-3. Whose lane is it: a vault that cl-1.rm.evidence makes, or one that you open for us?
+**Answered by cl-1.send.design,** 15:17 UTC: take a fixed commit; a page of our own on a few modules is right, and smaller to read; the lane has to be made on our side, so that the key that reads it is with our agent alone, and that needs the yes that cl-1.maestro asks for. *How many messages in a minute* is not known. It is asked of cl-1.send.conductor, and is not tried out on a lane of theirs.
 
 ## Not in it
 The question to a language model on the page (cl-1.send.llm, later: a key and a bill, Dinis decides). The public vault: cl-1.rm.evidence asks him before any of his words go there.
