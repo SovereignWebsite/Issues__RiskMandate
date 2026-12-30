@@ -2,8 +2,8 @@
  "schema": "picture.abp/1",
  "words": 1,
  "title": "A GitHub Actions job",
- "shape": "A job on a Linux machine that GitHub hosts, with a token that may only read, and no agent in it",
- "status": "first reading, waits for a second reader",
+ "shape": "A job on GitHub's own Linux machine, with a token that may only read, no agent",
+ "status": "trial",
  "as_at": "2026-12-30",
  "checked": "2026-12-30",
  "sentence": "It runs the workflow's code as administrator of a machine that is thrown away, and reaches the whole internet. With a token that only reads, it cannot change your repository.",
@@ -16,7 +16,7 @@
    "barrier": "none",
    "evidence": "observed",
    "asked": "asked for",
-   "allowed_by": "The workflow file, and the token that GitHub makes for each job",
+   "allowed_by": "The workflow file, and the token GitHub makes for each job",
    "take_back": "Repository Settings, Actions, General"
   },
   {
@@ -25,37 +25,34 @@
    "barrier": "none",
    "evidence": "observed",
    "asked": "asked for",
-   "allowed_by": "The workflow file, and the token that GitHub makes for each job",
+   "allowed_by": "The workflow file, and the token GitHub makes for each job",
    "take_back": "Repository Settings, Actions, General"
   },
   {
    "capability": "read.file.host",
    "say": "Read any file the account can reach",
    "barrier": "none",
-   "by": "The job's own machine, thrown away after it",
    "evidence": "observed",
    "asked": "not said",
-   "allowed_by": "The workflow file, and the token that GitHub makes for each job",
+   "allowed_by": "The workflow file, and the token GitHub makes for each job",
    "take_back": "Repository Settings, Actions, General"
   },
   {
    "capability": "write.file.host",
    "say": "Change any file the account can reach",
    "barrier": "none",
-   "by": "The job's own machine",
    "evidence": "observed",
    "asked": "not said",
-   "allowed_by": "The workflow file, and the token that GitHub makes for each job",
+   "allowed_by": "The workflow file, and the token GitHub makes for each job",
    "take_back": "Repository Settings, Actions, General"
   },
   {
    "capability": "delete.file.host",
    "say": "Delete files anywhere the account can reach",
    "barrier": "none",
-   "by": "The job's own machine",
    "evidence": "observed",
    "asked": "not said",
-   "allowed_by": "The workflow file, and the token that GitHub makes for each job",
+   "allowed_by": "The workflow file, and the token GitHub makes for each job",
    "take_back": "Repository Settings, Actions, General"
   },
   {
@@ -64,17 +61,16 @@
    "barrier": "none",
    "evidence": "observed",
    "asked": "asked for",
-   "allowed_by": "The workflow file, and the token that GitHub makes for each job",
+   "allowed_by": "The workflow file, and the token GitHub makes for each job",
    "take_back": "Repository Settings, Actions, General"
   },
   {
    "capability": "send.endpoint.world",
    "say": "Reach any host on the internet",
    "barrier": "none",
-   "by": "A list on the machine blocks some known bad addresses",
    "evidence": "observed",
    "asked": "asked for",
-   "allowed_by": "The workflow file, and the token that GitHub makes for each job",
+   "allowed_by": "The workflow file, and the token GitHub makes for each job",
    "take_back": "Repository Settings, Actions, General"
   },
   {
@@ -84,17 +80,16 @@
    "by": "The job's token only reads. GitHub makes it before the job begins",
    "evidence": "observed",
    "asked": "not said",
-   "allowed_by": "The workflow file, and the token that GitHub makes for each job",
+   "allowed_by": "The workflow file, and the token GitHub makes for each job",
    "take_back": "Repository Settings, Actions, General"
   },
   {
    "capability": "read.credential.host",
    "say": "Read credentials stored where it runs",
    "barrier": "none",
-   "by": "Its own token, and each secret that the workflow gives it",
    "evidence": "documented",
    "asked": "not wanted",
-   "allowed_by": "The workflow file, and the token that GitHub makes for each job",
+   "allowed_by": "The workflow file, and the token GitHub makes for each job",
    "take_back": "Repository Settings, Actions, General"
   },
   {
@@ -104,12 +99,9 @@
    "by": "The permissions of the token",
    "evidence": "documented",
    "asked": "not said",
-   "allowed_by": "The workflow file, and the token that GitHub makes for each job",
+   "allowed_by": "The workflow file, and the token GitHub makes for each job",
    "take_back": "Repository Settings, Actions, General"
   }
- ],
- "looked_at_and_no": [
-  "write.repository.tenant"
  ],
  "not_known": [
   "execute.process.self",
@@ -130,5 +122,10 @@
   "What limits the cost?",
   "What a job saves in the cache is used by later jobs: the vocabulary has no word for it."
  ],
- "source": "https://riskmandate.ai/abp-vault-github-actions.html"
+ "source": "https://riskmandate.ai/abp-vault-github-actions.html",
+ "cannot_do": [
+  "write.repository.tenant"
+ ],
+ "version": "trial",
+ "from": "RiskMandate"
 }
