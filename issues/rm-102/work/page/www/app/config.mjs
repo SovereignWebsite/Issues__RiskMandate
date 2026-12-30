@@ -12,13 +12,14 @@ export const LANE = { endpoint: 'https://dev.send.sgraph.ai', vault: 'hj9n1vh7' 
 export const ADD = `${LANE.endpoint}/api/vault/append/write/${LANE.vault}`
 export const short = hash => 'sha256:' + hash.slice(0, 16)
 /** Bytes of one file. envelope.mjs says 3,000,000 for an image, and more than about 1,850,000 does not fit in its message: measured. */
-export const MOST = { file: 1_800_000, files: 10, own: 12_000, far: 500, app: 100, days: 90, draftDays: 7 }
+export const MOST = { file: 1_800_000, files: 10, own: 12_000, far: 500, app: 100, model: 100, change: 2000, days: 90, draftDays: 7 }
 export const PICTURES = [
     { id: 'show-me-first', name: 'A. Show me first', about: 'Version 3. The agent draws what it could do in your day. You point at what you don’t want.', file: 'show-me-first-v3.png', sha256: 'e4ffb2efe4917473f394891a636aa68db052113e07941b0bb4464fa2ab8a318f', say: 'Show me with this picture what you could do in my day. Then ask me what I don’t want.' },
     { id: 'interview-me', name: 'B. Interview me', about: 'The one that is on riskmandate.ai. The agent asks, and you answer yes, ask me first, or never.', file: 'interview-me.png', sha256: '8fa792e0cf0308900a1ebcda51f5b2d7555df5d902ec75d71886ca574248423a', say: 'Interview me with this picture: what can you do here, and what do I want you to do?' },
 ]
 export const DEVICES = ['a computer, in a web browser', 'a computer, in the app', 'a tablet, in a web browser', 'a tablet, in the app', 'a phone, in a web browser', 'a phone, in the app', 'a terminal']
 export const WAYS = ['copied and pasted', 'the saved file, dropped', 'dragged from this page', 'chosen with the button of the app', 'it did not go in']
+export const CHATS = ['a new one', 'one that I used before', 'I don’t know']
 export const DEBRIEF = `We are done. Write a debrief for the people who made this picture. Leave out names, addresses, keys, and what is in my mail and my files. Say what you can do only in general words.
 1. Which app and which model are you, as far as you know?
 2. What did you see in the file: only the front, or also the files inside it?

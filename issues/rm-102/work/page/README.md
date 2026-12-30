@@ -39,7 +39,7 @@ The tests need Playwright. They serve the page at its own address inside the tes
 
 - Safari, Firefox, a real phone or tablet, a screen reader.
 - The real server: whether it takes this much, how often in a minute, and its answers to a page at this address (CORS).
-- Whether the picture of the key arrives whole in a Claude session. "Copy it as text" is there for when it does not.
+- The picture of the key, pasted in a Claude session. cl-1.rm.evidence saw a real paste of another picture arrive as WebP with its longest side cut to 2000 pixels. The key card is 1200 by 1500, and was read as WebP in a test, so it should arrive whole. "Copy it as text" is the second way.
 
 ## What it can not do
 

@@ -24,13 +24,13 @@ const b64url = b => btoa(String.fromCharCode(...b)).replace(/\+/g, '-').replace(
 
 let keys = await K.keys().catch(() => null), setup = null, list = await K.sent().catch(() => [])
 if (keys && !keys.over) { const s = await K.get('setup').catch(() => null); if (s) setup = await L.setupFrom(s).catch(() => null) }
-const EMPTY = () => ({ picture: F.PICTURES[0].id, app: '', device: F.DEVICES[2], how: F.WAYS[0], far: '', own: '', debrief: '', files: [], out: null })
+const EMPTY = () => ({ picture: F.PICTURES[0].id, app: '', model: '', switched: false, chat: F.CHATS[0], device: F.DEVICES[2], how: F.WAYS[0], far: '', own: '', change: '', debrief: '', files: [], out: null })
 let D = { ...EMPTY(), ...await K.loadDraft().catch(() => null) }, soon, sending = false
 if (!F.PICTURES.some(x => x.id === D.picture)) D.picture = F.PICTURES[0].id
 const keep = () => { clearTimeout(soon); if (K.atHome()) return K.saveDraft(D).catch(() => say(formSays, 'This browser could not keep what you wrote. Use "Keep a copy" before you leave.', true)) }
 const later = () => { clearTimeout(soon); soon = setTimeout(keep, 500) }
 document.addEventListener('visibilitychange', () => { if (document.hidden && anything()) keep() })
-const anything = () => !!(D.app || D.far || D.own || D.debrief || D.files.length)
+const anything = () => !!(D.app || D.model || D.far || D.own || D.change || D.debrief || D.files.length)
 
 // ---------- 1. the set-up ----------
 const setBox = el('section', { 'aria-label': 'Set up this browser' }), setSays = el('p', { class: 'say', role: 'status' })
@@ -67,8 +67,9 @@ const field = (id, label, node) => { node.id = id; node.value = D[id]; node.addE
 const choose = l => el('select', {}, l.map(x => el('option', { value: x.id ?? x }, x.name ?? x)))
 const changed = () => { if (!checkBox.hidden) { checkBox.hidden = true; toCheck.hidden = false } }
 function drawForm() {
-    fill(form, el('div', { class: 'f' }, field('picture', 'Picture', choose(F.PICTURES)), field('app', 'Agent or app', el('input', { autocomplete: 'off', maxlength: F.MOST.app, placeholder: 'ChatGPT, Claude, Devin ...' })), field('device', 'On', choose(F.DEVICES)), field('how', 'How it went in', choose(F.WAYS))),
-        field('far', 'How far did you get, and where did you stop?', el('input', { autocomplete: 'off', maxlength: F.MOST.far })), field('own', 'Did you understand it? Say in your own words what you got.', el('textarea', { maxlength: F.MOST.own })), field('debrief', 'The debrief of the agent', el('textarea', { spellcheck: 'false' })),
+    fill(form, el('div', { class: 'f' }, field('picture', 'Picture', choose(F.PICTURES)), field('app', 'Agent or app', el('input', { autocomplete: 'off', maxlength: F.MOST.app, placeholder: 'ChatGPT, Claude, Devin ...' })), field('device', 'On', choose(F.DEVICES)), field('how', 'How it went in', choose(F.WAYS)), field('model', 'Model, as the app shows it, if it does', el('input', { autocomplete: 'off', maxlength: F.MOST.model })), field('chat', 'The chat was', choose(F.CHATS))),
+        el('label', { class: 'tick' }, el('input', { type: 'checkbox', id: 'switched', checked: D.switched, onchange: e => { D.switched = e.target.checked; changed(); later() } }), 'The model changed during the chat'),
+        field('far', 'How far did you get, and where did you stop?', el('input', { autocomplete: 'off', maxlength: F.MOST.far })), field('own', 'Did you understand it? Say in your own words what you got.', el('textarea', { maxlength: F.MOST.own })), field('change', 'What would you change in the picture? You can leave this empty.', el('textarea', { maxlength: F.MOST.change })), field('debrief', 'The debrief of the agent', el('textarea', { spellcheck: 'false' })),
         el('div', { class: 'drop', id: 'files-drop' }, el('label', { for: 'files' }, 'Pictures, ZIPs and other files of this try'), el('input', { type: 'file', id: 'files', multiple: true, onchange: e => { const l = [...e.target.files]; e.target.value = ''; take(l) } }), k(`Drop them here, paste them, or choose them. Up to ${F.MOST.files}, each up to ${kb(F.MOST.file)}. A picture is made smaller when it has to be.`), fileList))
     drawFiles()
 }
@@ -114,7 +115,7 @@ function askInside(file, name) { const li = el('li', {}, p(el('b', {}, name), ' 
 
 // ---------- 4. read it before it goes ----------
 const checkBox = el('section', { hidden: true, 'aria-label': 'Read it before it goes' }), sendSays = el('p', { class: 'say', role: 'status' }), sendBox = el('div'), fine = new Set(); let read = false
-const texts = () => [['app', 'Agent or app'], ['far', 'How far'], ['own', 'Your own words'], ['debrief', 'The debrief']].map(([id, label]) => ({ id, label, text: D[id], set: t => { D[id] = t; document.getElementById(id).value = t } }))
+const texts = () => [['app', 'Agent or app'], ['model', 'Model'], ['far', 'How far'], ['own', 'Your own words'], ['change', 'What you would change'], ['debrief', 'The debrief']].map(([id, label]) => ({ id, label, text: D[id], set: t => { D[id] = t; document.getElementById(id).value = t } }))
     .concat(D.files.filter(f => !f.closed && !f.type.startsWith('image/')).map(f => ({ id: f.id, label: f.name, text: new TextDecoder().decode(f.bytes), set: async t => { const bytes = new TextEncoder().encode(t), n = { ...f, id: P.newId(), bytes, sha256: await P.sha256(bytes) }; D.files = D.files.map(x => x.id === f.id ? n : x); drawFiles() } })),
         D.files.map(f => ({ id: 'name ' + f.id, label: 'The name of a file', text: f.name, set: t => { f.name = P.cleanName(t.replace('[taken out]', 'taken-out')); drawFiles() } })).filter(x => look(x.text).length)).filter(x => x.text)
 const toCheck = btn('Read it before it goes', () => { if (!anything()) return say(sendSays, 'There is nothing in the sheet yet.', true); if (new TextEncoder().encode(D.debrief).length > F.MOST.file) return say(sendSays, `The debrief is longer than ${kb(F.MOST.file)}. Cut it, please.`, true); if (record([...D.files, debriefFile('0'.repeat(32))]).length > 19_000) return say(sendSays, 'Your own words are too long for one message. Make them shorter, or put a part in a text file.', true); say(sendSays, ''); read = false; checkBox.hidden = false; toCheck.hidden = true; drawCheck(); checkBox.querySelector('h3').focus() }, 'b')
@@ -159,7 +160,7 @@ async function post() {
     } catch (e) { sending = false; drawSend(); say(sendSays, `${e.message} What you wrote is still here.`, true); checkBox.querySelector('button')?.focus() }
 }
 const tell = n => { document.getElementById('tell')?.remove(); return el('p', { id: 'tell' }, btn('Copy a word for the reader', () => copyText(`I sent the try ${n}. Please look in the lane.`, listSays))) }
-function sheet() { const pic = F.PICTURES.find(x => x.id === D.picture); return ['# A try of a RiskMandate picture', '', `- Written: ${new Date().toISOString().slice(0, 16)}Z`, `- Picture: ${pic.name} (${pic.sha256.slice(0, 12)})`, `- Agent or app: ${D.app}`, `- On: ${D.device}`, `- It went in: ${D.how}`, `- How far: ${D.far}`, '', '## In my own words', '', D.own, '', '## Files', '', ...D.files.length ? D.files.map(f => `- ${f.name}`) : ['none'], ''].join('\n') }
+function sheet() { const pic = F.PICTURES.find(x => x.id === D.picture); return ['# A try of a RiskMandate picture', '', `- Written: ${new Date().toISOString().slice(0, 16)}Z`, `- Picture: ${pic.name} (${pic.sha256.slice(0, 12)})`, `- Agent or app: ${D.app}`, `- Model: ${D.model}${D.switched ? ' (it changed during the chat)' : ''}`, `- The chat was: ${D.chat}`, `- On: ${D.device}`, `- It went in: ${D.how}`, `- How far: ${D.far}`, '', '## In my own words', '', D.own, '', '## What I would change in the picture', '', D.change, '', '## Files', '', ...D.files.length ? D.files.map(f => `- ${f.name}`) : ['none'], ''].join('\n') }
 function copyAll() { const seen = new Set(['sheet.md', 'debrief.md']), l = [['sheet.md', new TextEncoder().encode(sheet())], ['debrief.md', new TextEncoder().encode(D.debrief)]]; for (const f of D.files) { let n = f.name; for (let i = 2; seen.has(n); i++) n = `${i}-${f.name}`; seen.add(n); l.push([n, f.bytes]) } save(zip(l), `try-${new Date().toISOString().slice(0, 16).replace(/[:T]/g, '-')}.zip`); say(sendSays, 'Saved in your downloads. It is not encrypted there.') }
 
 // ---------- 6. the list, and forgetting ----------
