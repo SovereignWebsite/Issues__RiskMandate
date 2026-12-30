@@ -3,7 +3,7 @@
 const st={say:"never",on:true},NS="http://www.w3.org/2000/svg"
 const el=(t,o={},...k)=>{const e=document.createElement(t);for(const[a,b]of Object.entries(o||{}))if(b!=null&&b!==false)a==="click"?e.addEventListener("click",b):e.setAttribute(a,b);e.append(...k.flat().filter(x=>x!=null&&x!==false));return e}
 const icon=()=>{const s=document.createElementNS(NS,"svg"),p=document.createElementNS(NS,"path");s.setAttribute("viewBox","0 0 20 38");s.setAttribute("aria-hidden","true");p.setAttribute("d","M10 2a7 7 0 1 0 .01 0M10 16v20M10 28h6M10 34h6");s.append(p);return s}
-const K=(t=KEY.can)=>el("span",{class:"k"},icon(),t),bar=c=>el("div",{class:"bar "+(c||"")})
+const K=(t=KEY.can)=>{const[a,...b]=t.split(" ");return el("span",{class:"k"},el("span",{class:"kk"},icon(),a),b.length?" "+b.join(" "):null)},bar=c=>el("div",{class:"bar "+(c||"")})
 const SAY={yes:"Yes",ask:"Ask me first",never:"Never"},has=()=>st.on?"yes":"no"
 // The same six lists as make_picture.py in the starter picture.
 const lane=()=>st.on?{yes:"YES",ask:"ASK ME FIRST",never:"NEVER, AND IT CAN: SWITCH IT OFF"}[st.say]:st.say==="never"?"NEVER, AND IT DOES NOT HAVE IT TODAY":"WANTED, AND IT CAN NOT"

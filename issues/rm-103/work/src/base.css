@@ -15,6 +15,7 @@ a{color:var(--green)}[hidden]{display:none!important}
 /* The key: the same words, in the same gold, in every place. Nothing else on a page is gold. */
 .k{background:var(--key);color:var(--text);font-weight:700;border-radius:6px;padding:3px 8px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
 .k svg{width:.62em;height:1.1em;fill:none;stroke:var(--gold);stroke-width:3;vertical-align:-.2em;margin-right:.4em}
+.kk{white-space:nowrap}
 /* the places where the line stands */
 .art{background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden;box-shadow:0 10px 28px rgba(13,13,12,.07);max-width:560px}
 .bar{height:9px;border-radius:5px;background:var(--border)}.bar.s{width:46%}.bar.m{width:72%}
