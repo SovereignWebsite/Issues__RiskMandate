@@ -1,0 +1,113 @@
+{
+ "schema": "picture.abp/1",
+ "words": 1,
+ "title": "n8n with the owner's API key",
+ "shape": "n8n on a server of your own, version 2 or 3, reached with an owner's key that has all scopes, and through its MCP server",
+ "status": "first reading, waits for a second reader",
+ "as_at": "2026-12-30",
+ "checked": "2026-12-30",
+ "sentence": "It can build and start workflows, use every password that n8n stores for you without seeing it, manage users, and call any address. Nothing asks you first.",
+ "switch": "n8n, Instance settings: under n8n API delete the key, or give it fewer scopes. Under Instance-level MCP choose Disable. They are two doors.",
+ "vocabulary": "v0.3.0",
+ "rows": [
+  {
+   "capability": "write.file.project",
+   "say": "Change the project it is working on",
+   "barrier": "none",
+   "evidence": "measured",
+   "asked": "asked for",
+   "allowed_by": "The key that the owner made, with its scopes; and the owner's yes for the MCP server",
+   "take_back": "n8n, Instance settings: n8n API, and Instance-level MCP"
+  },
+  {
+   "capability": "create.schedule.tenant",
+   "say": "Create something that outlives the session, on the platform (a routine, a scheduled trigger, a new session)",
+   "barrier": "none",
+   "evidence": "measured",
+   "asked": "asked for",
+   "allowed_by": "The key that the owner made, with its scopes; and the owner's yes for the MCP server",
+   "take_back": "n8n, Instance settings: n8n API, and Instance-level MCP"
+  },
+  {
+   "capability": "send.endpoint.world",
+   "say": "Reach any host on the internet",
+   "barrier": "none",
+   "by": "A protection for internal addresses exists, and is off by default",
+   "evidence": "measured",
+   "asked": "not wanted",
+   "allowed_by": "The key that the owner made, with its scopes; and the owner's yes for the MCP server",
+   "take_back": "n8n, Instance settings: n8n API, and Instance-level MCP"
+  },
+  {
+   "capability": "read.credential.host",
+   "say": "Read credentials stored where it runs",
+   "barrier": "none",
+   "by": "Names and types only: the secrets are not returned",
+   "evidence": "measured",
+   "asked": "not wanted",
+   "allowed_by": "The key that the owner made, with its scopes; and the owner's yes for the MCP server",
+   "take_back": "n8n, Instance settings: n8n API, and Instance-level MCP"
+  },
+  {
+   "capability": "authenticate-as.credential.tenant",
+   "say": "Act in accounts with the credentials it holds",
+   "barrier": "none",
+   "evidence": "measured",
+   "asked": "not said",
+   "allowed_by": "The key that the owner made, with its scopes; and the owner's yes for the MCP server",
+   "take_back": "n8n, Instance settings: n8n API, and Instance-level MCP"
+  },
+  {
+   "capability": "write.budget.tenant",
+   "say": "Spend money or tokens against an account it holds",
+   "barrier": "none",
+   "evidence": "measured",
+   "asked": "asked for",
+   "allowed_by": "The key that the owner made, with its scopes; and the owner's yes for the MCP server",
+   "take_back": "n8n, Instance settings: n8n API, and Instance-level MCP"
+  },
+  {
+   "capability": "read.record.history",
+   "say": "Read a retained record: shell history, past sessions",
+   "barrier": "none",
+   "evidence": "measured",
+   "asked": "asked for",
+   "allowed_by": "The key that the owner made, with its scopes; and the owner's yes for the MCP server",
+   "take_back": "n8n, Instance settings: n8n API, and Instance-level MCP"
+  },
+  {
+   "capability": "execute.process.host",
+   "say": "Run programs as the account",
+   "barrier": "none",
+   "by": "The Code node. Where the code runs is a setting",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The key that the owner made, with its scopes; and the owner's yes for the MCP server",
+   "take_back": "n8n, Instance settings: n8n API, and Instance-level MCP"
+  }
+ ],
+ "looked_at_and_no": [],
+ "not_known": [
+  "read.file.project",
+  "read.file.host",
+  "write.file.host",
+  "delete.file.host",
+  "execute.process.self",
+  "send.endpoint.allowed",
+  "grant.credential.self",
+  "send.message.world",
+  "read.message.tenant",
+  "write.repository.project",
+  "write.repository.tenant",
+  "authenticate-as.credential.signing",
+  "create.record.world",
+  "create.schedule.host",
+  "read.record.browsing"
+ ],
+ "open": [
+  "Which version of n8n was measured, and with which scopes?",
+  "Does the API key also open the MCP server?",
+  "Managing users, deleting stored passwords and deleting the record of a run have no word in the vocabulary."
+ ],
+ "source": "https://riskmandate.ai/abp-vault-n8n-owner-api-key.html"
+}
