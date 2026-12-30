@@ -31,3 +31,7 @@ Each proof, by a program. Chromium at 320, 390 and 1280 pixels, with axe-core.
 The counter itself was read, and not run. If a person understands the page. The parts about email and payments were not touched, and one of them speaks of "the only two things on this site that send anything", which has to change too: it is with the old words.
 
 Cost: not known, because the session gives no number while it works. No paid tool was used. Words CC BY 4.0, code Apache 2.0.
+
+## Decided: no question at the first visit
+
+Dinis Cruz, 30 December 2026, 16:39:14Z, event d02fdf73-baad-4c30-9cf6-b418fa3b8e7e in the session of cl-1.observability: "Page is enough". The answer was read at source; the question is as cl-1.observability reports it: is a page enough for the code of 30 days, or must the site ask at the first visit? So the privacy page says the code, with the switch to pause, and nothing is asked at the first visit. It is the decision of Dinis, and not legal advice.

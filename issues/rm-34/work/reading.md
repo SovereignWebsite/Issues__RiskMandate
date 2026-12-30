@@ -34,3 +34,9 @@ The version that is here now is [15780bc](https://github.com/SovereignWebsite/Si
 ## Corrected
 
 The version that is here now is [1aa5e88](https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/1aa5e88/site/factory/dinis-cruz/cl-1/observability/rm-34-counting-design.md), SHA-256 f1f1ea81b51f67120d245fbc9fd9bf7b8e5a1f6d0ee771bc4ef13d4fde6da12d. Three corrections, found by cl-1.rm.site@dinis in rm-36: visits with Do Not Track or Pause are in no number; the note at leaving a page is listed; and the note about a sent message carries no random code. If a visitor has to be asked first, by the rules of the UK and the EU, is open.
+
+## No question at the first visit
+
+Dinis Cruz, 30 December 2026, 16:39:14Z, event d02fdf73-baad-4c30-9cf6-b418fa3b8e7e in the session of cl-1.observability: "Page is enough". The answer was read at source; the question is as cl-1.observability reports it: is a page enough for the code of 30 days, or must the site ask at the first visit? So the privacy page says the code, with the switch to pause, and nothing is asked at the first visit. It is the decision of Dinis, and not legal advice.
+
+The design with this in it is [e9a239f](https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/e9a239f/site/factory/dinis-cruz/cl-1/observability/rm-34-counting-design.md). The copy here is older.
