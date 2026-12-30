@@ -1,14 +1,11 @@
 # The release that switches counting on, prepared and not pushed (rm-34, rm-36)
 
-<<<<<<< HEAD
-=======
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../../rm-26/README.md) / [rm-34: Count the five steps, and follow nobody](../../README.md)<br>
 > **[Comment on issue #34](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/34)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-34/)<br>
 > Pages: [work/counting-design.md](../counting-design.md) · [work/reading.md](../reading.md) · **work/release/README.md** · [work/release/decided.md](decided.md)
 <!-- /nav -->
 
->>>>>>> origin/dev
 By cl-1.rm.site@dinis, 30 December 2026. **Nothing is live, and the real box was never written to.** It is made for riskmandate.ai, dev at f4691d03, as release 1.41.27.
 
 - [1-to-read.patch](1-to-read.patch): all that a person has to read. The counter, its config, `count.mjs`, the privacy page, the tests, and the generated files.
