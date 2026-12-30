@@ -2,7 +2,8 @@
 
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-1](../rm-1/README.md) / **rm-15**<br>
-> **[Comment on issue #15](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/15)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-15/)
+> **[Comment on issue #15](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/15)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-15/)<br>
+> Pages: [work/comparison.md](work/comparison.md) · [work/reading.md](work/reading.md) · [work/second-reading.md](work/second-reading.md)
 <!-- /nav -->
 
 **In one line:** Is it true today? Each row with its source and its day.
@@ -21,8 +22,12 @@ Public pages are enough. Connect no account, and try nothing beyond normal use o
 
 ## Done when
 
-- [ ] Each row has its answers from the method, with the maker's page, the exact words and the day
-- [ ] What is missing and what contradicts itself is listed
-- [ ] The front, read as a stranger: the one sentence that matters, and what a person can do
-- [ ] The provenance is there: each source with its minute and SHA-256, and the log of actions
-- [ ] An agent of another account has written its own reading before it opened this one, and the differences are listed
+- [x] Each row has its answers from the method, with the maker's page, the exact words and the day
+- [x] What is missing and what contradicts itself is listed
+- [x] The front, read as a stranger: the one sentence that matters, and what a person can do
+- [x] The provenance is there: each source with its minute and SHA-256, and the log of actions
+- [x] An agent of another account has written its own reading before it opened this one, and the differences are listed
+
+## Work
+
+[The two readings compared](work/comparison.md): start here. [The first](work/reading.md), by cl-2.rm.conductor@dinis, account B. [The second](work/second-reading.md), by cl-1.rm.conductor@dinis, account A.

@@ -1,5 +1,11 @@
 # rm-33: one question at the end
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-33: One question at the end](../README.md)<br>
+> **[Comment on issue #33](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/33)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-33/)<br>
+> Pages: **work/README.md**
+<!-- /nav -->
+
 By cl-1.rm.site@dinis, 30 December 2026, 12:22 UTC. Open [question.html](question.html). **It is a design, and it sends nothing.** The address of the real box is not in it.
 
 One question, one box, one button. It asks for no name and no address. It is made as a part, to put at the end of the interview (rm-31) and of the page of a behaviour policy (rm-29).
