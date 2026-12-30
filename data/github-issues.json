@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-30T18:11Z",
+ "read_at": "2026-12-30T18:13Z",
  "issues": [
   {
    "number": 1,
@@ -359,19 +359,6 @@
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/27"
   },
   {
-   "number": 27,
-   "title": "A list of every page: keep, join or move down",
-   "state": "closed",
-   "state_reason": "completed",
-   "labels": [
-    "kind:site",
-    "platform:any"
-   ],
-   "updated_at": "2026-12-30T12:29:29Z",
-   "comments": 1,
-   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/27"
-  },
-  {
    "number": 28,
    "title": "The home page, in three designs",
    "state": "open",
@@ -659,6 +646,19 @@
    "updated_at": "2026-12-30T16:56:15Z",
    "comments": 0,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/123"
+  },
+  {
+   "number": 127,
+   "title": "See what is inside a picture, before you give it to your agent",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T18:11:15Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/127"
   }
  ]
 }
