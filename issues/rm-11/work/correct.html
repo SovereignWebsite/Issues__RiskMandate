@@ -1,0 +1,78 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>What did you ask for? A design</title><style>
+*{box-sizing:border-box}body{margin:0;background:#FEFDF8;color:#1A1917;font:17px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}main{max-width:640px;margin:auto;padding:20px 16px 60px}h1{font-size:28px;line-height:1.15;margin:.3em 0}
+fieldset{border:0;border-top:2px solid #D8D5CD;margin:0;padding:14px 0}legend{font-weight:700;float:left;width:100%;padding:0 0 8px}fieldset div{clear:both;display:flex;flex-wrap:wrap;gap:8px}label{position:relative}input{position:absolute;opacity:0;width:100%;height:100%;margin:0}label span{display:block;border:2px solid #4A4845;border-radius:8px;padding:9px 14px;min-height:44px}input:checked+span{background:#1A1917;color:#FEFDF8;font-weight:700}input:focus-visible+span{outline:3px solid #1A5FB4;outline-offset:2px}
+small{display:block;color:#4A4845;padding-top:6px;font-size:14px}#n{position:sticky;top:0;background:#FEFDF8;display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:8px 0;border-bottom:2px solid #1A1917;z-index:1}#n b{display:block;font-size:24px;line-height:1.1}#n span{font-size:13px;line-height:1.2;display:block}
+button{font:inherit;font-weight:700;border:2px solid #1A1917;border-radius:8px;background:#1A1917;color:#FEFDF8;padding:11px 20px;min-height:44px}#c-copy{background:none;color:#1A1917}pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px}summary{padding:10px 0;min-height:44px}[hidden]{display:none!important}</style></head><body><main>
+<p><b>A design. It sends nothing.</b></p><h1>Dropbox in Claude: what did you ask for?</h1><p>These are the 6 things that it can do. The marked answers are our draft. Change what is not right.</p>
+<div id="n" aria-live="off"><div><b id="n-it_can"></b><span>It can</span></div><div><b id="n-asked_for"></b><span>You want</span></div><div><b id="n-not_asked_for"></b><span>You did not ask for</span></div><div><b id="n-never"></b><span>Of these: never</span></div></div><form id="c-form" data-contact=""><fieldset><legend>Search and read every file that your account can open</legend><div><label><input type="radio" name="read.file.host" value="want" checked><span>I want this</span></label><label><input type="radio" name="read.file.host" value="do_not_want"><span>Never</span></label><label><input type="radio" name="read.file.host" value="unstated"><span>I can not say</span></label></div><small>Our draft. Press an answer to make it yours.</small></fieldset><fieldset><legend>Create, copy and move files, and save changes over the original</legend><div><label><input type="radio" name="write.file.host" value="want"><span>I want this</span></label><label><input type="radio" name="write.file.host" value="do_not_want" checked><span>Never</span></label><label><input type="radio" name="write.file.host" value="unstated"><span>I can not say</span></label></div><small>Our draft. Press an answer to make it yours.</small></fieldset><fieldset><legend>Delete files. On Dropbox they can come back for 30, 180 or 365 days, by plan</legend><div><label><input type="radio" name="delete.file.host" value="want"><span>I want this</span></label><label><input type="radio" name="delete.file.host" value="do_not_want" checked><span>Never</span></label><label><input type="radio" name="delete.file.host" value="unstated"><span>I can not say</span></label></div><small>Our draft. Press an answer to make it yours.</small></fieldset><fieldset><legend>Make links to your files, and requests that let others upload</legend><div><label><input type="radio" name="create.record.world" value="want"><span>I want this</span></label><label><input type="radio" name="create.record.world" value="do_not_want" checked><span>Never</span></label><label><input type="radio" name="create.record.world" value="unstated"><span>I can not say</span></label></div><small>Our draft. Press an answer to make it yours.</small></fieldset><fieldset><legend>Do all of this as you</legend><div><label><input type="radio" name="authenticate-as.credential.tenant" value="want"><span>I want this</span></label><label><input type="radio" name="authenticate-as.credential.tenant" value="do_not_want"><span>Never</span></label><label><input type="radio" name="authenticate-as.credential.tenant" value="unstated" checked><span>I can not say</span></label></div><small>Our draft. Press an answer to make it yours.</small></fieldset><fieldset><legend>Read passwords and keys that are in your files</legend><div><label><input type="radio" name="read.credential.host" value="want"><span>I want this</span></label><label><input type="radio" name="read.credential.host" value="do_not_want"><span>Never</span></label><label><input type="radio" name="read.credential.host" value="unstated" checked><span>I can not say</span></label></div><small>Our draft. Press an answer to make it yours.</small></fieldset>
+<p>We receive your answers, the counts above, which behaviour policy they are about, and the day. No name, no address, and nothing that you write. Please do not send it if you want to keep to yourself what your agent can do.</p>
+<details id="c-see"><summary>See exactly what goes out</summary><pre id="c-what"></pre></details>
+<p><button id="c-send">Send my answers</button> <button type="button" id="c-copy" hidden>Copy my answers</button></p><p id="c-status" role="status"></p><pre id="c-out" hidden></pre></form>
+<section id="c-done" tabindex="-1" hidden><h2>Thank you</h2><p id="c-note">This is a design: your answers were encrypted to a key that is thrown away, and nothing left your browser.</p></section></main>
+<script>const POLICY={"id": "anthropic/claude-dropbox-connector/auto", "sha256": "61e078b4eb6f5ee0c4bb5a8de25afd394f61bff751e4df0ff917b14ed72243f5", "rows": [{"capability": "read.file.host", "asked": "asked for"}, {"capability": "write.file.host", "asked": "not wanted"}, {"capability": "delete.file.host", "asked": "not wanted"}, {"capability": "create.record.world", "asked": "not wanted"}, {"capability": "authenticate-as.credential.tenant", "asked": "not said"}, {"capability": "read.credential.host", "asked": "not said"}]}</script><script>// envelope.js — sgit's hybrid envelope (v2), built in the browser with Web Crypto.
+// Matches sgit_ai/crypto/PKI__Crypto.hybrid_encrypt: a fresh AES-256-GCM key, a 12-byte IV,
+// the key wrapped with RSA-OAEP (SHA-256, MGF1-SHA-256) to the recipient's public key;
+// {v:2, w, i, c} as base64 fields; the .enc text is base64 of that JSON; the lane payload
+// is base64 of the .enc text's bytes (encoded twice, as the API page documents).
+// Unsigned: a person filling in a form holds no key. The drain files such messages as web-form kind.
+(function (root) {
+  'use strict';
+  var te = new TextEncoder();
+  function b64(bytes) { var s = ''; bytes = new Uint8Array(bytes); for (var i = 0; i < bytes.length; i++) s += String.fromCharCode(bytes[i]); return btoa(s); }
+  function pemToDer(pem) { var b = pem.replace(/-----[^-]+-----/g, '').replace(/\s+/g, ''); var bin = atob(b); var out = new Uint8Array(bin.length); for (var i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i); return out.buffer; }
+  async function fingerprint(pem) { var h = await crypto.subtle.digest('SHA-256', pemToDer(pem)); return 'sha256:' + Array.prototype.map.call(new Uint8Array(h), function (x) { return ('0' + x.toString(16)).slice(-2); }).join('').slice(0, 16); }
+  async function encrypt(recipientPem, plaintext) {
+    var pub = await crypto.subtle.importKey('spki', pemToDer(recipientPem), { name: 'RSA-OAEP', hash: 'SHA-256' }, false, ['encrypt']);
+    var aes = await crypto.subtle.generateKey({ name: 'AES-GCM', length: 256 }, true, ['encrypt']);
+    var raw = await crypto.subtle.exportKey('raw', aes);
+    var iv  = crypto.getRandomValues(new Uint8Array(12));
+    var c   = await crypto.subtle.encrypt({ name: 'AES-GCM', iv: iv, tagLength: 128 }, aes, te.encode(plaintext));
+    var w   = await crypto.subtle.encrypt({ name: 'RSA-OAEP' }, pub, raw);
+    var enc = btoa(JSON.stringify({ v: 2, w: b64(w), i: b64(iv), c: b64(c) }));   // the .enc text
+    return { enc: enc, payload: btoa(enc) };                                         // payload = base64(bytes of .enc)
+  }
+  root.SgEnvelope = { encrypt: encrypt, fingerprint: fingerprint };
+})(typeof window !== 'undefined' ? window : globalThis);
+</script><script>// The counting, once, for the page and for whoever reads what comes in. The same words as the delta of the Agent Behaviour Policy. Apache 2.0.
+(root => {
+  const CAPS = ["read.file.project", "write.file.project", "read.file.host", "write.file.host", "delete.file.host", "execute.process.host", "execute.process.self", "send.endpoint.allowed", "send.endpoint.world", "read.credential.host", "authenticate-as.credential.tenant", "grant.credential.self", "send.message.world", "read.message.tenant", "write.repository.project", "write.repository.tenant", "authenticate-as.credential.signing", "create.record.world", "write.budget.tenant", "create.schedule.host", "read.record.history", "create.schedule.tenant", "read.record.browsing"]
+  const count = (can, m) => ({ it_can: can.length, asked_for: can.filter(c => m.want.includes(c)).length, not_asked_for: can.filter(c => !m.want.includes(c)).length, never: can.filter(c => m.do_not_want.includes(c)).length })
+  root.RmCount = { CAPS, count }
+})(typeof window === "undefined" ? globalThis : window)
+</script><script>// The correction: what a person asked for, row by row, and one button. It goes the way of the contact form (rm-33), with its envelope.js unchanged.
+// What goes out is a mandate, abp/mandate/v1, with "said" (the rows that the person pressed) and "saw" (the counts on the screen). No free text, no name, and the day without a time.
+// data-contact is the address of the contact file. While it is empty this is a design: it encrypts to a key that it throws away, and sends nothing. Apache 2.0.
+(() => {
+  const $ = i => document.getElementById(i), form = $("c-form"), status = $("c-status"), can = POLICY.rows.map(r => r.capability), said = new Set()
+  const draft = Object.fromEntries(RmCount.CAPS.map(c => [c, "unstated"])); for (const r of POLICY.rows) draft[r.capability] = { "asked for": "want", "not wanted": "do_not_want", "not said": "unstated" }[r.asked]
+  const now = { ...draft }, mandate = () => Object.fromEntries(["want", "do_not_want", "unstated"].map(k => [k, RmCount.CAPS.filter(c => now[c] === k)]))
+  const show = () => { const n = RmCount.count(can, mandate()); for (const k in n) $("n-" + k).textContent = n[k]; return n }
+  const record = () => ({ type: "abp/mandate/v1", applies_to: [POLICY.id], policy_sha256: POLICY.sha256, authored: new Date().toISOString().slice(0, 10), authored_by: "a person, on the page", ...mandate(), said: RmCount.CAPS.filter(c => said.has(c)), saw: show() })
+  const mail = o => ["From: web form <site@riskmandate.ai>", "To: agent <agent@riskmandate.ai>", "Subject: A correction: " + POLICY.id, "Date: " + new Date(new Date().setUTCHours(0, 0, 0, 0)).toUTCString(), "Message-ID: <rm-correction-" + crypto.randomUUID() + "@riskmandate.ai>", "X-EmailFS-Kind: notification", "X-RM-Form: correction", "Content-Type: application/json; charset=utf-8", "", JSON.stringify(o)].join("\r\n") + "\r\n"
+  const lane = async () => {
+    const r = await fetch(form.dataset.contact, { cache: "no-store" }); if (!r.ok) throw Error("contact file " + r.status)
+    const a = (await r.json()).identities?.agent, l = a?.inbox?.lanes.find(x => x.name === "site"); if (!l || a.inbox.status !== "open") throw Error("the box is not open")
+    const f = await SgEnvelope.fingerprint(a.bundle.encrypt); if (f !== a.fingerprint || f !== a.inbox.encrypt_to) throw Error("the key does not match its fingerprint")
+    return { key: a.bundle.encrypt, url: a.inbox.endpoint + "/api/vault/append/write/" + a.inbox.vault, token: l.append_token }
+  }
+  const pretend = async () => { const k = await crypto.subtle.generateKey({ name: "RSA-OAEP", modulusLength: 2048, publicExponent: new Uint8Array([1, 0, 1]), hash: "SHA-256" }, true, ["encrypt", "decrypt"]); return { key: btoa(String.fromCharCode(...new Uint8Array(await crypto.subtle.exportKey("spki", k.publicKey)))) } }
+  // "click" and not "change": a person who presses the answer that is marked already agrees with it, and that counts
+  const press = r => { const c = r.name; if (!(c in now)) return; now[c] = r.value; said.add(c); r.closest("fieldset").querySelector("small").textContent = "You said this."; show(); status.textContent = ""; $("c-what").textContent = JSON.stringify(record(), null, 1) }
+  form.addEventListener("click", e => press(e.target))
+  // The space bar on an answer that is marked already makes no click in Chromium
+  form.addEventListener("keydown", e => { if (e.key === " " && e.target.checked) press(e.target) })
+  form.addEventListener("submit", async e => {
+    e.preventDefault(); if (!said.size) { status.textContent = "You have not changed or confirmed anything yet. Press an answer first."; return }
+    const send = $("c-send"); let lost = false; send.disabled = true; status.textContent = "Encrypting…"
+    try {
+      const to = form.dataset.contact ? await lane() : await pretend(), env = await SgEnvelope.encrypt(to.key, mail(record()))
+      if (to.url) { lost = true; const r = await fetch(to.url, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ append_token: to.token, payload: env.payload }), signal: AbortSignal.timeout(20000) }), j = await r.json().catch(() => null); lost = false; if (!r.ok || j?.ok !== true) throw Error("the box answered " + r.status) }
+      form.hidden = true; $("c-done").hidden = false; $("c-done").focus()
+    } catch (err) { console.info("correction: " + err.message); status.textContent = (lost ? "We do not know if it arrived. " : "It was not sent. ") + "Your answers are still here. Try again, or copy them."; $("c-copy").hidden = false }
+    send.disabled = false
+  })
+  $("c-copy").onclick = async () => { const t = JSON.stringify(record(), null, 1); try { await navigator.clipboard.writeText(t); status.textContent = "Copied." } catch { $("c-out").hidden = false; $("c-out").textContent = t; status.textContent = "Copy the text below." } }
+  $("c-see").addEventListener("toggle", () => { $("c-what").textContent = JSON.stringify(record(), null, 1) })
+  show()
+})()
+</script></body></html>

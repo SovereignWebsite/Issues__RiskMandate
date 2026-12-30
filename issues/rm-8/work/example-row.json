@@ -1,0 +1,30 @@
+{
+ "_example": "One row of the published policy dropbox-mcp, before and after. No published file is changed",
+ "before": {
+  "capability": "delete.file.host",
+  "barrier": "boundary",
+  "control": "files.content.write"
+ },
+ "after": {
+  "capability": "delete.file.host",
+  "asks": "a-program",
+  "barrier": "setting",
+  "control": "Claude's check in Auto. The switch is in Tool permissions",
+  "allowed_by": "The consent at Dropbox: files.content.write",
+  "take_back": "dropbox.com, Settings, Apps, Disconnect",
+  "sources": [
+   {
+    "page": "https://help.dropbox.com/integrations/connect-dropbox-mcp-server",
+    "read": "2026-12-30T12:20Z"
+   },
+   {
+    "page": "https://help.dropbox.com/delete-restore/recover-deleted-files-folders",
+    "read": "2026-12-30T12:20Z"
+   },
+   {
+    "page": "https://claude.com/docs/cowork/safety.md",
+    "read": "2026-12-30T12:20Z"
+   }
+  ]
+ }
+}

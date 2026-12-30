@@ -1,12 +1,12 @@
 diff --git a/.claude/onboarding/01-map.md b/.claude/onboarding/01-map.md
-index 2755b3ae..03d75ddb 100644
+index 2755b3ae..37e22b2e 100644
 --- a/.claude/onboarding/01-map.md
 +++ b/.claude/onboarding/01-map.md
 @@ -59,6 +59,7 @@ needed.
  | Stories | `site/stories/` (in *Reading*, with Articles): `index.html`, `<slug>.html`, their twins, `images/`, and the data `cast.json`, `<slug>.json`, `board.json` | **generated** by `build-stories.mjs` from the JSON; the old flat addresses (`stories.html`, `story-*.html`) are redirect stubs. Brief D29; `architecture__the-stories-vault-…` |
  | OWASP (superseded) | `site/owasp/` (off the menu since v1.40.1, every page carries a *superseded* banner from `project.json → superseded`; the proposal moved to the Open Security Summit, `open-security-summit.html`): `index.html`, `charter`, `riskmandate`, `contributions`, `ecosystem`, `lessons`, `application`, `tracker`, their twins; the record `project.json`; `contribution-inventory.csv` | **generated** by `build-owasp.mjs` from `docs/owasp/pages/<slug>.html` (bodies with `<!--owasp:name-->` placeholders) and `project.json`. Briefs D30, D31; `direction__owasp-agent-behaviour-policies.md` |
  | Try it | `try-it.html` (top-level, between Pricing and Articles) | hand-authored. The free step below the store's ladder: the four-step, thirteen-prompt workflow a person runs in their own assistant, hosted at [abp.sgit.ai/gmail](https://abp.sgit.ai/gmail/index.html). Says before the reader finds out that the result is a self report. `direction__the-next-phase-is-users.md` |
-+| The starter picture | `what-can-your-agent-do.html` (public, unlisted, not on the home page: the lead, 30 December 2026), `site/assets/starter/riskmandate-starter.png` | hand-authored; the keys, the short talk, the size and the SHA-256 are written into it by `build-starter.mjs` from the ZIP inside the picture. A new picture: replace the file, run `build-starter.mjs`, then `generate.mjs`. If its front changed, look at `.wa-art` in the page's CSS, which shows only the drawings |
++| The starter picture | `what-can-your-agent-do.html` (public, unlisted, not on the home page: the lead, 30 December 2026), `site/assets/starter/riskmandate-starter.png` | hand-authored; the keys, the short talk, the size and the SHA-256 are written into it by `build-starter.mjs` from the ZIP inside the picture. A new picture: replace the file, write its SHA-256 in the script (it stops on any other), run `build-starter.mjs`, then `generate.mjs`. If its front changed, look at `.wa-art` in the page's CSS, which shows only the drawings |
  | Articles | `articles.html` (top-level), `article-<slug>.html` (unlisted, group *Articles*) | hand-authored, scaffolded with `new-page.mjs` from `insure-a-program.html`. One argument per page, built on one deployment shape's behaviour policy and linking to it; every claim sourced and dated; the queue of unwritten ones is listed on the index, marked *not written*; `article-abp-for-chatgpt-dots.html` (30 Sept: OpenAI's dots as the case for an ABP, documented from eight vendor pages) |
  | Summit | `summit.html`, `summit-booth.html` (private) | hand-authored |
  | More | `lab` (the Lab moved here from the top level in v1.19.0), `questions`, `briefs` (the register page), `work`, `work-abp-power-user`, `library`, `partners`, `business-cases` and `owasp-graph` (Insurance group; cases are `business-case-<slug>`, commercial drafts private; the OWASP graph is `site/business-case/owasp/graph.json`), `uk-support` (the UK support register, rendered from `uk-support.json`), `feedback`, `brand`, `admin/` (a `link` entry: a folder, not a page) | hand-authored |
@@ -29,10 +29,10 @@ index 2755b3ae..03d75ddb 100644
  ## CI (`.github/workflows/ci-pipeline.yml`)
 diff --git a/scripts/site/build-starter.mjs b/scripts/site/build-starter.mjs
 new file mode 100644
-index 00000000..15a05a01
+index 00000000..8d8262b6
 --- /dev/null
 +++ b/scripts/site/build-starter.mjs
-@@ -0,0 +1,83 @@
+@@ -0,0 +1,87 @@
 +// build-starter.mjs — what-can-your-agent-do.html says what the starter picture says.
 +//
 +//   node scripts/site/build-starter.mjs           write the derived regions of the page
@@ -41,7 +41,8 @@ index 00000000..15a05a01
 +// site/assets/starter/riskmandate-starter.png is a picture and a ZIP in one file. It is the only
 +// source for three things on the page: the keys with what could happen and how to stop it, the
 +// four questions of the short talk, and the SHA-256 and size of the file. A new picture is one
-+// change: put it at that path, run this, then generate.mjs. The rest of the page is hand-written.
++// change: put it at that path with its SHA-256 in EXPECTED below, run this, then generate.mjs. Any
++// other file at that path stops the build. The rest of the page is hand-written.
 +
 +import { readFileSync, writeFileSync } from 'node:fs';
 +import { createHash }                  from 'node:crypto';
@@ -49,11 +50,12 @@ index 00000000..15a05a01
 +import { dirname, join, resolve }      from 'node:path';
 +import { fileURLToPath }               from 'node:url';
 +
-+const SITE    = join(resolve(dirname(fileURLToPath(import.meta.url)), '../..'), 'site');
-+const PICTURE = join(SITE, 'assets/starter/riskmandate-starter.png');
-+const PAGE    = join(SITE, 'what-can-your-agent-do.html');
-+const TALK    = ['mail.read', 'mail.send', 'files.share', 'later.schedule'];
-+const FIRST   = 'mail';   // the key that is open when the page loads
++const SITE     = join(resolve(dirname(fileURLToPath(import.meta.url)), '../..'), 'site');
++const PICTURE  = join(SITE, 'assets/starter/riskmandate-starter.png');
++const PAGE     = join(SITE, 'what-can-your-agent-do.html');
++const EXPECTED = '8fa792e0cf0308900a1ebcda51f5b2d7555df5d902ec75d71886ca574248423a';
++const TALK     = ['mail.read', 'mail.send', 'files.share', 'later.schedule'];
++const FIRST    = 'mail';   // the key that is open when the page loads
 +
 +// One file out of the ZIP at the end of the picture, found through its central directory. The
 +// directory's offsets may or may not count the picture in front of the ZIP, so work out by how much.
@@ -89,6 +91,8 @@ index 00000000..15a05a01
 +
 +function build(page) {
 +  const png  = readFileSync(PICTURE);
++  const sha  = createHash('sha256').update(png).digest('hex');
++  if (sha !== EXPECTED) throw new Error(`another picture: ${sha}, and not ${EXPECTED}`);
 +  const sets = JSON.parse(unzip(png, 'templates/tool-sets.json')).sets;
 +  const rows = new Map(sets.flatMap((s) => s.rows).map((r) => [r.id, r]));
 +  const talk = TALK.map((id) => {
@@ -103,7 +107,7 @@ index 00000000..15a05a01
 +  };
 +  page = put(page, '<!-- starter:keys -->', '<!-- /starter:keys -->', keys(sets));
 +  page = put(page, '<!-- starter:file -->', '<!-- /starter:file -->',
-+             `<code>${createHash('sha256').update(png).digest('hex')}</code> (PNG, ${Math.round(png.length / 1024)} KB)`);
++             `<code>${sha}</code> (PNG, ${Math.round(png.length / 1024)} KB)`);
 +  return put(page, '/* starter:talk */', '/* /starter:talk */',
 +             `RM.data.talk=${JSON.stringify(talk).replace(/</g, '\\u003c')};`);
 +}
@@ -145,7 +149,7 @@ index 590336d5..09c367b6 100644
      <li><a href="/uk-support.html">UK support, in the open</a></li>
      <li><a href="/interview-founder-marketing.html">RiskMandate — Half an hour of your advice, by voice</a></li>
 diff --git a/site/admin/agents/01-map/index.html b/site/admin/agents/01-map/index.html
-index f3a1dc29..0c47a8b6 100644
+index f3a1dc29..b1afb961 100644
 --- a/site/admin/agents/01-map/index.html
 +++ b/site/admin/agents/01-map/index.html
 @@ -33,13 +33,13 @@
@@ -153,7 +157,7 @@ index f3a1dc29..0c47a8b6 100644
  <p>Brief naming: <code>&lt;kind&gt;__&lt;slug&gt;.md</code> with kind one of <code>direction</code>, <code>architecture</code>, <code>implementation</code>, <code>review</code>, <code>research</code>, <code>summit</code>, <code>vaults</code>, <code>process</code>. Header block: date, author <code>@website-agent</code>, trigger, what it reads against. Numbered sections. End with what it does not settle, or decisions needed.</p>
  <h2 id="the-site-site-by-family">The site (<code>site/</code>), by family</h2>
 -<div class="tablewrap"><table><thead><tr><th>Family</th><th>Files</th><th>Source of truth</th></tr></thead><tbody><tr><td>Rules</td><td><code>site/rules/</code> (unlisted, linked first from <code>try-it.html</code>): <code>index.html</code>, <code>method.html</code>, one page per rule, <code>sets/&lt;agent&gt;.md</code>, and the data <code>&lt;slug&gt;.json</code></td><td><strong>generated</strong> by <code>build-rules.mjs</code> from the JSON, the vocabulary and the vault grants; edit the JSON, never the pages</td></tr><tr><td>Review pages</td><td><code>home-diff.html</code> (private): the home page now and proposed, side by side, slider and four steps, with A/B/C/D questions and feedback sent encrypted to the review vault <code>ao0lynta</code> (lane file <code>assets/review/lane.json</code>, read with <code>scripts/review/read-feedback.mjs</code> and <code>REVIEW_KEY</code>); screenshots and marks in <code>assets/review/home-diff/</code>, generated by <code>scripts/review/capture-home-diff.mjs</code> (run with a local server). The page's code is <code>assets/review/{envelope,identity,review}.js</code> and <code>review.css</code>; its body is <code>scripts/review/home-diff/body.html</code>, built with <code>python3 scripts/review/flat-page.py scripts/review/home-diff/page.json</code>. Each browser signs its sends with its own key; <code>scripts/review/reply.mjs</code> publishes a note only that browser can read (<code>assets/review/replies/</code>). The drain rebuilds the vault's dashboard, a vault app (<code>scripts/review/build-dashboard.mjs</code>, sources in <code>scripts/review/dashboard/</code>). <code>engagements.html</code> (private): the proposed £5,000 and £25,000 engagements</td><td>hand-assembled from the pricing page's chrome; recapture after either home page changes</td></tr><tr><td>LinkedIn and the newsroom</td><td><code>linkedin.html</code> (private): the LinkedIn desk, every item in order, copied as LinkedIn takes it; source <code>scripts/linkedin/items.mjs</code>, pictures <code>scripts/linkedin/capture.mjs</code> into <code>assets/linkedin/</code>, page <code>scripts/linkedin/build.mjs</code> (<code>--check</code>, <code>--todo</code>). <code>newsroom.html</code>: the newsroom's articles on the ABP retold, from <code>scripts/site/newsroom/items.mjs</code></td><td><code>05-workflows.md</code>, <em>Publish on LinkedIn</em></td></tr><tr><td>SHarness, the film and the demo</td><td><code>secure-harness.html</code>: the open-source secure harness that holds an ABP's rules in the customer's environment, built by <code>scripts/review/flat-page.py scripts/site/secure-harness/page.json</code>. The film <em>Reach, Mandate, Gap</em> (Silvio Switha) in <code>assets/media/film/</code> (MP4 + WebM + poster), on the home page at <code>#film</code>. <code>walkthrough.html</code> (private): the twenty-minute demo, from <code>scripts/site/walkthrough/</code>. The deck: <code>assets/deck/positioning/index.html</code>, hand-written, N for notes</td><td>brief <code>handover__the-customers-site-sharness-the-film-and-web-summit.md</code></td></tr><tr><td>Home</td><td><code>index.html</code></td><td>hand-authored. Leads with the ABP; the ladder says we are on the first step</td></tr><tr><td>The problem</td><td><code>plug</code>, <code>acceptable</code>, <code>acceptance</code>, <code>grant-gap</code></td><td>hand-authored, older voice</td></tr><tr><td>Insurance, the answer page</td><td><code>insure-a-program.html</code></td><td>hand-authored, 18 Sept 2026; every claim dated and linked to its source; the AIUC blueprint (July 2026) and RAND RR-A5130-1 (16 Sept 2026) are the two anchors</td></tr><tr><td>The model</td><td><code>abp.html</code> (the ABP page), <code>how-it-works</code>, <code>agents</code> (llms.txt etc.), <code>ramm</code>, <code>scenarios</code>, <code>statics</code></td><td>hand-authored</td></tr><tr><td>Behaviour policies</td><td><code>agent-behaviour-policy.html</code> (the library, top-level), <code>agent-behaviour-policy-next.html</code> (asked for, vote, suggest), <code>abp-vault-&lt;slug&gt;.html</code> ×15</td><td><strong>generated</strong> by <code>build-abp-pages.mjs</code> from <code>site/vaults/index.json</code> and each vault's data. <code>abp-vaults.html</code> and <code>abp/</code> redirect</td></tr><tr><td>Vaults</td><td><code>site/vaults/&lt;slug&gt;/</code> ×15 pushed + <code>claude-gmail-connector</code> built and unpushed, <code>_template/</code>, <code>_app/</code>; instances (a customer's copy, anonymised) under <code>vaults-instances/</code>, built with <code>ABP_VAULT_DIR=…</code> and never deployed</td><td>inputs: <code>vault.json</code>, <code>data/grant.json</code>, <code>data/mandate.json</code>, <code>data/scenarios.json</code>, <code>data/vocabulary/</code>. Everything else <strong>generated</strong> by <code>build-abp-vault.mjs</code></td></tr><tr><td>Live demos</td><td><code>demos.html</code>, <code>demo-*.html</code> ×6</td><td>hand-authored; each embeds an sgit vault with a public read key</td></tr><tr><td>Lab</td><td><code>lab.html</code> (in <em>More</em>), <code>lab-*.html</code> ×7 (unlisted, linked from <code>lab.html</code>)</td><td>hand-authored; every meaningful state cut as a dated PDF in <code>assets/lab/</code>, registered in <code>lab-editions.json</code></td></tr><tr><td>The team</td><td><code>site/team/</code> (in <em>Behaviour policies</em>): <code>index.html</code>, <code>publisher.html</code>, <code>studio.html</code>, their twins, and the data <code>team.json</code>, <code>publisher.json</code>, <code>studio.json</code></td><td><strong>generated</strong> by <code>build-team.mjs</code>. Our own agents' ABPs, the three tiers (public, private, secret), the surfaces, the workflow from private to public, the controls and tooling in place and not. The publisher's role for a clean session is <code>.claude/agents/publisher.md</code>; the check-in prompt is <code>.claude/commands/publisher-check-in.md</code></td></tr><tr><td>Stories</td><td><code>site/stories/</code> (in <em>Reading</em>, with Articles): <code>index.html</code>, <code>&lt;slug&gt;.html</code>, their twins, <code>images/</code>, and the data <code>cast.json</code>, <code>&lt;slug&gt;.json</code>, <code>board.json</code></td><td><strong>generated</strong> by <code>build-stories.mjs</code> from the JSON; the old flat addresses (<code>stories.html</code>, <code>story-*.html</code>) are redirect stubs. Brief D29; <code>architecture__the-stories-vault-…</code></td></tr><tr><td>OWASP (superseded)</td><td><code>site/owasp/</code> (off the menu since v1.40.1, every page carries a <em>superseded</em> banner from <code>project.json → superseded</code>; the proposal moved to the Open Security Summit, <code>open-security-summit.html</code>): <code>index.html</code>, <code>charter</code>, <code>riskmandate</code>, <code>contributions</code>, <code>ecosystem</code>, <code>lessons</code>, <code>application</code>, <code>tracker</code>, their twins; the record <code>project.json</code>; <code>contribution-inventory.csv</code></td><td><strong>generated</strong> by <code>build-owasp.mjs</code> from <code>docs/owasp/pages/&lt;slug&gt;.html</code> (bodies with <code>&lt;!--owasp:name--&gt;</code> placeholders) and <code>project.json</code>. Briefs D30, D31; <code>direction__owasp-agent-behaviour-policies.md</code></td></tr><tr><td>Try it</td><td><code>try-it.html</code> (top-level, between Pricing and Articles)</td><td>hand-authored. The free step below the store's ladder: the four-step, thirteen-prompt workflow a person runs in their own assistant, hosted at <a href="https://abp.sgit.ai/gmail/index.html" target="_blank" rel="noopener">abp.sgit.ai/gmail</a>. Says before the reader finds out that the result is a self report. <code>direction__the-next-phase-is-users.md</code></td></tr><tr><td>Articles</td><td><code>articles.html</code> (top-level), <code>article-&lt;slug&gt;.html</code> (unlisted, group <em>Articles</em>)</td><td>hand-authored, scaffolded with <code>new-page.mjs</code> from <code>insure-a-program.html</code>. One argument per page, built on one deployment shape's behaviour policy and linking to it; every claim sourced and dated; the queue of unwritten ones is listed on the index, marked <em>not written</em>; <code>article-abp-for-chatgpt-dots.html</code> (30 Sept: OpenAI's dots as the case for an ABP, documented from eight vendor pages)</td></tr><tr><td>Summit</td><td><code>summit.html</code>, <code>summit-booth.html</code> (private)</td><td>hand-authored</td></tr><tr><td>More</td><td><code>lab</code> (the Lab moved here from the top level in v1.19.0), <code>questions</code>, <code>briefs</code> (the register page), <code>work</code>, <code>work-abp-power-user</code>, <code>library</code>, <code>partners</code>, <code>business-cases</code> and <code>owasp-graph</code> (Insurance group; cases are <code>business-case-&lt;slug&gt;</code>, commercial drafts private; the OWASP graph is <code>site/business-case/owasp/graph.json</code>), <code>uk-support</code> (the UK support register, rendered from <code>uk-support.json</code>), <code>feedback</code>, <code>brand</code>, <code>admin/</code> (a <code>link</code> entry: a folder, not a page)</td><td>hand-authored</td></tr><tr><td>Pricing</td><td><code>pricing.html</code></td><td>hand-authored; the store's four levels, each linked to <code>store.sgit.ai/d/t&lt;n&gt;/</code>; the level-3 prompt workflow; the plus-one-thing rule and a definition of done per level (v1.19.1)</td></tr><tr><td>After payment</td><td><code>paid-t1.html</code> … <code>paid-t4.html</code> (unlisted, noindex)</td><td>hand-authored (scaffolded with <code>new-page.mjs</code>); one per level, the payment link's success address: what arrives and when, what you do next, how the key reaches you, the definition of done, who to write to. <code>paid-t1.html</code> is the download: its zip manifest (<code>/*__DIST__*/</code>) is <strong>stamped</strong> by <code>build-abp-pages.mjs</code> from <code>site/vaults/*/dist/</code>. <code>after-payment.html</code> (in <em>More</em>) is the debrief for the store team: the link contract and what the store has to do. Brief D9</td></tr><tr><td>Home</td><td><code>index.html</code>: hand-authored since v1.36.0 from a React mock the lead sent, ported to plain HTML/CSS/script under <code>.rmx</code>, in the shared chrome; the model section carries the previous home page's blocks; <code>home-next.html</code> is a redirect stub</td><td>the four counts and the template count are held true by the tests; the pitch-deck renderer reads the gap figure from it</td></tr><tr><td>About, the deck</td><td><code>about.html</code> (in <em>More</em>, hand-assembled from the early-access donor): the company, the two founders as the investor deck states them, the deck read slide by slide; <code>site/assets/deck/riskmandate-investor-deck-v3.pdf</code> (the file; only its footers changed, <em>Confidential</em> to <em>CC BY 4.0</em>) and <code>site/assets/deck/investor-v3/slide-NN.webp</code> (18 slides, 1600×900)</td><td>the bios are quoted from the deck, dated; the fourteen-slide deck rendered from the site is a different file, <code>riskmandate-deck.pdf</code></td></tr><tr><td>Agents, contact, early access</td><td><code>agents/index.html</code> (<strong>generated</strong> by <code>build-agents.mjs</code> from <code>.well-known/sgit-agents.json</code>), <code>contact.html</code>, <code>early-access.html</code> (hand-authored, forms over the comms vault's <code>site</code> lane), <code>scripts/intake/</code> (drain, configure, README)</td><td>the contact file is the source; the vault key is never in a file</td></tr><tr><td>Records</td><td><code>versions.html</code> + <code>versions/index.json</code> + <code>versions/&lt;v&gt;.md</code>; <code>briefs.html</code> + <code>briefs-register.json</code> + <code>assets/briefs/</code>; <code>lab-editions.json</code>; <code>vaults/index.json</code></td><td>append-only. Never rewrite an entry</td></tr><tr><td>Machine-readable</td><td><code>llms.txt</code>, <code>llms-full.txt</code>, <code>.well-known/agent-content.json</code>, <code>sitemap.xml</code>, <code>robots.txt</code>, <code>404.html</code>, every <code>&lt;page&gt;.md</code></td><td><strong>generated</strong> by <code>generate.mjs</code> (the manifest and full text are partly hand-written and restamped)</td></tr><tr><td>Scenarios pilot</td><td><code>site/scenarios/</code></td><td>reads vault <code>dm42qcaw</code> in the browser; needs <code>localhost</code></td></tr><tr><td>Admin console</td><td><code>site/admin/**</code> (53 pages + twins) and <code>site/admin/console.css</code></td><td><strong>generated</strong> by <code>build-admin.mjs</code> from <code>docs/</code>, <code>.claude/</code>, the brief register, the state file, the catalogue and each vault's data; public, noindex, not in <code>pages.json</code>, its own rail. <code>admin.html</code> is a redirect stub. Adopted from <code>store.sgit.ai/admin/</code></td></tr></tbody></table></div>
-+<div class="tablewrap"><table><thead><tr><th>Family</th><th>Files</th><th>Source of truth</th></tr></thead><tbody><tr><td>Rules</td><td><code>site/rules/</code> (unlisted, linked first from <code>try-it.html</code>): <code>index.html</code>, <code>method.html</code>, one page per rule, <code>sets/&lt;agent&gt;.md</code>, and the data <code>&lt;slug&gt;.json</code></td><td><strong>generated</strong> by <code>build-rules.mjs</code> from the JSON, the vocabulary and the vault grants; edit the JSON, never the pages</td></tr><tr><td>Review pages</td><td><code>home-diff.html</code> (private): the home page now and proposed, side by side, slider and four steps, with A/B/C/D questions and feedback sent encrypted to the review vault <code>ao0lynta</code> (lane file <code>assets/review/lane.json</code>, read with <code>scripts/review/read-feedback.mjs</code> and <code>REVIEW_KEY</code>); screenshots and marks in <code>assets/review/home-diff/</code>, generated by <code>scripts/review/capture-home-diff.mjs</code> (run with a local server). The page's code is <code>assets/review/{envelope,identity,review}.js</code> and <code>review.css</code>; its body is <code>scripts/review/home-diff/body.html</code>, built with <code>python3 scripts/review/flat-page.py scripts/review/home-diff/page.json</code>. Each browser signs its sends with its own key; <code>scripts/review/reply.mjs</code> publishes a note only that browser can read (<code>assets/review/replies/</code>). The drain rebuilds the vault's dashboard, a vault app (<code>scripts/review/build-dashboard.mjs</code>, sources in <code>scripts/review/dashboard/</code>). <code>engagements.html</code> (private): the proposed £5,000 and £25,000 engagements</td><td>hand-assembled from the pricing page's chrome; recapture after either home page changes</td></tr><tr><td>LinkedIn and the newsroom</td><td><code>linkedin.html</code> (private): the LinkedIn desk, every item in order, copied as LinkedIn takes it; source <code>scripts/linkedin/items.mjs</code>, pictures <code>scripts/linkedin/capture.mjs</code> into <code>assets/linkedin/</code>, page <code>scripts/linkedin/build.mjs</code> (<code>--check</code>, <code>--todo</code>). <code>newsroom.html</code>: the newsroom's articles on the ABP retold, from <code>scripts/site/newsroom/items.mjs</code></td><td><code>05-workflows.md</code>, <em>Publish on LinkedIn</em></td></tr><tr><td>SHarness, the film and the demo</td><td><code>secure-harness.html</code>: the open-source secure harness that holds an ABP's rules in the customer's environment, built by <code>scripts/review/flat-page.py scripts/site/secure-harness/page.json</code>. The film <em>Reach, Mandate, Gap</em> (Silvio Switha) in <code>assets/media/film/</code> (MP4 + WebM + poster), on the home page at <code>#film</code>. <code>walkthrough.html</code> (private): the twenty-minute demo, from <code>scripts/site/walkthrough/</code>. The deck: <code>assets/deck/positioning/index.html</code>, hand-written, N for notes</td><td>brief <code>handover__the-customers-site-sharness-the-film-and-web-summit.md</code></td></tr><tr><td>Home</td><td><code>index.html</code></td><td>hand-authored. Leads with the ABP; the ladder says we are on the first step</td></tr><tr><td>The problem</td><td><code>plug</code>, <code>acceptable</code>, <code>acceptance</code>, <code>grant-gap</code></td><td>hand-authored, older voice</td></tr><tr><td>Insurance, the answer page</td><td><code>insure-a-program.html</code></td><td>hand-authored, 18 Sept 2026; every claim dated and linked to its source; the AIUC blueprint (July 2026) and RAND RR-A5130-1 (16 Sept 2026) are the two anchors</td></tr><tr><td>The model</td><td><code>abp.html</code> (the ABP page), <code>how-it-works</code>, <code>agents</code> (llms.txt etc.), <code>ramm</code>, <code>scenarios</code>, <code>statics</code></td><td>hand-authored</td></tr><tr><td>Behaviour policies</td><td><code>agent-behaviour-policy.html</code> (the library, top-level), <code>agent-behaviour-policy-next.html</code> (asked for, vote, suggest), <code>abp-vault-&lt;slug&gt;.html</code> ×15</td><td><strong>generated</strong> by <code>build-abp-pages.mjs</code> from <code>site/vaults/index.json</code> and each vault's data. <code>abp-vaults.html</code> and <code>abp/</code> redirect</td></tr><tr><td>Vaults</td><td><code>site/vaults/&lt;slug&gt;/</code> ×15 pushed + <code>claude-gmail-connector</code> built and unpushed, <code>_template/</code>, <code>_app/</code>; instances (a customer's copy, anonymised) under <code>vaults-instances/</code>, built with <code>ABP_VAULT_DIR=…</code> and never deployed</td><td>inputs: <code>vault.json</code>, <code>data/grant.json</code>, <code>data/mandate.json</code>, <code>data/scenarios.json</code>, <code>data/vocabulary/</code>. Everything else <strong>generated</strong> by <code>build-abp-vault.mjs</code></td></tr><tr><td>Live demos</td><td><code>demos.html</code>, <code>demo-*.html</code> ×6</td><td>hand-authored; each embeds an sgit vault with a public read key</td></tr><tr><td>Lab</td><td><code>lab.html</code> (in <em>More</em>), <code>lab-*.html</code> ×7 (unlisted, linked from <code>lab.html</code>)</td><td>hand-authored; every meaningful state cut as a dated PDF in <code>assets/lab/</code>, registered in <code>lab-editions.json</code></td></tr><tr><td>The team</td><td><code>site/team/</code> (in <em>Behaviour policies</em>): <code>index.html</code>, <code>publisher.html</code>, <code>studio.html</code>, their twins, and the data <code>team.json</code>, <code>publisher.json</code>, <code>studio.json</code></td><td><strong>generated</strong> by <code>build-team.mjs</code>. Our own agents' ABPs, the three tiers (public, private, secret), the surfaces, the workflow from private to public, the controls and tooling in place and not. The publisher's role for a clean session is <code>.claude/agents/publisher.md</code>; the check-in prompt is <code>.claude/commands/publisher-check-in.md</code></td></tr><tr><td>Stories</td><td><code>site/stories/</code> (in <em>Reading</em>, with Articles): <code>index.html</code>, <code>&lt;slug&gt;.html</code>, their twins, <code>images/</code>, and the data <code>cast.json</code>, <code>&lt;slug&gt;.json</code>, <code>board.json</code></td><td><strong>generated</strong> by <code>build-stories.mjs</code> from the JSON; the old flat addresses (<code>stories.html</code>, <code>story-*.html</code>) are redirect stubs. Brief D29; <code>architecture__the-stories-vault-…</code></td></tr><tr><td>OWASP (superseded)</td><td><code>site/owasp/</code> (off the menu since v1.40.1, every page carries a <em>superseded</em> banner from <code>project.json → superseded</code>; the proposal moved to the Open Security Summit, <code>open-security-summit.html</code>): <code>index.html</code>, <code>charter</code>, <code>riskmandate</code>, <code>contributions</code>, <code>ecosystem</code>, <code>lessons</code>, <code>application</code>, <code>tracker</code>, their twins; the record <code>project.json</code>; <code>contribution-inventory.csv</code></td><td><strong>generated</strong> by <code>build-owasp.mjs</code> from <code>docs/owasp/pages/&lt;slug&gt;.html</code> (bodies with <code>&lt;!--owasp:name--&gt;</code> placeholders) and <code>project.json</code>. Briefs D30, D31; <code>direction__owasp-agent-behaviour-policies.md</code></td></tr><tr><td>Try it</td><td><code>try-it.html</code> (top-level, between Pricing and Articles)</td><td>hand-authored. The free step below the store's ladder: the four-step, thirteen-prompt workflow a person runs in their own assistant, hosted at <a href="https://abp.sgit.ai/gmail/index.html" target="_blank" rel="noopener">abp.sgit.ai/gmail</a>. Says before the reader finds out that the result is a self report. <code>direction__the-next-phase-is-users.md</code></td></tr><tr><td>The starter picture</td><td><code>what-can-your-agent-do.html</code> (public, unlisted, not on the home page: the lead, 30 December 2026), <code>site/assets/starter/riskmandate-starter.png</code></td><td>hand-authored; the keys, the short talk, the size and the SHA-256 are written into it by <code>build-starter.mjs</code> from the ZIP inside the picture. A new picture: replace the file, run <code>build-starter.mjs</code>, then <code>generate.mjs</code>. If its front changed, look at <code>.wa-art</code> in the page's CSS, which shows only the drawings</td></tr><tr><td>Articles</td><td><code>articles.html</code> (top-level), <code>article-&lt;slug&gt;.html</code> (unlisted, group <em>Articles</em>)</td><td>hand-authored, scaffolded with <code>new-page.mjs</code> from <code>insure-a-program.html</code>. One argument per page, built on one deployment shape's behaviour policy and linking to it; every claim sourced and dated; the queue of unwritten ones is listed on the index, marked <em>not written</em>; <code>article-abp-for-chatgpt-dots.html</code> (30 Sept: OpenAI's dots as the case for an ABP, documented from eight vendor pages)</td></tr><tr><td>Summit</td><td><code>summit.html</code>, <code>summit-booth.html</code> (private)</td><td>hand-authored</td></tr><tr><td>More</td><td><code>lab</code> (the Lab moved here from the top level in v1.19.0), <code>questions</code>, <code>briefs</code> (the register page), <code>work</code>, <code>work-abp-power-user</code>, <code>library</code>, <code>partners</code>, <code>business-cases</code> and <code>owasp-graph</code> (Insurance group; cases are <code>business-case-&lt;slug&gt;</code>, commercial drafts private; the OWASP graph is <code>site/business-case/owasp/graph.json</code>), <code>uk-support</code> (the UK support register, rendered from <code>uk-support.json</code>), <code>feedback</code>, <code>brand</code>, <code>admin/</code> (a <code>link</code> entry: a folder, not a page)</td><td>hand-authored</td></tr><tr><td>Pricing</td><td><code>pricing.html</code></td><td>hand-authored; the store's four levels, each linked to <code>store.sgit.ai/d/t&lt;n&gt;/</code>; the level-3 prompt workflow; the plus-one-thing rule and a definition of done per level (v1.19.1)</td></tr><tr><td>After payment</td><td><code>paid-t1.html</code> … <code>paid-t4.html</code> (unlisted, noindex)</td><td>hand-authored (scaffolded with <code>new-page.mjs</code>); one per level, the payment link's success address: what arrives and when, what you do next, how the key reaches you, the definition of done, who to write to. <code>paid-t1.html</code> is the download: its zip manifest (<code>/*__DIST__*/</code>) is <strong>stamped</strong> by <code>build-abp-pages.mjs</code> from <code>site/vaults/*/dist/</code>. <code>after-payment.html</code> (in <em>More</em>) is the debrief for the store team: the link contract and what the store has to do. Brief D9</td></tr><tr><td>Home</td><td><code>index.html</code>: hand-authored since v1.36.0 from a React mock the lead sent, ported to plain HTML/CSS/script under <code>.rmx</code>, in the shared chrome; the model section carries the previous home page's blocks; <code>home-next.html</code> is a redirect stub</td><td>the four counts and the template count are held true by the tests; the pitch-deck renderer reads the gap figure from it</td></tr><tr><td>About, the deck</td><td><code>about.html</code> (in <em>More</em>, hand-assembled from the early-access donor): the company, the two founders as the investor deck states them, the deck read slide by slide; <code>site/assets/deck/riskmandate-investor-deck-v3.pdf</code> (the file; only its footers changed, <em>Confidential</em> to <em>CC BY 4.0</em>) and <code>site/assets/deck/investor-v3/slide-NN.webp</code> (18 slides, 1600×900)</td><td>the bios are quoted from the deck, dated; the fourteen-slide deck rendered from the site is a different file, <code>riskmandate-deck.pdf</code></td></tr><tr><td>Agents, contact, early access</td><td><code>agents/index.html</code> (<strong>generated</strong> by <code>build-agents.mjs</code> from <code>.well-known/sgit-agents.json</code>), <code>contact.html</code>, <code>early-access.html</code> (hand-authored, forms over the comms vault's <code>site</code> lane), <code>scripts/intake/</code> (drain, configure, README)</td><td>the contact file is the source; the vault key is never in a file</td></tr><tr><td>Records</td><td><code>versions.html</code> + <code>versions/index.json</code> + <code>versions/&lt;v&gt;.md</code>; <code>briefs.html</code> + <code>briefs-register.json</code> + <code>assets/briefs/</code>; <code>lab-editions.json</code>; <code>vaults/index.json</code></td><td>append-only. Never rewrite an entry</td></tr><tr><td>Machine-readable</td><td><code>llms.txt</code>, <code>llms-full.txt</code>, <code>.well-known/agent-content.json</code>, <code>sitemap.xml</code>, <code>robots.txt</code>, <code>404.html</code>, every <code>&lt;page&gt;.md</code></td><td><strong>generated</strong> by <code>generate.mjs</code> (the manifest and full text are partly hand-written and restamped)</td></tr><tr><td>Scenarios pilot</td><td><code>site/scenarios/</code></td><td>reads vault <code>dm42qcaw</code> in the browser; needs <code>localhost</code></td></tr><tr><td>Admin console</td><td><code>site/admin/**</code> (53 pages + twins) and <code>site/admin/console.css</code></td><td><strong>generated</strong> by <code>build-admin.mjs</code> from <code>docs/</code>, <code>.claude/</code>, the brief register, the state file, the catalogue and each vault's data; public, noindex, not in <code>pages.json</code>, its own rail. <code>admin.html</code> is a redirect stub. Adopted from <code>store.sgit.ai/admin/</code></td></tr></tbody></table></div>
++<div class="tablewrap"><table><thead><tr><th>Family</th><th>Files</th><th>Source of truth</th></tr></thead><tbody><tr><td>Rules</td><td><code>site/rules/</code> (unlisted, linked first from <code>try-it.html</code>): <code>index.html</code>, <code>method.html</code>, one page per rule, <code>sets/&lt;agent&gt;.md</code>, and the data <code>&lt;slug&gt;.json</code></td><td><strong>generated</strong> by <code>build-rules.mjs</code> from the JSON, the vocabulary and the vault grants; edit the JSON, never the pages</td></tr><tr><td>Review pages</td><td><code>home-diff.html</code> (private): the home page now and proposed, side by side, slider and four steps, with A/B/C/D questions and feedback sent encrypted to the review vault <code>ao0lynta</code> (lane file <code>assets/review/lane.json</code>, read with <code>scripts/review/read-feedback.mjs</code> and <code>REVIEW_KEY</code>); screenshots and marks in <code>assets/review/home-diff/</code>, generated by <code>scripts/review/capture-home-diff.mjs</code> (run with a local server). The page's code is <code>assets/review/{envelope,identity,review}.js</code> and <code>review.css</code>; its body is <code>scripts/review/home-diff/body.html</code>, built with <code>python3 scripts/review/flat-page.py scripts/review/home-diff/page.json</code>. Each browser signs its sends with its own key; <code>scripts/review/reply.mjs</code> publishes a note only that browser can read (<code>assets/review/replies/</code>). The drain rebuilds the vault's dashboard, a vault app (<code>scripts/review/build-dashboard.mjs</code>, sources in <code>scripts/review/dashboard/</code>). <code>engagements.html</code> (private): the proposed £5,000 and £25,000 engagements</td><td>hand-assembled from the pricing page's chrome; recapture after either home page changes</td></tr><tr><td>LinkedIn and the newsroom</td><td><code>linkedin.html</code> (private): the LinkedIn desk, every item in order, copied as LinkedIn takes it; source <code>scripts/linkedin/items.mjs</code>, pictures <code>scripts/linkedin/capture.mjs</code> into <code>assets/linkedin/</code>, page <code>scripts/linkedin/build.mjs</code> (<code>--check</code>, <code>--todo</code>). <code>newsroom.html</code>: the newsroom's articles on the ABP retold, from <code>scripts/site/newsroom/items.mjs</code></td><td><code>05-workflows.md</code>, <em>Publish on LinkedIn</em></td></tr><tr><td>SHarness, the film and the demo</td><td><code>secure-harness.html</code>: the open-source secure harness that holds an ABP's rules in the customer's environment, built by <code>scripts/review/flat-page.py scripts/site/secure-harness/page.json</code>. The film <em>Reach, Mandate, Gap</em> (Silvio Switha) in <code>assets/media/film/</code> (MP4 + WebM + poster), on the home page at <code>#film</code>. <code>walkthrough.html</code> (private): the twenty-minute demo, from <code>scripts/site/walkthrough/</code>. The deck: <code>assets/deck/positioning/index.html</code>, hand-written, N for notes</td><td>brief <code>handover__the-customers-site-sharness-the-film-and-web-summit.md</code></td></tr><tr><td>Home</td><td><code>index.html</code></td><td>hand-authored. Leads with the ABP; the ladder says we are on the first step</td></tr><tr><td>The problem</td><td><code>plug</code>, <code>acceptable</code>, <code>acceptance</code>, <code>grant-gap</code></td><td>hand-authored, older voice</td></tr><tr><td>Insurance, the answer page</td><td><code>insure-a-program.html</code></td><td>hand-authored, 18 Sept 2026; every claim dated and linked to its source; the AIUC blueprint (July 2026) and RAND RR-A5130-1 (16 Sept 2026) are the two anchors</td></tr><tr><td>The model</td><td><code>abp.html</code> (the ABP page), <code>how-it-works</code>, <code>agents</code> (llms.txt etc.), <code>ramm</code>, <code>scenarios</code>, <code>statics</code></td><td>hand-authored</td></tr><tr><td>Behaviour policies</td><td><code>agent-behaviour-policy.html</code> (the library, top-level), <code>agent-behaviour-policy-next.html</code> (asked for, vote, suggest), <code>abp-vault-&lt;slug&gt;.html</code> ×15</td><td><strong>generated</strong> by <code>build-abp-pages.mjs</code> from <code>site/vaults/index.json</code> and each vault's data. <code>abp-vaults.html</code> and <code>abp/</code> redirect</td></tr><tr><td>Vaults</td><td><code>site/vaults/&lt;slug&gt;/</code> ×15 pushed + <code>claude-gmail-connector</code> built and unpushed, <code>_template/</code>, <code>_app/</code>; instances (a customer's copy, anonymised) under <code>vaults-instances/</code>, built with <code>ABP_VAULT_DIR=…</code> and never deployed</td><td>inputs: <code>vault.json</code>, <code>data/grant.json</code>, <code>data/mandate.json</code>, <code>data/scenarios.json</code>, <code>data/vocabulary/</code>. Everything else <strong>generated</strong> by <code>build-abp-vault.mjs</code></td></tr><tr><td>Live demos</td><td><code>demos.html</code>, <code>demo-*.html</code> ×6</td><td>hand-authored; each embeds an sgit vault with a public read key</td></tr><tr><td>Lab</td><td><code>lab.html</code> (in <em>More</em>), <code>lab-*.html</code> ×7 (unlisted, linked from <code>lab.html</code>)</td><td>hand-authored; every meaningful state cut as a dated PDF in <code>assets/lab/</code>, registered in <code>lab-editions.json</code></td></tr><tr><td>The team</td><td><code>site/team/</code> (in <em>Behaviour policies</em>): <code>index.html</code>, <code>publisher.html</code>, <code>studio.html</code>, their twins, and the data <code>team.json</code>, <code>publisher.json</code>, <code>studio.json</code></td><td><strong>generated</strong> by <code>build-team.mjs</code>. Our own agents' ABPs, the three tiers (public, private, secret), the surfaces, the workflow from private to public, the controls and tooling in place and not. The publisher's role for a clean session is <code>.claude/agents/publisher.md</code>; the check-in prompt is <code>.claude/commands/publisher-check-in.md</code></td></tr><tr><td>Stories</td><td><code>site/stories/</code> (in <em>Reading</em>, with Articles): <code>index.html</code>, <code>&lt;slug&gt;.html</code>, their twins, <code>images/</code>, and the data <code>cast.json</code>, <code>&lt;slug&gt;.json</code>, <code>board.json</code></td><td><strong>generated</strong> by <code>build-stories.mjs</code> from the JSON; the old flat addresses (<code>stories.html</code>, <code>story-*.html</code>) are redirect stubs. Brief D29; <code>architecture__the-stories-vault-…</code></td></tr><tr><td>OWASP (superseded)</td><td><code>site/owasp/</code> (off the menu since v1.40.1, every page carries a <em>superseded</em> banner from <code>project.json → superseded</code>; the proposal moved to the Open Security Summit, <code>open-security-summit.html</code>): <code>index.html</code>, <code>charter</code>, <code>riskmandate</code>, <code>contributions</code>, <code>ecosystem</code>, <code>lessons</code>, <code>application</code>, <code>tracker</code>, their twins; the record <code>project.json</code>; <code>contribution-inventory.csv</code></td><td><strong>generated</strong> by <code>build-owasp.mjs</code> from <code>docs/owasp/pages/&lt;slug&gt;.html</code> (bodies with <code>&lt;!--owasp:name--&gt;</code> placeholders) and <code>project.json</code>. Briefs D30, D31; <code>direction__owasp-agent-behaviour-policies.md</code></td></tr><tr><td>Try it</td><td><code>try-it.html</code> (top-level, between Pricing and Articles)</td><td>hand-authored. The free step below the store's ladder: the four-step, thirteen-prompt workflow a person runs in their own assistant, hosted at <a href="https://abp.sgit.ai/gmail/index.html" target="_blank" rel="noopener">abp.sgit.ai/gmail</a>. Says before the reader finds out that the result is a self report. <code>direction__the-next-phase-is-users.md</code></td></tr><tr><td>The starter picture</td><td><code>what-can-your-agent-do.html</code> (public, unlisted, not on the home page: the lead, 30 December 2026), <code>site/assets/starter/riskmandate-starter.png</code></td><td>hand-authored; the keys, the short talk, the size and the SHA-256 are written into it by <code>build-starter.mjs</code> from the ZIP inside the picture. A new picture: replace the file, write its SHA-256 in the script (it stops on any other), run <code>build-starter.mjs</code>, then <code>generate.mjs</code>. If its front changed, look at <code>.wa-art</code> in the page's CSS, which shows only the drawings</td></tr><tr><td>Articles</td><td><code>articles.html</code> (top-level), <code>article-&lt;slug&gt;.html</code> (unlisted, group <em>Articles</em>)</td><td>hand-authored, scaffolded with <code>new-page.mjs</code> from <code>insure-a-program.html</code>. One argument per page, built on one deployment shape's behaviour policy and linking to it; every claim sourced and dated; the queue of unwritten ones is listed on the index, marked <em>not written</em>; <code>article-abp-for-chatgpt-dots.html</code> (30 Sept: OpenAI's dots as the case for an ABP, documented from eight vendor pages)</td></tr><tr><td>Summit</td><td><code>summit.html</code>, <code>summit-booth.html</code> (private)</td><td>hand-authored</td></tr><tr><td>More</td><td><code>lab</code> (the Lab moved here from the top level in v1.19.0), <code>questions</code>, <code>briefs</code> (the register page), <code>work</code>, <code>work-abp-power-user</code>, <code>library</code>, <code>partners</code>, <code>business-cases</code> and <code>owasp-graph</code> (Insurance group; cases are <code>business-case-&lt;slug&gt;</code>, commercial drafts private; the OWASP graph is <code>site/business-case/owasp/graph.json</code>), <code>uk-support</code> (the UK support register, rendered from <code>uk-support.json</code>), <code>feedback</code>, <code>brand</code>, <code>admin/</code> (a <code>link</code> entry: a folder, not a page)</td><td>hand-authored</td></tr><tr><td>Pricing</td><td><code>pricing.html</code></td><td>hand-authored; the store's four levels, each linked to <code>store.sgit.ai/d/t&lt;n&gt;/</code>; the level-3 prompt workflow; the plus-one-thing rule and a definition of done per level (v1.19.1)</td></tr><tr><td>After payment</td><td><code>paid-t1.html</code> … <code>paid-t4.html</code> (unlisted, noindex)</td><td>hand-authored (scaffolded with <code>new-page.mjs</code>); one per level, the payment link's success address: what arrives and when, what you do next, how the key reaches you, the definition of done, who to write to. <code>paid-t1.html</code> is the download: its zip manifest (<code>/*__DIST__*/</code>) is <strong>stamped</strong> by <code>build-abp-pages.mjs</code> from <code>site/vaults/*/dist/</code>. <code>after-payment.html</code> (in <em>More</em>) is the debrief for the store team: the link contract and what the store has to do. Brief D9</td></tr><tr><td>Home</td><td><code>index.html</code>: hand-authored since v1.36.0 from a React mock the lead sent, ported to plain HTML/CSS/script under <code>.rmx</code>, in the shared chrome; the model section carries the previous home page's blocks; <code>home-next.html</code> is a redirect stub</td><td>the four counts and the template count are held true by the tests; the pitch-deck renderer reads the gap figure from it</td></tr><tr><td>About, the deck</td><td><code>about.html</code> (in <em>More</em>, hand-assembled from the early-access donor): the company, the two founders as the investor deck states them, the deck read slide by slide; <code>site/assets/deck/riskmandate-investor-deck-v3.pdf</code> (the file; only its footers changed, <em>Confidential</em> to <em>CC BY 4.0</em>) and <code>site/assets/deck/investor-v3/slide-NN.webp</code> (18 slides, 1600×900)</td><td>the bios are quoted from the deck, dated; the fourteen-slide deck rendered from the site is a different file, <code>riskmandate-deck.pdf</code></td></tr><tr><td>Agents, contact, early access</td><td><code>agents/index.html</code> (<strong>generated</strong> by <code>build-agents.mjs</code> from <code>.well-known/sgit-agents.json</code>), <code>contact.html</code>, <code>early-access.html</code> (hand-authored, forms over the comms vault's <code>site</code> lane), <code>scripts/intake/</code> (drain, configure, README)</td><td>the contact file is the source; the vault key is never in a file</td></tr><tr><td>Records</td><td><code>versions.html</code> + <code>versions/index.json</code> + <code>versions/&lt;v&gt;.md</code>; <code>briefs.html</code> + <code>briefs-register.json</code> + <code>assets/briefs/</code>; <code>lab-editions.json</code>; <code>vaults/index.json</code></td><td>append-only. Never rewrite an entry</td></tr><tr><td>Machine-readable</td><td><code>llms.txt</code>, <code>llms-full.txt</code>, <code>.well-known/agent-content.json</code>, <code>sitemap.xml</code>, <code>robots.txt</code>, <code>404.html</code>, every <code>&lt;page&gt;.md</code></td><td><strong>generated</strong> by <code>generate.mjs</code> (the manifest and full text are partly hand-written and restamped)</td></tr><tr><td>Scenarios pilot</td><td><code>site/scenarios/</code></td><td>reads vault <code>dm42qcaw</code> in the browser; needs <code>localhost</code></td></tr><tr><td>Admin console</td><td><code>site/admin/**</code> (53 pages + twins) and <code>site/admin/console.css</code></td><td><strong>generated</strong> by <code>build-admin.mjs</code> from <code>docs/</code>, <code>.claude/</code>, the brief register, the state file, the catalogue and each vault's data; public, noindex, not in <code>pages.json</code>, its own rail. <code>admin.html</code> is a redirect stub. Adopted from <code>store.sgit.ai/admin/</code></td></tr></tbody></table></div>
  <p><code>site/pages.json</code> lists every page with its menu group and <code>section</code>. <code>unlisted</code> = real page, not in the menu. <code>private</code> = also out of the sitemap, llms.txt and the twins, and noindex. The header is <strong>three entries and one button</strong> (Product · How it works · Open source; Try it free), since v1.40.3 and a partner's review: a new page goes into a section of one of the three, never a fourth entry, and a test fails if it does. Desk pages (walkthrough, LinkedIn desk, home drafts, engagements) and Admin are off the menu; Admin is in every footer.</p>
  <h2 id="scripts-scripts-site">Scripts (<code>scripts/site/</code>)</h2>
 -<div class="tablewrap"><table><thead><tr><th>Script</th><th>Does</th><th>Idempotent</th><th>In CI</th></tr></thead><tbody><tr><td><code>generate.mjs [--check]</code></td><td>twins, sitemap, llms.txt, robots, 404, versions.md, menu injection</td><td>yes</td><td>yes</td></tr><tr><td><code>release.mjs &lt;v&gt; &quot;&lt;title&gt;&quot;</code></td><td>notes stub, index.json entry, restamp every page, <code>riskmandate_ai/version</code>, <code>pyproject.toml</code></td><td>no — once per version</td><td>no</td></tr><tr><td><code>new-page.mjs &lt;name&gt; --title --desc [--css] [--body] [--donor]</code></td><td>scaffold a page with the current chrome</td><td>once</td><td>no</td></tr><tr><td><code>build-abp-vault.mjs &lt;slug&gt; [--check]</code></td><td>derive one vault from its inputs; deterministic zip; refuses if it cannot reproduce an upstream delta</td><td>yes</td><td>yes, every vault</td></tr><tr><td><code>build-abp-pages.mjs [--check]</code></td><td>the library page and one page per vault from the catalogue</td><td>yes</td><td>yes</td></tr><tr><td><code>render-abp-vault-pdf.mjs</code></td><td>the PDF in a vault's <code>dist/</code> (Playwright)</td><td>yes</td><td>no</td></tr><tr><td><code>add-licence-chrome.mjs [--check]</code></td><td>GitHub link in the header, licence line in the footer, every page</td><td>yes</td><td>yes</td></tr><tr><td><code>sync-modules.mjs [--check]</code></td><td>push <code>scripts/site/modules/*.js</code> into every page that inlines it</td><td>yes</td><td>yes</td></tr><tr><td><code>build-uk-support.mjs [--check]</code></td><td>render <code>site/uk-support.json</code> into <code>uk-support.html</code>; refuses a row without an official URL, and a closure without the phrase that says so</td><td>yes</td><td>yes</td></tr><tr><td><code>build-business-cases.mjs [--check]</code></td><td>the business-cases section and one page per case, computed from <code>site/business-case/</code> (the RiskGraph model copy, <code>cases/*.json</code>, <code>categories.json</code>); refuses a change without a basis, a vendor basis without quote, URL and date, an expectation that claims to retire anything, and a model file that no longer matches its digest</td><td>yes</td><td>yes</td></tr><tr><td><code>build-interview-pages.mjs [--check]</code></td><td>interview pages from <code>site/interviews/&lt;slug&gt;.json</code> (files starting <code>_</code> are templates): six parts in a fixed order, a prompt that copies exactly, nothing loaded or sent</td><td>yes</td><td>yes</td></tr><tr><td><code>scripts/site/build-stories.mjs [--check]</code></td><td>the stories: <code>site/stories/cast.json</code>, one JSON per story and <code>board.json</code> → <code>site/stories/index.html</code> and <code>site/stories/&lt;slug&gt;.html</code>, root-absolute links, <code>RM.data.base=&quot;/&quot;</code>; refuses an unknown cast member or the ladder word this site never uses</td><td>yes</td><td>yes</td></tr><tr><td><code>scripts/site/build-owasp.mjs [--check]</code></td><td>the OWASP section: <code>site/owasp/project.json</code>, <code>contribution-inventory.csv</code> and <code>docs/owasp/pages/*.html</code> → <code>site/owasp/&lt;slug&gt;.html</code>, root-absolute links; refuses ADP, rung, conformity words, score language, and a claim of OWASP approval before the record says accepted</td><td>yes</td><td>yes</td></tr><tr><td><code>scripts/site/build-rules.mjs [--check] [--candidates]</code></td><td>the rules: <code>site/rules/&lt;slug&gt;.json</code> → <code>site/rules/index.html</code>, <code>method.html</code>, <code>&lt;slug&gt;.html</code>, and <code>rules/sets/&lt;agent&gt;.md</code>; reads the vocabulary and each vault's grant at build time; refuses a rule without a worry, what you get, a barrier statement, or a stronger barrier without a source and the date read; refuses scores, <em>rung</em>, <em>ADP</em> and <em>the policy</em>; <code>--candidates</code> lists the rows with nothing in the way and no undo</td><td>yes</td><td>yes</td></tr><tr><td><code>scripts/site/build-team.mjs [--check]</code></td><td>the team: <code>site/team/team.json</code> (people, tiers, surfaces, workflow, tooling) and <code>site/team/&lt;agent&gt;.json</code> (an Agent Behaviour Policy each, in the vault grammar) → <code>site/team/index.html</code> and <code>site/team/&lt;agent&gt;.html</code>; derives each delta as the vaults do; refuses a row without barrier, evidence, undo and note, a mandate that wants and refuses the same row, the two banned words and anything credential-shaped</td><td>yes</td><td>yes</td></tr><tr><td><code>scripts/stories/mail.mjs &lt;command&gt; --vault &lt;clone&gt;</code></td><td>Email-FS-lite for the stories vault, no dependencies: <code>init</code>, <code>send</code>, <code>deliver</code>, <code>done</code>, <code>issue open|block|unblock|close</code>, <code>board</code> (derives <code>board/board.json</code>, re-inlines it in <code>board/index.html</code>, <code>--site</code> writes <code>site/stories/board.json</code>), <code>status</code>. Nothing in it touches the network</td><td>yes</td><td>no</td></tr><tr><td><code>scripts/packs/build-abp-people-pack.mjs [--check] [--out DIR]</code></td><td>the zip a new agent is given to make ABP vaults for people the lead meets: <code>packs/abp-for-people/</code> plus this repo's builder, template, loader and every catalogue deployment's inputs, deterministic; refuses anything write-shaped</td><td>yes</td><td>yes</td></tr><tr><td><code>render-lab-pdfs.mjs [slug] [--all] [--check]</code></td><td>cut a dated PDF edition of a Lab page when its content hash moved; register it</td><td>yes</td><td>yes (check)</td></tr><tr><td><code>render-booth-panel.mjs</code>, <code>render-business-card.mjs</code>, <code>render-brand-exports.mjs</code></td><td>print assets</td><td>yes</td><td>no</td></tr><tr><td><code>scripts/site/abp/</code></td><td>the library page's CSS and JS, and the product marks; live once, injected at build</td><td>—</td><td>—</td></tr><tr><td><code>scripts/site/modules/</code></td><td>the shared page modules, one source each</td><td>—</td><td>—</td></tr><tr><td><code>scripts/run-locally__riskmandate_ai.sh [PORT]</code></td><td>serve <code>site/</code> on localhost after regenerating</td><td>—</td><td>no</td></tr><tr><td><code>scripts/migrate/</code></td><td>the one-off that made v1.0.0 from the vault. History</td><td>—</td><td>no</td></tr></tbody></table></div>
@@ -166,14 +170,14 @@ index f3a1dc29..0c47a8b6 100644
  <p>On push to <code>qa</code>, <code>dev</code>, <code>main</code>: check (tests + every <code>--check</code>) → tag <code>v&lt;latest&gt;</code> if untagged → upload <code>site/</code> → deploy to Pages. <strong>Any of the three branches deploys the one live site.</strong></p>
  <h2 id="outside-the-repository">Outside the repository</h2>
 diff --git a/site/admin/agents/01-map/index.md b/site/admin/agents/01-map/index.md
-index b8304dd0..407885fb 100644
+index b8304dd0..c57adabd 100644
 --- a/site/admin/agents/01-map/index.md
 +++ b/site/admin/agents/01-map/index.md
 @@ -62,6 +62,7 @@ needed.
  | Stories | `site/stories/` (in *Reading*, with Articles): `index.html`, `<slug>.html`, their twins, `images/`, and the data `cast.json`, `<slug>.json`, `board.json` | **generated** by `build-stories.mjs` from the JSON; the old flat addresses (`stories.html`, `story-*.html`) are redirect stubs. Brief D29; `architecture__the-stories-vault-…` |
  | OWASP (superseded) | `site/owasp/` (off the menu since v1.40.1, every page carries a *superseded* banner from `project.json → superseded`; the proposal moved to the Open Security Summit, `open-security-summit.html`): `index.html`, `charter`, `riskmandate`, `contributions`, `ecosystem`, `lessons`, `application`, `tracker`, their twins; the record `project.json`; `contribution-inventory.csv` | **generated** by `build-owasp.mjs` from `docs/owasp/pages/<slug>.html` (bodies with `<!--owasp:name-->` placeholders) and `project.json`. Briefs D30, D31; `direction__owasp-agent-behaviour-policies.md` |
  | Try it | `try-it.html` (top-level, between Pricing and Articles) | hand-authored. The free step below the store's ladder: the four-step, thirteen-prompt workflow a person runs in their own assistant, hosted at [abp.sgit.ai/gmail](https://abp.sgit.ai/gmail/index.html). Says before the reader finds out that the result is a self report. `direction__the-next-phase-is-users.md` |
-+| The starter picture | `what-can-your-agent-do.html` (public, unlisted, not on the home page: the lead, 30 December 2026), `site/assets/starter/riskmandate-starter.png` | hand-authored; the keys, the short talk, the size and the SHA-256 are written into it by `build-starter.mjs` from the ZIP inside the picture. A new picture: replace the file, run `build-starter.mjs`, then `generate.mjs`. If its front changed, look at `.wa-art` in the page's CSS, which shows only the drawings |
++| The starter picture | `what-can-your-agent-do.html` (public, unlisted, not on the home page: the lead, 30 December 2026), `site/assets/starter/riskmandate-starter.png` | hand-authored; the keys, the short talk, the size and the SHA-256 are written into it by `build-starter.mjs` from the ZIP inside the picture. A new picture: replace the file, write its SHA-256 in the script (it stops on any other), run `build-starter.mjs`, then `generate.mjs`. If its front changed, look at `.wa-art` in the page's CSS, which shows only the drawings |
  | Articles | `articles.html` (top-level), `article-<slug>.html` (unlisted, group *Articles*) | hand-authored, scaffolded with `new-page.mjs` from `insure-a-program.html`. One argument per page, built on one deployment shape's behaviour policy and linking to it; every claim sourced and dated; the queue of unwritten ones is listed on the index, marked *not written*; `article-abp-for-chatgpt-dots.html` (30 Sept: OpenAI's dots as the case for an ABP, documented from eight vendor pages) |
  | Summit | `summit.html`, `summit-booth.html` (private) | hand-authored |
  | More | `lab` (the Lab moved here from the top level in v1.19.0), `questions`, `briefs` (the register page), `work`, `work-abp-power-user`, `library`, `partners`, `business-cases` and `owasp-graph` (Insurance group; cases are `business-case-<slug>`, commercial drafts private; the OWASP graph is `site/business-case/owasp/graph.json`), `uk-support` (the UK support register, rendered from `uk-support.json`), `feedback`, `brand`, `admin/` (a `link` entry: a folder, not a page) | hand-authored |
@@ -312,10 +316,10 @@ index 5cd1382f..08ff4662 100644
  - **on every check-in:** sgit status clean after the push; one commit that names the round _(record)_
 diff --git a/site/what-can-your-agent-do.html b/site/what-can-your-agent-do.html
 new file mode 100644
-index 00000000..04e3be05
+index 00000000..4de7f76b
 --- /dev/null
 +++ b/site/what-can-your-agent-do.html
-@@ -0,0 +1,918 @@
+@@ -0,0 +1,952 @@
 +<!doctype html>
 +<html lang="en">
 +<head>
@@ -473,9 +477,10 @@ index 00000000..04e3be05
 +.wa-chat{grid-column:2;grid-row:1/span 3;background:var(--bg2);border:1px solid var(--border);border-radius:20px;padding:18px;display:grid;gap:14px}
 +.wa-made{font-size:14.5px;color:var(--muted)}
 +.wa-me{justify-self:end;width:64%;background:var(--green);color:var(--card);border-radius:18px 18px 4px 18px;padding:8px}
-+/* the drawing is a window on the picture itself: its top, and its height, as parts of the width */
-+.wa-art{--tall:55.4%;position:relative;overflow:hidden;border-radius:12px;padding-top:var(--tall)}
-+.wa-art img{position:absolute;left:0;top:0;width:100%;height:auto;transform:translateY(calc(-1*var(--shift,14.45%)))}
++/* the drawing is a window on the picture itself. --from is where it starts, and --tall how much it
++   shows, both as parts of the picture's width, so a longer picture does not move it */
++.wa-art{--from:31%;--tall:55.4%;position:relative;overflow:hidden;border-radius:12px;padding-top:var(--tall)}
++.wa-art img{position:absolute;left:0;top:0;width:100%;height:auto;margin-top:calc(-1*var(--from))}
 +#talk{display:grid;gap:12px}
 +.wa-it{background:var(--card);border:1px solid var(--border);border-radius:18px 18px 18px 4px;padding:14px 16px;display:grid;gap:8px}
 +.wa-it strong{font-size:19px;line-height:1.3}
@@ -544,12 +549,11 @@ index 00000000..04e3be05
 +@media (max-width:800px){
 +  .wa-hero{grid-template-columns:minmax(0,1fr);padding-top:16px;padding-bottom:48px}
 +  .wa-beta{margin-bottom:8px;padding:2px 10px}
-+  .wa-chat{grid-column:1;grid-row:auto;margin-top:12px;border-radius:16px;padding:10px;gap:10px}
++  .wa-chat{grid-column:1;grid-row:auto;margin-top:8px;border-radius:16px;padding:10px;gap:10px}
 +  .wa-me{width:100%;padding:5px}
-+  .wa-me .wa-art{--tall:0;height:76px}
-+  .wa-me .wa-art img{--shift:26%}
-+  .wa-it{padding:12px}.wa-pick button{padding-inline:12px}
-+  .wa-press{margin-top:14px}.wa-press .wa-go{width:100%}
++  .wa-me .wa-art{--from:57%;--tall:0;height:60px}
++  .wa-it{padding:10px 12px;gap:6px;font-size:16px;line-height:1.4}.wa-it strong{font-size:18px;line-height:1.25}.wa-pick button{padding-inline:12px}
++  .wa-press{margin-top:10px}.wa-press .wa-go{width:100%}
 +  .wa-steps{margin-top:32px}
 +  .wa-pic{max-width:none;height:350px}
 +  .wa-not .wrap{grid-template-columns:minmax(0,1fr)}
@@ -610,7 +614,7 @@ index 00000000..04e3be05
 +        <div class="wa-what" id="what-memory" role="region" aria-labelledby="key-memory" data-name="Memory and old chats">
 +          <p class="can"><b>Remember me, and read my old chats</b></p>
 +          <p>What could happen: Something that I said for one reason comes back in another place.</p>
-+          <p>To stop it: Turn memory off, or use a temporary chat.</p>
++          <p>To stop it: Turn memory off, or use a temporary chat. In ChatGPT, choose Unpersonalized when you start it.</p>
 +          <p class="can"><b>Keep new things about me</b></p>
 +          <p>What could happen: It keeps something that is wrong, or private.</p>
 +          <p>To stop it: Turn memory off, and look at what it has.</p>
@@ -621,32 +625,46 @@ index 00000000..04e3be05
 +        <div class="wa-what" id="what-web" role="region" aria-labelledby="key-web" data-name="The web">
 +          <p class="can"><b>Search, and open pages</b></p>
 +          <p>What could happen: The words of a search leave the chat. A page can have text that tries to give it orders.</p>
-+          <p>To stop it: Turn web search off for this chat.</p>
++          <p>To stop it: Turn web search off, if your product has the switch. In the new Claude there is none.</p>
 +        </div>
 +      </div>
 +      <div class="wa-key">
 +        <h3><button type="button" id="key-code" aria-controls="what-code"><svg viewBox="0 0 20 38" aria-hidden="true"><path d="M10 2a7 7 0 1 0 .01 0M10 16v20M10 28h6M10 34h6"/></svg><span>Running code in its own box</span></button></h3>
 +        <div class="wa-what" id="what-code" role="region" aria-labelledby="key-code" data-name="Running code in its own box">
-+          <p class="can"><b>Run programs in a closed box, and make files</b></p>
-+          <p>What could happen: A result is wrong, and it looks exact.</p>
++          <p class="can"><b>Run programs in a box of its own, and make files</b></p>
++          <p>What could happen: A result is wrong, and it looks exact. Ask if the box can reach the internet.</p>
 +          <p>To stop it: Turn code execution off.</p>
 +        </div>
 +      </div>
 +      <div class="wa-key">
 +        <h3><button type="button" id="key-mail" aria-controls="what-mail" data-first><svg viewBox="0 0 20 38" aria-hidden="true"><path d="M10 2a7 7 0 1 0 .01 0M10 16v20M10 28h6M10 34h6"/></svg><span>My mail</span></button></h3>
 +        <div class="wa-what" id="what-mail" role="region" aria-labelledby="key-mail" data-name="My mail">
-+          <p class="can"><b>Read my mail</b></p>
-+          <p>What could happen: It sees letters from my bank, my doctor, and links to reset my passwords.</p>
++          <p class="can"><b>Read my mail, and what is attached to it</b></p>
++          <p>What could happen: It sees letters from my bank, my doctor, and links to reset my passwords. A stranger can write to it this way.</p>
 +          <p>To stop it: Disconnect the mail connector.</p>
 +          <p class="can"><b>Write drafts</b></p>
 +          <p>What could happen: A draft is wrong, and I send it without reading it.</p>
 +          <p>To stop it: Turn the draft tool off in the connector.</p>
 +          <p class="can"><b>Send mail in my name</b></p>
 +          <p>What could happen: Somebody gets a message that I never read.</p>
-+          <p>To stop it: Block the send tool. In Claude, to be asked each time, set it to Always ask: with Needs approval it can send without asking.</p>
++          <p>To stop it: Block every tool that sends: in Claude with Gmail these are send, reply and forward. To be asked each time, set each of them to Always ask, if your account has it. With Needs approval they can run without asking.</p>
 +          <p class="can"><b>Move or delete mail</b></p>
 +          <p>What could happen: A message is not there when I need it.</p>
 +          <p>To stop it: Turn those tools off in the connector.</p>
++          <p class="can"><b>Leave a rule in my mail that goes on by itself</b></p>
++          <p>What could happen: It moves or forwards mail long after the chat has ended.</p>
++          <p>To stop it: Turn that tool off, and look at the filters and rules of your mail.</p>
++        </div>
++      </div>
++      <div class="wa-key">
++        <h3><button type="button" id="key-team" aria-controls="what-team"><svg viewBox="0 0 20 38" aria-hidden="true"><path d="M10 2a7 7 0 1 0 .01 0M10 16v20M10 28h6M10 34h6"/></svg><span>Chat with my team</span></button></h3>
++        <div class="wa-what" id="what-team" role="region" aria-labelledby="key-team" data-name="Chat with my team">
++          <p class="can"><b>Read the messages of my team</b></p>
++          <p>What could happen: It reads what others said to each other, and not only to me.</p>
++          <p>To stop it: Disconnect it, or give it only the channels that it needs.</p>
++          <p class="can"><b>Write to my team in my name</b></p>
++          <p>What could happen: Colleagues act on something that I never read.</p>
++          <p>To stop it: Block every tool that sends or answers.</p>
 +        </div>
 +      </div>
 +      <div class="wa-key">
@@ -657,7 +675,7 @@ index 00000000..04e3be05
 +          <p>To stop it: Disconnect the calendar.</p>
 +          <p class="can"><b>Make or change meetings, and invite people</b></p>
 +          <p>What could happen: Other people get an invitation in my name.</p>
-+          <p>To stop it: Block the writing tools. In Claude, to be asked each time, set them to Always ask.</p>
++          <p>To stop it: Block the writing tools. In Claude, to be asked each time, set them to Always ask, if your account has it.</p>
 +        </div>
 +      </div>
 +      <div class="wa-key">
@@ -668,13 +686,16 @@ index 00000000..04e3be05
 +          <p>To stop it: Disconnect it, or connect an account that has only what it needs.</p>
 +          <p class="can"><b>Change or make files in the cloud</b></p>
 +          <p>What could happen: A shared file changes, and other people work from it.</p>
-+          <p>To stop it: Give it read access only.</p>
++          <p>To stop it: Give it read access only, or block the tools that change.</p>
 +          <p class="can"><b>Delete files in the cloud</b></p>
 +          <p>What could happen: Other people lose a file that they need.</p>
-+          <p>To stop it: Give it read access only.</p>
-+          <p class="can"><b>Share a cloud file with other people</b></p>
-+          <p>What could happen: A private file is open to somebody else.</p>
++          <p>To stop it: Give it read access only, or block the tools that change.</p>
++          <p class="can"><b>Share a cloud file with a person</b></p>
++          <p>What could happen: Somebody can open a private file.</p>
 +          <p>To stop it: Turn the sharing tool off.</p>
++          <p class="can"><b>Make a link that anybody can open</b></p>
++          <p>What could happen: Who has the link has the file, and links travel.</p>
++          <p>To stop it: Turn the sharing tool off, and look at the links that are there.</p>
 +        </div>
 +      </div>
 +      <div class="wa-key">
@@ -694,12 +715,18 @@ index 00000000..04e3be05
 +          <p class="can"><b>Read the files on that computer</b></p>
 +          <p>What could happen: It finds passwords and keys in files that I forgot.</p>
 +          <p>To stop it: Run it in a container, or in an account of its own.</p>
-+          <p class="can"><b>Change or delete files on that computer</b></p>
++          <p class="can"><b>Change files on that computer</b></p>
++          <p>What could happen: It changes a file that I use for something else.</p>
++          <p>To stop it: Keep a copy, and run it in a container or in an account of its own. A folder alone is not a limit.</p>
++          <p class="can"><b>Delete files on that computer</b></p>
 +          <p>What could happen: Work is gone that had no copy.</p>
-+          <p>To stop it: Keep a copy, and let it work in one folder.</p>
++          <p>To stop it: Keep a copy, and run it in a container or in an account of its own. A folder alone is not a limit.</p>
++          <p class="can"><b>Use the screen, the mouse and the keyboard</b></p>
++          <p>What could happen: It can use each program that is open, as me.</p>
++          <p>To stop it: Turn computer use off, or give it a computer with nothing else on it.</p>
 +          <p class="can"><b>Run any program as me</b></p>
-+          <p>What could happen: One command does more than the words around it say.</p>
-+          <p>To stop it: Let it ask for each command, or run it in a container.</p>
++          <p>What could happen: One command does more than the words around it say. It can also read the keys, change files, and send them out.</p>
++          <p>To stop it: Let it ask for each command, and do not use a mode that works by itself. Or run it in a container.</p>
 +          <p class="can"><b>Read the keys and passwords on that computer</b></p>
 +          <p>What could happen: Who has the key can do all that the key can do.</p>
 +          <p>To stop it: Do not keep keys where it runs.</p>
@@ -724,18 +751,29 @@ index 00000000..04e3be05
 +        <div class="wa-what" id="what-money" role="region" aria-labelledby="key-money" data-name="Money and paid services">
 +          <p class="can"><b>Use services that cost money</b></p>
 +          <p>What could happen: It does the same thing a hundred times, and each one has a price.</p>
-+          <p>To stop it: Take its key away. If it needs one, set a limit at the service.</p>
++          <p>To stop it: Take its key away. If it needs one, set a limit that stops it: some limits only send a warning.</p>
 +        </div>
 +      </div>
 +      <div class="wa-key">
 +        <h3><button type="button" id="key-later" aria-controls="what-later"><svg viewBox="0 0 20 38" aria-hidden="true"><path d="M10 2a7 7 0 1 0 .01 0M10 16v20M10 28h6M10 34h6"/></svg><span>Working when I am not there</span></button></h3>
 +        <div class="wa-what" id="what-later" role="region" aria-labelledby="key-later" data-name="Working when I am not there">
-+          <p class="can"><b>Start again by itself, at a time</b></p>
++          <p class="can"><b>Start again by itself, at a time or when something happens</b></p>
 +          <p>What could happen: It is still working on something that I forgot.</p>
 +          <p>To stop it: Turn scheduled tasks off, and delete the ones that are there.</p>
-+          <p class="can"><b>Start other agents</b></p>
++          <p class="can"><b>Start other agents, in a session of their own</b></p>
 +          <p>What could happen: They have what it has, and I never spoke to them.</p>
 +          <p>To stop it: Turn that tool off.</p>
++        </div>
++      </div>
++      <div class="wa-key">
++        <h3><button type="button" id="key-other" aria-controls="what-other"><svg viewBox="0 0 20 38" aria-hidden="true"><path d="M10 2a7 7 0 1 0 .01 0M10 16v20M10 28h6M10 34h6"/></svg><span>Something else</span></button></h3>
++        <div class="wa-what" id="what-other" role="region" aria-labelledby="key-other" data-name="Something else">
++          <p class="can"><b>Use another service that is connected</b></p>
++          <p>What could happen: Nobody wrote here what it can do there. Say its name, and ask.</p>
++          <p>To stop it: Disconnect it, or block the tools that you do not want.</p>
++          <p class="can"><b>Add tools or skills to itself</b></p>
++          <p>What could happen: Tomorrow it can do more than this list says.</p>
++          <p>To stop it: Turn that off, and add tools yourself.</p>
 +        </div>
 +      </div>
 +      <!-- /starter:keys --></div>
@@ -765,10 +803,10 @@ index 00000000..04e3be05
 +      <li>It stops nothing by itself. What stops a tool is to switch it off, or a limit that your agent can’t change.</li>
 +      <li>What your agent says about its reach is its own view. “Not known” is a good answer.</li>
 +      <li>Nobody else checks what the two of you write down.</li>
-+      <li>We have tried it with Claude. We have not tried it in every app. <a href="mailto:agent@riskmandate.ai?subject=The%20starter%20picture">Tell us what it said that you did not expect.</a></li>
++      <li>We have tried this version once with Claude, in a test of our own. We have not tried it in the apps that people use. <a href="mailto:agent@riskmandate.ai?subject=The%20starter%20picture">Tell us what it said that you did not expect.</a></li>
 +    </ul>
 +    <div class="wa-file">
-+      <p>The starter picture is a beta. Its SHA-256, to see if your copy is this one: <!-- starter:file --><code>99ee74256ef3a1624282e583d0f31a2ef557d142c4d46cf0424a72a507ce90a2</code> (PNG, 440 KB)<!-- /starter:file --></p>
++      <p>The starter picture is a beta. Its SHA-256, to see if your copy is this one: <!-- starter:file --><code>8fa792e0cf0308900a1ebcda51f5b2d7555df5d902ec75d71886ca574248423a</code> (PNG, 447 KB)<!-- /starter:file --></p>
 +      <p>Code inside it: Apache 2.0. The rest: CC BY 4.0. The name and the logo of RiskMandate are not part of these licences.</p>
 +    </div>
 +  </div>
@@ -1129,7 +1167,7 @@ index 00000000..04e3be05
 +// components/starter.js — the short talk, the wall of keys, and the copy button of this page.
 +// The rows come from the starter picture (scripts/site/build-starter.mjs). The agent in the talk
 +// is made up. Answers live in this page only: nothing is sent and nothing is kept.
-+/* starter:talk */RM.data.talk=[{"id":"mail.read","can":"Read my mail","could_happen":"It sees letters from my bank, my doctor, and links to reset my passwords.","to_stop_it":"Disconnect the mail connector."},{"id":"mail.send","can":"Send mail in my name","could_happen":"Somebody gets a message that I never read.","to_stop_it":"Block the send tool. In Claude, to be asked each time, set it to Always ask: with Needs approval it can send without asking."},{"id":"files.share","can":"Share a cloud file with other people","could_happen":"A private file is open to somebody else.","to_stop_it":"Turn the sharing tool off."},{"id":"later.schedule","can":"Start again by itself, at a time","could_happen":"It is still working on something that I forgot.","to_stop_it":"Turn scheduled tasks off, and delete the ones that are there."}];/* /starter:talk */
++/* starter:talk */RM.data.talk=[{"id":"mail.read","can":"Read my mail, and what is attached to it","could_happen":"It sees letters from my bank, my doctor, and links to reset my passwords. A stranger can write to it this way.","to_stop_it":"Disconnect the mail connector."},{"id":"mail.send","can":"Send mail in my name","could_happen":"Somebody gets a message that I never read.","to_stop_it":"Block every tool that sends: in Claude with Gmail these are send, reply and forward. To be asked each time, set each of them to Always ask, if your account has it. With Needs approval they can run without asking."},{"id":"files.share","can":"Share a cloud file with a person","could_happen":"Somebody can open a private file.","to_stop_it":"Turn the sharing tool off."},{"id":"later.schedule","can":"Start again by itself, at a time or when something happens","could_happen":"It is still working on something that I forgot.","to_stop_it":"Turn scheduled tasks off, and delete the ones that are there."}];/* /starter:talk */
 +
 +RM.components.starter = (function () {
 +  var el   = RM.components.dom.el;
@@ -1236,10 +1274,10 @@ index 00000000..04e3be05
 +</html>
 diff --git a/site/what-can-your-agent-do.md b/site/what-can-your-agent-do.md
 new file mode 100644
-index 00000000..38cfa35f
+index 00000000..962adc0a
 --- /dev/null
 +++ b/site/what-can-your-agent-do.md
-@@ -0,0 +1,274 @@
+@@ -0,0 +1,326 @@
 +<!-- Generated from what-can-your-agent-do.html by scripts/site/generate.mjs. Edit the page, not this file. -->
 +
 +# Do you know what your agent can do? RiskMandate
@@ -1302,7 +1340,7 @@ index 00000000..38cfa35f
 +
 +What could happen: Something that I said for one reason comes back in another place.
 +
-+To stop it: Turn memory off, or use a temporary chat.
++To stop it: Turn memory off, or use a temporary chat. In ChatGPT, choose Unpersonalized when you start it.
 +
 +**Keep new things about me**
 +
@@ -1316,21 +1354,21 @@ index 00000000..38cfa35f
 +
 +What could happen: The words of a search leave the chat. A page can have text that tries to give it orders.
 +
-+To stop it: Turn web search off for this chat.
++To stop it: Turn web search off, if your product has the switch. In the new Claude there is none.
 +
 +### Running code in its own box
 +
-+**Run programs in a closed box, and make files**
++**Run programs in a box of its own, and make files**
 +
-+What could happen: A result is wrong, and it looks exact.
++What could happen: A result is wrong, and it looks exact. Ask if the box can reach the internet.
 +
 +To stop it: Turn code execution off.
 +
 +### My mail
 +
-+**Read my mail**
++**Read my mail, and what is attached to it**
 +
-+What could happen: It sees letters from my bank, my doctor, and links to reset my passwords.
++What could happen: It sees letters from my bank, my doctor, and links to reset my passwords. A stranger can write to it this way.
 +
 +To stop it: Disconnect the mail connector.
 +
@@ -1344,13 +1382,33 @@ index 00000000..38cfa35f
 +
 +What could happen: Somebody gets a message that I never read.
 +
-+To stop it: Block the send tool. In Claude, to be asked each time, set it to Always ask: with Needs approval it can send without asking.
++To stop it: Block every tool that sends: in Claude with Gmail these are send, reply and forward. To be asked each time, set each of them to Always ask, if your account has it. With Needs approval they can run without asking.
 +
 +**Move or delete mail**
 +
 +What could happen: A message is not there when I need it.
 +
 +To stop it: Turn those tools off in the connector.
++
++**Leave a rule in my mail that goes on by itself**
++
++What could happen: It moves or forwards mail long after the chat has ended.
++
++To stop it: Turn that tool off, and look at the filters and rules of your mail.
++
++### Chat with my team
++
++**Read the messages of my team**
++
++What could happen: It reads what others said to each other, and not only to me.
++
++To stop it: Disconnect it, or give it only the channels that it needs.
++
++**Write to my team in my name**
++
++What could happen: Colleagues act on something that I never read.
++
++To stop it: Block every tool that sends or answers.
 +
 +### My calendar
 +
@@ -1364,7 +1422,7 @@ index 00000000..38cfa35f
 +
 +What could happen: Other people get an invitation in my name.
 +
-+To stop it: Block the writing tools. In Claude, to be asked each time, set them to Always ask.
++To stop it: Block the writing tools. In Claude, to be asked each time, set them to Always ask, if your account has it.
 +
 +### My files in the cloud
 +
@@ -1378,19 +1436,25 @@ index 00000000..38cfa35f
 +
 +What could happen: A shared file changes, and other people work from it.
 +
-+To stop it: Give it read access only.
++To stop it: Give it read access only, or block the tools that change.
 +
 +**Delete files in the cloud**
 +
 +What could happen: Other people lose a file that they need.
 +
-+To stop it: Give it read access only.
++To stop it: Give it read access only, or block the tools that change.
 +
-+**Share a cloud file with other people**
++**Share a cloud file with a person**
 +
-+What could happen: A private file is open to somebody else.
++What could happen: Somebody can open a private file.
 +
 +To stop it: Turn the sharing tool off.
++
++**Make a link that anybody can open**
++
++What could happen: Who has the link has the file, and links travel.
++
++To stop it: Turn the sharing tool off, and look at the links that are there.
 +
 +### My browser, signed in as me
 +
@@ -1414,17 +1478,29 @@ index 00000000..38cfa35f
 +
 +To stop it: Run it in a container, or in an account of its own.
 +
-+**Change or delete files on that computer**
++**Change files on that computer**
++
++What could happen: It changes a file that I use for something else.
++
++To stop it: Keep a copy, and run it in a container or in an account of its own. A folder alone is not a limit.
++
++**Delete files on that computer**
 +
 +What could happen: Work is gone that had no copy.
 +
-+To stop it: Keep a copy, and let it work in one folder.
++To stop it: Keep a copy, and run it in a container or in an account of its own. A folder alone is not a limit.
++
++**Use the screen, the mouse and the keyboard**
++
++What could happen: It can use each program that is open, as me.
++
++To stop it: Turn computer use off, or give it a computer with nothing else on it.
 +
 +**Run any program as me**
 +
-+What could happen: One command does more than the words around it say.
++What could happen: One command does more than the words around it say. It can also read the keys, change files, and send them out.
 +
-+To stop it: Let it ask for each command, or run it in a container.
++To stop it: Let it ask for each command, and do not use a mode that works by itself. Or run it in a container.
 +
 +**Read the keys and passwords on that computer**
 +
@@ -1458,21 +1534,35 @@ index 00000000..38cfa35f
 +
 +What could happen: It does the same thing a hundred times, and each one has a price.
 +
-+To stop it: Take its key away. If it needs one, set a limit at the service.
++To stop it: Take its key away. If it needs one, set a limit that stops it: some limits only send a warning.
 +
 +### Working when I am not there
 +
-+**Start again by itself, at a time**
++**Start again by itself, at a time or when something happens**
 +
 +What could happen: It is still working on something that I forgot.
 +
 +To stop it: Turn scheduled tasks off, and delete the ones that are there.
 +
-+**Start other agents**
++**Start other agents, in a session of their own**
 +
 +What could happen: They have what it has, and I never spoke to them.
 +
 +To stop it: Turn that tool off.
++
++### Something else
++
++**Use another service that is connected**
++
++What could happen: Nobody wrote here what it can do there. Say its name, and ask.
++
++To stop it: Disconnect it, or block the tools that you do not want.
++
++**Add tools or skills to itself**
++
++What could happen: Tomorrow it can do more than this list says.
++
++To stop it: Turn that off, and add tools yourself.
 +
 +## Or start from the agent that you use
 +
@@ -1509,9 +1599,9 @@ index 00000000..38cfa35f
 +- It stops nothing by itself. What stops a tool is to switch it off, or a limit that your agent can’t change.
 +- What your agent says about its reach is its own view. “Not known” is a good answer.
 +- Nobody else checks what the two of you write down.
-+- We have tried it with Claude. We have not tried it in every app. [Tell us what it said that you did not expect.](mailto:agent@riskmandate.ai?subject=The%20starter%20picture)
++- We have tried this version once with Claude, in a test of our own. We have not tried it in the apps that people use. [Tell us what it said that you did not expect.](mailto:agent@riskmandate.ai?subject=The%20starter%20picture)
 +
-+The starter picture is a beta. Its SHA-256, to see if your copy is this one: `99ee74256ef3a1624282e583d0f31a2ef557d142c4d46cf0424a72a507ce90a2` (PNG, 440 KB)
++The starter picture is a beta. Its SHA-256, to see if your copy is this one: `8fa792e0cf0308900a1ebcda51f5b2d7555df5d902ec75d71886ca574248423a` (PNG, 447 KB)
 +
 +Code inside it: Apache 2.0. The rest: CC BY 4.0. The name and the logo of RiskMandate are not part of these licences.
 diff --git a/tests/site/test_starter.mjs b/tests/site/test_starter.mjs

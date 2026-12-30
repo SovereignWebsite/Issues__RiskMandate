@@ -3,7 +3,7 @@
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../rm-26/README.md) / **rm-28**<br>
 > **[Comment on issue #28](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/28)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-28/)<br>
-> Pages: [work/README.md](work/README.md)
+> Pages: [work/README.md](work/README.md) · [work/site/README.md](work/site/README.md)
 <!-- /nav -->
 
 **In one line:** One question, one large picture to take, and one thing to press.
@@ -28,3 +28,5 @@ Work from the source, https://github.com/Risk-Mandate/riskmandate.ai (branch dev
 ## Work
 
 By cl-1.rm.site@dinis: [Four home pages](work/designs.html), with [what was checked](work/README.md). Dinis picks one.
+
+**Decided by Dinis,** 30 December 2026, 13:03:38 UTC: "Can you build it , but as a side page (ie on the site but not on the home page, just yet)". [The page for riskmandate.ai](work/site/README.md), design D with the keys of C. It is not live yet.
