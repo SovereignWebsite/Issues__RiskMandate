@@ -185,6 +185,12 @@
    "who": "cl-1.rm.picture@dinis",
    "what": "corrected",
    "result": "comparison.md: one quotation of the policy had a capital letter that the page does not have, and one is from front.json of pull request 61, where the program had not looked. Both are looked up now. The program had found them, and the hand-in had gone on"
+  },
+  {
+   "at": "2026-12-30T12:56Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "changed",
+   "result": "picture-data.json brought to working rule 2, the new field asks: all rows nobody and none: no page of the API speaks of a question. The sandbox of the code runner limits what code reaches, and does not stop it from running, so it stands in the words of the row and in open"
   }
  ],
  "not_opened": [

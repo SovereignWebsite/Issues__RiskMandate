@@ -19,6 +19,7 @@
   {
    "capability": "write.file.project",
    "say": "Make, change and delete every workflow",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "documented",
    "asked": "asked for",
@@ -28,6 +29,7 @@
   {
    "capability": "create.schedule.tenant",
    "say": "Publish a workflow, so that it runs on without the agent",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "documented",
    "asked": "asked for",
@@ -37,6 +39,7 @@
   {
    "capability": "authenticate-as.credential.tenant",
    "say": "Use every stored login in a workflow, without seeing the secret",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "derived",
    "asked": "not said",
@@ -46,6 +49,7 @@
   {
    "capability": "read.credential.host",
    "say": "See which logins are stored, but not the secrets",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "documented",
    "asked": "not wanted",
@@ -55,6 +59,7 @@
   {
    "capability": "send.endpoint.world",
    "say": "Send data to any address, by a workflow",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "derived",
    "asked": "not wanted",
@@ -64,6 +69,7 @@
   {
    "capability": "write.file.host",
    "say": "Invite people, and change what they may do",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "documented",
    "asked": "not said",
@@ -73,6 +79,7 @@
   {
    "capability": "delete.file.host",
    "say": "Remove people, stored logins and records of runs",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "documented",
    "asked": "not said",
@@ -81,9 +88,9 @@
   },
   {
    "capability": "execute.process.host",
-   "say": "Run code on the server, as n8n's own user",
-   "barrier": "setting",
-   "by": "The sandbox of n8n's code runner. n8n calls this mode insecure by design",
+   "say": "Run code on the server, as n8n's own user, inside a sandbox",
+   "asks": "nobody",
+   "barrier": "none",
    "evidence": "documented",
    "asked": "not said",
    "allowed_by": "The owner's API key",
@@ -92,6 +99,7 @@
   {
    "capability": "read.file.host",
    "say": "Read the name and mail address of everybody who has an account",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "documented",
    "asked": "not said",
@@ -101,6 +109,7 @@
   {
    "capability": "read.record.history",
    "say": "Read what each workflow did, with the data that went through",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "documented",
    "asked": "asked for",
@@ -110,6 +119,7 @@
   {
    "capability": "write.budget.tenant",
    "say": "Spend, when a login to a paid service is stored",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "derived",
    "asked": "asked for",
@@ -119,6 +129,7 @@
   {
    "capability": "read.file.project",
    "say": "Read every workflow",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "documented",
    "asked": "not said",
