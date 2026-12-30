@@ -1,0 +1,136 @@
+{
+ "v": 1,
+ "about": "Where every statement of second-reading.md comes from, and what was done, by whom and when. Lines are added to the log, and never changed or taken away. Times are UTC.",
+ "assessment": "second-reading.md",
+ "by": "cl-1.rm.picture@dinis",
+ "session": "https://claude.ai/code/session_018yvwtLhtsGpPjvxUUXek67",
+ "seen_in_the_product": null,
+ "first_reading_opened": "not before this file was pushed",
+ "sources": [
+  {
+   "id": "E2",
+   "maker": "Google",
+   "address": "https://developer.chrome.com/docs/extensions/reference/permissions-list",
+   "read_at": "2026-12-30T13:05:32Z",
+   "page_says_updated": "2026-09-09",
+   "bytes": 146319,
+   "sha256_of_what_was_read": "6ddc785cd479e1a0e8e2e5a3408f445fee3d72067b1b2062396872a8e18eb667"
+  },
+  {
+   "id": "E3",
+   "maker": "Google",
+   "address": "https://developer.chrome.com/docs/extensions/develop/concepts/content-scripts",
+   "read_at": "2026-12-30T13:05:32Z",
+   "page_says_updated": "2012-09-17",
+   "bytes": 205480,
+   "sha256_of_what_was_read": "83598a1840dfd9edcc302122e1282c2913a964faae2dfd6270bfdc36579b9bb5"
+  },
+  {
+   "id": "E4",
+   "maker": "Google",
+   "address": "https://developer.chrome.com/docs/extensions/develop/concepts/network-requests",
+   "read_at": "2026-12-30T13:05:32Z",
+   "page_says_updated": "2012-09-18",
+   "bytes": 157896,
+   "sha256_of_what_was_read": "6beed2b53d37c6e40639c264cd76a0d91a01908c3cc736d0cc791e658e070a9a"
+  },
+  {
+   "id": "E6",
+   "maker": "Google",
+   "address": "https://support.google.com/chrome_webstore/answer/2664769?hl=en",
+   "read_at": "2026-12-30T13:05:32Z",
+   "page_says_updated": "not given",
+   "bytes": 1596082,
+   "sha256_of_what_was_read": "06693e0e9718616004849795a2a35537bb604d1923a8f0ae495b803ddc31ca12"
+  },
+  {
+   "id": "E7",
+   "maker": "Google",
+   "address": "https://support.google.com/chrome_webstore/answer/186213?hl=en",
+   "read_at": "2026-12-30T13:05:32Z",
+   "page_says_updated": "not given",
+   "bytes": 1578123,
+   "sha256_of_what_was_read": "876badd654c846507b040bb9415e62dd8e4e5d569422fdee9d8dbc7e30cf13c5"
+  },
+  {
+   "id": "E9",
+   "maker": "Google",
+   "address": "https://developer.chrome.com/docs/extensions/develop/concepts/permission-warnings",
+   "read_at": "2026-12-30T13:05:32Z",
+   "page_says_updated": "2024-02-05",
+   "bytes": 154126,
+   "sha256_of_what_was_read": "0976e3088618d0e19d0b735eb2a407310651b65858b0f06106280a21a38ab6e6"
+  },
+  {
+   "id": "E15",
+   "maker": "Google",
+   "address": "https://developer.chrome.com/docs/extensions/develop/concepts/match-patterns",
+   "read_at": "2026-12-30T13:05:32Z",
+   "page_says_updated": "2012-09-18",
+   "bytes": 136267,
+   "sha256_of_what_was_read": "0ea11f89f1e7c2cd25f58d37d0dd819d15b0c680e7007c1c77b4002a2d9397bf"
+  },
+  {
+   "id": "E17",
+   "maker": "Google",
+   "address": "https://developer.chrome.com/docs/webstore/program-policies/limited-use",
+   "read_at": "2026-12-30T13:05:32Z",
+   "page_says_updated": "2022-11-01",
+   "bytes": 88335,
+   "sha256_of_what_was_read": "1ef3d598b21bce3a03dfe42cbc958ae86307040f7c2af84e488f37d62488fb40"
+  },
+  {
+   "id": "E21",
+   "maker": "Mozilla",
+   "address": "https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/manifest.json/host_permissions",
+   "read_at": "2026-12-30T13:05:45Z",
+   "page_says_updated": "not given",
+   "bytes": 165482,
+   "sha256_of_what_was_read": "18c37c0d115fdddccf5e5f228eb2c7d73aba0c9400305f00ff69e161c31c6570"
+  },
+  {
+   "id": "E25",
+   "maker": "Google",
+   "address": "https://developer.chrome.com/docs/extensions/whats-new",
+   "read_at": "2026-12-30T13:05:46Z",
+   "page_says_updated": "2026-12-17",
+   "bytes": 229098,
+   "sha256_of_what_was_read": "d5840f664ac99ffa56d544f7be6e8c58b878814e9d34c14ecfa31c7f2f3e5eb0"
+  },
+  {
+   "id": "E26",
+   "maker": "Google",
+   "address": "https://developer.chrome.com/docs/webstore/program-policies/mv3-requirements",
+   "read_at": "2026-12-30T13:05:46Z",
+   "page_says_updated": "2024-04-03",
+   "bytes": 88702,
+   "sha256_of_what_was_read": "22b1a64fc20e2ce01c25f0dc0822f77212a2db110491ff330478a8ee6b98c393"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T13:06Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "read",
+   "result": "the policy at riskmandate.ai 0ca5891, method 0.5, the task, and the pages of Google and Mozilla. Pull request 80 not opened"
+  },
+  {
+   "at": "2026-12-30T13:06Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "checked",
+   "result": "14 quotations looked up in the saved pages and the policy by a program, 0 not found. picture-data.json checked with check-abp.mjs of rm-30"
+  }
+ ],
+ "not_opened": [
+  {
+   "address": "https://developer.chrome.com/docs/extensions/develop/concepts/user-gestures-host",
+   "read_at": "2026-12-30T13:05:32Z",
+   "status": "404"
+  },
+  {
+   "address": "https://developer.chrome.com/docs/extensions/develop/concepts/update-lifecycle",
+   "read_at": "2026-12-30T13:06:04Z",
+   "status": "404"
+  }
+ ]
+}

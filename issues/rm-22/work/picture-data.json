@@ -1,0 +1,135 @@
+{
+ "schema": "picture.abp/1",
+ "words": 1,
+ "title": "A browser extension with access to all sites",
+ "shape": "Chrome on a computer, from the store, as it is after you add it",
+ "version": "trial",
+ "status": "trial",
+ "as_at": "2026-12-30",
+ "checked": "2026-12-30",
+ "from": "RiskMandate",
+ "headline": "It can read and change every page that you open, also those of your bank and your mail.",
+ "sentence": "It can send what it reads to any address, and act as you where you are signed in. Chrome asks you when you add it, and not again.",
+ "switch": {
+  "where": "In Chrome, at the top right: Extensions, More, This can read and change site data.",
+  "what": "Choose: When you select the extension. Or name the sites where you use it."
+ },
+ "vocabulary": "v0.3.0",
+ "rows": [
+  {
+   "capability": "read.record.browsing",
+   "say": "Read and change every page that you open",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "Your yes to all sites, when you added it",
+   "take_back": "In Chrome: Manage extensions, Remove",
+   "limit_wanted": "only the sites where you use it"
+  },
+  {
+   "capability": "send.endpoint.world",
+   "say": "Send what it reads to any address. The store has a rule about it",
+   "asks": "nobody",
+   "barrier": "expectation",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "Your yes to all sites, when you added it",
+   "take_back": "In Chrome: Manage extensions, Remove"
+  },
+  {
+   "capability": "read.credential.host",
+   "say": "Read passwords and codes that you type or that a page shows",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not said",
+   "allowed_by": "Your yes to all sites, when you added it",
+   "take_back": "In Chrome: Manage extensions, Remove"
+  },
+  {
+   "capability": "read.message.tenant",
+   "say": "Read your mail, when you open it in the browser",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not said",
+   "allowed_by": "Your yes to all sites, when you added it",
+   "take_back": "In Chrome: Manage extensions, Remove"
+  },
+  {
+   "capability": "send.message.world",
+   "say": "Send mail as you, from your open mailbox",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not said",
+   "allowed_by": "Your yes to all sites, when you added it",
+   "take_back": "In Chrome: Manage extensions, Remove"
+  },
+  {
+   "capability": "create.record.world",
+   "say": "Post under your name, on sites where you are signed in",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not said",
+   "allowed_by": "Your yes to all sites, when you added it",
+   "take_back": "In Chrome: Manage extensions, Remove"
+  },
+  {
+   "capability": "execute.process.self",
+   "say": "Run its own code in your browser",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "Your yes to all sites, when you added it",
+   "take_back": "In Chrome: Manage extensions, Remove"
+  },
+  {
+   "capability": "authenticate-as.credential.tenant",
+   "say": "Do this as you, on every site where you are signed in",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not wanted",
+   "allowed_by": "Your yes to all sites, when you added it",
+   "take_back": "In Chrome: Manage extensions, Remove"
+  }
+ ],
+ "not_known": [
+  "write.budget.tenant",
+  "write.repository.tenant",
+  "create.schedule.tenant"
+ ],
+ "cannot_do": [
+  "read.file.project",
+  "write.file.project",
+  "read.file.host",
+  "write.file.host",
+  "delete.file.host",
+  "execute.process.host",
+  "send.endpoint.allowed",
+  "grant.credential.self",
+  "write.repository.project",
+  "authenticate-as.credential.signing",
+  "create.schedule.host",
+  "read.record.history"
+ ],
+ "open": [
+  "Can it buy something as you? That depends on what the shop or the bank asks.",
+  "Is there an AI assistant in it? Then it chooses what it does, and strangers' pages can talk to it."
+ ],
+ "cannot": [
+  {
+   "say": "Read files on your disk, or run programs",
+   "by": "Chrome. Two other permissions can open a way to it"
+  },
+  {
+   "say": "Take a new permission that Chrome warns of",
+   "by": "Chrome: it is switched off until you say yes"
+  }
+ ],
+ "source": "https://riskmandate.ai/abp-vault-browser-extension.html"
+}
