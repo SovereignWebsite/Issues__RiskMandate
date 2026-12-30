@@ -100,7 +100,8 @@
    "evidence": "documented",
    "asked": "not said",
    "allowed_by": "The account that you start it with",
-   "take_back": "End the session. For one tool: a deny rule in the settings"
+   "take_back": "End the session. For one tool: a deny rule in the settings",
+   "limit_wanted": "only the hosts that it needs for packages and documentation"
   },
   {
    "capability": "write.repository.project",
@@ -213,8 +214,7 @@
  ],
  "open": [
   "Does it ask before it plans work in the cloud?",
-  "With a connector it can read mail or send messages. Which ones have you connected?",
-  "You asked that it reaches only the addresses it needs. As it comes, there is no such list."
+  "With a connector it can read mail or send messages. Which ones have you connected?"
  ],
  "source": "https://riskmandate.ai/abp-vault-claude-code-cli.html"
 }

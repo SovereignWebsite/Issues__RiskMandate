@@ -107,6 +107,12 @@
    "who": "cl-1.rm.picture@dinis",
    "what": "compared",
    "result": "after my own reading was pushed (159d97d): the first reading at 5950b2a and the comparison of pull request 86. The files are renamed to third-reading, because a second reading of account D is there. In picture-data.json, Auto: a change to a file of the project is now nobody, by the weakest way"
+  },
+  {
+   "at": "2026-12-30T13:02Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "changed",
+   "result": "the wish for a list of addresses stands in limit_wanted, in all three data files, by working rule 2, line 7"
   }
  ]
 }
