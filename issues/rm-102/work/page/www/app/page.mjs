@@ -23,11 +23,12 @@ const save = (blob, name) => { const a = el('a', { href: URL.createObjectURL(blo
 const b64url = b => btoa(String.fromCharCode(...b)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')
 
 let keys = await K.keys().catch(() => null), setup = null, list = await K.sent().catch(() => [])
-if (keys && !keys.over) { const s = await K.get('setup').catch(() => null); if (s) setup = await L.setupFrom(s).catch(() => null) }
+if (keys && !keys.over) { const s = await K.getSetup().catch(() => null); if (s) setup = await L.setupFrom(s).catch(() => null) }
 const EMPTY = () => ({ picture: F.PICTURES[0].id, app: '', model: '', switched: false, chat: F.CHATS[0], device: F.DEVICES[2], how: F.WAYS[0], far: '', own: '', change: '', debrief: '', files: [], out: null })
 let D = { ...EMPTY(), ...await K.loadDraft().catch(() => null) }, soon, sending = false
 if (!F.PICTURES.some(x => x.id === D.picture)) D.picture = F.PICTURES[0].id
-const keep = () => { clearTimeout(soon); if (K.atHome()) return K.saveDraft(D).catch(() => say(formSays, 'This browser could not keep what you wrote. Use "Keep a copy" before you leave.', true)) }
+const keep = () => { clearTimeout(soon); if (K.atHome()) { D.saved = Date.now(); drawUntil(); return K.saveDraft(D).catch(() => say(formSays, 'This browser could not keep what you wrote. Use "Keep a copy" before you leave.', true)) } }
+const until = k(''), drawUntil = () => { until.textContent = `What you write waits in this browser, encrypted, until you send it.${D.saved && anything() ? ` If you do not, this page deletes it when it is opened after ${day(D.saved + F.MOST.draftDays * 86400e3)}.` : ` After ${F.MOST.draftDays} days without a change, this page deletes it.`}` }
 const later = () => { clearTimeout(soon); soon = setTimeout(keep, 500) }
 document.addEventListener('visibilitychange', () => { if (document.hidden && anything()) keep() })
 const anything = () => !!(D.app || D.model || D.far || D.own || D.change || D.debrief || D.files.length)
@@ -51,7 +52,7 @@ async function drawSetup() {
 }
 async function takeSetup(file) {
     say(setSays, 'Reading the picture.')
-    try { const kept = await L.readSetup(file, keys.encrypt.privateKey); await K.put('setup', kept); setup = await L.setupFrom(kept); say(setSays, ''); await drawSetup(); drawSend() } catch (e) { say(setSays, e.message, true) }
+    try { const kept = await L.readSetup(file, keys.encrypt.privateKey); await K.putSetup(kept); setup = await L.setupFrom(kept); say(setSays, ''); await drawSetup(); drawSend() } catch (e) { say(setSays, e.message, true) }
 }
 
 // ---------- 2. the pictures ----------
@@ -140,7 +141,7 @@ const debriefFile = id => ({ id, name: 'debrief.md', type: 'text/markdown', byte
 const record = files => P.recordText({ ...D, id: D.out?.id ?? '0'.repeat(32), at: D.out?.at ?? Date.now(), picture: { id: D.picture, sha256: F.PICTURES.find(x => x.id === D.picture).sha256 } }, files)
 function drawSend() {
     if (D.out) { const n = all().length + 1, done = D.out.done.length; checkBox.hidden = false; toCheck.hidden = true
-        fill(checkBox, el('h3', { tabindex: -1 }, sending ? 'On its way' : 'Not all of it is there yet'), p(`${done} of ${n}`), el('progress', { max: n, value: done, 'aria-label': 'How much is there' }), sending ? null : [btn('Send the rest', post, 'b', { disabled: !setup }), btn('Stop this one', () => { D.out = null; for (const f of D.files) f.id = P.newId(); checkBox.hidden = true; toCheck.hidden = false; drawFiles(); keep(); lock(); say(sendSays, 'Stopped. What is there already is not read, because the record comes last.') })]); return lock() }
+        fill(checkBox, el('h3', { tabindex: -1 }, sending ? 'On its way' : 'Not all of it is there yet'), p(`${done} of ${n}`), el('progress', { max: n, value: done, 'aria-label': 'How much is there' }), sending ? null : [btn('Send the rest', post, 'b', { disabled: !setup }), btn('Stop this one', () => { D.out = null; fine.clear(); for (const f of D.files) f.id = P.newId(); checkBox.hidden = true; toCheck.hidden = false; drawFiles(); keep(); lock(); say(sendSays, 'Stopped. What is there already is not read, because the record comes last.') })]); return lock() }
     const stop = checkBox.dataset.stop === 'true'
     fill(sendBox, stop ? el('p', { class: 'stop' }, 'Something looks like a key. Take it out, or say that it is none.') : null, setup ? '' : k('To send, set up this browser first: at the top of this page.'), btn('Send', start, 'b', { id: 'send', disabled: !setup || !read || stop }), btn('Keep a copy: a plain ZIP on this device', copyAll))
 }
@@ -155,7 +156,7 @@ async function post() {
         for (const f of files) await one(f.id, P.fileText(t.id, f), f)
         await one(t.id, record(files), null)
         const n = t.id.slice(0, 6); list = [{ n, at: t.at, app: t.app, picture: F.PICTURES.find(x => x.id === D.picture).name, files: files.length }, ...list]; await K.setSent(list)
-        D = { ...EMPTY(), picture: D.picture, device: D.device }; fine.clear(); await K.dropDraft(); sending = false; checkBox.hidden = true; toCheck.hidden = false; drawForm(); drawList()
+        D = { ...EMPTY(), picture: D.picture, device: D.device }; fine.clear(); await K.dropDraft(); drawUntil(); sending = false; checkBox.hidden = true; toCheck.hidden = false; drawForm(); drawList()
         sendSays.className = 'ok'; sendSays.replaceChildren(el('b', {}, `Sent. Its number is ${n}. `), 'The server has all of it. If it was read, the reader tells you in its session.'); sendSays.after(tell(n))
     } catch (e) { sending = false; drawSend(); say(sendSays, `${e.message} What you wrote is still here.`, true); checkBox.querySelector('button')?.focus() }
 }
@@ -178,6 +179,6 @@ addEventListener('beforeunload', e => { if (sending) e.preventDefault() })
 const deb = el('blockquote', {}, F.DEBRIEF), debSays = el('p', { class: 'say', role: 'status' })
 document.body.replaceChildren(el('main', {}, el('h1', {}, 'Hand back a try'), p('You try a picture in an agent, and bring back what happened. It is encrypted in this browser, and only ', F.READER.name, ' can open it.'),
     el('h2', {}, 'Set up this browser, once'), setBox, el('h2', {}, '1. Take a picture, and give it to an agent'), F.PICTURES.map(pictureOf), picSays, el('h2', {}, '2. At the end, ask for the debrief'), el('section', { 'aria-label': 'The question for the debrief' }, p('Paste this in the same chat.'), deb, btn('Copy the question', () => copyText(F.DEBRIEF, debSays), 'b'), debSays),
-    el('h2', {}, '3. Hand it back'), el('section', { id: 'sheet', 'aria-label': 'The sheet' }, k('What you write waits in this browser, encrypted, until you send it, and for 7 days at most.'), form, formSays), el('p', {}, toCheck), checkBox, sendSays,
+    el('h2', {}, '3. Hand it back'), el('section', { id: 'sheet', 'aria-label': 'The sheet' }, until, form, formSays), el('p', {}, toCheck), checkBox, sendSays,
     el('h2', {}, 'What this browser sent'), el('section', { 'aria-label': 'The list' }, k('Only the number, the time, the app and how many files. Your words are not kept here after they went.'), listBox, listSays, forgetBox), el('footer', { class: 'k' }, p(`This is ${F.VERSION}. No counting, and no other company. Pictures and words CC BY 4.0, code Apache 2.0.`))))
-drawForm(); drawList(); drawForget(false); if (D.out) drawSend(); await drawSetup(); document.documentElement.dataset.ready = 'yes'
+drawUntil(); drawForm(); drawList(); drawForget(false); if (D.out) drawSend(); await drawSetup(); document.documentElement.dataset.ready = 'yes'

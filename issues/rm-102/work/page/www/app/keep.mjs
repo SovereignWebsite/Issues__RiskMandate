@@ -19,9 +19,14 @@ export async function makeKeys() {
     await put('keys', k); await drop('setup'); navigator.storage?.persist?.().catch(() => {}); return keys()
 }
 
+// ---------- the set-up, with the token that adds: encrypted like the try, with a key of its own ----------
+const AES = { name: 'AES-GCM', length: 256 }, SETUP = new TextEncoder().encode('setup')
+export async function putSetup(text) { const key = await crypto.subtle.generateKey(AES, false, ['encrypt', 'decrypt']), iv = crypto.getRandomValues(new Uint8Array(12)); await put('setup', { key, iv, data: await crypto.subtle.encrypt({ name: 'AES-GCM', iv, additionalData: SETUP }, key, new TextEncoder().encode(text)) }) }
+export async function getSetup() { const r = await get('setup'); return r ? new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: r.iv, additionalData: SETUP }, r.key, r.data)) : null }
+
 // ---------- the try that is being written ----------
 const encode = s => new TextEncoder().encode(s)
-async function draftKey() { let k = await get('draft key'); if (!k) { k = await crypto.subtle.generateKey({ name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']); await put('draft key', k) } return k }
+async function draftKey() { let k = await get('draft key'); if (!k) { k = await crypto.subtle.generateKey(AES, false, ['encrypt', 'decrypt']); await put('draft key', k) } return k }
 async function seal(name, bytes) { const iv = crypto.getRandomValues(new Uint8Array(12)); await put('draft ' + name, { iv, data: await crypto.subtle.encrypt({ name: 'AES-GCM', iv, additionalData: encode(name) }, await draftKey(), bytes) }) }
 async function unseal(name) { const r = await get('draft ' + name); return r ? new Uint8Array(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: r.iv, additionalData: encode(name) }, await draftKey(), r.data)) : null }
 /** d: what the page has in its fields, with files: [{ id, ..., bytes }]. The bytes of a file are written once. */

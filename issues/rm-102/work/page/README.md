@@ -9,7 +9,7 @@ It follows PLAN.md, version 3. **It is a draft. It is not live, and it has met n
 |---|---|
 | `www/index.html` | The rules for the browser (CSP): one address may be called, the one that adds to the lane. The page is empty until `frame.mjs` has run. |
 | `www/app/config.mjs` | The reader (both keys, whole SHA-256), the lane, the limits, the pictures, the question for the debrief |
-| `www/app/keep.mjs` | What stays in the browser: keys that can not be copied out, and the try being written, encrypted, for 7 days at most |
+| `www/app/keep.mjs` | What stays in the browser: keys that can not be copied out, and, encrypted, the set-up and the try being written. A try is deleted when the page is opened more than 7 days after the last change, and the page shows the date |
 | `www/app/lane.mjs` | Reads the set-up picture, and adds a message. The only code that writes to another computer |
 | `www/app/parts.mjs` | The format, and `assemble()` for the reader: a try with something missing or changed has a fault, and is not to be read |
 | `www/app/look.mjs` | Marks what looks like a key, a mail address and the like. A help, and no wall. For the reader too: `count()` |
