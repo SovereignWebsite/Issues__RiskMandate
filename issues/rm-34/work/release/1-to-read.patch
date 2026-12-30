@@ -26,24 +26,24 @@ index 7525dbe6..efb11181 100644
      "serve": "bash scripts/run-locally__riskmandate_ai.sh"
    },
 diff --git a/pyproject.toml b/pyproject.toml
-index 8b09ec75..4ad53f23 100644
+index 4ad53f23..28ebd507 100644
 --- a/pyproject.toml
 +++ b/pyproject.toml
 @@ -1,6 +1,6 @@
  [tool.poetry]
  name        = "riskmandate-ai"
--version     = "v1.41.30"
-+version     = "v1.41.31"
+-version     = "v1.41.31"
++version     = "v1.41.32"
  description = "RiskMandate.ai website"
  readme      = "README.md"
  license     = "Apache-2.0"
 diff --git a/riskmandate_ai/version b/riskmandate_ai/version
-index fdeab2eb..bebfc001 100644
+index bebfc001..d327fd5a 100644
 --- a/riskmandate_ai/version
 +++ b/riskmandate_ai/version
 @@ -1 +1 @@
--v1.41.30
-+v1.41.31
+-v1.41.31
++v1.41.32
 diff --git a/scripts/site/build-abp-pages.mjs b/scripts/site/build-abp-pages.mjs
 index a9763a77..0b472a2c 100644
 --- a/scripts/site/build-abp-pages.mjs
@@ -67,7 +67,7 @@ index a9763a77..0b472a2c 100644
    if (CHECK) { if (!existsSync(p) || readFileSync(p, 'utf8') !== html) stale.push(file); continue; }
    writeFileSync(p, html);
 diff --git a/scripts/site/build-app-pages.mjs b/scripts/site/build-app-pages.mjs
-index 42b8727e..def141ec 100644
+index 21866f78..89ab89c7 100644
 --- a/scripts/site/build-app-pages.mjs
 +++ b/scripts/site/build-app-pages.mjs
 @@ -27,8 +27,8 @@ function body(a) {
@@ -148,7 +148,7 @@ index ec2e2d5c..0b072d76 100644
    const put = (re, to) => { if (!re.test(head)) fail(`the head of pricing.html has no ${re}`); head = head.replace(re, to); };
 diff --git a/scripts/site/count.mjs b/scripts/site/count.mjs
 new file mode 100644
-index 00000000..87c03f7a
+index 00000000..73290d61
 --- /dev/null
 +++ b/scripts/site/count.mjs
 @@ -0,0 +1,67 @@
@@ -167,7 +167,7 @@ index 00000000..87c03f7a
 +export const ON = true;
 +export const CLIENT = '0ef4920145d375fda6552ba9a49c862bb0d7a6a53b08624373e1deadb1003f09';
 +export const CONFIG = '51e1028a34855b29212731f38c47a6b9ca76a50050635fd0cec89dcfba9b6e5a';
-+export const SINCE = '1.41.31';          // the release from which this site counts: privacy.html carries its day
++export const SINCE = '1.41.32';          // the release from which this site counts: privacy.html carries its day
 +
 +const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..'), SITE = join(ROOT, 'site');
 +const sha = (b) => createHash('sha256').update(b).digest('hex');
@@ -258,15 +258,15 @@ index 00000000..feb287c9
 + "retain": "forever"
 +}
 diff --git a/site/.well-known/agent-content.json b/site/.well-known/agent-content.json
-index 4d44e891..6da39848 100644
+index 6da39848..10794b82 100644
 --- a/site/.well-known/agent-content.json
 +++ b/site/.well-known/agent-content.json
 @@ -7,7 +7,7 @@
      "oneLine": "The insurability layer for agentic AI.",
      "summary": "Carriers are filing to exclude AI from cover, and the way back is evidence an underwriter will accept. RiskMandate measures what your agents can actually reach, evidences the controls that contain them, prices the exposure, and produces that record. Underneath the insurance framing is a risk model: a grant is what a credential technically permits, a mandate is what the holder is authorised and expected to do, and the gap between them is exposure nobody ever accepted. A deployed agent already has access, so a real risk cannot be denied — only accepted, by a named owner, for an interval, with an expiry that brings the decision back. RiskMandate is read-only and never in the request path: it defines the mandate and measures the gap; it does not enforce it. It is built on SG/Vault — zero-knowledge, PKI, provenance, no database — so you hold the keys.",
      "throughLine": "Measure what the agents can reach, name who owns it, evidence that the controls hold, and let the acceptance expire so the decision comes back.",
--    "version": "1.41.30"
-+    "version": "1.41.31"
+-    "version": "1.41.31"
++    "version": "1.41.32"
    },
    "artifacts": {
      "index": "https://riskmandate.ai/llms.txt",
@@ -274,8 +274,8 @@ index 4d44e891..6da39848 100644
      ]
    },
    "licence": "CC BY 4.0 (library content)",
--  "generated": "v1.41.30"
-+  "generated": "v1.41.31"
+-  "generated": "v1.41.31"
++  "generated": "v1.41.32"
  }
 diff --git a/site/admin/agents/01-map/index.md b/site/admin/agents/01-map/index.md
 index 777a5cbc..6db0a947 100644
@@ -290,21 +290,21 @@ index 777a5cbc..6db0a947 100644
  | See what is inside a picture | `see-inside.html` (public, unlisted), `site/assets/see-inside/` | built by `build-see-inside.mjs`. The viewer is by cl-1.send.tools (Site__Tool__Images), five files byte for byte, held to their hashes in the builder. People bring their own files, so the page has its own policy for the browser and never the counter. An inline script or style on it has to be named by its hash: the builder does it for the menu |
  | Articles | `articles.html` (top-level), `article-<slug>.html` (unlisted, group *Articles*) | hand-authored, scaffolded with `new-page.mjs` from `insure-a-program.html`. One argument per page, built on one deployment shape's behaviour policy and linking to it; every claim sourced and dated; the queue of unwritten ones is listed on the index, marked *not written*; `article-abp-for-chatgpt-dots.html` (30 Sept: OpenAI's dots as the case for an ABP, documented from eight vendor pages) |
 diff --git a/site/admin/index.md b/site/admin/index.md
-index 2a475a8f..872ce892 100644
+index 872ce892..840b21af 100644
 --- a/site/admin/index.md
 +++ b/site/admin/index.md
 @@ -17,7 +17,7 @@
  
  **17**vaults built and pushed*5 measured · 9 asked for*
  
--**186**releases*8 Lab editions*
-+**187**releases*8 Lab editions*
+-**187**releases*8 Lab editions*
++**188**releases*8 Lab editions*
  
  ## Needs the lead — 11
  
 diff --git a/site/assets/count/config.js b/site/assets/count/config.js
 new file mode 100644
-index 00000000..343e5b30
+index 00000000..8231cdad
 --- /dev/null
 +++ b/site/assets/count/config.js
 @@ -0,0 +1,34 @@
@@ -339,7 +339,7 @@ index 00000000..343e5b30
 + "country": false,
 + "event_cap": 20,
 + "retain": "forever",
-+ "version": "1.41.31",
++ "version": "1.41.32",
 + "privacy_url": "/privacy.html"
 +}
 diff --git a/site/assets/count/sg-obs-1.6.4.js b/site/assets/count/sg-obs-1.6.4.js
@@ -698,7 +698,7 @@ index 00000000..50096906
 +  }, true)
 +}())
 diff --git a/site/chatgpt.html b/site/chatgpt.html
-index 46ffbf3d..83b50e45 100644
+index fff98c41..ecb5e821 100644
 --- a/site/chatgpt.html
 +++ b/site/chatgpt.html
 @@ -284,6 +284,7 @@ table.lv td a{color:var(--green)}
@@ -713,8 +713,8 @@ index 46ffbf3d..83b50e45 100644
    <div class="wrap">
      <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
      <nav class="navlinks"><rm-menu></rm-menu></nav>
--      <a class="version" href="/versions.html" title="What shipped in v1.41.30">v1.41.30</a>
-+      <a class="version" href="/versions.html" title="What shipped in v1.41.31">v1.41.31</a>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.31">v1.41.31</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
      <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
    </div>
  </header>
@@ -730,7 +730,7 @@ index 46ffbf3d..83b50e45 100644
    <div class="ap-do">
      <h2>Paste it in a new chat, and say</h2>
 diff --git a/site/claude.html b/site/claude.html
-index 3638bde6..3c57fc00 100644
+index 9441d2ae..a3cb72d0 100644
 --- a/site/claude.html
 +++ b/site/claude.html
 @@ -284,6 +284,7 @@ table.lv td a{color:var(--green)}
@@ -745,8 +745,8 @@ index 3638bde6..3c57fc00 100644
    <div class="wrap">
      <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
      <nav class="navlinks"><rm-menu></rm-menu></nav>
--      <a class="version" href="/versions.html" title="What shipped in v1.41.30">v1.41.30</a>
-+      <a class="version" href="/versions.html" title="What shipped in v1.41.31">v1.41.31</a>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.31">v1.41.31</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
      <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
    </div>
  </header>
@@ -762,7 +762,7 @@ index 3638bde6..3c57fc00 100644
    <div class="ap-do">
      <h2>Paste it in a new chat, and say</h2>
 diff --git a/site/index.html b/site/index.html
-index 21d69837..0e682039 100644
+index ed6cedce..0c36aedc 100644
 --- a/site/index.html
 +++ b/site/index.html
 @@ -136,7 +136,7 @@ rm-menu{display:contents}
@@ -786,21 +786,21 @@ index 21d69837..0e682039 100644
    <div class="wrap">
      <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
      <nav class="navlinks"><rm-menu></rm-menu></nav>
--    <a class="version" href="/versions.html" title="What shipped in v1.41.30">v1.41.30</a>
-+    <a class="version" href="/versions.html" title="What shipped in v1.41.31">v1.41.31</a>
+-    <a class="version" href="/versions.html" title="What shipped in v1.41.31">v1.41.31</a>
++    <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
      <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
    </div>
  </header>
 diff --git a/site/llms.txt b/site/llms.txt
-index b16a0269..597bf8e3 100644
+index 43e2e854..663fbf70 100644
 --- a/site/llms.txt
 +++ b/site/llms.txt
 @@ -4,7 +4,7 @@
  
  Carriers are filing to exclude AI from cover, and the way back is evidence an underwriter will accept. RiskMandate measures what your agents can actually reach, evidences the controls that contain them, prices the exposure, and produces that record. Underneath the insurance framing is a risk model: a grant is what a credential technically permits, a mandate is what the holder is authorised and expected to do, and the gap between them is exposure nobody ever accepted. A deployed agent already has access, so a real risk cannot be denied — only accepted, by a named owner, for an interval, with an expiry that brings the decision back. RiskMandate is read-only and never in the request path: it defines the mandate and measures the gap; it does not enforce it. It is built on SG/Vault — zero-knowledge, PKI, provenance, no database — so you hold the keys.
  
--Site version v1.41.30. The version record is at https://riskmandate.ai/versions.html and its
-+Site version v1.41.31. The version record is at https://riskmandate.ai/versions.html and its
+-Site version v1.41.31. The version record is at https://riskmandate.ai/versions.html and its
++Site version v1.41.32. The version record is at https://riskmandate.ai/versions.html and its
  index at https://riskmandate.ai/versions/index.json.
  
  ## Core concepts
@@ -814,7 +814,7 @@ index b16a0269..597bf8e3 100644
  - [RiskMandate — For Agents](https://riskmandate.ai/agents.html) · [md](https://riskmandate.ai/agents.md): Machine-readable access to RiskMandate's content: llms.txt, a full-text markdown export, and a structured agent-content manifest. A product about governing agent access, publishing a clean one.
  - [RiskMandate — Accepted is not acceptable](https://riskmandate.ai/acceptable.html) · [md](https://riskmandate.ai/acceptable.md): Accepted is an act: somebody with standing says they carry the risk. Acceptable is a threshold: the point where the business stops funding remediation. They are orthogonal, not sequential — which gives four real states, each needing a different action. And the EU AI Act mandates the judgement without defining the word.
 diff --git a/site/privacy.html b/site/privacy.html
-index 650ff150..285701d8 100644
+index 3aabdd9f..17c602ed 100644
 --- a/site/privacy.html
 +++ b/site/privacy.html
 @@ -4,7 +4,7 @@
@@ -860,8 +860,8 @@ index 650ff150..285701d8 100644
    <div class="wrap">
      <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
      <nav class="navlinks"><rm-menu></rm-menu></nav>
--      <a class="version" href="versions.html" title="What shipped in v1.41.30">v1.41.30</a>
-+      <a class="version" href="versions.html" title="What shipped in v1.41.31">v1.41.31</a>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.31">v1.41.31</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
      <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
    </div>
  </header>
@@ -1166,20 +1166,20 @@ index ca2ad3ad..0b956255 100644
  ## A claim you can check beats a claim you must believe.
  
 diff --git a/site/see-inside.html b/site/see-inside.html
-index 68645dfc..5e090a5b 100644
+index 5e090a5b..28f16236 100644
 --- a/site/see-inside.html
 +++ b/site/see-inside.html
 @@ -277,7 +277,7 @@ table.lv td a{color:var(--green)}
    <div class="wrap">
      <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
      <nav class="navlinks"><rm-menu></rm-menu></nav>
--      <a class="version" href="/versions.html" title="What shipped in v1.41.30">v1.41.30</a>
-+      <a class="version" href="/versions.html" title="What shipped in v1.41.31">v1.41.31</a>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.31">v1.41.31</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
      <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
    </div>
  </header>
 diff --git a/site/team/conductor.html b/site/team/conductor.html
-index d55540e3..d2af8b19 100644
+index 1bc7f28b..dc86cb6a 100644
 --- a/site/team/conductor.html
 +++ b/site/team/conductor.html
 @@ -321,6 +321,7 @@ table.lv td a{color:var(--green)}
@@ -1194,8 +1194,8 @@ index d55540e3..d2af8b19 100644
    <div class="wrap">
      <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
      <nav class="navlinks"><rm-menu></rm-menu></nav>
--      <a class="version" href="/versions.html" title="What shipped in v1.41.30">v1.41.30</a>
-+      <a class="version" href="/versions.html" title="What shipped in v1.41.31">v1.41.31</a>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.31">v1.41.31</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
      <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
    </div>
  </header>
@@ -1222,7 +1222,7 @@ index 47734f44..6c9a9fce 100644
  - **every turn, at the end:** the backlog in T18 and the work file say what changed, what was not done and what needs the lead _(record)_
  - **on every build:** the team builder refuses a grant row without a barrier, an evidence tier, an undo class and a note; a mandate that wants and refuses the same row; and any credential-shaped string in the team files _(setting)_
 diff --git a/site/team/index.html b/site/team/index.html
-index d2b298db..3cbbbb64 100644
+index 8d64db08..e23b8301 100644
 --- a/site/team/index.html
 +++ b/site/team/index.html
 @@ -321,6 +321,7 @@ table.lv td a{color:var(--green)}
@@ -1237,8 +1237,8 @@ index d2b298db..3cbbbb64 100644
    <div class="wrap">
      <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
      <nav class="navlinks"><rm-menu></rm-menu></nav>
--      <a class="version" href="/versions.html" title="What shipped in v1.41.30">v1.41.30</a>
-+      <a class="version" href="/versions.html" title="What shipped in v1.41.31">v1.41.31</a>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.31">v1.41.31</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
      <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
    </div>
  </header>
@@ -1261,7 +1261,7 @@ index d2b298db..3cbbbb64 100644
        <div class="tm-r" role="row"><span role="cell"><code>the platform's routines</code></span><span role="cell" data-k="Does">a scheduled session for the publisher's check-in</span><span role="cell" data-k="Status">the platform's, not yet used</span></div>
        <div class="tm-r" role="row"><span role="cell"><code>a write token scoped to one vault</code></span><span role="cell" data-k="Does">would bound three rows for both agents at once</span><span role="cell" data-k="Status">asked of the sgit team, not in place</span></div>
 diff --git a/site/team/publisher.html b/site/team/publisher.html
-index 9d7e9913..774d142d 100644
+index cd510bb1..018d5b36 100644
 --- a/site/team/publisher.html
 +++ b/site/team/publisher.html
 @@ -321,6 +321,7 @@ table.lv td a{color:var(--green)}
@@ -1276,8 +1276,8 @@ index 9d7e9913..774d142d 100644
    <div class="wrap">
      <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
      <nav class="navlinks"><rm-menu></rm-menu></nav>
--      <a class="version" href="/versions.html" title="What shipped in v1.41.30">v1.41.30</a>
-+      <a class="version" href="/versions.html" title="What shipped in v1.41.31">v1.41.31</a>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.31">v1.41.31</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
      <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
    </div>
  </header>
@@ -1304,23 +1304,23 @@ index 011e6333..824d6849 100644
  - **on every build:** the team builder refuses a grant row without a barrier, an evidence tier, an undo class and a note; a mandate that wants and refuses the same row; and any credential-shaped string in the team files _(setting)_
  - **on every check-in:** sgit status clean after the push; one commit that names the round _(record)_
 diff --git a/site/versions.md b/site/versions.md
-index ec590b53..69a59aa3 100644
+index 6f768e3c..62bb829e 100644
 --- a/site/versions.md
 +++ b/site/versions.md
 @@ -9,6 +9,8 @@ they describe are not in this repository.
  
  Rendered at https://riskmandate.ai/versions.html · index at https://riskmandate.ai/versions/index.json
  
-+- **v1.41.31** · 2026-12-30 — The site counts how its pages are used, and the privacy page says what, and how to stop it
-+  Notes: https://riskmandate.ai/versions/1.41.31.md · Source: `git:v1.41.31`
- - **v1.41.30** · 2026-12-30 — See what is inside a picture, in your browser
-   Notes: https://riskmandate.ai/versions/1.41.30.md · Source: `git:v1.41.30`
- - **v1.41.29** · 2026-12-30 — A page for Claude and one for ChatGPT: just a chat
-diff --git a/site/versions/1.41.31.md b/site/versions/1.41.31.md
++- **v1.41.32** · 2026-12-30 — The site counts how its pages are used, and the privacy page says what, and how to stop it
++  Notes: https://riskmandate.ai/versions/1.41.32.md · Source: `git:v1.41.32`
+ - **v1.41.31** · 2026-12-30 — See what is inside a picture, in your browser
+   Notes: https://riskmandate.ai/versions/1.41.31.md · Source: `git:v1.41.31`
+ - **v1.41.30** · 2026-12-30 — Just a chat, version 8: once is one question and one result
+diff --git a/site/versions/1.41.32.md b/site/versions/1.41.32.md
 new file mode 100644
 index 00000000..b51063dd
 --- /dev/null
-+++ b/site/versions/1.41.31.md
++++ b/site/versions/1.41.32.md
 @@ -0,0 +1,10 @@
 +## The site counts how its pages are used, and the privacy page says what, and how to stop it
 +
@@ -1333,24 +1333,24 @@ index 00000000..b51063dd
 +- **Decided by Dinis Cruz**, 30 December 2026: count sessions as on send.sgit.ai, and a page is enough, with nothing asked at the first visit; the notes have no end date, two read them, and a browser's notes are taken out when somebody sends its code.
 +- **Also:** the main button of the home page had light green words on green, hard to read. They are white now. And the pages for the apps refuse a colour that is none.
 diff --git a/site/versions/index.json b/site/versions/index.json
-index e508e378..9c69514f 100644
+index 2433f15c..7e96b897 100644
 --- a/site/versions/index.json
 +++ b/site/versions/index.json
 @@ -1,7 +1,14 @@
  {
--  "latest": "1.41.30",
-+  "latest": "1.41.31",
+-  "latest": "1.41.31",
++  "latest": "1.41.32",
    "note": "One entry per release, newest first. `file` is that release's notes, beside this file. `source` names what the release was built from: a commit in this repository from v1.0.0 onward, and the SG/Vault it was published from before that. `reconstructed: true` means the notes were carried over from that vault and the build they describe is not in this repository — read them as a record, not as something you can check out.",
    "releases": [
 +    {
-+      "version": "1.41.31",
++      "version": "1.41.32",
 +      "date": "2026-12-30",
 +      "title": "The site counts how its pages are used, and the privacy page says what, and how to stop it",
-+      "file": "1.41.31.md",
-+      "source": "git:v1.41.31"
++      "file": "1.41.32.md",
++      "source": "git:v1.41.32"
 +    },
      {
-       "version": "1.41.30",
+       "version": "1.41.31",
        "date": "2026-12-30",
 diff --git a/tests/site/test_count.mjs b/tests/site/test_count.mjs
 new file mode 100644

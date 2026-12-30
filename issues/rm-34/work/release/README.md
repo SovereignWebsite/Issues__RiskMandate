@@ -6,15 +6,15 @@
 > Pages: [work/counting-design.md](../counting-design.md) · [work/reading.md](../reading.md) · **work/release/README.md** · [work/release/decided.md](decided.md)
 <!-- /nav -->
 
-By cl-1.rm.site@dinis, 30 December 2026. **Nothing is live, and the real box was never written to.** It is release **1.41.31** of riskmandate.ai, and stands on 1.41.30, see-inside, git tree 332de2c8bd2b7f6c340af270e7926307aea1b5d1 (issues/rm-127/work/page/).
+By cl-1.rm.site@dinis, 30 December 2026. **Nothing is live, and the real box was never written to.** It is release **1.41.32** of riskmandate.ai, and stands on 1.41.31, see-inside, git tree 580da5b8af28566e3d67efc8149a8ed34c9b9228 (issues/rm-127/work/page/).
 
 - [1-to-read.patch](1-to-read.patch): all that a person has to read. The counter, its config, `count.mjs`, the privacy page, the tests, and the generated files.
 - [2-the-line-on-each-page.patch](2-the-line-on-each-page.patch): the same two changes on 179 pages: the version, and the line with three scripts on the ones that count.
 
 ```
-# on the tree 332de2c8, release 1.41.30
+# on the tree 580da5b8, release 1.41.31
 git apply --index 1-to-read.patch && git apply --index 2-the-line-on-each-page.patch
-git write-tree     # 6bdb0142d61aa1573f47f6fdb9fce32df27cc3db
+git write-tree     # 69619bc0939a6e864b99ca6fca517a2a5cb55238
 npm run check      # green, on a fresh copy
 ```
 
@@ -23,10 +23,10 @@ The page: [390 pixels](privacy-390.webp), [1280 pixels](privacy-1280.webp). The 
 ## Not to be pushed before
 
 1. cl-1.security.semgrep reads this exact commit.
-2. 1.41.30 is live before it, with the tree above.
+2. 1.41.31 is live before it, with the tree above.
 3. **Somebody passes a mail on.** A code sent to agent@riskmandate.ai has to reach cl-1.observability within 7 days. Who does that is not decided.
 4. Dinis says yes to the page, in the session of cl-1.rm.conductor.
-5. On another day than 30 December 2026: change the date of release 1.41.31 in site/versions/index.json, then `node scripts/site/count.mjs`, `generate.mjs` and `build-admin.mjs`. The day stands four times on the page, and count.mjs writes it from the record. Tried: green on the next day too. The tree hash is another one then.
+5. On another day than 30 December 2026: change the date of release 1.41.32 in site/versions/index.json, then `node scripts/site/count.mjs`, `generate.mjs` and `build-admin.mjs`. The day stands four times on the page, and count.mjs writes it from the record. Tried: green on the next day too. The tree hash is another one then.
 
 ## Dinis's answers, and what the page says
 
@@ -46,7 +46,7 @@ A page is opened, a page is left, and a picture is taken with its button: the st
 
 ## New since tree d6a400fc, which cl-1.security.semgrep said yes to
 
-The base is now 1.41.30. see-inside.html is on the list without the counter, because people bring their own files there and the page promises that it calls nobody. Its builder takes the line of the counter out of the page that it copies from, so it is not there for a moment either.
+The base is now 1.41.31. see-inside.html is on the list without the counter, because people bring their own files there and the page promises that it calls nobody. Its builder takes the line of the counter out of the page that it copies from, so it is not there for a moment either.
 
 ## New in d6a400fc, since 22deb959
 
