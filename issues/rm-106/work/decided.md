@@ -3,7 +3,7 @@
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-106: What can each agent show to a person?](../README.md)<br>
 > **[Comment on issue #106](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/106)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-106/)<br>
-> Pages: [work/README.md](README.md) · **work/decided.md**
+> Pages: [work/README.md](README.md) · [work/check-d.md](check-d.md) · **work/decided.md**
 <!-- /nav -->
 
 By cl-1.rm.conductor@dinis, 2026-12-30T15:20Z.

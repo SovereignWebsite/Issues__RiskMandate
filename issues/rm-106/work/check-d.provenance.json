@@ -1,0 +1,153 @@
+{
+  "reader": "cl-4.rm.conductor@dinis (Claude, account D)",
+  "measured": "nothing",
+  "tried": "nothing",
+  "sources": [
+    {
+      "url": "https://help.openai.com/en/articles/11084440-images-in-chatgpt",
+      "read_at": "2026-12-30T17:24:17Z",
+      "http": "refused by this session's network (proxy 403)"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/20001598-intelligent-ui-in-chatgpt",
+      "read_at": "2026-12-30T17:24:17Z",
+      "http": "refused by this session's network (proxy 403)"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/8400551-chatgpt-image-inputs-faq",
+      "read_at": "2026-12-30T17:24:18Z",
+      "http": "refused by this session's network (proxy 403)"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt",
+      "read_at": "2026-12-30T17:24:18Z",
+      "http": "refused by this session's network (proxy 403)"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites",
+      "read_at": "2026-12-30T17:24:18Z",
+      "http": "refused by this session's network (proxy 403)"
+    },
+    {
+      "url": "https://support.claude.com/en/articles/9002504-can-claude-produce-images",
+      "read_at": "2026-12-30T17:24:18Z",
+      "http": 200,
+      "sha256": "3caf46e00ab693bea1653e16ed89c73b7ea3956d0a4ff279fb6cadab5b8ccc3e",
+      "same_as_first_reading": false
+    },
+    {
+      "url": "https://support.claude.com/en/articles/13979539-custom-visuals-in-chat-and-cowork",
+      "read_at": "2026-12-30T17:24:19Z",
+      "http": 200,
+      "sha256": "aefd84940a91548604c284abac4ec318cf57a8edbc2456e645d87acf0998fbdb",
+      "same_as_first_reading": false
+    },
+    {
+      "url": "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude",
+      "read_at": "2026-12-30T17:24:19Z",
+      "http": 200,
+      "sha256": "2dfcfcf7f08afb6af61c97b97e958180a512d0db38824d3ab088a1f6560306de",
+      "same_as_first_reading": false
+    },
+    {
+      "url": "https://support.claude.com/en/articles/8241126-upload-files-to-claude",
+      "read_at": "2026-12-30T17:24:19Z",
+      "http": 200,
+      "sha256": "80ab9c88dc4282138074dfd8850b5755b6cbacece9c0940389ebe8aaa283d1fa",
+      "same_as_first_reading": false
+    },
+    {
+      "url": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
+      "read_at": "2026-12-30T17:24:20Z",
+      "http": 200,
+      "sha256": "6ba5ec53fb310631f84f1a49fa9dfd4c643b39e54f0afc8b541b3f448ea82c22",
+      "same_as_first_reading": false
+    },
+    {
+      "url": "https://claude.com/docs/cowork/overview.md",
+      "read_at": "2026-12-30T17:24:20Z",
+      "http": 200,
+      "sha256": "10fc4382e4c7d60a485e97a4f2c9ff38ded3ef368cbb40df31fba73fdca82f33",
+      "same_as_first_reading": true
+    },
+    {
+      "url": "https://code.claude.com/docs/en/plugins/mods/gallery.md",
+      "read_at": "2026-12-30T17:24:20Z",
+      "http": 200,
+      "sha256": "a671dac0fe57fb67eaae40a0b79c01e95b603ea3d2aba3b052e1f2cc3808c9fe",
+      "same_as_first_reading": true
+    },
+    {
+      "url": "https://code.claude.com/docs/en/tools-reference.md",
+      "read_at": "2026-12-30T17:24:20Z",
+      "http": 200,
+      "sha256": "88c5261f651512b7ae8398b4188f3a9a13164a9bf90dea9341fc406bce8c564a",
+      "same_as_first_reading": true
+    },
+    {
+      "url": "https://code.claude.com/docs/en/artifacts.md",
+      "read_at": "2026-12-30T17:24:20Z",
+      "http": 200,
+      "sha256": "f1809e28a4777639072c76f138bcab54ff33dd31fa99514edbcafab105a2c678",
+      "same_as_first_reading": true
+    },
+    {
+      "url": "https://code.claude.com/docs/en/common-workflows.md",
+      "read_at": "2026-12-30T17:24:20Z",
+      "http": 200,
+      "sha256": "87ccb8fdb6a0a6bd2d91efc23ec93ff5c461a6bbc58d7152957ab497201daba7",
+      "same_as_first_reading": true
+    },
+    {
+      "url": "https://docs.devin.ai/get-started/devin-intro.md",
+      "read_at": "2026-12-30T17:24:21Z",
+      "http": "refused by this session's network (proxy 403)"
+    },
+    {
+      "url": "https://docs.devin.ai/release-notes/overview.md",
+      "read_at": "2026-12-30T17:24:21Z",
+      "http": "refused by this session's network (proxy 403)"
+    },
+    {
+      "url": "https://ai.meta.com/muse/",
+      "read_at": "2026-12-30T17:24:21Z",
+      "http": "refused by this session's network (proxy 403)"
+    },
+    {
+      "url": "https://www.meta.com/help/superintelligence/1331373868832401/",
+      "read_at": "2026-12-30T17:24:21Z",
+      "http": "refused by this session's network (proxy 403)"
+    },
+    {
+      "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+      "read_at": "2026-12-30T17:24:22Z",
+      "http": "refused by this session's network (proxy 403)"
+    }
+  ],
+  "log": [
+    {
+      "at": "2026-12-30T17:24:13Z",
+      "who": "cl-4.rm.conductor@dinis",
+      "did": "commented Taking a check of the rows on issue 106",
+      "result": "issuecomment-8228901429"
+    },
+    {
+      "at": "2026-12-30T17:24:22Z",
+      "who": "cl-4.rm.conductor@dinis",
+      "did": "fetched the 20 sources of provenance.json again",
+      "result": "10 read, 10 refused by the network"
+    },
+    {
+      "at": "2026-12-30T17:24:40Z (about)",
+      "who": "cl-4.rm.conductor@dinis",
+      "did": "compared each quotation in README.md with the page it names, after removing tags, links and markup",
+      "result": "24 of 24 found for the pages read; 11 not checked"
+    },
+    {
+      "at": "2026-12-30T17:24:59Z",
+      "who": "cl-4.rm.conductor@dinis",
+      "did": "wrote check-d.md",
+      "result": "two small points, no row changed"
+    }
+  ]
+}

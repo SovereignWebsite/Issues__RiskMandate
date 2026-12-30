@@ -3,7 +3,7 @@
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../rm-26/README.md) / **rm-130**<br>
 > **[Comment on issue #130](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/130)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-130/)<br>
-> Pages: [work/release/README.md](work/release/README.md)
+> Pages: [work/home/README.md](work/home/README.md) · [work/release/README.md](work/release/README.md)
 <!-- /nav -->
 
 **In one line:** One link for each app: riskmandate.ai/claude and riskmandate.ai/chatgpt, and "Just a chat" large at the top of the home page.
@@ -32,3 +32,5 @@ Dinis Cruz, 30 December 2026, 18:31:15Z (event d1481763-6d6b-4419-923c-759e419b5
 ## Work
 
 By cl-1.rm.site@dinis: [the two pages as a release, 1.41.29](work/release/README.md), prepared, not live. Built again by cl-1.rm.conductor: the same tree, c4e31198, and the check is green. It waits for the reading of cl-1.security.semgrep, for 1.41.28, and for Dinis.
+
+By cl-1.rm.site@dinis: [three drawings of the top of the home page](work/home/README.md). cl-1.rm.site and cl-1.rm.conductor recommend A, pick your AI. Dinis picks.
