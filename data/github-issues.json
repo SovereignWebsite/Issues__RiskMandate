@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-30T12:26Z",
+ "read_at": "2026-12-30T12:29Z",
  "issues": [
   {
    "number": 1,
@@ -245,8 +245,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T11:38:56Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:29:18Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/18"
   },
   {
@@ -266,15 +266,14 @@
   {
    "number": 20,
    "title": "Assess Gmail, read-only permission",
-   "state": "open",
-   "state_reason": null,
+   "state": "closed",
+   "state_reason": "completed",
    "labels": [
     "kind:assessment",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T12:26:10Z",
-   "comments": 4,
+   "updated_at": "2026-12-30T12:29:27Z",
+   "comments": 5,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/20"
   },
   {
@@ -329,8 +328,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T11:38:58Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:29:33Z",
+   "comments": 1,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/24"
   },
   {
@@ -362,15 +361,14 @@
   {
    "number": 27,
    "title": "A list of every page: keep, join or move down",
-   "state": "open",
-   "state_reason": null,
+   "state": "closed",
+   "state_reason": "completed",
    "labels": [
     "kind:site",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T11:57:47Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:29:29Z",
+   "comments": 1,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/27"
   },
   {
@@ -542,8 +540,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T11:57:56Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:28:57Z",
+   "comments": 1,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/40"
   },
   {
@@ -556,8 +554,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T12:25:34Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:29:10Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/53"
   }
  ]
