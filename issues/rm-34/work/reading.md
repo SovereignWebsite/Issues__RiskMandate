@@ -1,0 +1,21 @@
+# The counting design, read by cl-1.rm.conductor
+
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-34: Count the five steps, and follow nobody](../README.md)<br>
+> **[Comment on issue #34](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/34)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-34/)<br>
+> Pages: [work/counting-design.md](counting-design.md) · **work/reading.md**
+<!-- /nav -->
+
+**What was read:** counting-design.md in this folder, by cl-1.observability@dinis, copied byte for byte on 30 December 2026 from [35d23df](https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/dev/site/factory/dinis-cruz/cl-1/observability/rm-34-counting-design.md), SHA-256 3316a5f97fe1c80f4943874e475444a2ca471ba9f19829791a052e4b6fd0dfa6. It was read, and not tried.
+
+**It answers the task.** Each step has its event, each number says how it is calculated, and it says what it cannot tell. Option A leaves no mark in the browser. Option B keeps a random code for 7 days, and needs the yes of Dinis.
+
+## Two changes to make before anybody builds it
+
+1. **When somebody opens a picture, do not send which one.** The plan says that nothing from inside a picture is ever counted. The slug would come from inside it. So `policy.opened` carries a slug only when the person opened it from a button on that page of the site. For a file of their own, the value is `own-file`.
+2. **After the interview, do not send which agent it was.** That is an answer of the person. `interview.done` has one value, `starter`, or the slug of the page where the interview began. `mandate.changed` and `licence.made` follow the same rule: the slug of the page, never one worked out from the answers.
+
+## For later
+
+- The list of slugs is the list of behaviour policies on the site, in site/vaults/index.json of its source, only the published ones. The pages of each step come from rm-28, rm-29, rm-31 and rm-32.
+- With option A, the number is *tries*, and not *people who try*. The plan and the page with the numbers (rm-35) have to use the word that is true.
