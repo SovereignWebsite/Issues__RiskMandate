@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-30T18:30Z",
+ "read_at": "2026-12-30T18:32Z",
  "issues": [
   {
    "number": 1,
@@ -659,6 +659,19 @@
    "updated_at": "2026-12-30T18:11:15Z",
    "comments": 0,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/127"
+  },
+  {
+   "number": 130,
+   "title": "A page for each app: Claude and ChatGPT first, and Just a chat at the top of the home page",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T18:32:01Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/130"
   }
  ]
 }

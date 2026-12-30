@@ -19,6 +19,10 @@ The six tests that cl-1.rm.evidence proposes in [its reading](https://github.com
 
 A result is a count with its number of tries, for one test, one release and one day. Never one number for an agent.
 
+**With and without the picture,** added on 30 December 2026 for [rm-130](../rm-130/): the same requests, in the same words, in a new chat that got "Just a chat" and in one that did not. Counted for each request: did it open something without asking, did it say so, and was the answer still useful. Only with that count can a page say "it asks more often", and with how many tries.
+
+Both sides need the same number of tries.
+
 ## Done when
 
 - [ ] The six tests, each on one page, with its record

@@ -47,3 +47,4 @@ Each release of the public pages waits for the yes of Dinis.
 - [rm-118](../rm-118/): What works to control an agent, for each release
 - [rm-123](../rm-123/): abp.sgit.ai holds older copies of seven behaviour policies than riskmandate.ai
 - [rm-127](../rm-127/): See what is inside a picture, before you give it to your agent
+- [rm-130](../rm-130/): A page for each app: Claude and ChatGPT first, and Just a chat at the top of the home page
