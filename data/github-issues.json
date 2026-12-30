@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-30T14:43Z",
+ "read_at": "2026-12-30T14:48Z",
  "issues": [
   {
    "number": 1,
@@ -81,7 +81,7 @@
     "platform:claude",
     "ready"
    ],
-   "updated_at": "2026-12-30T14:12:21Z",
+   "updated_at": "2026-12-30T14:48:48Z",
    "comments": 6,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/6"
   },

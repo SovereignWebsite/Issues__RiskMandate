@@ -12,7 +12,7 @@
  "sentence": "The folder is where it starts, and not where it ends. In Auto it does not ask you first. It works only while the app is open on your computer.",
  "switch": {
   "where": "At the top of the session, on the label of your computer.",
-  "what": "Disconnect it when the task is done. Before you connect one, turn on the sandbox there."
+  "what": "Disconnect it when the task is done. Before: add deny rules there, and turn on the sandbox."
  },
  "vocabulary": "v0.3.0",
  "rows": [
@@ -185,7 +185,7 @@
    "say": "Make a task that runs later, when nobody is there",
    "asks": "not-known",
    "barrier": "not-known",
-   "evidence": "observed",
+   "evidence": "self-reported",
    "asked": "not wanted"
   }
  ],

@@ -45,24 +45,24 @@
   "The published grant, mandate and delta of riskmandate.ai/abp-vault-claude-code-web.html, as served"
  ],
  "files": {
-  "make.py": "3dba7ee5c1d7822640c88fb74c7f5f1d8f0c0fc20e9e0fb7c9639853d4d39e12",
-  "policies.md": "a912c86cf0ebf74364f5f7985752e41d7feb9a0bdef9512d168b79d3f29dff6c",
+  "make.py": "66dc93ad9a0100d3b7ec53e80346ae2b8ff30c641c24ddff5c42a9641e8c1e8c",
+  "policies.md": "1276cea4d26bfdc494997b3bfb015cdfb4c06fdf26facb107f7295c1fbcb76aa",
   "policies/a-default/delta.json": "49b85f188ff00645d3fcc4e9c99ae00e6891a69cb85af0af9b6904fbaadcfb45",
-  "policies/a-default/grant.json": "30823b0394ce02fe6f655163ab04faa9750b18d26199fd76b3c652ceb519e911",
+  "policies/a-default/grant.json": "935b8bdc5c36e2bfe0834fc1a70fffc533262bc9eb5fe765204d1918d50b9c1a",
   "policies/a-default/mandate.json": "8471d9b13701dc6268525d5c17effe57bbd8a547d23b122075b36b123b388bd3",
-  "policies/a-default/picture-data.json": "bd8bc67efb294c028eee764923a4dbdd93c2bd53ff775370adcbf53393c7c3f7",
+  "policies/a-default/picture-data.json": "c57fd1191ce981f67ef49a000e868951177512627a3c9f20af21976b0df1b7b5",
   "policies/b-open/delta.json": "658738ea290261e1dc0b8371083ad9c54793bccdded31b6445d4c354a63fd577",
-  "policies/b-open/grant.json": "19ddd8eec7ae36fb435d42cb004906b3f9926f525cf0213a20cdef158cc6b60a",
+  "policies/b-open/grant.json": "0d234925b23249ddb04b1cbd7ff952fbb7c2b20594c7c4388f943499f59cce29",
   "policies/b-open/mandate.json": "941ccb8438d83da71b3d17fa098fde10077fd023c77b228ff1e2b000f790aa9f",
-  "policies/b-open/picture-data.json": "2bac094a20673faa2989d579b5ae6c4d836d4ed5ea7e621f0702768f53914e5e",
+  "policies/b-open/picture-data.json": "1ebe849c02f28bab61e6d363445cae003da827c9b691d3aef61fa7f4dd1876f9",
   "policies/c-computer/delta.json": "49ec38eb1d0c9143644019e3a2b627b44a3d0b8cb87ca32d0ca8b0b6c8292fb3",
-  "policies/c-computer/grant.json": "a7289e1c3ba38f6f20e9553ecb21f4d40a2f315c7b1f50f419765917f64d9bad",
+  "policies/c-computer/grant.json": "07fa564781eab109f757aa8b1f63709792461a6053a52794369949dbd0d83cad",
   "policies/c-computer/mandate.json": "b5a7185ab0f465c63d3e94e94c040578d4bc664925769993570361a3417ade4c",
-  "policies/c-computer/picture-data.json": "0d59b43238d3194e044f07b0d1335db9c661498a015534182acbc7b8c5c8b510",
+  "policies/c-computer/picture-data.json": "22c442227de1e0cf38ae5c845d4e862a5fb52ec4ff32bd52b1155966e16da9aa",
   "policies/d-schedule/delta.json": "9dd26d9ef136d8e4a3426bac2655cf86dacbfe952e2411d7577bcade543ee050",
-  "policies/d-schedule/grant.json": "2e228177106ee62f3d80f9c0c8b3f2f24e96aa2b82113ca0ccdb44099e473139",
+  "policies/d-schedule/grant.json": "34d4775b51790a40680e7542f0714c8e7b2bc1365286fc8f64407b888a2127a1",
   "policies/d-schedule/mandate.json": "622c11c9b7fed0881bcf2c452ae255db695b32a5167ab705d82a42266d9d756c",
-  "policies/d-schedule/picture-data.json": "f15fa1a215376bfa3d90ffc6d0eaa6e01facf3cbf016e1bf2820ad6c92360542"
+  "policies/d-schedule/picture-data.json": "13e52c25f3ec5dd3da1dd7783e9c77541e6aa1ecd1062aa314565640719e9100"
  },
  "not_done": [
   "The check of the container was not run. It was refused in one session, and Dinis Cruz decides",
@@ -81,6 +81,10 @@
   {
    "at": "2026-12-30T12:56Z",
    "what": "picture-data.json has the field asks now, and passes the check of pull request 88 (rm-30, account A). Nothing else in the policies changed"
+  },
+  {
+   "at": "2026-12-30T14:11Z",
+   "what": "Nine proposals of account D (pull request 100) checked against the copies of the pages and taken. make.py run again: the same rows, the same numbers. Form checked with check-abp.mjs on dev"
   }
  ]
 }
