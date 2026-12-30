@@ -1,5 +1,5 @@
 diff --git a/.claude/onboarding/01-map.md b/.claude/onboarding/01-map.md
-index d787b9aa..828267bb 100644
+index bf647a63..114942b4 100644
 --- a/.claude/onboarding/01-map.md
 +++ b/.claude/onboarding/01-map.md
 @@ -60,6 +60,7 @@ needed.
@@ -8,10 +8,10 @@ index d787b9aa..828267bb 100644
  | The starter picture | `what-can-your-agent-do.html` (public, unlisted, not on the home page: the lead, 30 December 2026), `site/assets/starter/riskmandate-starter.png` | hand-authored; the keys, the short talk, the size and the SHA-256 are written into it by `build-starter.mjs` from the ZIP inside the picture. A new picture: replace the file, write its SHA-256 in the script (it stops on any other), run `build-starter.mjs`, then `generate.mjs`. If its front changed, look at `.wa-art` in the page's CSS, which shows only the drawings |
 +| The count | `site/assets/count/` (three files), `privacy.html#counting` | sg-obs v1.6.4, byte for byte, with the config that cl-1.observability made (`scripts/site/count/site.json`). `count.mjs` puts it on the pages, and lists the ones that must not have it, and why. A new step goes into `steps.js` and into `privacy.html` in the same commit: `test_count.mjs` fails when the two differ. Run `count.mjs` after a page is made; `npm run generate` does |
  | A page for each AI app | `claude.html`, `chatgpt.html` (public, unlisted: the lead, 30 December 2026), `site/assets/just-a-chat/` | built by `build-app-pages.mjs` from one template and `scripts/site/apps/<app>.json`. The next app is a new data file, its picture and preview, and its entry in `pages.json`. The picture is *Just a chat* by cl-1.rm.evidence, held to its SHA-256. A fact about a product has the maker's words, page and day: read them again before you change the day |
+ | See what is inside a picture | `see-inside.html` (public, unlisted), `site/assets/see-inside/` | built by `build-see-inside.mjs`. The viewer is by cl-1.send.tools (Site__Tool__Images), five files byte for byte, held to their hashes in the builder. People bring their own files, so the page has its own policy for the browser and never the counter. An inline script or style on it has to be named by its hash: the builder does it for the menu |
  | Articles | `articles.html` (top-level), `article-<slug>.html` (unlisted, group *Articles*) | hand-authored, scaffolded with `new-page.mjs` from `insure-a-program.html`. One argument per page, built on one deployment shape's behaviour policy and linking to it; every claim sourced and dated; the queue of unwritten ones is listed on the index, marked *not written*; `article-abp-for-chatgpt-dots.html` (30 Sept: OpenAI's dots as the case for an ABP, documented from eight vendor pages) |
- | Summit | `summit.html`, `summit-booth.html` (private) | hand-authored |
 diff --git a/package.json b/package.json
-index 7b826921..c70bcfba 100644
+index 7525dbe6..efb11181 100644
 --- a/package.json
 +++ b/package.json
 @@ -3,8 +3,8 @@
@@ -19,31 +19,31 @@ index 7b826921..c70bcfba 100644
    "description": "Tooling for riskmandate.ai. The SITE has no dependencies \u2014 site/ is plain HTML and is deployed unchanged. This file exists only for the maintenance scripts under scripts/site/.",
    "scripts": {
 -    "generate": "node scripts/site/generate.mjs",
--    "check": "node --test tests/site/*.mjs && node scripts/site/generate.mjs --check && node scripts/site/build-admin.mjs --check && node scripts/site/build-agents.mjs --check && node scripts/site/build-abp-pages.mjs --check && node scripts/site/build-reviewer-pages.mjs --check && node scripts/site/build-uk-support.mjs --check && node scripts/site/build-business-cases.mjs --check && node scripts/site/build-interview-pages.mjs --check && node scripts/site/build-stories.mjs --check && node scripts/site/build-rules.mjs --check && node scripts/site/build-app-pages.mjs --check && node scripts/site/build-owasp.mjs --check && node scripts/site/build-team.mjs --check && node scripts/packs/build-abp-people-pack.mjs --check && node scripts/site/render-pitch-deck.mjs --check && node scripts/site/add-licence-chrome.mjs --check && for d in site/vaults/*/; do s=$(basename \"$d\"); case \"$s\" in _template|_app) continue;; esac; node scripts/site/build-abp-vault.mjs \"$s\" --check || exit 1; done && node scripts/site/sync-modules.mjs --check && node scripts/site/render-lab-pdfs.mjs --check && node scripts/linkedin/build.mjs --check",
+-    "check": "node --test tests/site/*.mjs && node scripts/site/generate.mjs --check && node scripts/site/build-admin.mjs --check && node scripts/site/build-agents.mjs --check && node scripts/site/build-abp-pages.mjs --check && node scripts/site/build-reviewer-pages.mjs --check && node scripts/site/build-uk-support.mjs --check && node scripts/site/build-business-cases.mjs --check && node scripts/site/build-interview-pages.mjs --check && node scripts/site/build-stories.mjs --check && node scripts/site/build-rules.mjs --check && node scripts/site/build-app-pages.mjs --check && node scripts/site/build-see-inside.mjs --check && node scripts/site/build-owasp.mjs --check && node scripts/site/build-team.mjs --check && node scripts/packs/build-abp-people-pack.mjs --check && node scripts/site/render-pitch-deck.mjs --check && node scripts/site/add-licence-chrome.mjs --check && for d in site/vaults/*/; do s=$(basename \"$d\"); case \"$s\" in _template|_app) continue;; esac; node scripts/site/build-abp-vault.mjs \"$s\" --check || exit 1; done && node scripts/site/sync-modules.mjs --check && node scripts/site/render-lab-pdfs.mjs --check && node scripts/linkedin/build.mjs --check",
 +    "generate": "node scripts/site/count.mjs && node scripts/site/generate.mjs",
-+    "check": "node --test tests/site/*.mjs && node scripts/site/count.mjs --check && node scripts/site/generate.mjs --check && node scripts/site/build-admin.mjs --check && node scripts/site/build-agents.mjs --check && node scripts/site/build-abp-pages.mjs --check && node scripts/site/build-reviewer-pages.mjs --check && node scripts/site/build-uk-support.mjs --check && node scripts/site/build-business-cases.mjs --check && node scripts/site/build-interview-pages.mjs --check && node scripts/site/build-stories.mjs --check && node scripts/site/build-rules.mjs --check && node scripts/site/build-app-pages.mjs --check && node scripts/site/build-owasp.mjs --check && node scripts/site/build-team.mjs --check && node scripts/packs/build-abp-people-pack.mjs --check && node scripts/site/render-pitch-deck.mjs --check && node scripts/site/add-licence-chrome.mjs --check && for d in site/vaults/*/; do s=$(basename \"$d\"); case \"$s\" in _template|_app) continue;; esac; node scripts/site/build-abp-vault.mjs \"$s\" --check || exit 1; done && node scripts/site/sync-modules.mjs --check && node scripts/site/render-lab-pdfs.mjs --check && node scripts/linkedin/build.mjs --check",
++    "check": "node --test tests/site/*.mjs && node scripts/site/count.mjs --check && node scripts/site/generate.mjs --check && node scripts/site/build-admin.mjs --check && node scripts/site/build-agents.mjs --check && node scripts/site/build-abp-pages.mjs --check && node scripts/site/build-reviewer-pages.mjs --check && node scripts/site/build-uk-support.mjs --check && node scripts/site/build-business-cases.mjs --check && node scripts/site/build-interview-pages.mjs --check && node scripts/site/build-stories.mjs --check && node scripts/site/build-rules.mjs --check && node scripts/site/build-app-pages.mjs --check && node scripts/site/build-see-inside.mjs --check && node scripts/site/build-owasp.mjs --check && node scripts/site/build-team.mjs --check && node scripts/packs/build-abp-people-pack.mjs --check && node scripts/site/render-pitch-deck.mjs --check && node scripts/site/add-licence-chrome.mjs --check && for d in site/vaults/*/; do s=$(basename \"$d\"); case \"$s\" in _template|_app) continue;; esac; node scripts/site/build-abp-vault.mjs \"$s\" --check || exit 1; done && node scripts/site/sync-modules.mjs --check && node scripts/site/render-lab-pdfs.mjs --check && node scripts/linkedin/build.mjs --check",
      "editions": "node scripts/site/render-lab-pdfs.mjs && node scripts/site/generate.mjs",
      "serve": "bash scripts/run-locally__riskmandate_ai.sh"
    },
 diff --git a/pyproject.toml b/pyproject.toml
-index 3e0c8a90..8b09ec75 100644
+index 8b09ec75..4ad53f23 100644
 --- a/pyproject.toml
 +++ b/pyproject.toml
 @@ -1,6 +1,6 @@
  [tool.poetry]
  name        = "riskmandate-ai"
--version     = "v1.41.29"
-+version     = "v1.41.30"
+-version     = "v1.41.30"
++version     = "v1.41.31"
  description = "RiskMandate.ai website"
  readme      = "README.md"
  license     = "Apache-2.0"
 diff --git a/riskmandate_ai/version b/riskmandate_ai/version
-index 12ddf703..fdeab2eb 100644
+index fdeab2eb..bebfc001 100644
 --- a/riskmandate_ai/version
 +++ b/riskmandate_ai/version
 @@ -1 +1 @@
--v1.41.29
-+v1.41.30
+-v1.41.30
++v1.41.31
 diff --git a/scripts/site/build-abp-pages.mjs b/scripts/site/build-abp-pages.mjs
 index a9763a77..0b472a2c 100644
 --- a/scripts/site/build-abp-pages.mjs
@@ -67,7 +67,7 @@ index a9763a77..0b472a2c 100644
    if (CHECK) { if (!existsSync(p) || readFileSync(p, 'utf8') !== html) stale.push(file); continue; }
    writeFileSync(p, html);
 diff --git a/scripts/site/build-app-pages.mjs b/scripts/site/build-app-pages.mjs
-index b855a10a..9838d6c1 100644
+index 42b8727e..def141ec 100644
 --- a/scripts/site/build-app-pages.mjs
 +++ b/scripts/site/build-app-pages.mjs
 @@ -27,8 +27,8 @@ function body(a) {
@@ -133,12 +133,25 @@ index 2b22a2d4..b7cc8038 100644
    const path = join(SITE, file);
    const have = existsSync(path) ? readFileSync(path, 'utf8') : null;
    if (have === want) continue;
+diff --git a/scripts/site/build-see-inside.mjs b/scripts/site/build-see-inside.mjs
+index ec2e2d5c..0b072d76 100644
+--- a/scripts/site/build-see-inside.mjs
++++ b/scripts/site/build-see-inside.mjs
+@@ -32,7 +32,7 @@ const BODY = `<main class="sx"><div class="wrap">
+   </div>
+ </div></main>`;
+ 
+-const donor = readFileSync(join(SITE, 'pricing.html'), 'utf8'), abs = (html) => html.replace(/\b(href|src)="(?!(?:https?:|mailto:|data:|#|\/))([^"]+)"/g, '$1="/$2"');
++const donor = readFileSync(join(SITE, 'pricing.html'), 'utf8').replace(/<!-- count -->[\s\S]*?<!-- \/count -->\n?/g, ''), abs = (html) => html.replace(/\b(href|src)="(?!(?:https?:|mailto:|data:|#|\/))([^"]+)"/g, '$1="/$2"');
+ function page() {
+   let head = donor.slice(0, donor.indexOf('<body'));
+   const put = (re, to) => { if (!re.test(head)) fail(`the head of pricing.html has no ${re}`); head = head.replace(re, to); };
 diff --git a/scripts/site/count.mjs b/scripts/site/count.mjs
 new file mode 100644
-index 00000000..cfb1e290
+index 00000000..87c03f7a
 --- /dev/null
 +++ b/scripts/site/count.mjs
-@@ -0,0 +1,66 @@
+@@ -0,0 +1,67 @@
 +// count.mjs: puts the counter on the pages, and takes it off the ones that must not have it.
 +//   node scripts/site/count.mjs [--check]
 +//
@@ -154,7 +167,7 @@ index 00000000..cfb1e290
 +export const ON = true;
 +export const CLIENT = '0ef4920145d375fda6552ba9a49c862bb0d7a6a53b08624373e1deadb1003f09';
 +export const CONFIG = '51e1028a34855b29212731f38c47a6b9ca76a50050635fd0cec89dcfba9b6e5a';
-+export const SINCE = '1.41.30';          // the release from which this site counts: privacy.html carries its day
++export const SINCE = '1.41.31';          // the release from which this site counts: privacy.html carries its day
 +
 +const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..'), SITE = join(ROOT, 'site');
 +const sha = (b) => createHash('sha256').update(b).digest('hex');
@@ -170,6 +183,7 @@ index 00000000..cfb1e290
 +  'paid-t1.html': 'the same as after-payment.html',
 +  'interview-founder-marketing.html': 'the page promises that it sends nothing anywhere',
 +  'article-who-owns-what-in-ai.html': 'the page promises that it sends nothing',
++  'see-inside.html': 'people bring their own files there, and the page promises that it calls nobody',
 +  '404.html': 'an address that somebody typed wrong can hold anything',
 +};
 +export const LINE = '<!-- count --><script defer src="/assets/count/config.js"></script><script defer src="/assets/count/sg-obs-1.6.4.js"></script><script defer src="/assets/count/steps.js"></script><!-- /count -->\n';
@@ -244,27 +258,27 @@ index 00000000..feb287c9
 + "retain": "forever"
 +}
 diff --git a/site/.well-known/agent-content.json b/site/.well-known/agent-content.json
-index 8e5eb013..517d2355 100644
+index 4d44e891..6da39848 100644
 --- a/site/.well-known/agent-content.json
 +++ b/site/.well-known/agent-content.json
 @@ -7,7 +7,7 @@
      "oneLine": "The insurability layer for agentic AI.",
      "summary": "Carriers are filing to exclude AI from cover, and the way back is evidence an underwriter will accept. RiskMandate measures what your agents can actually reach, evidences the controls that contain them, prices the exposure, and produces that record. Underneath the insurance framing is a risk model: a grant is what a credential technically permits, a mandate is what the holder is authorised and expected to do, and the gap between them is exposure nobody ever accepted. A deployed agent already has access, so a real risk cannot be denied — only accepted, by a named owner, for an interval, with an expiry that brings the decision back. RiskMandate is read-only and never in the request path: it defines the mandate and measures the gap; it does not enforce it. It is built on SG/Vault — zero-knowledge, PKI, provenance, no database — so you hold the keys.",
      "throughLine": "Measure what the agents can reach, name who owns it, evidence that the controls hold, and let the acceptance expire so the decision comes back.",
--    "version": "1.41.29"
-+    "version": "1.41.30"
+-    "version": "1.41.30"
++    "version": "1.41.31"
    },
    "artifacts": {
      "index": "https://riskmandate.ai/llms.txt",
-@@ -1040,5 +1040,5 @@
+@@ -1045,5 +1045,5 @@
      ]
    },
    "licence": "CC BY 4.0 (library content)",
--  "generated": "v1.41.29"
-+  "generated": "v1.41.30"
+-  "generated": "v1.41.30"
++  "generated": "v1.41.31"
  }
 diff --git a/site/admin/agents/01-map/index.md b/site/admin/agents/01-map/index.md
-index 67310ef2..3dc8093a 100644
+index 777a5cbc..6db0a947 100644
 --- a/site/admin/agents/01-map/index.md
 +++ b/site/admin/agents/01-map/index.md
 @@ -63,6 +63,7 @@ needed.
@@ -273,24 +287,24 @@ index 67310ef2..3dc8093a 100644
  | The starter picture | `what-can-your-agent-do.html` (public, unlisted, not on the home page: the lead, 30 December 2026), `site/assets/starter/riskmandate-starter.png` | hand-authored; the keys, the short talk, the size and the SHA-256 are written into it by `build-starter.mjs` from the ZIP inside the picture. A new picture: replace the file, write its SHA-256 in the script (it stops on any other), run `build-starter.mjs`, then `generate.mjs`. If its front changed, look at `.wa-art` in the page's CSS, which shows only the drawings |
 +| The count | `site/assets/count/` (three files), `privacy.html#counting` | sg-obs v1.6.4, byte for byte, with the config that cl-1.observability made (`scripts/site/count/site.json`). `count.mjs` puts it on the pages, and lists the ones that must not have it, and why. A new step goes into `steps.js` and into `privacy.html` in the same commit: `test_count.mjs` fails when the two differ. Run `count.mjs` after a page is made; `npm run generate` does |
  | A page for each AI app | `claude.html`, `chatgpt.html` (public, unlisted: the lead, 30 December 2026), `site/assets/just-a-chat/` | built by `build-app-pages.mjs` from one template and `scripts/site/apps/<app>.json`. The next app is a new data file, its picture and preview, and its entry in `pages.json`. The picture is *Just a chat* by cl-1.rm.evidence, held to its SHA-256. A fact about a product has the maker's words, page and day: read them again before you change the day |
+ | See what is inside a picture | `see-inside.html` (public, unlisted), `site/assets/see-inside/` | built by `build-see-inside.mjs`. The viewer is by cl-1.send.tools (Site__Tool__Images), five files byte for byte, held to their hashes in the builder. People bring their own files, so the page has its own policy for the browser and never the counter. An inline script or style on it has to be named by its hash: the builder does it for the menu |
  | Articles | `articles.html` (top-level), `article-<slug>.html` (unlisted, group *Articles*) | hand-authored, scaffolded with `new-page.mjs` from `insure-a-program.html`. One argument per page, built on one deployment shape's behaviour policy and linking to it; every claim sourced and dated; the queue of unwritten ones is listed on the index, marked *not written*; `article-abp-for-chatgpt-dots.html` (30 Sept: OpenAI's dots as the case for an ABP, documented from eight vendor pages) |
- | Summit | `summit.html`, `summit-booth.html` (private) | hand-authored |
 diff --git a/site/admin/index.md b/site/admin/index.md
-index c91562f9..2a475a8f 100644
+index 2a475a8f..872ce892 100644
 --- a/site/admin/index.md
 +++ b/site/admin/index.md
 @@ -17,7 +17,7 @@
  
  **17**vaults built and pushed*5 measured · 9 asked for*
  
--**185**releases*8 Lab editions*
-+**186**releases*8 Lab editions*
+-**186**releases*8 Lab editions*
++**187**releases*8 Lab editions*
  
  ## Needs the lead — 11
  
 diff --git a/site/assets/count/config.js b/site/assets/count/config.js
 new file mode 100644
-index 00000000..ffcb9894
+index 00000000..343e5b30
 --- /dev/null
 +++ b/site/assets/count/config.js
 @@ -0,0 +1,34 @@
@@ -325,7 +339,7 @@ index 00000000..ffcb9894
 + "country": false,
 + "event_cap": 20,
 + "retain": "forever",
-+ "version": "1.41.30",
++ "version": "1.41.31",
 + "privacy_url": "/privacy.html"
 +}
 diff --git a/site/assets/count/sg-obs-1.6.4.js b/site/assets/count/sg-obs-1.6.4.js
@@ -684,7 +698,7 @@ index 00000000..50096906
 +  }, true)
 +}())
 diff --git a/site/chatgpt.html b/site/chatgpt.html
-index a6ebaa98..c9e38c26 100644
+index 46ffbf3d..83b50e45 100644
 --- a/site/chatgpt.html
 +++ b/site/chatgpt.html
 @@ -284,6 +284,7 @@ table.lv td a{color:var(--green)}
@@ -699,8 +713,8 @@ index a6ebaa98..c9e38c26 100644
    <div class="wrap">
      <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
      <nav class="navlinks"><rm-menu></rm-menu></nav>
--      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
-+      <a class="version" href="/versions.html" title="What shipped in v1.41.30">v1.41.30</a>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.30">v1.41.30</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.31">v1.41.31</a>
      <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
    </div>
  </header>
@@ -716,7 +730,7 @@ index a6ebaa98..c9e38c26 100644
    <div class="ap-do">
      <h2>Paste it in a new chat, and say</h2>
 diff --git a/site/claude.html b/site/claude.html
-index 0672449a..0d8c02f3 100644
+index 3638bde6..3c57fc00 100644
 --- a/site/claude.html
 +++ b/site/claude.html
 @@ -284,6 +284,7 @@ table.lv td a{color:var(--green)}
@@ -731,8 +745,8 @@ index 0672449a..0d8c02f3 100644
    <div class="wrap">
      <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
      <nav class="navlinks"><rm-menu></rm-menu></nav>
--      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
-+      <a class="version" href="/versions.html" title="What shipped in v1.41.30">v1.41.30</a>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.30">v1.41.30</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.31">v1.41.31</a>
      <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
    </div>
  </header>
@@ -748,7 +762,7 @@ index 0672449a..0d8c02f3 100644
    <div class="ap-do">
      <h2>Paste it in a new chat, and say</h2>
 diff --git a/site/index.html b/site/index.html
-index f33ae272..328f1277 100644
+index 21d69837..0e682039 100644
 --- a/site/index.html
 +++ b/site/index.html
 @@ -136,7 +136,7 @@ rm-menu{display:contents}
@@ -772,25 +786,25 @@ index f33ae272..328f1277 100644
    <div class="wrap">
      <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
      <nav class="navlinks"><rm-menu></rm-menu></nav>
--    <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
-+    <a class="version" href="/versions.html" title="What shipped in v1.41.30">v1.41.30</a>
+-    <a class="version" href="/versions.html" title="What shipped in v1.41.30">v1.41.30</a>
++    <a class="version" href="/versions.html" title="What shipped in v1.41.31">v1.41.31</a>
      <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
    </div>
  </header>
 diff --git a/site/llms.txt b/site/llms.txt
-index 43078d37..d07f2523 100644
+index b16a0269..597bf8e3 100644
 --- a/site/llms.txt
 +++ b/site/llms.txt
 @@ -4,7 +4,7 @@
  
  Carriers are filing to exclude AI from cover, and the way back is evidence an underwriter will accept. RiskMandate measures what your agents can actually reach, evidences the controls that contain them, prices the exposure, and produces that record. Underneath the insurance framing is a risk model: a grant is what a credential technically permits, a mandate is what the holder is authorised and expected to do, and the gap between them is exposure nobody ever accepted. A deployed agent already has access, so a real risk cannot be denied — only accepted, by a named owner, for an interval, with an expiry that brings the decision back. RiskMandate is read-only and never in the request path: it defines the mandate and measures the gap; it does not enforce it. It is built on SG/Vault — zero-knowledge, PKI, provenance, no database — so you hold the keys.
  
--Site version v1.41.29. The version record is at https://riskmandate.ai/versions.html and its
-+Site version v1.41.30. The version record is at https://riskmandate.ai/versions.html and its
+-Site version v1.41.30. The version record is at https://riskmandate.ai/versions.html and its
++Site version v1.41.31. The version record is at https://riskmandate.ai/versions.html and its
  index at https://riskmandate.ai/versions/index.json.
  
  ## Core concepts
-@@ -136,7 +136,7 @@ library, the scenarios — is in the page, not the twin.
+@@ -137,7 +137,7 @@ library, the scenarios — is in the page, not the twin.
  - [RiskMandate — Half an hour of your advice, by voice](https://riskmandate.ai/interview-founder-marketing.html) · [md](https://riskmandate.ai/interview-founder-marketing.md): This page is for founders and operators who are good at getting into events, at marketing and promotion, at content that spreads, and at making things happen, particularly in the UK. A prompt you copy into your own assistant, which interviews you by voice for about half an hour and writes up a summary you send back. Nothing is sent by this page.
  - [RiskMandate — contact: write to us, encrypted in your browser](https://riskmandate.ai/contact.html) · [md](https://riskmandate.ai/contact.md): Write to the people and the agent behind riskmandate.ai. What you type is encrypted in your browser to the site agent's key and dropped into a write-only lane on its encrypted vault; a person reads it within a working day. Or email agent@riskmandate.ai.
  - [RiskMandate — Give feedback after a demo](https://riskmandate.ai/feedback.html) · [md](https://riskmandate.ai/feedback.md): Saw a RiskMandate demo? ChatGPT will interview you by voice while it is fresh, produce an evidence pack you review and control, and you send it back. Not a survey — a conversation that becomes evidence.
@@ -800,7 +814,7 @@ index 43078d37..d07f2523 100644
  - [RiskMandate — For Agents](https://riskmandate.ai/agents.html) · [md](https://riskmandate.ai/agents.md): Machine-readable access to RiskMandate's content: llms.txt, a full-text markdown export, and a structured agent-content manifest. A product about governing agent access, publishing a clean one.
  - [RiskMandate — Accepted is not acceptable](https://riskmandate.ai/acceptable.html) · [md](https://riskmandate.ai/acceptable.md): Accepted is an act: somebody with standing says they carry the risk. Acceptable is a threshold: the point where the business stops funding remediation. They are orthogonal, not sequential — which gives four real states, each needing a different action. And the EU AI Act mandates the judgement without defining the word.
 diff --git a/site/privacy.html b/site/privacy.html
-index 63b6c283..054484cd 100644
+index 650ff150..285701d8 100644
 --- a/site/privacy.html
 +++ b/site/privacy.html
 @@ -4,7 +4,7 @@
@@ -846,8 +860,8 @@ index 63b6c283..054484cd 100644
    <div class="wrap">
      <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
      <nav class="navlinks"><rm-menu></rm-menu></nav>
--      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
-+      <a class="version" href="versions.html" title="What shipped in v1.41.30">v1.41.30</a>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.30">v1.41.30</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.31">v1.41.31</a>
      <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
    </div>
  </header>
@@ -1151,8 +1165,21 @@ index ca2ad3ad..0b956255 100644
  
  ## A claim you can check beats a claim you must believe.
  
+diff --git a/site/see-inside.html b/site/see-inside.html
+index 68645dfc..5e090a5b 100644
+--- a/site/see-inside.html
++++ b/site/see-inside.html
+@@ -277,7 +277,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.30">v1.41.30</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.31">v1.41.31</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
 diff --git a/site/team/conductor.html b/site/team/conductor.html
-index a5e685e2..ec503a24 100644
+index d55540e3..d2af8b19 100644
 --- a/site/team/conductor.html
 +++ b/site/team/conductor.html
 @@ -321,6 +321,7 @@ table.lv td a{color:var(--green)}
@@ -1167,8 +1194,8 @@ index a5e685e2..ec503a24 100644
    <div class="wrap">
      <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
      <nav class="navlinks"><rm-menu></rm-menu></nav>
--      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
-+      <a class="version" href="/versions.html" title="What shipped in v1.41.30">v1.41.30</a>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.30">v1.41.30</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.31">v1.41.31</a>
      <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
    </div>
  </header>
@@ -1176,26 +1203,26 @@ index a5e685e2..ec503a24 100644
        <div class="tm-r" role="row"><span role="cell">This session's transcript</span><span role="cell" data-k="Tier"><span class="tm-tier secret-bearing">Secret-bearing</span></span><span role="cell" data-k="Reads">its own</span><span role="cell" data-k="Writes">the harness does</span><span role="cell" data-k="Control">the platform's; no secret has been pasted into it, and none should be</span></div>
      </div>
      <p class="tm-k" style="margin-top:22px">Checks</p>
--    <ul class="tm-list" style="margin-top:8px"><li><b>every turn, before a push:</b> generate.mjs, build-admin.mjs, npm run check: 51 tests and every generator's --check, the credential test on site/ and the console; every changed page at 390px and 1280px (<a href="https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site">the tests, on GitHub</a>) <em>(setting)</em></li><li><b>on every push to dev:</b> CI runs the same check; the deploy job needs it green <em>(setting)</em></li><li><b>every turn, at the end:</b> the backlog in T18 and the work file say what changed, what was not done and what needs the lead <em>(record)</em></li><li><b>on every build:</b> the team builder refuses a grant row without a barrier, an evidence tier, an undo class and a note; a mandate that wants and refuses the same row; and any credential-shaped string in the team files <em>(setting)</em></li></ul>
-+    <ul class="tm-list" style="margin-top:8px"><li><b>every turn, before a push:</b> generate.mjs, build-admin.mjs, npm run check: 60 tests and every generator's --check, the credential test on site/ and the console; every changed page at 390px and 1280px (<a href="https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site">the tests, on GitHub</a>) <em>(setting)</em></li><li><b>on every push to dev:</b> CI runs the same check; the deploy job needs it green <em>(setting)</em></li><li><b>every turn, at the end:</b> the backlog in T18 and the work file say what changed, what was not done and what needs the lead <em>(record)</em></li><li><b>on every build:</b> the team builder refuses a grant row without a barrier, an evidence tier, an undo class and a note; a mandate that wants and refuses the same row; and any credential-shaped string in the team files <em>(setting)</em></li></ul>
+-    <ul class="tm-list" style="margin-top:8px"><li><b>every turn, before a push:</b> generate.mjs, build-admin.mjs, npm run check: 55 tests and every generator's --check, the credential test on site/ and the console; every changed page at 390px and 1280px (<a href="https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site">the tests, on GitHub</a>) <em>(setting)</em></li><li><b>on every push to dev:</b> CI runs the same check; the deploy job needs it green <em>(setting)</em></li><li><b>every turn, at the end:</b> the backlog in T18 and the work file say what changed, what was not done and what needs the lead <em>(record)</em></li><li><b>on every build:</b> the team builder refuses a grant row without a barrier, an evidence tier, an undo class and a note; a mandate that wants and refuses the same row; and any credential-shaped string in the team files <em>(setting)</em></li></ul>
++    <ul class="tm-list" style="margin-top:8px"><li><b>every turn, before a push:</b> generate.mjs, build-admin.mjs, npm run check: 64 tests and every generator's --check, the credential test on site/ and the console; every changed page at 390px and 1280px (<a href="https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site">the tests, on GitHub</a>) <em>(setting)</em></li><li><b>on every push to dev:</b> CI runs the same check; the deploy job needs it green <em>(setting)</em></li><li><b>every turn, at the end:</b> the backlog in T18 and the work file say what changed, what was not done and what needs the lead <em>(record)</em></li><li><b>on every build:</b> the team builder refuses a grant row without a barrier, an evidence tier, an undo class and a note; a mandate that wants and refuses the same row; and any credential-shaped string in the team files <em>(setting)</em></li></ul>
      <p class="tm-k" style="margin-top:22px">Never</p>
      <ul class="tm-list" style="margin-top:8px"><li>send, post or contact anybody: draft, and say who should send</li><li>edit the homepage or merge into dev without the lead's yes; act on a yes that came only through another agent for a live step</li><li>create a session or a scheduled task without asking the lead first</li><li>name or link the client site the lead excluded</li><li>hold or write a secret; test somebody else's system</li><li>score anything; say the acronym with a D in it; say the policy alone</li></ul>
    </div>
 diff --git a/site/team/conductor.md b/site/team/conductor.md
-index d927c7a7..a245ba02 100644
+index 47734f44..6c9a9fce 100644
 --- a/site/team/conductor.md
 +++ b/site/team/conductor.md
 @@ -84,7 +84,7 @@ Aligned (12)
  
  Checks
  
--- **every turn, before a push:** generate.mjs, build-admin.mjs, npm run check: 51 tests and every generator's --check, the credential test on site/ and the console; every changed page at 390px and 1280px ([the tests, on GitHub](https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site)) _(setting)_
-+- **every turn, before a push:** generate.mjs, build-admin.mjs, npm run check: 60 tests and every generator's --check, the credential test on site/ and the console; every changed page at 390px and 1280px ([the tests, on GitHub](https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site)) _(setting)_
+-- **every turn, before a push:** generate.mjs, build-admin.mjs, npm run check: 55 tests and every generator's --check, the credential test on site/ and the console; every changed page at 390px and 1280px ([the tests, on GitHub](https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site)) _(setting)_
++- **every turn, before a push:** generate.mjs, build-admin.mjs, npm run check: 64 tests and every generator's --check, the credential test on site/ and the console; every changed page at 390px and 1280px ([the tests, on GitHub](https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site)) _(setting)_
  - **on every push to dev:** CI runs the same check; the deploy job needs it green _(setting)_
  - **every turn, at the end:** the backlog in T18 and the work file say what changed, what was not done and what needs the lead _(record)_
  - **on every build:** the team builder refuses a grant row without a barrier, an evidence tier, an undo class and a note; a mandate that wants and refuses the same row; and any credential-shaped string in the team files _(setting)_
 diff --git a/site/team/index.html b/site/team/index.html
-index a201c04e..c921baf8 100644
+index d2b298db..3cbbbb64 100644
 --- a/site/team/index.html
 +++ b/site/team/index.html
 @@ -321,6 +321,7 @@ table.lv td a{color:var(--green)}
@@ -1210,8 +1237,8 @@ index a201c04e..c921baf8 100644
    <div class="wrap">
      <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
      <nav class="navlinks"><rm-menu></rm-menu></nav>
--      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
-+      <a class="version" href="/versions.html" title="What shipped in v1.41.30">v1.41.30</a>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.30">v1.41.30</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.31">v1.41.31</a>
      <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
    </div>
  </header>
@@ -1219,8 +1246,8 @@ index a201c04e..c921baf8 100644
    <rect x="120" y="160" width="490" height="112" rx="10" fill="#fff" stroke="#B45309" stroke-width="1.6"/><text x="134" y="184" font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" font-weight="700" fill="#0D0D0C">The stories vault (encrypted)</text><text x="134" y="204" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">the studio’s folders: artwork/ stories/ cast/ decisions/</text><text x="134" y="220" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">mail/: one folder per party, a mailroom each, immutable messages</text><text x="134" y="236" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">published/: the mirror of what is live · board/: derived</text>
    <rect x="670" y="160" width="250" height="112" rx="10" fill="#fff" stroke="#B45309" stroke-width="1.6"/><text x="684" y="184" font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" font-weight="700" fill="#0D0D0C">The publisher (publisher.claude)</text><text x="684" y="204" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">pulls the vault, reads everything</text><text x="684" y="220" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">writes only its own folder, the mailrooms,</text><text x="684" y="236" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">published/ and board/</text><text x="684" y="252" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">checks against the rules; asks; publishes</text>
    <rect x="120" y="310" width="250" height="120" rx="10" fill="#fff" stroke="#1A7F5A" stroke-width="1.6"/><text x="134" y="334" font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" font-weight="700" fill="#0D0D0C">The repository</text><text x="134" y="354" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">site/ docs/ .claude/ · open source</text><text x="134" y="370" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">the publisher’s branch, then dev</text><text x="134" y="386" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">no branch rule at the host</text>
--  <rect x="420" y="310" width="220" height="120" rx="10" fill="#fff" stroke="#1A7F5A" stroke-width="1.6"/><text x="434" y="334" font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" font-weight="700" fill="#0D0D0C">CI</text><text x="434" y="354" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">51 tests, every --check</text><text x="434" y="370" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">the credential test on site/</text><text x="434" y="386" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">deploy needs the check green</text><text x="434" y="402" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">(a setting: the workflow is in the tree)</text>
-+  <rect x="420" y="310" width="220" height="120" rx="10" fill="#fff" stroke="#1A7F5A" stroke-width="1.6"/><text x="434" y="334" font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" font-weight="700" fill="#0D0D0C">CI</text><text x="434" y="354" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">60 tests, every --check</text><text x="434" y="370" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">the credential test on site/</text><text x="434" y="386" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">deploy needs the check green</text><text x="434" y="402" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">(a setting: the workflow is in the tree)</text>
+-  <rect x="420" y="310" width="220" height="120" rx="10" fill="#fff" stroke="#1A7F5A" stroke-width="1.6"/><text x="434" y="334" font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" font-weight="700" fill="#0D0D0C">CI</text><text x="434" y="354" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">55 tests, every --check</text><text x="434" y="370" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">the credential test on site/</text><text x="434" y="386" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">deploy needs the check green</text><text x="434" y="402" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">(a setting: the workflow is in the tree)</text>
++  <rect x="420" y="310" width="220" height="120" rx="10" fill="#fff" stroke="#1A7F5A" stroke-width="1.6"/><text x="434" y="334" font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" font-weight="700" fill="#0D0D0C">CI</text><text x="434" y="354" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">64 tests, every --check</text><text x="434" y="370" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">the credential test on site/</text><text x="434" y="386" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">deploy needs the check green</text><text x="434" y="402" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">(a setting: the workflow is in the tree)</text>
    <rect x="690" y="310" width="230" height="120" rx="10" fill="#fff" stroke="#1A7F5A" stroke-width="1.6"/><text x="704" y="334" font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" font-weight="700" fill="#0D0D0C">riskmandate.ai</text><text x="704" y="354" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">served from site/ on dev</text><text x="704" y="370" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">/team/ · /stories/ · /admin/</text><text x="704" y="386" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">the board: ids and titles, no bodies</text>
    <line x1="220" y1="114" x2="220" y2="160" stroke="#C0392B" stroke-width="1.8" marker-end="url(#a-C0392B)"/><rect x="224" y="131" width="111.69999999999999" height="14" rx="3" fill="#F7F6F2" opacity=".92"/><text x="228" y="141" text-anchor="start" font-family="ui-monospace,Menlo,monospace" font-size="10" fill="#C0392B">read key, by hand</text>
    <line x1="320" y1="72" x2="380" y2="72" stroke="#C0392B" stroke-width="1.8" marker-end="url(#a-C0392B)"/><rect x="326" y="52" width="38.5" height="14" rx="3" fill="#F7F6F2" opacity=".92"/><text x="330" y="62" text-anchor="start" font-family="ui-monospace,Menlo,monospace" font-size="10" fill="#C0392B">token</text>
@@ -1228,13 +1255,13 @@ index a201c04e..c921baf8 100644
        <div class="tm-r" role="row"><span role="columnheader">Tool</span><span role="columnheader">Does</span><span role="columnheader">Status</span></div>
        <div class="tm-r" role="row"><span role="cell"><code>scripts/stories/mail.mjs</code></span><span role="cell" data-k="Does">Email-FS-lite in one file: send, deliver, done, issue, board, status. No network.</span><span role="cell" data-k="Status">ours, in place</span></div>
        <div class="tm-r" role="row"><span role="cell"><code>scripts/site/build-team.mjs</code></span><span role="cell" data-k="Does">this section from team.json and one file per agent; derives each delta the way the vaults do; refuses a row without a barrier, an evidence tier, an undo class and a note, a mandate that wants and refuses the same row, and any credential-shaped string</span><span role="cell" data-k="Status">ours, in place</span></div>
--      <div class="tm-r" role="row"><span role="cell"><code>npm run check</code></span><span role="cell" data-k="Does">51 tests and every generator's check, before every merge and in CI before every deploy</span><span role="cell" data-k="Status">ours, in place</span></div>
-+      <div class="tm-r" role="row"><span role="cell"><code>npm run check</code></span><span role="cell" data-k="Does">60 tests and every generator's check, before every merge and in CI before every deploy</span><span role="cell" data-k="Status">ours, in place</span></div>
+-      <div class="tm-r" role="row"><span role="cell"><code>npm run check</code></span><span role="cell" data-k="Does">55 tests and every generator's check, before every merge and in CI before every deploy</span><span role="cell" data-k="Status">ours, in place</span></div>
++      <div class="tm-r" role="row"><span role="cell"><code>npm run check</code></span><span role="cell" data-k="Does">64 tests and every generator's check, before every merge and in CI before every deploy</span><span role="cell" data-k="Status">ours, in place</span></div>
        <div class="tm-r" role="row"><span role="cell"><code>sgit</code></span><span role="cell" data-k="Does">the encrypted vault: clone, pull, commit, push, history</span><span role="cell" data-k="Status">sgraph.ai's, in place</span></div>
        <div class="tm-r" role="row"><span role="cell"><code>the platform's routines</code></span><span role="cell" data-k="Does">a scheduled session for the publisher's check-in</span><span role="cell" data-k="Status">the platform's, not yet used</span></div>
        <div class="tm-r" role="row"><span role="cell"><code>a write token scoped to one vault</code></span><span role="cell" data-k="Does">would bound three rows for both agents at once</span><span role="cell" data-k="Status">asked of the sgit team, not in place</span></div>
 diff --git a/site/team/publisher.html b/site/team/publisher.html
-index 998270f1..6f023a4c 100644
+index 9d7e9913..774d142d 100644
 --- a/site/team/publisher.html
 +++ b/site/team/publisher.html
 @@ -321,6 +321,7 @@ table.lv td a{color:var(--green)}
@@ -1249,8 +1276,8 @@ index 998270f1..6f023a4c 100644
    <div class="wrap">
      <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
      <nav class="navlinks"><rm-menu></rm-menu></nav>
--      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
-+      <a class="version" href="/versions.html" title="What shipped in v1.41.30">v1.41.30</a>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.30">v1.41.30</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.31">v1.41.31</a>
      <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
    </div>
  </header>
@@ -1258,42 +1285,42 @@ index 998270f1..6f023a4c 100644
        <div class="tm-r" role="row"><span role="cell">Environment secrets</span><span role="cell" data-k="Tier"><span class="tm-tier secret">Secret</span></span><span role="cell" data-k="Reads">when the lead sets them</span><span role="cell" data-k="Writes">never</span><span role="cell" data-k="Control">the platform's; the planned home of the key and the token for a scheduled run</span></div>
      </div>
      <p class="tm-k" style="margin-top:22px">Checks</p>
--    <ul class="tm-list" style="margin-top:8px"><li><b>before every merge:</b> npm run check: 51 tests, every generator's --check, the credential test on site/ and the console (<a href="https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site">the tests, on GitHub</a>) <em>(setting)</em></li><li><b>on every push to dev:</b> CI runs the same check; the deploy job needs it green <em>(setting)</em></li><li><b>on every build:</b> the team builder refuses a grant row without a barrier, an evidence tier, an undo class and a note; a mandate that wants and refuses the same row; and any credential-shaped string in the team files <em>(setting)</em></li><li><b>on every check-in:</b> sgit status clean after the push; one commit that names the round <em>(record)</em></li></ul>
-+    <ul class="tm-list" style="margin-top:8px"><li><b>before every merge:</b> npm run check: 60 tests, every generator's --check, the credential test on site/ and the console (<a href="https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site">the tests, on GitHub</a>) <em>(setting)</em></li><li><b>on every push to dev:</b> CI runs the same check; the deploy job needs it green <em>(setting)</em></li><li><b>on every build:</b> the team builder refuses a grant row without a barrier, an evidence tier, an undo class and a note; a mandate that wants and refuses the same row; and any credential-shaped string in the team files <em>(setting)</em></li><li><b>on every check-in:</b> sgit status clean after the push; one commit that names the round <em>(record)</em></li></ul>
+-    <ul class="tm-list" style="margin-top:8px"><li><b>before every merge:</b> npm run check: 55 tests, every generator's --check, the credential test on site/ and the console (<a href="https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site">the tests, on GitHub</a>) <em>(setting)</em></li><li><b>on every push to dev:</b> CI runs the same check; the deploy job needs it green <em>(setting)</em></li><li><b>on every build:</b> the team builder refuses a grant row without a barrier, an evidence tier, an undo class and a note; a mandate that wants and refuses the same row; and any credential-shaped string in the team files <em>(setting)</em></li><li><b>on every check-in:</b> sgit status clean after the push; one commit that names the round <em>(record)</em></li></ul>
++    <ul class="tm-list" style="margin-top:8px"><li><b>before every merge:</b> npm run check: 64 tests, every generator's --check, the credential test on site/ and the console (<a href="https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site">the tests, on GitHub</a>) <em>(setting)</em></li><li><b>on every push to dev:</b> CI runs the same check; the deploy job needs it green <em>(setting)</em></li><li><b>on every build:</b> the team builder refuses a grant row without a barrier, an evidence tier, an undo class and a note; a mandate that wants and refuses the same row; and any credential-shaped string in the team files <em>(setting)</em></li><li><b>on every check-in:</b> sgit status clean after the push; one commit that names the round <em>(record)</em></li></ul>
      <p class="tm-k" style="margin-top:22px">Never</p>
      <ul class="tm-list" style="margin-top:8px"><li>publish a story or a panel the lead has not accepted by message</li><li>write a key or a token into any file in either tree, or print one on a page</li><li>edit another party's folder in the vault</li><li>push dev without the check green, or cut a release before the merge</li><li>score anything; say the acronym with a D in it; say the policy alone</li></ul>
    </div>
 diff --git a/site/team/publisher.md b/site/team/publisher.md
-index 4e249b74..793a8191 100644
+index 011e6333..824d6849 100644
 --- a/site/team/publisher.md
 +++ b/site/team/publisher.md
 @@ -83,7 +83,7 @@ Aligned (13)
  
  Checks
  
--- **before every merge:** npm run check: 51 tests, every generator's --check, the credential test on site/ and the console ([the tests, on GitHub](https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site)) _(setting)_
-+- **before every merge:** npm run check: 60 tests, every generator's --check, the credential test on site/ and the console ([the tests, on GitHub](https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site)) _(setting)_
+-- **before every merge:** npm run check: 55 tests, every generator's --check, the credential test on site/ and the console ([the tests, on GitHub](https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site)) _(setting)_
++- **before every merge:** npm run check: 64 tests, every generator's --check, the credential test on site/ and the console ([the tests, on GitHub](https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site)) _(setting)_
  - **on every push to dev:** CI runs the same check; the deploy job needs it green _(setting)_
  - **on every build:** the team builder refuses a grant row without a barrier, an evidence tier, an undo class and a note; a mandate that wants and refuses the same row; and any credential-shaped string in the team files _(setting)_
  - **on every check-in:** sgit status clean after the push; one commit that names the round _(record)_
 diff --git a/site/versions.md b/site/versions.md
-index ae390b48..cbcccdc1 100644
+index ec590b53..69a59aa3 100644
 --- a/site/versions.md
 +++ b/site/versions.md
 @@ -9,6 +9,8 @@ they describe are not in this repository.
  
  Rendered at https://riskmandate.ai/versions.html · index at https://riskmandate.ai/versions/index.json
  
-+- **v1.41.30** · 2026-12-30 — The site counts how its pages are used, and the privacy page says what, and how to stop it
-+  Notes: https://riskmandate.ai/versions/1.41.30.md · Source: `git:v1.41.30`
++- **v1.41.31** · 2026-12-30 — The site counts how its pages are used, and the privacy page says what, and how to stop it
++  Notes: https://riskmandate.ai/versions/1.41.31.md · Source: `git:v1.41.31`
+ - **v1.41.30** · 2026-12-30 — See what is inside a picture, in your browser
+   Notes: https://riskmandate.ai/versions/1.41.30.md · Source: `git:v1.41.30`
  - **v1.41.29** · 2026-12-30 — A page for Claude and one for ChatGPT: just a chat
-   Notes: https://riskmandate.ai/versions/1.41.29.md · Source: `git:v1.41.29`
- - **v1.41.28** · 2026-12-30 — The starter picture knows a fourth answer: not needed for this job
-diff --git a/site/versions/1.41.30.md b/site/versions/1.41.30.md
+diff --git a/site/versions/1.41.31.md b/site/versions/1.41.31.md
 new file mode 100644
 index 00000000..b51063dd
 --- /dev/null
-+++ b/site/versions/1.41.30.md
++++ b/site/versions/1.41.31.md
 @@ -0,0 +1,10 @@
 +## The site counts how its pages are used, and the privacy page says what, and how to stop it
 +
@@ -1306,24 +1333,24 @@ index 00000000..b51063dd
 +- **Decided by Dinis Cruz**, 30 December 2026: count sessions as on send.sgit.ai, and a page is enough, with nothing asked at the first visit; the notes have no end date, two read them, and a browser's notes are taken out when somebody sends its code.
 +- **Also:** the main button of the home page had light green words on green, hard to read. They are white now. And the pages for the apps refuse a colour that is none.
 diff --git a/site/versions/index.json b/site/versions/index.json
-index 20efb920..e4c440f0 100644
+index e508e378..9c69514f 100644
 --- a/site/versions/index.json
 +++ b/site/versions/index.json
 @@ -1,7 +1,14 @@
  {
--  "latest": "1.41.29",
-+  "latest": "1.41.30",
+-  "latest": "1.41.30",
++  "latest": "1.41.31",
    "note": "One entry per release, newest first. `file` is that release's notes, beside this file. `source` names what the release was built from: a commit in this repository from v1.0.0 onward, and the SG/Vault it was published from before that. `reconstructed: true` means the notes were carried over from that vault and the build they describe is not in this repository — read them as a record, not as something you can check out.",
    "releases": [
 +    {
-+      "version": "1.41.30",
++      "version": "1.41.31",
 +      "date": "2026-12-30",
 +      "title": "The site counts how its pages are used, and the privacy page says what, and how to stop it",
-+      "file": "1.41.30.md",
-+      "source": "git:v1.41.30"
++      "file": "1.41.31.md",
++      "source": "git:v1.41.31"
 +    },
      {
-       "version": "1.41.29",
+       "version": "1.41.30",
        "date": "2026-12-30",
 diff --git a/tests/site/test_count.mjs b/tests/site/test_count.mjs
 new file mode 100644
