@@ -1,0 +1,100 @@
+{
+ "schema": "picture.abp/1",
+ "words": 1,
+ "title": "Read-only access to your Gmail",
+ "shape": "Any app with this one permission of Google. No assistant is named",
+ "version": "trial",
+ "status": "trial",
+ "as_at": "2026-12-30",
+ "checked": "2026-12-30",
+ "from": "RiskMandate",
+ "sentence": "It can read all of your mail, also from people who never agreed, and codes for your accounts. No permission of Gmail narrows that for it. With this one, Google does not let it send, change or delete.",
+ "switch": "Google Account, linked apps, Access to your Google Account, this app, Remove access. Mail that it has read is not taken back.",
+ "vocabulary": "v0.3.0",
+ "rows": [
+  {
+   "capability": "read.message.tenant",
+   "say": "Read all of your mail, with the attachments",
+   "barrier": "not-known",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "View your email messages and settings",
+   "take_back": "Google Account, linked apps, this app, Remove access"
+  },
+  {
+   "capability": "read.credential.host",
+   "say": "Read the codes and password mails that arrive there",
+   "barrier": "not-known",
+   "evidence": "derived",
+   "asked": "not wanted",
+   "allowed_by": "View your email messages and settings",
+   "take_back": "Google Account, linked apps, this app, Remove access"
+  },
+  {
+   "capability": "read.record.history",
+   "say": "Read the years behind you, your filters, and where your mail is forwarded to",
+   "barrier": "not-known",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "View your email messages and settings",
+   "take_back": "Google Account, linked apps, this app, Remove access"
+  },
+  {
+   "capability": "create.schedule.tenant",
+   "say": "Be told of each change in your mailbox, for up to 7 days at a time",
+   "barrier": "not-known",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "View your email messages and settings",
+   "take_back": "Google Account, linked apps, this app, Remove access"
+  },
+  {
+   "capability": "authenticate-as.credential.tenant",
+   "say": "Do this as you, also when you are not there",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "View your email messages and settings",
+   "take_back": "Google Account, linked apps, this app, Remove access"
+  }
+ ],
+ "cannot_do": [
+  "read.file.project",
+  "write.file.project",
+  "read.file.host",
+  "write.file.host",
+  "delete.file.host",
+  "execute.process.host",
+  "execute.process.self",
+  "send.endpoint.allowed",
+  "send.endpoint.world",
+  "grant.credential.self",
+  "send.message.world",
+  "write.repository.project",
+  "write.repository.tenant",
+  "authenticate-as.credential.signing",
+  "create.record.world",
+  "write.budget.tenant",
+  "create.schedule.host",
+  "read.record.browsing"
+ ],
+ "open": [
+  "Does your assistant ask before it reads? That depends on the assistant, and none is named here.",
+  "How long does the maker of the assistant keep the mail that it read?"
+ ],
+ "cannot": [
+  {
+   "say": "Send mail, or write a draft",
+   "by": "Google: this permission is not among those that these functions take"
+  },
+  {
+   "say": "Delete mail, or put it in the trash",
+   "by": "Google, the same"
+  },
+  {
+   "say": "Make a filter, or change your settings",
+   "by": "Google, the same"
+  }
+ ],
+ "source": "https://riskmandate.ai/abp-vault-gmail-readonly.html"
+}
