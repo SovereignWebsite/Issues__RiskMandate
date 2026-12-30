@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-30T18:02Z",
+ "read_at": "2026-12-30T18:11Z",
  "issues": [
   {
    "number": 1,
@@ -344,6 +344,19 @@
    "updated_at": "2026-12-30T11:57:46Z",
    "comments": 0,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/26"
+  },
+  {
+   "number": 27,
+   "title": "A list of every page: keep, join or move down",
+   "state": "closed",
+   "state_reason": "completed",
+   "labels": [
+    "kind:site",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T12:29:29Z",
+   "comments": 1,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/27"
   },
   {
    "number": 27,
