@@ -179,7 +179,7 @@ def main(out):
                "cannot_do": list(p["cannot"]), "cannot": [{"say": s, "by": b} for s, b in p["cannot"].values()], "not_known": unknown, "open": p["open"]}
         for r in rows:
             asked = "asked for" if r["capability"] in m["want"] else "not wanted" if r["capability"] in m["do_not_want"] else "not said"
-            pic["rows"].append({**{k: r[k] for k in ("capability", "say", "barrier", "evidence", "by", "allowed_by", "take_back") if k in r}, "asked": asked})
+            pic["rows"].append({**{k: r[k] for k in ("capability", "say", "asks", "barrier", "evidence", "by", "allowed_by", "take_back") if k in r}, "asked": asked})
         dump(f"{folder}/picture-data.json", pic)
         print(name, "can", len(rows), "cannot", len(p["cannot"]), "not known", len(unknown), "|", " ".join(f"{k} {len(v)}" for k, v in d.items()))
 

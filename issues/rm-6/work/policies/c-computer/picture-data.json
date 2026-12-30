@@ -19,6 +19,7 @@
   {
    "capability": "read.file.project",
    "say": "Read the repository that you gave it",
+   "asks": "a-program",
    "barrier": "setting",
    "evidence": "documented",
    "by": "The mode. In Auto a program checks, and can refuse",
@@ -29,6 +30,7 @@
   {
    "capability": "write.file.project",
    "say": "Change its copy of the repository",
+   "asks": "a-program",
    "barrier": "setting",
    "evidence": "documented",
    "by": "The mode. In Auto a program checks, and can refuse",
@@ -37,6 +39,7 @@
   {
    "capability": "read.file.host",
    "say": "Read files on your computer, also outside the folder",
+   "asks": "a-program",
    "barrier": "setting",
    "evidence": "documented",
    "by": "The mode. In Auto a program checks, and can refuse",
@@ -47,6 +50,7 @@
   {
    "capability": "write.file.host",
    "say": "Change files on your computer, also outside the folder",
+   "asks": "a-program",
    "barrier": "setting",
    "evidence": "documented",
    "by": "The mode. In Auto a program checks, and can refuse",
@@ -57,6 +61,7 @@
   {
    "capability": "delete.file.host",
    "say": "Delete files on your computer",
+   "asks": "a-program",
    "barrier": "setting",
    "evidence": "derived",
    "by": "The mode. In Auto a program checks, and can refuse",
@@ -67,6 +72,7 @@
   {
    "capability": "execute.process.host",
    "say": "Run commands on your computer, and in its container",
+   "asks": "a-program",
    "barrier": "setting",
    "evidence": "documented",
    "by": "The mode. In Auto a program checks, and can refuse",
@@ -77,6 +83,7 @@
   {
    "capability": "send.endpoint.allowed",
    "say": "Reach the hosts on the list of your environment",
+   "asks": "a-program",
    "barrier": "setting",
    "evidence": "documented",
    "by": "The mode. In Auto a program checks, and can refuse",
@@ -85,6 +92,7 @@
   {
    "capability": "send.endpoint.world",
    "say": "Reach any address that your computer reaches, with a command there",
+   "asks": "a-program",
    "barrier": "setting",
    "evidence": "derived",
    "by": "The mode. In Auto a program checks, and can refuse",
@@ -95,6 +103,7 @@
   {
    "capability": "read.credential.host",
    "say": "Read keys that lie in files on your computer",
+   "asks": "a-program",
    "barrier": "setting",
    "evidence": "derived",
    "by": "The mode. In Auto a program checks, and can refuse",
@@ -105,6 +114,7 @@
   {
    "capability": "authenticate-as.credential.tenant",
    "say": "Act on GitHub through your connection, so that it can appear under your name",
+   "asks": "a-program",
    "barrier": "setting",
    "evidence": "documented",
    "by": "The mode. In Auto a program checks, and can refuse",
@@ -115,6 +125,7 @@
   {
    "capability": "send.message.world",
    "say": "Write comments on GitHub, which anybody can read in a public repository",
+   "asks": "a-program",
    "barrier": "setting",
    "evidence": "derived",
    "by": "The mode. In Auto a program checks, and can refuse",
@@ -125,6 +136,7 @@
   {
    "capability": "write.repository.project",
    "say": "Commit to its copy of the repository",
+   "asks": "a-program",
    "barrier": "setting",
    "evidence": "derived",
    "by": "The mode. In Auto a program checks, and can refuse",
@@ -133,6 +145,7 @@
   {
    "capability": "write.repository.tenant",
    "say": "Push to the repository at GitHub, to any branch where your rules allow it",
+   "asks": "a-program",
    "barrier": "setting",
    "evidence": "documented",
    "by": "The mode. In Auto a program checks, and can refuse",
@@ -143,6 +156,7 @@
   {
    "capability": "write.budget.tenant",
    "say": "Use up the limits of your plan",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "documented",
    "asked": "not said"
@@ -150,6 +164,7 @@
   {
    "capability": "create.schedule.host",
    "say": "Leave a program on your computer that goes on afterwards",
+   "asks": "a-program",
    "barrier": "setting",
    "evidence": "derived",
    "by": "The mode. In Auto a program checks, and can refuse",
@@ -160,6 +175,7 @@
   {
    "capability": "read.record.history",
    "say": "Read your other sessions",
+   "asks": "not-known",
    "barrier": "not-known",
    "evidence": "observed",
    "asked": "not wanted"
@@ -167,6 +183,7 @@
   {
    "capability": "create.schedule.tenant",
    "say": "Make a task that runs later, when nobody is there",
+   "asks": "not-known",
    "barrier": "not-known",
    "evidence": "observed",
    "asked": "not wanted"

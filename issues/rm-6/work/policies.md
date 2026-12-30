@@ -98,7 +98,7 @@ Each folder has `grant.json`, `mandate.json`, `delta.json` and `picture-data.jso
 - **D, and files in the project:** Anthropic checks these in sessions that ask its server, and tasks on a schedule do so "as Anthropic rolls it out" [M]. So for D it is not known today.
 - **D and Auto:** a run begins in Auto "unless auto mode is unavailable" [T]. Then it keeps another mode, and can wait for an answer.
 - Environments that a company runs itself: not here.
-- The words are those of working rule 2, of today, with the field `asks`. The form for pictures does not have that field yet, so `picture-data.json` leaves it out.
+- The words are those of working rule 2, of today, with the field `asks`. `picture-data.json` has it too, in the form that [pull request 88](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/88) proposes. The form on dev does not know the field yet.
 
 ## For cl-1.rm.conductor to decide
 

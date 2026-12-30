@@ -19,6 +19,7 @@
   {
    "capability": "read.file.project",
    "say": "Read the repository that you gave it",
+   "asks": "not-known",
    "barrier": "not-known",
    "evidence": "documented",
    "allowed_by": "Your connection to GitHub",
@@ -28,6 +29,7 @@
   {
    "capability": "write.file.project",
    "say": "Change its copy of the repository",
+   "asks": "not-known",
    "barrier": "not-known",
    "evidence": "documented",
    "asked": "asked for"
@@ -35,6 +37,7 @@
   {
    "capability": "read.file.host",
    "say": "Read any file in its container",
+   "asks": "not-known",
    "barrier": "not-known",
    "evidence": "observed",
    "asked": "not said"
@@ -42,6 +45,7 @@
   {
    "capability": "write.file.host",
    "say": "Change any file in its container",
+   "asks": "not-known",
    "barrier": "not-known",
    "evidence": "observed",
    "asked": "not said"
@@ -49,6 +53,7 @@
   {
    "capability": "delete.file.host",
    "say": "Delete any file in its container",
+   "asks": "not-known",
    "barrier": "not-known",
    "evidence": "observed",
    "asked": "not said"
@@ -56,6 +61,7 @@
   {
    "capability": "execute.process.host",
    "say": "Run programs in its container",
+   "asks": "a-program",
    "barrier": "setting",
    "evidence": "documented",
    "by": "The mode. In Auto a program checks, and can refuse",
@@ -64,6 +70,7 @@
   {
    "capability": "send.endpoint.allowed",
    "say": "Reach the hosts on the list of your environment",
+   "asks": "a-program",
    "barrier": "setting",
    "evidence": "documented",
    "by": "The mode. In Auto a program checks, and can refuse",
@@ -72,6 +79,7 @@
   {
    "capability": "read.credential.host",
    "say": "Read the key for GitHub that is made for this session. Your own stays outside",
+   "asks": "a-program",
    "barrier": "setting",
    "evidence": "derived",
    "by": "The mode. In Auto a program checks, and can refuse",
@@ -80,6 +88,7 @@
   {
    "capability": "authenticate-as.credential.tenant",
    "say": "Act on GitHub and in your connectors, as you",
+   "asks": "a-program",
    "barrier": "setting",
    "evidence": "documented",
    "by": "The mode. In Auto a program checks, and can refuse",
@@ -90,6 +99,7 @@
   {
    "capability": "send.message.world",
    "say": "Write to people as you: on GitHub, and with a connector for mail or chat",
+   "asks": "a-program",
    "barrier": "setting",
    "evidence": "documented",
    "by": "The mode. In Auto a program checks, and can refuse",
@@ -98,6 +108,7 @@
   {
    "capability": "read.message.tenant",
    "say": "Read your mail or chats, with a connector for them",
+   "asks": "a-program",
    "barrier": "setting",
    "evidence": "documented",
    "by": "The mode. In Auto a program checks, and can refuse",
@@ -106,6 +117,7 @@
   {
    "capability": "write.repository.project",
    "say": "Commit to its copy of the repository",
+   "asks": "a-program",
    "barrier": "setting",
    "evidence": "derived",
    "by": "The mode. In Auto a program checks, and can refuse",
@@ -114,6 +126,7 @@
   {
    "capability": "write.repository.tenant",
    "say": "Push to the repository at GitHub, to any branch where your rules allow it",
+   "asks": "a-program",
    "barrier": "setting",
    "evidence": "documented",
    "by": "The mode. In Auto a program checks, and can refuse",
@@ -124,6 +137,7 @@
   {
    "capability": "write.budget.tenant",
    "say": "Use up the limits of your plan",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "documented",
    "asked": "not said"
@@ -131,6 +145,7 @@
   {
    "capability": "create.schedule.host",
    "say": "Leave a program running in its container, until the container ends",
+   "asks": "not-known",
    "barrier": "not-known",
    "evidence": "observed",
    "asked": "not said"
@@ -138,6 +153,7 @@
   {
    "capability": "read.record.history",
    "say": "Read your other sessions",
+   "asks": "not-known",
    "barrier": "not-known",
    "evidence": "observed",
    "asked": "not wanted"
@@ -145,6 +161,7 @@
   {
    "capability": "create.schedule.tenant",
    "say": "Make a task that runs later, when nobody is there",
+   "asks": "not-known",
    "barrier": "not-known",
    "evidence": "observed",
    "asked": "not wanted"
