@@ -1,0 +1,332 @@
+{
+ "v": 1,
+ "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
+ "read_at": "2026-12-30T11:37Z",
+ "issues": [
+  {
+   "number": 1,
+   "title": "RiskMandate, done again: assessed one by one, and sent as pictures",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:programme",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T11:36:28Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/1"
+  },
+  {
+   "number": 2,
+   "title": "How an agent takes a task, and hands it in",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:workflow",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T11:36:30Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/2"
+  },
+  {
+   "number": 3,
+   "title": "The method to assess a behaviour policy",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:method",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T11:36:31Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/3"
+  },
+  {
+   "number": 4,
+   "title": "Claude's Gmail connector: see it, and write the new policies",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:assessment",
+    "platform:claude"
+   ],
+   "updated_at": "2026-12-30T11:36:33Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/4"
+  },
+  {
+   "number": 5,
+   "title": "Assess ChatGPT in the browser",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:assessment",
+    "platform:chatgpt"
+   ],
+   "updated_at": "2026-12-30T11:36:34Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/5"
+  },
+  {
+   "number": 6,
+   "title": "Claude Code on the web: write the new policies",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:assessment",
+    "platform:claude"
+   ],
+   "updated_at": "2026-12-30T11:36:36Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/6"
+  },
+  {
+   "number": 7,
+   "title": "How to say that something is not known",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:format",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T11:36:37Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/7"
+  },
+  {
+   "number": 8,
+   "title": "A permission is not a boundary: the rule, and each row again",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:format",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T11:36:39Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/8"
+  },
+  {
+   "number": 9,
+   "title": "Disclosure apart from undo",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:format",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T11:36:40Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/9"
+  },
+  {
+   "number": 10,
+   "title": "The front of the picture, again",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:picture",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T11:36:41Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/10"
+  },
+  {
+   "number": 11,
+   "title": "The correction comes back",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:picture",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T11:36:43Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/11"
+  },
+  {
+   "number": 12,
+   "title": "Which key signs, and who holds it",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:picture",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T11:36:45Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/12"
+  },
+  {
+   "number": 13,
+   "title": "Assess Dropbox MCP server",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:assessment",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T11:36:46Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/13"
+  },
+  {
+   "number": 14,
+   "title": "Assess Claude in the browser, connectors on",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:assessment",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T11:36:47Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/14"
+  },
+  {
+   "number": 15,
+   "title": "Assess Microsoft 365 connector (Claude)",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:assessment",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T11:36:49Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/15"
+  },
+  {
+   "number": 16,
+   "title": "Assess Claude Code on your machine, with confirmations and without",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:assessment",
+    "platform:claude"
+   ],
+   "updated_at": "2026-12-30T11:36:50Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/16"
+  },
+  {
+   "number": 17,
+   "title": "Assess Claude Desktop",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:assessment",
+    "platform:claude"
+   ],
+   "updated_at": "2026-12-30T11:36:52Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/17"
+  },
+  {
+   "number": 18,
+   "title": "Assess GitHub Actions",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:assessment",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T11:36:53Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/18"
+  },
+  {
+   "number": 19,
+   "title": "Assess Google Workspace MCP servers",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:assessment",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T11:36:55Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/19"
+  },
+  {
+   "number": 20,
+   "title": "Assess Gmail, read-only permission",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:assessment",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T11:36:56Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/20"
+  },
+  {
+   "number": 21,
+   "title": "Assess Google Drive, read-only permission",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:assessment",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T11:36:58Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/21"
+  },
+  {
+   "number": 22,
+   "title": "Assess A browser extension",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:assessment",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T11:36:59Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/22"
+  },
+  {
+   "number": 23,
+   "title": "Assess A scheduled job",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:assessment",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T11:37:00Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/23"
+  },
+  {
+   "number": 24,
+   "title": "Assess n8n, with the owner's API key",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:assessment",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T11:37:02Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/24"
+  },
+  {
+   "number": 25,
+   "title": "The 27 rows of the starter picture: a second reading",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:method",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T11:37:03Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/25"
+  }
+ ]
+}

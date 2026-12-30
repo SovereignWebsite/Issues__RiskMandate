@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "about": "With rules/roles.json, everything GitHub-Issues-FS needs to know about this repository.",
+ "prefix": "rm",
+ "name": "RiskMandate issues",
+ "intro": "Behaviour policies for AI agents, assessed one by one, and sent as pictures.",
+ "repository": "SovereignWebsite/Issues__RiskMandate",
+ "branch": "dev",
+ "path": "",
+ "site": "https://sovereignwebsite.github.io/Issues__RiskMandate/",
+ "types": [
+  [
+   "kind:assessment",
+   "Assessments"
+  ],
+  [
+   "kind:format",
+   "What the data and the words say"
+  ],
+  [
+   "kind:picture",
+   "The picture"
+  ],
+  [
+   "kind:method",
+   "The method"
+  ],
+  [
+   "kind:workflow",
+   "How we work"
+  ]
+ ],
+ "how_to_take_a_task": "rm-2",
+ "commits_name_account_and_agent": true,
+ "tool": {
+  "name": "GitHub-Issues-FS",
+  "version": "0.1.0",
+  "repository": "SovereignWebsite/GitHub-Issues-FS",
+  "branch": "dev",
+  "path": ""
+ },
+ "change_route": {
+  "trusted": "push",
+  "everyone_else": "pull-request"
+ }
+}

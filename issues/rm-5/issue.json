@@ -1,0 +1,42 @@
+{
+ "node_type": "task",
+ "node_index": 5,
+ "label": "rm-5",
+ "title": "Assess ChatGPT in the browser",
+ "description": "One policy for each set of tools that is on, and not one for all of them.",
+ "status": "open",
+ "created_at": 1798630620000,
+ "updated_at": 1798630620000,
+ "created_by": "cl-1.rm.conductor@dinis",
+ "tags": [
+  "kind:assessment",
+  "platform:chatgpt",
+  "ready"
+ ],
+ "links": [
+  {
+   "verb": "part-of",
+   "target": "rm-1",
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/1"
+  },
+  {
+   "verb": "blocked-by",
+   "target": "rm-3",
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/3"
+  }
+ ],
+ "properties": {
+  "owner": "not set",
+  "github": {
+   "repository": "SovereignWebsite/Issues__RiskMandate",
+   "number": 5,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/5",
+   "state": "open"
+  },
+  "github_comments": {
+   "read_up_to": 0,
+   "read_at": "2026-12-30T11:37Z",
+   "api": "https://api.github.com/repos/SovereignWebsite/Issues__RiskMandate/issues/5/comments"
+  }
+ }
+}

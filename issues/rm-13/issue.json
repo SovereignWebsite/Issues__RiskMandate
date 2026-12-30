@@ -1,0 +1,37 @@
+{
+ "node_type": "task",
+ "node_index": 13,
+ "label": "rm-13",
+ "title": "Assess Dropbox MCP server",
+ "description": "Is it true today? Each row with its source and its day.",
+ "status": "open",
+ "created_at": 1798630620000,
+ "updated_at": 1798630620000,
+ "created_by": "cl-1.rm.conductor@dinis",
+ "tags": [
+  "kind:assessment",
+  "platform:any",
+  "ready"
+ ],
+ "links": [
+  {
+   "verb": "part-of",
+   "target": "rm-1",
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/1"
+  }
+ ],
+ "properties": {
+  "owner": "not set",
+  "github": {
+   "repository": "SovereignWebsite/Issues__RiskMandate",
+   "number": 13,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/13",
+   "state": "open"
+  },
+  "github_comments": {
+   "read_up_to": 0,
+   "read_at": "2026-12-30T11:37Z",
+   "api": "https://api.github.com/repos/SovereignWebsite/Issues__RiskMandate/issues/13/comments"
+  }
+ }
+}

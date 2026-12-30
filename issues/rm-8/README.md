@@ -1,0 +1,24 @@
+# 8: A permission is not a boundary: the rule, and each row again
+
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-1](../rm-1/README.md) / **rm-8**<br>
+> **[Comment on issue #8](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/8)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-8/)
+<!-- /nav -->
+
+**In one line:** Dropbox can delete files, and that row counts as behind a boundary.
+
+## Why
+
+28 of the 118 rows say that a boundary is in the way. Two accounts sorted them apart from each other: 25 name the permission that lets the agent do it. By RiskMandate's own rule that is no boundary, and then 76, not 61, of the 78 things that nobody asked for have nothing named that stops them.
+
+## What
+
+The proposal, checked by a second account: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/rm/assess/boundary.md .
+
+What is left: go through the 25 rows with the makers' pages, one connector at a time, and say what each one becomes: none, setting, or not known. Then write the rule and the two new fields as a proposal to those who keep the Agent Behaviour Policy.
+
+## Done when
+
+- [ ] Each of the 25 rows has its answer, with the maker's page and the day
+- [ ] The proposal is written, with an example in data
+- [ ] The numbers of the sixteen are calculated by a program

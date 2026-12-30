@@ -1,0 +1,37 @@
+{
+ "node_type": "task",
+ "node_index": 12,
+ "label": "rm-12",
+ "title": "Which key signs, and who holds it",
+ "description": "The pictures of today are signed with a key of the newsroom.",
+ "status": "open",
+ "created_at": 1798630620000,
+ "updated_at": 1798630620000,
+ "created_by": "cl-1.rm.conductor@dinis",
+ "tags": [
+  "kind:picture",
+  "platform:any",
+  "ready"
+ ],
+ "links": [
+  {
+   "verb": "part-of",
+   "target": "rm-1",
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/1"
+  }
+ ],
+ "properties": {
+  "owner": "not set",
+  "github": {
+   "repository": "SovereignWebsite/Issues__RiskMandate",
+   "number": 12,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/12",
+   "state": "open"
+  },
+  "github_comments": {
+   "read_up_to": 0,
+   "read_at": "2026-12-30T11:37Z",
+   "api": "https://api.github.com/repos/SovereignWebsite/Issues__RiskMandate/issues/12/comments"
+  }
+ }
+}
