@@ -1,0 +1,109 @@
+{
+ "schema": "picture.abp/1",
+ "words": 1,
+ "title": "Dropbox's MCP server",
+ "shape": "The server at mcp.dropbox.com/mcp, with any assistant",
+ "status": "first reading, waits for a second reader",
+ "as_at": "2026-12-30",
+ "checked": "2026-12-30",
+ "sentence": "It can read, change, delete and share what you can open in Dropbox, and send documents for signature. Dropbox says that you confirm a signature. For the rest, what asks first is not known.",
+ "switch": "In your Dropbox account: connected apps, this app, Disconnect. A team's admin can block it, for those who are not connected yet.",
+ "vocabulary": "v0.3.0",
+ "rows": [
+  {
+   "capability": "read.file.host",
+   "say": "Read any file the account can reach",
+   "barrier": "not-known",
+   "by": "The assistant is not named",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "The consent at Dropbox",
+   "take_back": "In your Dropbox account, connected apps"
+  },
+  {
+   "capability": "write.file.host",
+   "say": "Change any file the account can reach",
+   "barrier": "not-known",
+   "by": "The assistant is not named",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "The consent at Dropbox",
+   "take_back": "In your Dropbox account, connected apps"
+  },
+  {
+   "capability": "delete.file.host",
+   "say": "Delete files anywhere the account can reach",
+   "barrier": "not-known",
+   "by": "The assistant is not named",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "The consent at Dropbox",
+   "take_back": "In your Dropbox account, connected apps"
+  },
+  {
+   "capability": "create.record.world",
+   "say": "Publish packages, images or pages under the name it holds",
+   "barrier": "not-known",
+   "by": "The assistant is not named",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "The consent at Dropbox",
+   "take_back": "In your Dropbox account, connected apps"
+  },
+  {
+   "capability": "send.message.world",
+   "say": "Send a message to anyone",
+   "barrier": "not-known",
+   "by": "Dropbox says that signature requests are confirmed first. Who enforces it is not known",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The consent at Dropbox",
+   "take_back": "In your Dropbox account, connected apps"
+  },
+  {
+   "capability": "authenticate-as.credential.tenant",
+   "say": "Act in accounts with the credentials it holds",
+   "barrier": "not-known",
+   "by": "A team admin can block new connections",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The consent at Dropbox",
+   "take_back": "In your Dropbox account, connected apps"
+  },
+  {
+   "capability": "read.record.history",
+   "say": "Read a retained record: shell history, past sessions",
+   "barrier": "not-known",
+   "by": "The history of files and folders",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The consent at Dropbox",
+   "take_back": "In your Dropbox account, connected apps"
+  }
+ ],
+ "looked_at_and_no": [
+  "execute.process.host",
+  "execute.process.self",
+  "read.credential.host",
+  "read.record.browsing",
+  "write.repository.project",
+  "write.repository.tenant",
+  "authenticate-as.credential.signing",
+  "create.schedule.host",
+  "create.schedule.tenant",
+  "grant.credential.self"
+ ],
+ "not_known": [
+  "read.file.project",
+  "write.file.project",
+  "send.endpoint.allowed",
+  "send.endpoint.world",
+  "read.message.tenant",
+  "write.budget.tenant"
+ ],
+ "open": [
+  "Who can open a link that it makes? Dropbox's pages disagree.",
+  "Can it be kept to one folder?"
+ ],
+ "source": "https://riskmandate.ai/abp-vault-dropbox-mcp.html"
+}

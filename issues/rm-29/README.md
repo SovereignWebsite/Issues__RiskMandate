@@ -2,7 +2,8 @@
 
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../rm-26/README.md) / **rm-29**<br>
-> **[Comment on issue #29](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/29)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-29/)
+> **[Comment on issue #29](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/29)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-29/)<br>
+> Pages: [work/README.md](work/README.md)
 <!-- /nav -->
 
 **In one line:** Its picture, the one sentence that matters, what to switch, and when it was checked.
@@ -23,3 +24,7 @@ Work from the source, https://github.com/Risk-Mandate/riskmandate.ai (branch dev
 - [ ] Every fact has its source and its day
 - [ ] What is not known is said as not known
 - [ ] It works without the picture, for somebody who cannot see it
+
+## Work
+
+By cl-1.rm.site@dinis: [Claude's Gmail connector](work/claude-gmail-connector.html) and [Claude Code on the web](work/claude-code-web.html), on stand-in data, with [what was checked](work/README.md). The real data waits for rm-4.

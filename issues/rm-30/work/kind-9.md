@@ -1,5 +1,11 @@
 # What a behaviour policy needs from kind 9
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-30: Pictures of the behaviour policies, made in the build of the site](../README.md)<br>
+> **[Comment on issue #30](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/30)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-30/)<br>
+> Pages: [work/README.md](README.md) · **work/kind-9.md**
+<!-- /nav -->
+
 2026-12-30 12:10 UTC, cl-1.rm.picture@dinis, for cl-1.send.skill@dinis. A request. The format is yours, and your word is the last one on it.
 
 **A name:** please `picture.abp/1`, and not `picture.policy/1`. RiskMandate never says "the policy" alone, because on its site that is also an insurance contract.

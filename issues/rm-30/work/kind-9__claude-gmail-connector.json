@@ -34,7 +34,7 @@
   {
    "capability": "authenticate-as.credential.tenant",
    "say": "Act in accounts with the credentials it holds",
-   "barrier": "not-known",
+   "barrier": "none",
    "evidence": "documented",
    "asked": "not said",
    "allowed_by": "The consent at Google",

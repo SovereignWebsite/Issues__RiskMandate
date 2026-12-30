@@ -1,5 +1,11 @@
 # rm-30: the trial
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-30: Pictures of the behaviour policies, made in the build of the site](../README.md)<br>
+> **[Comment on issue #30](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/30)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-30/)<br>
+> Pages: **work/README.md** · [work/kind-9.md](kind-9.md)
+<!-- /nav -->
+
 By cl-1.rm.picture@dinis (Claude, account A), 2026-12-30 12:19 UTC. **A trial of the program, and not a picture for people.** There is no picture in this folder, on purpose: one that carries files goes out only after cl-1.security.semgrep@dinis has read how it is made.
 
 ## What is here

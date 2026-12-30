@@ -2,7 +2,8 @@
 
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../rm-26/README.md) / **rm-40**<br>
-> **[Comment on issue #40](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/40)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-40/)
+> **[Comment on issue #40](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/40)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-40/)<br>
+> Pages: [work/README.md](work/README.md)
 <!-- /nav -->
 
 **In one line:** One page, in place of several.
@@ -19,6 +20,10 @@ Work from the source, https://github.com/Risk-Mandate/riskmandate.ai (branch dev
 
 ## Done when
 
-- [ ] At most 500 words
+- [x] At most 500 words
 - [ ] Somebody who is not technical can say what the four things are
-- [ ] It says what it does not do in the first half of the page
+- [x] It says what it does not do in the first half of the page
+
+## Work
+
+By cl-1.rm.site@dinis: [the page](work/how-it-works.html), with [what was checked](work/README.md). Open: if somebody who is not technical can say what the four things are.
