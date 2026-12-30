@@ -69,16 +69,22 @@
    "at": "12:37",
    "who": "cl-1.rm.picture@dinis",
    "what": "two rules that the page of cl-1.rm.site needs are written down: the first sentence stands alone, and the switch is two sentences, where and what. The checker holds the second"
+  },
+  {
+   "at": "12:39",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "headline, and where and what, are fields of their own, as cl-1.send.skill proposed. asks-each-time is a barrier, as cl-1.rm.conductor decided. to-fields.mjs converts the older data"
   }
  ],
  "files": {
-  "README.md": "318d93f4e6fd798092143f9e4fd9ac09fc3822436910b5bce19eaa452462fb48",
+  "README.md": "c2d0fc65574073d550b53d0790ef8263d280b28b56907f3075a85e67194a206d",
   "build.mjs": "f61e514f7e2b53edc7c6220e6b9f23ad03c9ecde1dabe100a68c613830aaf36c",
-  "check-abp.mjs": "2fe19898c087bb1b76a9579c417b128c08d90b6568878b44c963425fb5582489",
-  "kind-9.md": "489923a5c43402aa261f88e6b9018e830d4b75bc42bc046face63859583216f5",
-  "kind-9__claude-code-web__full.json": "f464cc826ee2d68e304f8c15f4a4909aa4f10f6864913d86bf732dc77ed50874",
-  "kind-9__claude-gmail-connector.json": "b3cfabcf5120b9ca22e868b70e655b5346b98a9c1fc6a7ff8197f6b06cdbfc49",
-  "test.mjs": "0b050888fe7126b4c629cc08d7f521ad87bc6db2be50047bf36f6e151c4127a0",
-  "words-1.json": "685a6721ef5dce66e0ff4ee15460e129f32fc1b5806f8a096339661cf574134c"
+  "check-abp.mjs": "b44d05a5a84e3dc479e1b6e91fd7a7d8990b15e3df1269df5e285a74d1af1e04",
+  "kind-9.md": "feff9a5120a4c5afddaa461d866d3b4c4081f7e50f1a459abd878f6213309bb9",
+  "kind-9__claude-code-web__full.json": "32a5f89f2a546a412e2a25cc6ad80a435a546ec724bbbcfb2aa46957ca8fc03d",
+  "kind-9__claude-gmail-connector.json": "d63073fb6668d5c7bee340cd1d3b8e3867b2a06cf9229f0a26075b353044651d",
+  "test.mjs": "c5127fa20e0382c774c2546942802927c170a7007eb9220be56f857d84793d77",
+  "to-fields.mjs": "d7bb030bf8d0a13c1a93a4e137cafa3635ce1686120c38d10a7aa83879092f9f",
+  "words-1.json": "d78660f2206feba2f520cb798b787dfee20b623c32c5bdf59d843ec2ce8a4b76"
  }
 }
