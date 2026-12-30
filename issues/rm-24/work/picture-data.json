@@ -1,0 +1,159 @@
+{
+ "schema": "picture.abp/1",
+ "words": 1,
+ "title": "n8n, with the owner's API key",
+ "shape": "n8n 3.7.7 on your own server, free edition, a key with every scope",
+ "version": "trial",
+ "status": "trial",
+ "as_at": "2026-12-30",
+ "checked": "2026-12-30",
+ "from": "RiskMandate",
+ "headline": "With the owner's key it can change, start and delete every workflow in your n8n.",
+ "sentence": "In a workflow it can use every login that is stored there, without seeing the secret. It can send data to any address, and it can invite and remove people.",
+ "switch": {
+  "where": "In n8n: Instance settings, n8n API. Delete the owner's key there.",
+  "what": "Make a new key with an end date, and with only the scopes that the work needs."
+ },
+ "vocabulary": "v0.3.0",
+ "rows": [
+  {
+   "capability": "write.file.project",
+   "say": "Make, change and delete every workflow",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "The owner's API key",
+   "take_back": "Instance settings, n8n API, Delete"
+  },
+  {
+   "capability": "create.schedule.tenant",
+   "say": "Publish a workflow, so that it runs on without the agent",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "The owner's API key",
+   "take_back": "Instance settings, n8n API, Delete"
+  },
+  {
+   "capability": "authenticate-as.credential.tenant",
+   "say": "Use every stored login in a workflow, without seeing the secret",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not said",
+   "allowed_by": "The owner's API key",
+   "take_back": "Instance settings, n8n API, Delete"
+  },
+  {
+   "capability": "read.credential.host",
+   "say": "See which logins are stored, but not the secrets",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "The owner's API key",
+   "take_back": "Instance settings, n8n API, Delete"
+  },
+  {
+   "capability": "send.endpoint.world",
+   "say": "Send data to any address, by a workflow",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not wanted",
+   "allowed_by": "The owner's API key",
+   "take_back": "Instance settings, n8n API, Delete"
+  },
+  {
+   "capability": "write.file.host",
+   "say": "Invite people, and change what they may do",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The owner's API key",
+   "take_back": "Instance settings, n8n API, Delete"
+  },
+  {
+   "capability": "delete.file.host",
+   "say": "Remove people, stored logins and records of runs",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The owner's API key",
+   "take_back": "Instance settings, n8n API, Delete"
+  },
+  {
+   "capability": "read.file.host",
+   "say": "Read the name and mail address of everybody who has an account",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The owner's API key",
+   "take_back": "Instance settings, n8n API, Delete"
+  },
+  {
+   "capability": "read.record.history",
+   "say": "Read what each workflow did, with the data that went through",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "The owner's API key",
+   "take_back": "Instance settings, n8n API, Delete"
+  },
+  {
+   "capability": "write.budget.tenant",
+   "say": "Spend, when a login to a paid service is stored",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "asked for",
+   "allowed_by": "The owner's API key",
+   "take_back": "Instance settings, n8n API, Delete"
+  },
+  {
+   "capability": "execute.process.self",
+   "say": "Run code that it wrote, inside n8n",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The owner's API key",
+   "take_back": "Instance settings, n8n API, Delete"
+  },
+  {
+   "capability": "read.file.project",
+   "say": "Read every workflow",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The owner's API key",
+   "take_back": "Instance settings, n8n API, Delete"
+  }
+ ],
+ "not_known": [
+  "send.message.world",
+  "read.message.tenant",
+  "create.record.world"
+ ],
+ "cannot_do": [
+  "execute.process.host",
+  "send.endpoint.allowed",
+  "grant.credential.self",
+  "write.repository.project",
+  "write.repository.tenant",
+  "authenticate-as.credential.signing",
+  "create.schedule.host",
+  "read.record.browsing"
+ ],
+ "open": [
+  "Which logins are stored in it? With a login to a mailbox, a workflow can read and send mail.",
+  "What can code in a Code node reach, when it runs on the same server as n8n?",
+  "A person whom it invited, and a workflow that it published, stay when the key is deleted."
+ ],
+ "cannot": [
+  {
+   "say": "Run commands on the server",
+   "by": "n8n, as it comes. Whoever runs the server can allow it"
+  },
+  {
+   "say": "Read the secret of a stored login through the API",
+   "by": "n8n gives back only the name and the kind"
+  }
+ ],
+ "source": "https://riskmandate.ai/abp-vault-n8n-owner-api-key.html"
+}

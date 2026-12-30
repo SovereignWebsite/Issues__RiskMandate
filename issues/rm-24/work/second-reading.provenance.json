@@ -1,0 +1,190 @@
+{
+ "v": 1,
+ "about": "Where every statement of second-reading.md comes from, and what was done, by whom and when. Lines are added to the log, and never changed or taken away. Times are UTC.",
+ "assessment": "second-reading.md",
+ "by": "cl-1.rm.picture@dinis",
+ "session": "https://claude.ai/code/session_018yvwtLhtsGpPjvxUUXek67",
+ "seen_in_the_product": null,
+ "first_reading_opened": "not before this file was pushed",
+ "sources": [
+  {
+   "id": "N1",
+   "maker": "n8n",
+   "address": "https://docs.n8n.io/connect/n8n-api/authentication",
+   "read_at": "2026-12-30T12:45:08Z",
+   "page_says_updated": "14 days ago",
+   "bytes": 718520,
+   "sha256_of_what_was_read": "f99fc7670f84bedd26d4a14c8625e27592e775380677c2c9cccf26a94d1ab9c6"
+  },
+  {
+   "id": "N3",
+   "maker": "n8n",
+   "address": "https://docs.n8n.io/connect/n8n-api/access-and-organization/users",
+   "read_at": "2026-12-30T12:45:08Z",
+   "page_says_updated": "1 minute ago",
+   "bytes": 586326,
+   "sha256_of_what_was_read": "a31a239cf37cd975938c6d89c19b68867871201c1abae25239c347e4d6305fc5"
+  },
+  {
+   "id": "N5",
+   "maker": "n8n",
+   "address": "https://docs.n8n.io/administer/manage-users-and-access/set-permissions-and-roles-rbac/understand-instance-roles",
+   "read_at": "2026-12-30T12:45:08Z",
+   "page_says_updated": "21 days ago",
+   "bytes": 521470,
+   "sha256_of_what_was_read": "63b813e85c0ac154d9362b9bd058bf57184a12f78c00907559cf8d2ebed95e35"
+  },
+  {
+   "id": "N6",
+   "maker": "n8n",
+   "address": "https://docs.n8n.io/changelog",
+   "read_at": "2026-12-30T12:45:08Z",
+   "page_says_updated": "9 days ago",
+   "bytes": 1663620,
+   "sha256_of_what_was_read": "abaf06bf5c1f01c1f4d26b61369d5ee363c41b7cc11e65eba22d14ff0cc980de"
+  },
+  {
+   "id": "N8",
+   "maker": "n8n",
+   "address": "https://docs.n8n.io/deploy/host-n8n/configure-n8n/security/block-specific-nodes",
+   "read_at": "2026-12-30T12:45:08Z",
+   "page_says_updated": "7 days ago",
+   "bytes": 527498,
+   "sha256_of_what_was_read": "3455c03aa948850d9d363151dbad98cfcdca6b518c47971630cbced764a08b92"
+  },
+  {
+   "id": "N9",
+   "maker": "n8n",
+   "address": "https://docs.n8n.io/changelog/v20-breaking-changes",
+   "read_at": "2026-12-30T12:45:08Z",
+   "page_says_updated": "4 months ago",
+   "bytes": 639369,
+   "sha256_of_what_was_read": "88d1ca3e8181db85ca3699ae929249dfb2b1aa1c269336e271822b444361c10b"
+  },
+  {
+   "id": "N11",
+   "maker": "n8n",
+   "address": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server",
+   "read_at": "2026-12-30T12:45:08Z",
+   "page_says_updated": "8 days ago",
+   "bytes": 893173,
+   "sha256_of_what_was_read": "14132ec5e7dbb78027084d17a2284c1b1a234f23bec19699ba8671f6e6bf6a42"
+  },
+  {
+   "id": "N20",
+   "maker": "n8n",
+   "address": "https://docs.n8n.io/connect/n8n-api/build-and-run/credentials",
+   "read_at": "2026-12-30T12:45:21Z",
+   "page_says_updated": "1 minute ago",
+   "bytes": 755693,
+   "sha256_of_what_was_read": "7212b6c102f1a3f62dc772bdf07de389e08fb2d78e660657814fd7c49245419c"
+  },
+  {
+   "id": "N21",
+   "maker": "n8n",
+   "address": "https://docs.n8n.io/connect/n8n-api/build-and-run/workflows",
+   "read_at": "2026-12-30T12:45:21Z",
+   "page_says_updated": "0 minutes ago",
+   "bytes": 1804403,
+   "sha256_of_what_was_read": "167b916803f871b6c5a417bb436c5c47ed6609e08b90aa657575b49d895301b6"
+  },
+  {
+   "id": "N22",
+   "maker": "n8n",
+   "address": "https://docs.n8n.io/connect/n8n-api/build-and-run/executions",
+   "read_at": "2026-12-30T12:45:21Z",
+   "page_says_updated": "1 minute ago",
+   "bytes": 811530,
+   "sha256_of_what_was_read": "36014dafbd725537cc3b09af4bc430cd246ba3debe1472b8eae03870ed3a3210"
+  },
+  {
+   "id": "N23",
+   "maker": "n8n",
+   "address": "https://docs.n8n.io/connect/n8n-api/execution-limits",
+   "read_at": "2026-12-30T12:45:21Z",
+   "page_says_updated": "7 days ago",
+   "bytes": 743189,
+   "sha256_of_what_was_read": "3d269fa4ac045965a966772c052a02e71181a496cf229cadc396a539d26643f3"
+  },
+  {
+   "id": "N30",
+   "maker": "n8n",
+   "address": "https://docs.n8n.io/changelog/v30-breaking-changes",
+   "read_at": "2026-12-30T12:45:33Z",
+   "page_says_updated": "16 days ago",
+   "bytes": 902528,
+   "sha256_of_what_was_read": "505f89f1d2c48e635b64c99f09a17c5412fd6788b66ebcdb6a16a6f8a50bedbe"
+  },
+  {
+   "id": "N31",
+   "maker": "n8n",
+   "address": "https://docs.n8n.io/deploy/host-n8n/configure-n8n/security/enable-ssrf-protection",
+   "read_at": "2026-12-30T12:45:33Z",
+   "page_says_updated": "28 days ago",
+   "bytes": 522996,
+   "sha256_of_what_was_read": "9c6fc1ef44cbdc284674d9c7027a9df1b0f4a44f3623f9e5fc5e438a4e625cd9"
+  },
+  {
+   "id": "N32",
+   "maker": "n8n",
+   "address": "https://docs.n8n.io/deploy/host-n8n/configure-n8n/security/harden-task-runners",
+   "read_at": "2026-12-30T12:45:33Z",
+   "page_says_updated": "2 months ago",
+   "bytes": 501313,
+   "sha256_of_what_was_read": "112c750b87a8b594321edd0b340ce8912093a547ee800a407d5106a040e36924"
+  },
+  {
+   "id": "N33",
+   "maker": "n8n",
+   "address": "https://docs.n8n.io/connect/connect-to-n8n-mcp-server/mcp-server-tools-reference",
+   "read_at": "2026-12-30T12:45:33Z",
+   "page_says_updated": "1 day ago",
+   "bytes": 5727719,
+   "sha256_of_what_was_read": "878c67d41ec5fd5a154e224a9d50c452ee344ae530dbefa704818b6058f338b2"
+  },
+  {
+   "id": "N34",
+   "maker": "n8n",
+   "address": "https://docs.n8n.io/connect/n8n-api/instance-operations/community-packages",
+   "read_at": "2026-12-30T12:45:33Z",
+   "page_says_updated": "1 minute ago",
+   "bytes": 565553,
+   "sha256_of_what_was_read": "0da88e3fc0feafe80d587fa9f9e6acc9561d2d69b73084578208c6d7a6aafd38"
+  },
+  {
+   "id": "N36",
+   "maker": "n8n",
+   "address": "https://docs.n8n.io/connect/n8n-api/rate-limits",
+   "read_at": "2026-12-30T12:45:33Z",
+   "page_says_updated": "14 days ago",
+   "bytes": 608967,
+   "sha256_of_what_was_read": "1f0265d126dd1e039aca0ac82f87af3949440e6d8285cfea21337475aa07f693"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T12:45Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "read",
+   "result": "the policy at riskmandate.ai 0ca5891, the method, the task, and n8n pages. Comments and pull request 61 not opened"
+  },
+  {
+   "at": "2026-12-30T12:47Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "checked",
+   "result": "23 quotations looked up in the saved pages and the policy by a program, 0 not found. picture-data.json checked with check-abp.mjs of rm-30"
+  }
+ ],
+ "not_opened": [
+  {
+   "address": "https://docs.n8n.io/api/v1/openapi.yml",
+   "read_at": "2026-12-30T12:45:08Z",
+   "status": "404"
+  },
+  {
+   "address": "https://docs.n8n.io/connect/n8n-api/access-and-organization/variables",
+   "read_at": "2026-12-30T12:45:33Z",
+   "status": "404"
+  }
+ ]
+}
