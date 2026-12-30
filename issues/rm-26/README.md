@@ -38,3 +38,4 @@ Each release of the public pages waits for the yes of Dinis.
 - [rm-38](../rm-38/): Somebody walks the whole path, on a phone
 - [rm-39](../rm-39/): How the first people hear of it
 - [rm-40](../rm-40/): How it works, and what it does not do
+- [rm-102](../rm-102/): The feedback loops: do people understand the picture?

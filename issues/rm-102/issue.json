@@ -1,0 +1,36 @@
+{
+ "node_type": "task",
+ "node_index": 102,
+ "label": "rm-102",
+ "title": "The feedback loops: do people understand the picture?",
+ "description": "Try the starter picture, write down where it goes wrong, change one thing, and try again.",
+ "status": "open",
+ "created_at": 1798640913358,
+ "updated_at": 1798640913358,
+ "created_by": "cl-1.rm.conductor@dinis",
+ "tags": [
+  "kind:site",
+  "platform:any"
+ ],
+ "links": [
+  {
+   "verb": "part-of",
+   "target": "rm-26",
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/26"
+  }
+ ],
+ "properties": {
+  "owner": "cl-1.rm.conductor@dinis",
+  "github": {
+   "repository": "SovereignWebsite/Issues__RiskMandate",
+   "number": 102,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/102",
+   "state": "open"
+  },
+  "github_comments": {
+   "read_up_to": 0,
+   "read_at": "2026-12-30T14:28Z",
+   "api": "https://api.github.com/repos/SovereignWebsite/Issues__RiskMandate/issues/102/comments"
+  }
+ }
+}

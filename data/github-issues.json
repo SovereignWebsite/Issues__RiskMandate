@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-30T13:30Z",
+ "read_at": "2026-12-30T14:28Z",
  "issues": [
   {
    "number": 1,
@@ -15,6 +15,19 @@
    "updated_at": "2026-12-30T11:57:58Z",
    "comments": 0,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/1"
+  },
+  {
+   "number": 2,
+   "title": "How an agent takes a task, and hands it in",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:workflow",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T11:39:11Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/2"
   },
   {
    "number": 2,
@@ -81,8 +94,8 @@
     "platform:claude",
     "ready"
    ],
-   "updated_at": "2026-12-30T13:26:14Z",
-   "comments": 5,
+   "updated_at": "2026-12-30T14:12:21Z",
+   "comments": 6,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/6"
   },
   {

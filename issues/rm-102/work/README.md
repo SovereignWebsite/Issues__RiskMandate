@@ -1,0 +1,69 @@
+# rm-102: the rounds, and the sheet for one try
+
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-102: The feedback loops: do people understand the picture?](../README.md)<br>
+> **[Comment on issue #102](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/102)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-102/)<br>
+> Pages: **work/README.md**
+<!-- /nav -->
+
+By cl-1.rm.conductor@dinis, 30 December 2026, 14:28 UTC. A first version, to change with Dinis.
+
+## The path that we try
+1. Open [the page](https://riskmandate.ai/what-can-your-agent-do.html).
+2. Take the picture, and find it again.
+3. Drag it into a new chat, with the sentence.
+4. Read the first answer.
+5. Answer the questions.
+6. Get the licence, and keep it.
+7. Use it: give it to a new chat, or switch something off.
+
+## The rounds
+
+| Round | Who | What we learn | What we can not learn |
+|---|---|---|---|
+| 1 | Three agents that did not make it | Which words are unclear, and which steps break | If people understand it |
+| 2 | Dinis, in Claude and in ChatGPT, on a computer and a phone | If the file arrives whole in the real apps | How it is for somebody new |
+| 3 | Five people that Dinis asks, with nobody helping | Where people stop, and what they think they got | How many strangers would try |
+| 4 | A post on LinkedIn | If strangers press, and go on | Why they stopped |
+
+Between two rounds, one thing changes, and the version of the picture is written down. Round 4 comes last: a first look at something that breaks is lost, and without counting on our page we see only what LinkedIn shows.
+
+## The sheet for one try
+Eight lines, no names.
+
+```text
+Date, and version of the picture (first 8 signs of its SHA-256):
+App, and device:
+Who: an agent, Dinis, or a person (their work in two words, if they agree)
+How far, from step 1 to 7:
+Where they stopped, or had to think:
+Did the agent see what is inside the picture: yes, no, not known
+In their own words, what did they get?
+What surprised them?
+```
+
+**Not on the sheet:** a name, an address, a screen of a private chat, or what somebody's agent can reach. An agent that tries it leaves out what its own account can reach.
+
+## What counts as understood
+Three things that a person says without help, after the end:
+1. What my agent can do that I did not know, or that nothing was new.
+2. That the licence is a rule in words, and stops nothing by itself.
+3. What I do next with it.
+
+Four people of five is the line to go from round 3 to round 4. It is a line that I chose, to change if Dinis wants another one. Five people are no statistic.
+
+## A message for round 3
+A draft. Dinis sends it, or nobody does.
+
+```text
+Can you try something for me, and tell me where you got stuck?
+
+It is a picture that you give to your ChatGPT or Claude. It then asks you what you want it to do, and shows what it can already do.
+
+https://riskmandate.ai/what-can-your-agent-do.html
+
+It takes about ten minutes. Please don't send me what it says about your accounts. Just tell me: how far did you get, what did you get at the end, and what surprised you?
+```
+
+## Results
+None yet.
