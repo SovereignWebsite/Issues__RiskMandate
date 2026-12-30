@@ -75,7 +75,7 @@ The rule says of an administrator: "While it can only be set, it is not in the w
 
 ## What it costs
 
-Fifteen data files, no published picture. The check and the page of rm-29 and rm-30 have to know the new field. Later it is dearer: `words` would have to go to 2.
+Seventeen data files, no published picture. The check and the page of rm-29 and rm-30 have to know the new field. Later it is dearer: `words` would have to go to 2.
 
 ## Where the rule held
 
