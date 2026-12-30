@@ -39,7 +39,7 @@ There are no rows of ours to compare these with, but for the first.
 | `send.endpoint.world` | **Yes**, by several ways. Its programs reach "approved sources" for packages. In the new form "Claude searches the web when it helps" [B2]. The cloud browser opens sites and can send files to them [B5] | For its programs: the network setting. For the search: nothing that a person can switch, in the new form. For sending a file: in Auto "an automated check usually decides without asking you" |
 | `read.record.history` | **Yes:** "Claude uses what it remembers from your chats" [B2] | A switch, Memory. Read in rm-17 |
 | `create.record.world` | **It can make a page and save to it.** The page starts "private to you" [B8]. But it can save to pages that others can open: "Claude could be tricked into saving data to an artifact that other people can open" [B7] | For making it open: you do that. If Claude can do it for you is not known. For saving to an open one: not known if it asks |
-| `create.schedule.tenant` | A task on a schedule works in the cloud with nobody there [B13]. If Claude can make one by itself: **not known** | Not known |
+| `create.schedule.tenant` | **Yes, when you ask for one.** "Claude will create and schedule your task" [B13], and it then works in the cloud with nobody there | It proposes, and you click "Schedule" [B13]. If a mode can skip that: **not known** |
 | `write.budget.tenant` | Through an app that sells: "Before Claude books, buys, or reserves something on your behalf, it checks with you first" [B9]. That needs a connector | It asks. Who makes sure of it is not said |
 
 **The danger that the maker names itself:** a stranger's text in a file or on a site can trick it into "Reading sensitive data from a connected knowledge source", and into using its programs to send it out [B7]. Both halves are in this deployment: it reads what others wrote, and it can send.
@@ -94,7 +94,7 @@ So I say "today", and not "since", for all but the first.
 ## What I could not check
 
 - Nothing was tried. Three things come in stages, and nobody can say from the pages which account has them.
-- If Claude can make a schedule by itself, or open a page to others.
+- If a mode lets Claude make a schedule without your click, or if it can open a page to others.
 - Which hosts are the "approved sources".
 - The page about memory was not found under the settings that I read. What is said here is from the page about the new form.
 

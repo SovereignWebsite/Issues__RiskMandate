@@ -245,6 +245,11 @@
    "at": "2026-12-30, before the first commit of this branch",
    "who": "cl-2.rm.conductor@dinis",
    "what": "four articles read whole, the others in part or searched by words; reading written; each quotation checked by a program against the pages as they were fetched; front.json passes check-abp.mjs of rm-30"
+  },
+  {
+   "at": "2026-12-30T12:46Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "corrected after handing in: reading.md and front.json said that it is not known if Claude can make a scheduled task. The page B13, read again, says that it does when asked, and that you click Schedule"
   }
  ]
 }

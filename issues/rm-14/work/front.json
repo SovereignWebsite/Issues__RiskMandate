@@ -56,6 +56,15 @@
    "asked": "not said",
    "allowed_by": "Your account at Claude",
    "take_back": "Settings, Capabilities"
+  },
+  {
+   "capability": "create.schedule.tenant",
+   "say": "Create a job that keeps running when nobody is watching",
+   "barrier": "not-known",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "Your account at Claude",
+   "take_back": "Settings, Capabilities"
   }
  ],
  "not_known": [
@@ -65,11 +74,10 @@
   "grant.credential.self",
   "authenticate-as.credential.signing",
   "write.budget.tenant",
-  "create.schedule.tenant",
   "read.record.browsing"
  ],
  "open": [
-  "Can it make a task on a schedule by itself, or open a page to others?",
+  "Can a mode skip your click on Schedule, or can it open a page to others?",
   "Does it ask before it saves to a page that others can open?",
   "A linked computer, a saved login and each connector are deployments of their own."
  ],
