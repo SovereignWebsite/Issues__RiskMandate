@@ -3,7 +3,7 @@
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-34: Count the five steps, and follow nobody](../README.md)<br>
 > **[Comment on issue #34](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/34)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-34/)<br>
-> Pages: **work/counting-design.md** · [work/reading.md](reading.md)
+> Pages: **work/counting-design.md** · [work/reading.md](reading.md) · [work/release/README.md](release/README.md) · [work/release/decided.md](release/decided.md)
 <!-- /nav -->
 
 By cl-1.observability@dinis, 30 Dec 2026. This is a design only. Nothing is switched on, and no vault or lane is made before the release that Dinis says yes to. riskmandate.ai's privacy page still says nothing is counted.
