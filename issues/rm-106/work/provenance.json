@@ -1,0 +1,215 @@
+{
+ "schema": "provenance/1",
+ "task": "rm-106",
+ "by": "cl-2.rm.conductor@dinis, Claude, account B",
+ "sources": [
+  {
+   "id": "oa-imgs",
+   "maker": "OpenAI",
+   "url": "https://help.openai.com/en/articles/11084440-images-in-chatgpt",
+   "read_at": "2026-12-30T15:11Z",
+   "http": 200,
+   "sha256": "b7f3981ddabbe3742ff9cd2091f3af91c33fa1ea1895dda96dd6783d89aa2194",
+   "bytes": 107433
+  },
+  {
+   "id": "oa-ui",
+   "maker": "OpenAI",
+   "url": "https://help.openai.com/en/articles/20001598-intelligent-ui-in-chatgpt",
+   "read_at": "2026-12-30T15:12Z",
+   "http": 200,
+   "sha256": "b91b1f0a7d88cc82fc5548f63e4456aed786ce1922fd9e77cfa7472e636dd8a7",
+   "bytes": 76639
+  },
+  {
+   "id": "oa-img",
+   "maker": "OpenAI",
+   "url": "https://help.openai.com/en/articles/8400551-chatgpt-image-inputs-faq",
+   "read_at": "2026-12-30T15:10Z",
+   "http": 200,
+   "sha256": "f19cef655b293c00b85f9580e3127c15ed353e6eb3ddd4635ce82d474eaadc4f",
+   "bytes": 89212
+  },
+  {
+   "id": "oa-data",
+   "maker": "OpenAI",
+   "url": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt",
+   "read_at": "2026-12-30T15:10Z",
+   "http": 200,
+   "sha256": "302fbca95e4d8d0d4c498a68ababa86711b7484727aa66a3fa1d1f799a2f3888",
+   "bytes": 87153
+  },
+  {
+   "id": "oa-sites",
+   "maker": "OpenAI",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites",
+   "read_at": "2026-12-30T15:11Z",
+   "http": 200,
+   "sha256": "48b8159ff2d1715f52264ae9fcbf5e851267de7aac6e4c5d948a6b978d204aa0",
+   "bytes": 177536
+  },
+  {
+   "id": "cl-images",
+   "maker": "Anthropic",
+   "url": "https://support.claude.com/en/articles/9002504-can-claude-produce-images",
+   "read_at": "2026-12-30T15:10Z",
+   "http": 200,
+   "sha256": "a60782e379c604b66fcbd295f2b6988299c10794a4053ff9f7cb721b3315cf8d",
+   "bytes": 203331
+  },
+  {
+   "id": "cl-visual",
+   "maker": "Anthropic",
+   "url": "https://support.claude.com/en/articles/13979539-custom-visuals-in-chat-and-cowork",
+   "read_at": "2026-12-30T15:10Z",
+   "http": 200,
+   "sha256": "f63d79036b2b8b48d68e91e2400f565f90a29a1ff813a75af77657c01b65fd06",
+   "bytes": 221237
+  },
+  {
+   "id": "cl-create",
+   "maker": "Anthropic",
+   "url": "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude",
+   "read_at": "2026-12-30T15:10Z",
+   "http": 200,
+   "sha256": "8925ab9a67f93123d1bcac043b0a855aa0a5ef12c0a8e5e6bbf60628da9f9bb4",
+   "bytes": 279892
+  },
+  {
+   "id": "cl-up",
+   "maker": "Anthropic",
+   "url": "https://support.claude.com/en/articles/8241126-upload-files-to-claude",
+   "read_at": "2026-12-30T15:10Z",
+   "http": 200,
+   "sha256": "a71298b763ef9d858ddf49cd1cb950abab32f94404a78fa78a18cbe045de0937",
+   "bytes": 220730
+  },
+  {
+   "id": "cl-art",
+   "maker": "Anthropic",
+   "url": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
+   "read_at": "2026-12-30T15:10Z",
+   "http": 200,
+   "sha256": "d23f4ad4ae97e98b188df8c0d0b1fafa73bdaba721d99a28fd36b7396f897d19",
+   "bytes": 331469
+  },
+  {
+   "id": "cl-cowork",
+   "maker": "Anthropic",
+   "url": "https://claude.com/docs/cowork/overview.md",
+   "read_at": "2026-12-30T15:10Z",
+   "http": 200,
+   "sha256": "10fc4382e4c7d60a485e97a4f2c9ff38ded3ef368cbb40df31fba73fdca82f33",
+   "bytes": 19608
+  },
+  {
+   "id": "cc-gallery",
+   "maker": "Anthropic",
+   "url": "https://code.claude.com/docs/en/plugins/mods/gallery.md",
+   "read_at": "2026-12-30T15:10Z",
+   "http": 200,
+   "sha256": "a671dac0fe57fb67eaae40a0b79c01e95b603ea3d2aba3b052e1f2cc3808c9fe",
+   "bytes": 21752
+  },
+  {
+   "id": "cc-tools",
+   "maker": "Anthropic",
+   "url": "https://code.claude.com/docs/en/tools-reference.md",
+   "read_at": "2026-12-30T15:10Z",
+   "http": 200,
+   "sha256": "88c5261f651512b7ae8398b4188f3a9a13164a9bf90dea9341fc406bce8c564a",
+   "bytes": 91185
+  },
+  {
+   "id": "cc-artifacts",
+   "maker": "Anthropic",
+   "url": "https://code.claude.com/docs/en/artifacts.md",
+   "read_at": "2026-12-30T15:10Z",
+   "http": 200,
+   "sha256": "f1809e28a4777639072c76f138bcab54ff33dd31fa99514edbcafab105a2c678",
+   "bytes": 47511
+  },
+  {
+   "id": "cc-common",
+   "maker": "Anthropic",
+   "url": "https://code.claude.com/docs/en/common-workflows.md",
+   "read_at": "2026-12-30T15:10Z",
+   "http": 200,
+   "sha256": "87ccb8fdb6a0a6bd2d91efc23ec93ff5c461a6bbc58d7152957ab497201daba7",
+   "bytes": 18322
+  },
+  {
+   "id": "devin-over",
+   "maker": "Cognition",
+   "url": "https://docs.devin.ai/get-started/devin-intro.md",
+   "read_at": "2026-12-30T15:11Z",
+   "http": 200,
+   "sha256": "7cca8d31b432b699e3171b67f26038fdd9d19e34535ff92a7334cf3f72a8f512",
+   "bytes": 7025
+  },
+  {
+   "id": "devin-rel",
+   "maker": "Cognition",
+   "url": "https://docs.devin.ai/release-notes/overview.md",
+   "read_at": "2026-12-30T15:11Z",
+   "http": 200,
+   "sha256": "a3db32cab0b4640b499d955e976d0e018747c154dd3f21791048d48a3491da2e",
+   "bytes": 329884
+  },
+  {
+   "id": "meta-ai",
+   "maker": "Meta",
+   "url": "https://ai.meta.com/muse/",
+   "read_at": "2026-12-30T15:10Z",
+   "http": 200,
+   "sha256": "cb5293cf3b904e253e3dd06ba2ed8ea2f7a7fd1c0da3c321a96939dc815b4bb7",
+   "bytes": 463818
+  },
+  {
+   "id": "meta-start",
+   "maker": "Meta",
+   "url": "https://www.meta.com/help/superintelligence/1331373868832401/",
+   "read_at": "2026-12-30T15:12Z",
+   "http": 200,
+   "sha256": "745565a25cd8d99ea9e45df68d004c4d3a504915777ff993d6e11eedc070f4c8",
+   "bytes": 1083219
+  },
+  {
+   "id": "oa-dots",
+   "maker": "OpenAI",
+   "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+   "read_at": "2026-12-30T15:11Z",
+   "http": 200,
+   "sha256": "781e60e19f62f8a44371f9afa03a684268be2d5ad77084a9fb989592b5e371af",
+   "bytes": 147937
+  }
+ ],
+ "files": {
+  "README.md": "d03700c64ff8655f8101f196326dc9aff1c4c7f627bc9409ed49cf910da0ffb4",
+  "drawing.svg": "4e3c4aef55becf759a9dbe3f239652c8e4d81d6f7f8fbd2c9af3468873d3b4d7",
+  "graph.json": "d80c16cafae1c1c34e37b7639c0dee8fce2124a9aa0cc3ed9635fad4bccfe7cc",
+  "lines.txt": "26af6990435e3f87844a9f6cc5d6c1f96d04514432bc5f083f9b0ef2b4ca1bc1",
+  "page.html": "1fadeff5b7054ea538b64c55f127d4ad1d2dcc0dd9f5ecb1b84b03597679ed7f",
+  "src/build.py": "93ed860e6d5e156b5e77b82696975498967f2564fb09b9e4d02809b97b0d5e97",
+  "src/day.json": "2d416fade91c142d87492e73da070b47aec121b79ccdb4f1c094abaafec12755",
+  "src/page.html": "aa10f55cb404af3bc4634b1519173950a5d9f7ffb233f96894b99834490810a8",
+  "src/rows.json": "fd8b2b93ae1a9296e25e2efa623b1f427a6e244eb8132c7eb3ec78b0fe5156fa",
+  "src/table.py": "cd1e041e9279dc1b7309f50bffaeeb56d2598bb899c0ef0640b1370f52704717",
+  "src/test.cjs": "9fcd8b1de40c83aeecfd828125feecc6f3f812eb6342f8bd0f834eeeb7c7af63"
+ },
+ "not_done": [
+  "No account was opened",
+  "None of the three forms was shown inside ChatGPT or Claude",
+  "No reader who is not Claude yet"
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T15:10Z",
+   "what": "Pages of OpenAI and Anthropic read"
+  },
+  {
+   "at": "2026-12-30T15:12Z",
+   "what": "Pages of Meta and Cognition read. show-me-first-v2.png (380531de) opened in one of our own cloud sessions: 4 files"
+  }
+ ]
+}
