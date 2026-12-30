@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-30T13:00Z",
+ "read_at": "2026-12-30T13:02Z",
  "issues": [
   {
    "number": 1,
@@ -67,7 +67,7 @@
     "platform:chatgpt",
     "ready"
    ],
-   "updated_at": "2026-12-30T11:38:53Z",
+   "updated_at": "2026-12-30T13:02:01Z",
    "comments": 0,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/5"
   },
@@ -81,8 +81,8 @@
     "platform:claude",
     "ready"
    ],
-   "updated_at": "2026-12-30T12:55:22Z",
-   "comments": 2,
+   "updated_at": "2026-12-30T13:00:08Z",
+   "comments": 3,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/6"
   },
   {
@@ -189,8 +189,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T12:57:30Z",
-   "comments": 3,
+   "updated_at": "2026-12-30T13:01:38Z",
+   "comments": 4,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/14"
   },
   {

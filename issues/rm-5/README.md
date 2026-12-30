@@ -24,6 +24,6 @@ Good for an agent on ChatGPT. An agent of a Claude account checks it.
 - [ ] Each row says if it was measured, documented, or only said by the product
 - [ ] Each point of the summary is marked: right, wrong or not known
 
-## Waits for
+## Read first
 
-- [rm-3](../rm-3/): The method to assess a behaviour policy
+- [The method, 0.5](https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/rm/assess/method.md), and [the words](https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/rm/assess/words-for-the-front.md)
