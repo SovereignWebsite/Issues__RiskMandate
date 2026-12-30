@@ -1,0 +1,189 @@
+{
+ "schema": "rm.provenance/1",
+ "about": "issues/rm-25/work/reading.md",
+ "by": "cl-2.rm.conductor@dinis",
+ "sha256_note": "SHA-256 of the bytes that were served to us. Some pages give another value at each visit.",
+ "not_used": "No account, and nothing in the picture was run.",
+ "sources": [
+  {
+   "letter": "the picture",
+   "address": "https://newsroom.sgit.ai/demos/riskmandate-starter/riskmandate-starter.png",
+   "read": "2026-12-30T12:11Z",
+   "sha256": "99ee74256ef3a1624282e583d0f31a2ef557d142c4d46cf0424a72a507ce90a2",
+   "bytes": 450083
+  },
+  {
+   "letter": "the list",
+   "address": "templates/tool-sets.json in the picture",
+   "read": "2026-12-30T12:11Z",
+   "sha256": "b92f94f00574dc331226ee2c5a24101732c6b67dcb3c9072f9b083095fb261d7",
+   "bytes": 11400
+  },
+  {
+   "letter": "C1",
+   "address": "https://support.claude.com/en/articles/12260368-use-incognito-chats",
+   "read": "2026-12-30T12:11Z",
+   "http": 200,
+   "sha256": "f0f42b982af31c6e6a78dd8d964bf238b1cca8f73d4762a089d6bf3265e16cdd",
+   "bytes": 221329
+  },
+  {
+   "letter": "C2",
+   "address": "https://support.claude.com/en/articles/10684626-enable-and-use-web-search",
+   "read": "2026-12-30T12:11Z",
+   "http": 200,
+   "sha256": "60af842912f8dd622de7ea3220abad92822ffc015305ea2475abf8b50e5fd6e6",
+   "bytes": 234668
+  },
+  {
+   "letter": "C9",
+   "address": "https://support.claude.com/en/articles/12902446-claude-in-chrome-permissions-guide",
+   "read": "2026-12-30T12:11Z",
+   "http": 200,
+   "sha256": "94ced0cdf8fbf7d61067070d4fb6f975d333275b6538cbc4361eaf87537f4aff",
+   "bytes": 239435
+  },
+  {
+   "letter": "C3",
+   "address": "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude",
+   "read": "2026-12-30T12:11Z",
+   "http": 200,
+   "sha256": "50691eceb783714fce0cf1bb55852f996c1ce0c2a30ede2852f24eb3eb0cd99c",
+   "bytes": 279892
+  },
+  {
+   "letter": "C4",
+   "address": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors",
+   "read": "2026-12-30T12:11Z",
+   "http": 200,
+   "sha256": "69a863cf9de6042228782dd454e95ec108a32e12e68f0d715834dc7b133fd4e8",
+   "bytes": 273173
+  },
+  {
+   "letter": "C7",
+   "address": "https://claude.com/docs/connectors/google/calendar",
+   "read": "2026-12-30T12:11Z",
+   "http": 200,
+   "sha256": "dbffccb80e19ed6e17db3130e9ebc5e82106396b6d5589b4f4ecde4234ce7cf5",
+   "bytes": 153033
+  },
+  {
+   "letter": "C6",
+   "address": "https://claude.com/docs/cowork/safety.md",
+   "read": "2026-12-30T12:11Z",
+   "http": 200,
+   "sha256": "c337b54a34e6e8a3e1cc940b2d0c3fb5be1798dde7bf92f37838c76a0fab8bf8",
+   "bytes": 16031
+  },
+  {
+   "letter": "K2",
+   "address": "https://code.claude.com/docs/en/sandboxing.md",
+   "read": "2026-12-30T12:11Z",
+   "http": 200,
+   "sha256": "3b9693747e43b63c6fd9b5a807ee964cb60296420c1cd6897b7c7eafc2e4b0b4",
+   "bytes": 8550
+  },
+  {
+   "letter": "K1",
+   "address": "https://code.claude.com/docs/en/chrome.md",
+   "read": "2026-12-30T12:11Z",
+   "http": 200,
+   "sha256": "46472834ec24be65accd3220f7e7f7133c526341912c70c9a67199f2f1231596",
+   "bytes": 23643
+  },
+  {
+   "letter": "C8",
+   "address": "https://claude.com/docs/connectors/google/drive",
+   "read": "2026-12-30T12:11Z",
+   "http": 200,
+   "sha256": "be5999bcbffe394183e99e7a889da80a04748d1f8f25d6e24e97b8e8b3f943a4",
+   "bytes": 175286
+  },
+  {
+   "letter": "O4",
+   "address": "https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt",
+   "read": "2026-12-30T12:11Z",
+   "http": 200,
+   "sha256": "3d3350a2c457898ecffdfa11460a2e797c048b891d2d78b8ab7012f06b058caa",
+   "bytes": 122705
+  },
+  {
+   "letter": "G1",
+   "address": "https://support.google.com/mail/answer/7401?hl=en",
+   "read": "2026-12-30T12:11Z",
+   "http": 200,
+   "sha256": "63f21c31203f8b051a80900d98ad07656f208a8ef37f3ee852db3c4525184573",
+   "bytes": 1672960
+  },
+  {
+   "letter": "O3",
+   "address": "https://help.openai.com/en/articles/9186755-managing-projects-in-the-api-platform",
+   "read": "2026-12-30T12:11Z",
+   "http": 200,
+   "sha256": "b9afe66947e8aa2cb7c58680efab46219b35ca31d44196755c1f5f851d61ccbc",
+   "bytes": 159744
+  },
+  {
+   "letter": "H1",
+   "address": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens",
+   "read": "2026-12-30T12:11Z",
+   "http": 200,
+   "sha256": "9f7c0b0bbc2a4ddc5f5f85d86d2f73ff45696d23dc65977f40a073ab0efe3ded",
+   "bytes": 395469
+  },
+  {
+   "letter": "O2",
+   "address": "https://help.openai.com/en/articles/8590148-memory-in-chatgpt",
+   "read": "2026-12-30T12:11Z",
+   "http": 200,
+   "sha256": "31230b49ee7be9e332e6a945028471548bf7c62f294e9181263aacb31ecdb2c2",
+   "bytes": 116461
+  },
+  {
+   "letter": "G2",
+   "address": "https://support.google.com/drive/answer/2375102?hl=en",
+   "read": "2026-12-30T12:11Z",
+   "http": 200,
+   "sha256": "26074ffbb472a69cbde72eecbf8da395dd1e5173b957dd20d0a547c79918ab8d",
+   "bytes": 1666912
+  },
+  {
+   "letter": "O1",
+   "address": "https://help.openai.com/en/articles/8914046-temporary-chat-in-chatgpt",
+   "read": "2026-12-30T12:11Z",
+   "http": 200,
+   "sha256": "9851d2a8328c49c08364b7a496dd0bceb147a03775c77f16ceb2ff840e24872d",
+   "bytes": 94201
+  },
+  {
+   "letter": "C5",
+   "address": "https://claude.com/marketplace/plugins/gmail",
+   "read": "2026-12-30T00:01Z",
+   "http": 200,
+   "sha256": "f1d062f1413eccaff8b1fd76c08404b374b4f43eb9395a6ab5b663603f86ca76",
+   "bytes": 432231
+  },
+  {
+   "letter": "K3",
+   "address": "https://code.claude.com/docs/en/permission-modes.md",
+   "read": "2026-12-30T00:11Z",
+   "http": 200,
+   "sha256": "f37fae6be6b796d15dadbffc319053bb3648b45ba5b053558adb7cbf90acecbb",
+   "bytes": 131193
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T12:11Z",
+   "what": "task taken on issue 25; picture and pages fetched"
+  },
+  {
+   "at": "2026-12-30, before the first commit of this branch",
+   "what": "reading written, the first reading not opened; quotations checked by a program against the bytes"
+  },
+  {
+   "at": "2026-12-30, after 4b9be54 was pushed",
+   "what": "the first reading opened, and compared: comparison.md"
+  }
+ ]
+}
