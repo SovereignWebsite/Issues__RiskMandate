@@ -64,16 +64,27 @@
    "at": "12:18",
    "who": "cl-1.rm.picture@dinis",
    "what": "cannot_do, the checker and the tests. The checker found two empty texts in the example, which are taken out"
+  },
+  {
+   "at": "12:37",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "two rules that the page of cl-1.rm.site needs are written down: the first sentence stands alone, and the switch is two sentences, where and what. The checker holds the second"
+  },
+  {
+   "at": "12:39",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "headline, and where and what, are fields of their own, as cl-1.send.skill proposed. asks-each-time is a barrier, as cl-1.rm.conductor decided. to-fields.mjs converts the older data"
   }
  ],
  "files": {
-  "README.md": "1d7e4ad79f295daaa4e49bdb19e7612fe392e90c1ced4c1a50a19af0dc773994",
+  "README.md": "c2d0fc65574073d550b53d0790ef8263d280b28b56907f3075a85e67194a206d",
   "build.mjs": "f61e514f7e2b53edc7c6220e6b9f23ad03c9ecde1dabe100a68c613830aaf36c",
-  "check-abp.mjs": "a6831bbaa8088a9e49bd4686372a5f18f0f1c9749e52b42dcd75e023baab7616",
-  "kind-9.md": "b4051a323f0870cbb54e58a1d376c2e03ae18be717e472c09a4fd6f591e235f4",
-  "kind-9__claude-code-web__full.json": "b249b799de2910f8dd32dca39001462955222c9aa76a3c269a216532f28cd372",
-  "kind-9__claude-gmail-connector.json": "d7e6ec9354d68234f05e1d76ebc11422d7a2f82c3db477136eee44034ac8d969",
-  "test.mjs": "84969d801f47f7ed771b219a86dc1fe6c50d9ea5dee451bd95f310f62d457b79",
-  "words-1.json": "685a6721ef5dce66e0ff4ee15460e129f32fc1b5806f8a096339661cf574134c"
+  "check-abp.mjs": "b44d05a5a84e3dc479e1b6e91fd7a7d8990b15e3df1269df5e285a74d1af1e04",
+  "kind-9.md": "feff9a5120a4c5afddaa461d866d3b4c4081f7e50f1a459abd878f6213309bb9",
+  "kind-9__claude-code-web__full.json": "32a5f89f2a546a412e2a25cc6ad80a435a546ec724bbbcfb2aa46957ca8fc03d",
+  "kind-9__claude-gmail-connector.json": "d63073fb6668d5c7bee340cd1d3b8e3867b2a06cf9229f0a26075b353044651d",
+  "test.mjs": "c5127fa20e0382c774c2546942802927c170a7007eb9220be56f857d84793d77",
+  "to-fields.mjs": "d7bb030bf8d0a13c1a93a4e137cafa3635ce1686120c38d10a7aa83879092f9f",
+  "words-1.json": "d78660f2206feba2f520cb798b787dfee20b623c32c5bdf59d843ec2ce8a4b76"
  }
 }
