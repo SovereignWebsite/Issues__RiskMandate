@@ -1,0 +1,96 @@
+{
+ "what": "What is different in each narrow picture. The rest comes from the readings on dev and from the big picture. Every scene names a row of its reading, and the words about asking are made from that row by the program.",
+ "pictures": [
+  {
+   "id": "mail",
+   "data": "issues/rm-30/work/kind-9__claude-gmail-connector.json",
+   "set": "mail",
+   "title": "Is your Claude in your Gmail?",
+   "about": "Claude in your Gmail, in the mode “Auto”",
+   "scenes": [
+    {
+     "row": "read.message.tenant",
+     "art": "stranger",
+     "head": "A stranger’s mail can trick me",
+     "sub": "It can try to give me orders.",
+     "arrow": true
+    },
+    {
+     "row": "send.message.world",
+     "art": "send",
+     "head": "I can answer as you",
+     "sub": "A wrong price goes out. No way back."
+    },
+    {
+     "row": "read.credential.host",
+     "art": "code",
+     "head": "I see codes and password mails",
+     "sub": "If they are in your mail."
+    }
+   ],
+   "start_note": "Not every account has *Always ask*. Reading is needed for the work, and it is also the way in for a stranger: say that when they keep it.",
+   "think": "“Anthropic trains its AI on my mail.”",
+   "fact": "it says that it does not. What you copy into a chat yourself is another matter."
+  },
+  {
+   "id": "desktop",
+   "data": "issues/rm-17/work/picture-data.json",
+   "set": "computer",
+   "title": "Is an AI in the files on your computer?",
+   "about": "the app Claude Desktop with one of your folders, in the mode “Auto”",
+   "scenes": [
+    {
+     "row": "write.file.project",
+     "art": "change",
+     "head": "I can change your files",
+     "sub": "Each one in the folder. Then the numbers are wrong."
+    },
+    {
+     "row": "delete.file.host",
+     "art": "bin",
+     "head": "I can delete them for good",
+     "sub": "One yes counts for the whole folder."
+    },
+    {
+     "row": "read.file.project",
+     "art": "server",
+     "head": "What I open leaves your computer",
+     "sub": "To Anthropic’s servers. Your payslip too."
+    }
+   ],
+   "start_note": "This picture is about Claude Desktop with a folder. Claude Code in a terminal can do more: it runs programs as the person. If you are that, say so, and use your own list and not this one.",
+   "think": "“It sees my whole computer.”",
+   "fact": "it gets the folder that you connect, until you allow computer use or add an extension."
+  },
+  {
+   "id": "files",
+   "data": "issues/rm-53/work/picture-data.json",
+   "set": "files",
+   "title": "Is your Claude in your Dropbox?",
+   "about": "Claude in your Dropbox, in the mode “Auto”",
+   "scenes": [
+    {
+     "row": "delete.file.host",
+     "art": "bin",
+     "head": "I can delete your files",
+     "sub": "In a shared folder, others lose them too."
+    },
+    {
+     "row": "write.file.host",
+     "art": "change",
+     "head": "I can change the original",
+     "sub": "Others work on with wrong numbers."
+    },
+    {
+     "row": "create.record.world",
+     "art": "link",
+     "head": "I can make links to your files",
+     "sub": "I have no tool to take one back."
+    }
+   ],
+   "start_note": "Who can open a link that the connector makes is not known: Dropbox has two pages that do not agree. Say \"not known\", and do not say \"public\".",
+   "think": "“What it deletes is gone at once.”",
+   "fact": "Dropbox keeps deleted files for 30, 180 or 365 days, by plan."
+  }
+ ]
+}

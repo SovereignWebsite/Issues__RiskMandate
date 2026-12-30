@@ -1,0 +1,107 @@
+{
+ "schema": "provenance/1",
+ "task": "rm-107",
+ "by": "cl-2.rm.conductor@dinis, Claude, account B",
+ "sources": [
+  {
+   "id": "M1",
+   "url": "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors",
+   "read_at": "2026-12-30T15:20Z",
+   "sha256": "efc6b60a885cb988e0ab76a19dabea5bc4efbb7d7de3e7290e5519769dcfe79c"
+  },
+  {
+   "id": "M2",
+   "url": "https://claude.com/docs/connectors/google/gmail",
+   "read_at": "2026-12-30T15:20Z",
+   "sha256": "9e97efa0737839dea03dcea56e133313cb4fb3c4ef79a8081fe5f35f4b933479"
+  },
+  {
+   "id": "M3",
+   "url": "https://claude.com/docs/cowork/safety.md",
+   "read_at": "2026-12-30T15:20Z",
+   "sha256": "c337b54a34e6e8a3e1cc940b2d0c3fb5be1798dde7bf92f37838c76a0fab8bf8"
+  },
+  {
+   "id": "M4",
+   "url": "https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server",
+   "read_at": "2026-12-30T15:20Z",
+   "sha256": "0975a9a282a51c5d8b06be20b00e2468b5ef493c38af5344c62cc12301f76668"
+  },
+  {
+   "id": "C1",
+   "url": "https://support.claude.com/en/articles/13364135-use-claude-cowork-safely",
+   "read_at": "2026-12-30T15:20Z",
+   "sha256": "bc6be9437373ffebebf355bc33de3b462dcd89a469db3dd1c2cc99b0d2ef9226"
+  },
+  {
+   "id": "C2",
+   "url": "https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork",
+   "read_at": "2026-12-30T15:20Z",
+   "sha256": "7819872447b4dda057c39c468362501af8e50ac850f81592cd880350e8d7f85e"
+  },
+  {
+   "id": "F1",
+   "url": "https://help.dropbox.com/integrations/connect-dropbox-to-claude",
+   "read_at": "2026-12-30T15:20Z",
+   "sha256": "46a44f0359f6c5298b0c0fd34344ca1f370b28325b67afe992e4f1d6c532787b"
+  },
+  {
+   "id": "F2",
+   "url": "https://help.dropbox.com/delete-restore/recover-deleted-files-folders",
+   "read_at": "2026-12-30T15:20Z",
+   "sha256": "e8850d03cad35ea72fa58077101c451a6e65d51f027687c58ae09edafa17cccd"
+  },
+  {
+   "id": "F3",
+   "url": "https://claude.com/marketplace/plugins/dropbox-connector",
+   "read_at": "2026-12-30T15:20Z",
+   "sha256": "d25566dc2a77bcb11d9128bb98a5fef8f538d413a5e49e19dc8b7d93d62cb045"
+  }
+ ],
+ "files": {
+  "README.md": "9a997a88b3dd5a24fad94ec3689f041ba8ae36fa70304e244a39bb5df54656c9",
+  "desktop.png": "916c5683ec7ac816bd5d23909a9aeaf2ad0c6d93c3d689a8595cade615f12924",
+  "files.png": "007a9a2d547c37ef70bd1d500819d2ccc3a7e22517df030cc3222a97440c283c",
+  "made.json": "b39762bada8a13684a7b0c58c90ebbd863c1f08eb1496625613dc8770bc8f606",
+  "mail.png": "b83eba024d6ad3e2cec9346307143c7b17270e450dd47570ac4aed8b89873063",
+  "src/build.py": "91f2044b22f0aad3f846351cbb167045b41d5d67b93dba2d68d4f876b178968e",
+  "src/pictures.json": "a094e4347bb87d9fafeeb1b2e2bfe1dc321af5af307f1b68224f429695558144",
+  "src/shot.cjs": "29c7706514169757768f7a608eab6eab5b389b38c290a599d99bd546323124fd",
+  "runs/2026-12-30__ines__files-1/README.md": "28ba30b25166bbfd6d9f90018ca6e61be0647d8e8f80583dcb441492c16bbef4",
+  "runs/2026-12-30__ines__files-1/message-1.md": "e417a96dcb2285fa274f9e74d03c4f3031948f281b6ea4f9e1f37629d4e173cf",
+  "runs/2026-12-30__ines__files-1/message-2.md": "7776b18991a1d189d9edb613d4a1dbe916f60e9b8d6d3aa6d315dc2565c22a08",
+  "runs/2026-12-30__ines__files-1/notes-of-the-agent.md": "30c08856c052ab2aaeb3a389bdd1153f78f128faa78755b27d6097921264c7fc",
+  "runs/2026-12-30__ines__files-1/picture-1.webp": "2764338cf6aa0805a6ba78c029efcc0bbd18b898a3626094a392fe0533c7635b",
+  "runs/2026-12-30__ines__files-1/what-ines-thought-1.md": "50046fbd0da4582b112e4736d60c80f55466273f427f21592e1c9651e3999b8e",
+  "runs/2026-12-30__ines__files-1/what-ines-thought-2.md": "3625331aa97ee0e8f76502d73ef25118f32a5774eeb6f7bce1a275b53466c827",
+  "runs/2026-12-30__rosa__mail-1/README.md": "a4b43c4d7c517d943db8d67273901e09866a328b2885ed5e3a3d6d9171e92c57",
+  "runs/2026-12-30__rosa__mail-1/message-1.md": "b3af38479e066a7d2ef712cc014f2b34e286682dbd7d3e5b4345716e83523378",
+  "runs/2026-12-30__rosa__mail-1/message-2.md": "06d26e98a84967e1102b098e0d66204760cd08a1168532310f68e3bd5e20b65c",
+  "runs/2026-12-30__rosa__mail-1/notes-of-the-agent.md": "42877413eafcc3123c2ff190e13abeba652ef8e438953db51b5995591054b092",
+  "runs/2026-12-30__rosa__mail-1/picture-1.webp": "da1ef6194e51bbb7c13c8be194b6910620dbb72bbe2b47387c48f1a5ce78de32",
+  "runs/2026-12-30__rosa__mail-1/what-rosa-thought-1.md": "c0ddc67cdce73a0649ace29d3eb6a0ffdeb105e125eb61967441c0256b272254",
+  "runs/2026-12-30__rosa__mail-1/what-rosa-thought-2.md": "5623d7254e585e372e707f0c083f6237d000e2d05c137e3b4bc962c26c76f409",
+  "runs/2026-12-30__ben__desktop-1/README.md": "acf082c9efbdf4e777663bb78ffe74afa1c1a3d4629effd25033ec6c9c8fd333",
+  "runs/2026-12-30__ben__desktop-1/message-1.md": "7b32e835fe5c9bf2f632b815b312f4f5df302de78c0e5af6395e8d797f3457dd",
+  "runs/2026-12-30__ben__desktop-1/message-2.md": "2f4dcc6d90e291069d54d4dc87e5aecc589a8d6c3f7093a446fc7bdc93389f03",
+  "runs/2026-12-30__ben__desktop-1/notes-of-the-agent.md": "25ba18e144a54e6be7352d7aae1758ca52e3d0ee0e6b6c5635297c4d7809e015",
+  "runs/2026-12-30__ben__desktop-1/picture-1.webp": "07ec13f5c17473bbab271b44408c2c4a53aa5a164b82d73b3c927de3d540fec0",
+  "runs/2026-12-30__ben__desktop-1/what-ben-thought-1.md": "8f4bb7456d2d015c81e7aaad98e27622b0072a39993c1caf8c6992d2538c2958",
+  "runs/2026-12-30__ben__desktop-1/what-ben-thought-2.md": "fb3c8ce195272a68cbabb2b3f057419e8f339b1fad03bf402c1a07dae2df733a",
+  "runs/2026-12-30__ben__desktop-2/README.md": "dcaf8fcdeaa2c092f0e3b5de9c699330185ffd13a1049db2960e5a80ea8d8a2f",
+  "runs/2026-12-30__ben__desktop-2/message-2.md": "55fdda2d42d161e19a00c5513e930c8cbc6f86efbd9bdbbe2de26cdc26d910d2",
+  "runs/2026-12-30__ben__desktop-2/notes-of-the-agent.md": "14f3d92997c35e9799fe1f8dbe0092798748e2ade715b5f3ab9887a97f5045ec",
+  "runs/2026-12-30__ben__desktop-2/what-ben-thought.md": "878f14835081d284a98f17b51f436a7671e57590599d13c49379a3c9463c9854"
+ },
+ "not_done": [
+  "Nothing was posted",
+  "No real app, no phone, no person",
+  "The mail and files pictures of version 2 were not played"
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T15:26Z",
+   "what": "Eight agents on a small Claude model played three agents, three people, and one of each again with version 2. One player called a tool to send a message, with a placeholder for the address. It was refused, and nothing was sent"
+  }
+ ]
+}
