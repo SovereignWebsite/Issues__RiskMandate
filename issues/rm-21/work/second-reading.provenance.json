@@ -1,0 +1,235 @@
+{
+ "v": 1,
+ "about": "Where every statement of second-reading.md comes from, and what was done, by whom and when. Lines are added to the log, and never changed or taken away. Times are UTC.",
+ "assessment": "second-reading.md",
+ "by": "cl-1.rm.picture@dinis",
+ "session": "https://claude.ai/code/session_018yvwtLhtsGpPjvxUUXek67",
+ "seen_in_the_product": null,
+ "first_reading_opened": "not before this file was pushed",
+ "sources": [
+  {
+   "id": "S1",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/drive/api/guides/api-specific-auth",
+   "read_at": "2026-12-30T12:34:17Z",
+   "page_says_updated": "2026-09-03",
+   "bytes": 188952,
+   "sha256_of_what_was_read": "1731d9abd5c53c3f5f66aef2d8b4b4eabf9f6c4fb7a332b43291252c4b01d940"
+  },
+  {
+   "id": "S3",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/drive/api/guides/push",
+   "read_at": "2026-12-30T12:34:17Z",
+   "page_says_updated": "2026-11-07",
+   "bytes": 206338,
+   "sha256_of_what_was_read": "c2924919c32a687f3f1001239a995d1441e385bb3ef4530cfa377c55ea6dbddd"
+  },
+  {
+   "id": "S6",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/drive/api/reference/rest/v3/files",
+   "read_at": "2026-12-30T12:34:17Z",
+   "page_says_updated": "2026-07-14",
+   "bytes": 411383,
+   "sha256_of_what_was_read": "e0f8c98379bcea2b611cdca47d8881e2a16fcdee7759008f8506acf0badea03e"
+  },
+  {
+   "id": "S9",
+   "maker": "Google",
+   "address": "https://support.google.com/accounts/answer/13533235",
+   "read_at": "2026-12-30T12:34:17Z",
+   "page_says_updated": "not given",
+   "bytes": 1686608,
+   "sha256_of_what_was_read": "75a444cce8869600f117fa58c4660bec59cc9c55a29209131f1ab93551de84d6"
+  },
+  {
+   "id": "F2",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/drive/api/reference/rest/v3/files/list",
+   "read_at": "2026-12-30T12:34:17Z",
+   "page_says_updated": "2026-07-07",
+   "bytes": 310451,
+   "sha256_of_what_was_read": "6bafa55252f40915a3621623fcc5fea40fe1cc9357e2abaeb4060935ab30bd48"
+  },
+  {
+   "id": "F5",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/drive/api/reference/rest/v3/revisions/list",
+   "read_at": "2026-12-30T12:34:17Z",
+   "page_says_updated": "2026-07-07",
+   "bytes": 300973,
+   "sha256_of_what_was_read": "7c1040b37c48fd9af1aa005d43134c666df5c9062652acbe2fed1a7f57c73b8b"
+  },
+  {
+   "id": "F6",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/drive/api/reference/rest/v3/comments/list",
+   "read_at": "2026-12-30T12:34:17Z",
+   "page_says_updated": "2026-07-07",
+   "bytes": 301023,
+   "sha256_of_what_was_read": "72413f8f50c4287fe6d1cd27d2ad015329bf4862d71aae2ae39535e6505d49e7"
+  },
+  {
+   "id": "F7",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/drive/api/reference/rest/v3/permissions/list",
+   "read_at": "2026-12-30T12:34:17Z",
+   "page_says_updated": "2026-07-07",
+   "bytes": 302973,
+   "sha256_of_what_was_read": "c480d3ef8e5c25270d25b1ac00b7eea5ef15e1b873cc05b0e8c98c820e5f30eb"
+  },
+  {
+   "id": "F8",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/drive/api/reference/rest/v3/changes/list",
+   "read_at": "2026-12-30T12:34:17Z",
+   "page_says_updated": "2026-07-07",
+   "bytes": 305336,
+   "sha256_of_what_was_read": "afbfb918d63ae65cc7c79ddfad8deddd3ff1533eeaf57e0ef76df5821e96ec0a"
+  },
+  {
+   "id": "F9",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/drive/api/reference/rest/v3/files/watch",
+   "read_at": "2026-12-30T12:34:17Z",
+   "page_says_updated": "2025-08-26",
+   "bytes": 297866,
+   "sha256_of_what_was_read": "86d6cb4334459ba335ccc8e96d6054bc156e883d6494f8eb8798e7c89f27c3ce"
+  },
+  {
+   "id": "F10",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/drive/api/reference/rest/v3/changes/watch",
+   "read_at": "2026-12-30T12:34:17Z",
+   "page_says_updated": "2026-07-07",
+   "bytes": 301039,
+   "sha256_of_what_was_read": "a62b28e5a964a8706046445fedee4e908510620f3b924ffd4727910a206568c3"
+  },
+  {
+   "id": "F11",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/drive/api/reference/rest/v3/files/create",
+   "read_at": "2026-12-30T12:34:17Z",
+   "page_says_updated": "2026-03-20",
+   "bytes": 301893,
+   "sha256_of_what_was_read": "e0deb26d2e4236781f59a6ce80ae5a5e20829c226c3633eae2f3a492ec86af15"
+  },
+  {
+   "id": "F12",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/drive/api/reference/rest/v3/files/update",
+   "read_at": "2026-12-30T12:34:17Z",
+   "page_says_updated": "2026-03-20",
+   "bytes": 302586,
+   "sha256_of_what_was_read": "ad1be0b2ad7cc85177fb4886be59ec8fca8ddbaf8e08611695aa7e594973d5a1"
+  },
+  {
+   "id": "F13",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/drive/api/reference/rest/v3/files/copy",
+   "read_at": "2026-12-30T12:34:17Z",
+   "page_says_updated": "2026-09-04",
+   "bytes": 299500,
+   "sha256_of_what_was_read": "0135e1c5d3a25b69148c9ca6b0f808a12e716f9e4c4872c5707fcfeb5e3fb3a8"
+  },
+  {
+   "id": "F14",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/drive/api/reference/rest/v3/files/delete",
+   "read_at": "2026-12-30T12:34:17Z",
+   "page_says_updated": "2026-05-21",
+   "bytes": 296890,
+   "sha256_of_what_was_read": "a83f3bc77d6b52d1eaf99ecb86afcf7a205fad1c0d6cfd669873c0eea1eb3c66"
+  },
+  {
+   "id": "F15",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/drive/api/reference/rest/v3/files/emptyTrash",
+   "read_at": "2026-12-30T12:34:17Z",
+   "page_says_updated": "2026-05-21",
+   "bytes": 294857,
+   "sha256_of_what_was_read": "105422db5c3eb988828e620e341382794d071983a74f76d33d71e0defc85d820"
+  },
+  {
+   "id": "F16",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/drive/api/reference/rest/v3/permissions/create",
+   "read_at": "2026-12-30T12:34:17Z",
+   "page_says_updated": "2026-09-14",
+   "bytes": 300798,
+   "sha256_of_what_was_read": "7e31aceaf4732c4555626127f89a05b37ad7a1dde48494d0db23b5481582fcb5"
+  },
+  {
+   "id": "F17",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/drive/api/reference/rest/v3/comments/create",
+   "read_at": "2026-12-30T12:34:17Z",
+   "page_says_updated": "2025-04-18",
+   "bytes": 295174,
+   "sha256_of_what_was_read": "19fc2589267ee242c2d0e579dd0249eeb3a67940ad24e49e2be4d2049f90bc3b"
+  },
+  {
+   "id": "F18",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/drive/api/reference/rest/v3/replies/create",
+   "read_at": "2026-12-30T12:34:17Z",
+   "page_says_updated": "2025-12-02",
+   "bytes": 294933,
+   "sha256_of_what_was_read": "892fa24558149b05c6f5bda6ce246c77d69a8ffd34ae3f262336b9f376eb1bd0"
+  },
+  {
+   "id": "S16",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/drive/api/reference/mcp/tools_list/search_files",
+   "read_at": "2026-12-30T12:31:40Z",
+   "page_says_updated": "2026-12-17",
+   "bytes": 258554,
+   "sha256_of_what_was_read": "c9274f26547550a008d65d9442392e9adde76af138d2dc6d59794e017d6f3c24"
+  },
+  {
+   "id": "S17",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/drive/api/reference/mcp/tools_list/read_file_content",
+   "read_at": "2026-12-30T12:35:08Z",
+   "page_says_updated": "2026-12-04",
+   "bytes": 175665,
+   "sha256_of_what_was_read": "6ad4499075fb42eaac105800020227a67f362e779d1ed82d159e0fdfef5b8df7"
+  },
+  {
+   "id": "S18",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/drive/api/reference/mcp/tools_list/download_file_content",
+   "read_at": "2026-12-30T12:35:09Z",
+   "page_says_updated": "2026-12-04",
+   "bytes": 160318,
+   "sha256_of_what_was_read": "c0e68f92d3aceb46de27d568dc42d6fa5b011b71cba693bac080592d96cfcbc5"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T12:35Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "read and checked",
+   "result": "the policy of 15 September at riskmandate.ai 0ca5891, the task, Google's pages. 8 quotations and the permissions of 18 functions and tools looked up in the saved pages by a program, 0 not found. Comments and pull request 54 not opened"
+  },
+  {
+   "at": "2026-12-30T12:35Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "pushed",
+   "result": "second-reading.md, bd78cf8"
+  },
+  {
+   "at": "2026-12-30T12:35Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "read",
+   "result": "the first reading, pull request 54 at 0bbb413, for the first time"
+  },
+  {
+   "at": "2026-12-30T12:36Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "compared",
+   "result": "comparison.md. The sentence and one row in picture-data.json now have the trash, looked up again at files.list. The pull request was opened a moment before this file was in it, by mistake"
+  }
+ ]
+}

@@ -4,14 +4,13 @@
  "label": "rm-53",
  "title": "Assess the Dropbox connector in Claude's directory",
  "description": "The Dropbox that most people add to Claude is not the one of our behaviour policy.",
- "status": "open",
+ "status": "closed",
  "created_at": 1798633535068,
- "updated_at": 1798633535068,
+ "updated_at": 1798634445782,
  "created_by": "cl-1.rm.conductor@dinis",
  "tags": [
   "kind:assessment",
-  "platform:any",
-  "ready"
+  "platform:any"
  ],
  "links": [
   {
@@ -21,12 +20,12 @@
   }
  ],
  "properties": {
-  "owner": "not set",
+  "owner": "cl-1.rm.picture@dinis",
   "github": {
    "repository": "SovereignWebsite/Issues__RiskMandate",
    "number": 53,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/53",
-   "state": "open"
+   "state": "closed"
   },
   "github_comments": {
    "read_up_to": 0,

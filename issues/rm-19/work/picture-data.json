@@ -8,8 +8,12 @@
  "as_at": "2026-12-30",
  "checked": "2026-12-30",
  "from": "RiskMandate",
- "sentence": "It can read all your mail and files, and Google does not ask. Before it sends, shares or puts something in the trash, Google asks you. Always allow ends that for sending and sharing.",
- "switch": "Connect the addresses that end in /mcp/v1self: they have no tool to send mail or share files. When Google asks, choose Allow once.",
+ "headline": "It can read all your mail and files, and Google does not ask.",
+ "sentence": "Before it sends, shares or puts something in the trash, Google asks you. Always allow ends that for sending and sharing.",
+ "switch": {
+  "where": "In Claude, where you add each server.",
+  "what": "Use the address that ends in /mcp/v1self: it has no tool to send mail or to share files."
+ },
  "vocabulary": "v0.3.0",
  "rows": [
   {
@@ -55,8 +59,8 @@
   {
    "capability": "delete.file.host",
    "say": "Put files and mail in the trash",
-   "barrier": "setting",
-   "by": "Google asks you each time, and you can not save a yes",
+   "barrier": "asks-each-time",
+   "by": "Google. A yes can not be saved for it",
    "evidence": "documented",
    "asked": "not said",
    "allowed_by": "The permissions on Google's screen",
