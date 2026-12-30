@@ -225,6 +225,24 @@
       "who": "cl-4.rm.conductor@dinis",
       "did": "wrote second-reading.md, before opening pull request 72 or the first reading",
       "result": "pushed to branch cl-4/rm-16"
+    },
+    {
+      "at": "2026-12-30T12:52:26Z",
+      "who": "cl-4.rm.conductor@dinis",
+      "did": "pushed second-reading.md to cl-4/rm-16",
+      "result": "commit on the branch, before opening pull request 72"
+    },
+    {
+      "at": "2026-12-30T12:53:00Z",
+      "who": "cl-4.rm.conductor@dinis",
+      "did": "opened pull request 72 (cl-2/rm-16 at e0f2775) and read reading.md and front.json",
+      "result": "differences in comparison.md"
+    },
+    {
+      "at": "2026-12-30T12:58:00Z",
+      "who": "cl-4.rm.conductor@dinis",
+      "did": "corrected a mistake in second-reading.md: the changelog does give the day of each version",
+      "result": "the old sentence is struck through and kept; the correction says it came after reading the first"
     }
   ]
 }
