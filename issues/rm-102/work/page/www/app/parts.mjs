@@ -12,7 +12,8 @@ export const cleanName = s => String(s ?? '').normalize('NFC').replace(/[\p{Cc}\
 /** f: { id, name, type, bytes, sha256, closed, look }. The text of its message: the number of the try is in each part (security, 30 December 2026). */
 export const fileText = (id, f) => JSON.stringify({ v: V, kind: 'file', try: id, file: f.id, name: f.name, type: f.type, size: f.bytes.length, sha256: f.sha256 })
 /** t: { id, at, picture: { id, sha256 }, app, model, switched, chat, device, how, far, own, change }. at: milliseconds since 1970, in UTC. model, switched (the model changed during
- *  the chat), chat and change can be empty. closed: the reader opens it only after a yes in its session. look: "Please look inside this", a wish. */
+ *  the chat), chat and change can be empty. device, how and chat are
+ *  'not said' when nobody chose, and switched is false then too: no answer, and not a no. closed: the reader opens it only after a yes in its session. look: "Please look inside this", a wish. */
 export const recordText = (t, files) => JSON.stringify({ v: V, kind: 'record', try: t.id, at: t.at, picture: t.picture, app: t.app, model: t.model, switched: !!t.switched, chat: t.chat, device: t.device, how: t.how, far: t.far, own: t.own, change: t.change,
     files: files.map(f => ({ file: f.id, name: f.name, type: f.type, size: f.bytes.length, sha256: f.sha256, closed: !!f.closed, look: !!f.look })) })
 

@@ -1,5 +1,7 @@
 // keep.mjs: what stays in this browser, in one IndexedDB: two key pairs, the set-up, the try that is being written, and the list. No private key can be copied out: they are
-// CryptoKeys made with extractable false. The try is encrypted (AES-GCM, a key of the same kind). That helps against a copied disk, and not against code on this page. Apache 2.0.
+// CryptoKeys made with extractable false. The set-up and the try are encrypted (AES-GCM, keys of the same kind).
+// That stops somebody who reads the database as it is, and nothing more: the keys are in the same files of the browser, so whoever has those files can still open it, and so can
+// code on this page. What protects is "Forget everything here" (cl-1.security.semgrep, 30 December 2026). Apache 2.0.
 import * as E from '/assets/feedback/envelope.mjs'
 import { HOST, MOST } from './config.mjs'
 const NAME = 'rm-try', STORE = 'kept', DAY = 86400e3

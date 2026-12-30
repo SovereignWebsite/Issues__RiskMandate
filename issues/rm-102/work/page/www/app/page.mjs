@@ -24,11 +24,11 @@ const b64url = b => btoa(String.fromCharCode(...b)).replace(/\+/g, '-').replace(
 
 let keys = await K.keys().catch(() => null), setup = null, list = await K.sent().catch(() => [])
 if (keys && !keys.over) { const s = await K.getSetup().catch(() => null); if (s) setup = await L.setupFrom(s).catch(() => null) }
-const EMPTY = () => ({ picture: F.PICTURES[0].id, app: '', model: '', switched: false, chat: F.CHATS[0], device: F.DEVICES[2], how: F.WAYS[0], far: '', own: '', change: '', debrief: '', files: [], out: null })
+const EMPTY = () => ({ picture: F.PICTURES[0].id, app: '', model: '', switched: false, chat: F.CHATS[0], device: F.DEVICES[0], how: F.WAYS[0], far: '', own: '', change: '', debrief: '', files: [], out: null })
 let D = { ...EMPTY(), ...await K.loadDraft().catch(() => null) }, soon, sending = false
 if (!F.PICTURES.some(x => x.id === D.picture)) D.picture = F.PICTURES[0].id
 const keep = () => { clearTimeout(soon); if (K.atHome()) { D.saved = Date.now(); drawUntil(); return K.saveDraft(D).catch(() => say(formSays, 'This browser could not keep what you wrote. Use "Keep a copy" before you leave.', true)) } }
-const until = k(''), drawUntil = () => { until.textContent = `What you write waits in this browser, encrypted, until you send it.${D.saved && anything() ? ` If you do not, this page deletes it when it is opened after ${day(D.saved + F.MOST.draftDays * 86400e3)}.` : ` After ${F.MOST.draftDays} days without a change, this page deletes it.`}` }
+const until = k(''), drawUntil = () => { until.textContent = `What you write waits in this browser until you send it, encrypted with a key that stays here too. Whoever has the files of this browser can still open it.${D.saved && anything() ? ` If you do not, this page deletes it when it is opened after ${day(D.saved + F.MOST.draftDays * 86400e3)}.` : ` After ${F.MOST.draftDays} days without a change, this page deletes it.`}` }
 const later = () => { clearTimeout(soon); soon = setTimeout(keep, 500) }
 document.addEventListener('visibilitychange', () => { if (document.hidden && anything()) keep() })
 const anything = () => !!(D.app || D.model || D.far || D.own || D.change || D.debrief || D.files.length)
@@ -43,7 +43,7 @@ async function drawSetup() {
     const reader = [el('b', {}, F.READER.name), ', key ', el('code', {}, F.short(F.READER.encrypt))]
     if (setup) return fill(setBox, el('p', { class: 'ok' }, el('b', {}, 'Ready. '), 'What you send goes to ', reader, '. Nobody else can open it.'), k(`This key ends on ${day(keys.ends)}. After that you make a new one.`), setSays)
     if (!keys || keys.over) return fill(setBox, p(keys?.over ? 'Your key was for 90 days, and they are over. Make a new one.' : 'Once for this browser. It makes a key that stays here, and shows its public half as a picture.'), btn('Make my key', async e => { e.target.disabled = true; say(setSays, 'Making your key. This can take some seconds.'); try { keys = await K.makeKeys(); card = null; say(setSays, ''); await drawSetup(); setBox.querySelector('button')?.focus() } catch (x) { say(setSays, x.message, true); e.target.disabled = false } }, 'b'),
-        k('It can not be copied out of this browser, and there is no backup. If the browser clears it, you make a new one. Safari can do that after 7 days without a visit.'), setSays)
+        k('No page can read the private half out, and there is no backup. If the browser clears it, you make a new one. Safari can do that after 7 days without a visit.'), setSays)
     card ??= await cardOf(); const png = () => toPng(card.canvas)
     const input = el('input', { type: 'file', accept: 'image/*', id: 'setup-file', 'aria-label': 'The set-up picture', onchange: e => { const f = e.target.files[0]; e.target.value = ''; if (f) takeSetup(f) } })
     fill(setBox, el('h3', {}, 'First, give your key to the reader'), el('div', { class: 'two' }, el('div', { class: 'im' }, card.canvas), el('div', {}, p('Copy it, and paste it in the session of ', el('b', {}, F.READER.name), '. Paste it yourself: that is how it knows that the key is yours.'),
@@ -60,7 +60,7 @@ const picSays = el('p', { class: 'say', role: 'status' })
 const pictureOf = x => { const img = el('img', { src: `pictures/${x.file}`, alt: `The picture ${x.name}. Its words are in the file.`, width: 1080 })
     const front = async () => { await img.decode(); const c = el('canvas'); c.width = img.naturalWidth; c.height = img.naturalHeight; c.getContext('2d').drawImage(img, 0, 0); return new Promise(ok => c.toBlob(ok, 'image/png')) }
     return el('section', { 'aria-label': x.name }, el('h3', {}, x.name), p(x.about), el('div', { class: 'two' }, el('div', { class: 'im' }, img), el('div', {}, btn('Copy the picture', () => copyImage(front(), picSays, 'Copied. Now paste it in a new chat.'), 'b'), el('a', { class: 'b2', href: `pictures/${x.file}`, download: x.file }, 'Save the file'),
-        k('Copied, only the front arrives, and it has all the steps. The saved file keeps what is inside too.'), p(el('b', {}, 'Say with it:')), el('blockquote', {}, x.say), btn('Copy the sentence', () => copyText(x.say, picSays)), k('SHA-256 ', el('code', {}, x.sha256.slice(0, 12)), '...')))) }
+        k('Copied, only the front arrives, and it has all the steps. The saved file keeps what is inside too: put it in with the + of the app. Dragging it from this page may not work.'), p(el('b', {}, 'Say with it:')), el('blockquote', {}, x.say), btn('Copy the sentence', () => copyText(x.say, picSays)), k('SHA-256 ', el('code', {}, x.sha256.slice(0, 12)), '...')))) }
 
 // ---------- 3. the sheet ----------
 const formSays = el('p', { class: 'say', role: 'status' }), form = el('div'), fileList = el('ul', { 'aria-label': 'Your files' })
@@ -177,7 +177,7 @@ addEventListener('drop', e => { over('setup-drop', false); over('files-drop', fa
 addEventListener('paste', e => { const l = [...e.clipboardData.files]; if (!l.length) return; e.preventDefault(); const waits = !setup && keys && !keys.over && !document.activeElement?.closest?.('#sheet'); waits ? takeSetup(l[0]) : take(l) })
 addEventListener('beforeunload', e => { if (sending) e.preventDefault() })
 const deb = el('blockquote', {}, F.DEBRIEF), debSays = el('p', { class: 'say', role: 'status' })
-document.body.replaceChildren(el('main', {}, el('h1', {}, 'Hand back a try'), p('You try a picture in an agent, and bring back what happened. It is encrypted in this browser, and only ', F.READER.name, ' can open it.'),
+document.body.replaceChildren(el('main', {}, el('h1', {}, 'Hand back a try'), p('You try a picture in an agent, and bring back what happened. This browser encrypts it before it goes, and then only ', F.READER.name, ' can open it.'),
     el('h2', {}, 'Set up this browser, once'), setBox, el('h2', {}, '1. Take a picture, and give it to an agent'), F.PICTURES.map(pictureOf), picSays, el('h2', {}, '2. At the end, ask for the debrief'), el('section', { 'aria-label': 'The question for the debrief' }, p('Paste this in the same chat.'), deb, btn('Copy the question', () => copyText(F.DEBRIEF, debSays), 'b'), debSays),
     el('h2', {}, '3. Hand it back'), el('section', { id: 'sheet', 'aria-label': 'The sheet' }, until, form, formSays), el('p', {}, toCheck), checkBox, sendSays,
     el('h2', {}, 'What this browser sent'), el('section', { 'aria-label': 'The list' }, k('Only the number, the time, the app and how many files. Your words are not kept here after they went.'), listBox, listSays, forgetBox), el('footer', { class: 'k' }, p(`This is ${F.VERSION}. No counting, and no other company. Pictures and words CC BY 4.0, code Apache 2.0.`))))

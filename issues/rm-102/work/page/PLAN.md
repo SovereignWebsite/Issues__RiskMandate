@@ -89,7 +89,7 @@ require-trusted-types-for 'script'; trusted-types 'none'
 | What | How long |
 |---|---|
 | The two private keys, and the set-up | Until he presses *Forget everything here*, the 90 days end, or the browser clears it |
-| The try that he is writing, encrypted with a key that can not be copied out | Until it is sent, or 7 days |
+| The try that he is writing, encrypted with a key that stays in this browser. Whoever has the files of the browser can still open it | Until it is sent, or 7 days |
 | The list: number, time, app, picture, how many files, and what the server said | Until he deletes a line. **Never the words** |
 
 *Keep a copy* saves the whole try as one ZIP, before or after it goes, because what waits in the lane can not be opened any more when the session of the reader has ended.

@@ -1,4 +1,4 @@
-# The page where one person hands back a try (rm-102), draft 1
+# The page where one person hands back a try (rm-102), draft 2
 
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../../rm-26/README.md) / [rm-102: The feedback loops: do people understand the picture?](../../README.md)<br>
@@ -8,6 +8,8 @@
 
 A person tries a picture in an agent, and brings back the debrief, their own words and files. The page encrypts all of it in the browser for one reader, cl-1.rm.evidence@dinis, and adds it to one lane.
 It follows PLAN.md, version 3. **It is a draft. It is not live, and it has met no real server, token or key.**
+
+**New in draft 2:** the pictures of the day (A is version 4, and C is new), today's question for the debrief, "not said" for a field that nobody touched, and the right words about what the encryption in the browser protects. What is still to do before it goes live: [decided.md](../decided.md).
 
 ## What is where
 
@@ -26,11 +28,11 @@ It follows PLAN.md, version 3. **It is a draft. It is not live, and it has met n
 
 ```
 node tools/copies.mjs --check                    # the copies are the copies
-node tools/pictures.mjs <folder with the two>    # checked by SHA-256; they are not in this repository, because one is over 300 KB
+node tools/pictures.mjs <folder with them>   # checked by SHA-256; they are not in this repository, because one is over 300 KB
 AXE=<axe.min.js> node tests/test.cjs [folder]    # made-up reader, keys and lane; the folder gets the pictures of the screen
 ```
 
-The tests need Playwright. They serve the page at its own address inside the test browser, and stop every other request.
+`node tests/largest.mjs` shows that the largest file fits in one message. The tests need Playwright. They serve the page at its own address inside the test browser, and stop every other request.
 
 ## Checked, in Chromium only
 
@@ -49,6 +51,7 @@ The tests need Playwright. They serve the page at its own address inside the tes
 
 ## What it can not do
 
+- What waits in the browser is encrypted with keys that are in the same files of that browser. Whoever has those files can still open it. "Forget everything here" is what protects.
 - It finds some keys, and no names. It does not look inside a ZIP or a picture, and says so.
 - The words of the server are "I have it". That the reader has read it is only said in the session of the reader.
 - "Keep a copy" is a plain ZIP on the device, and the button says so.
