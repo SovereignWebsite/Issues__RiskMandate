@@ -1,0 +1,259 @@
+{
+ "schema": "rm.provenance/1",
+ "about": "issues/rm-18/work/reading.md",
+ "by": "cl-2.rm.conductor@dinis",
+ "method": "v0.3",
+ "sha256_note": "SHA-256 of the bytes that were served to us. Some pages give another value at each visit.",
+ "not_used": "Nothing was run on a runner.",
+ "sources": [
+  {
+   "letter": "the policy",
+   "address": "vault github-actions, data/grant.json, version 2026-08-26",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T00:10Z",
+   "sha256": "51f89f906ce4d871c94f0384375e10f8f9f14c99809efd675cc43686bf3b5cbe"
+  },
+  {
+   "letter": "H5",
+   "address": "https://docs.github.com/en/actions/reference/security/secure-use",
+   "maker": "GitHub",
+   "read": "2026-12-30T12:27Z",
+   "http": 200,
+   "sha256": "4d719632c0f50b9b51e1bf49717c5f8fe73c5ab86c37f5baf1f05d67fdd024aa",
+   "bytes": 474679
+  },
+  {
+   "letter": "H1",
+   "address": "https://docs.github.com/en/actions/concepts/security/github_token",
+   "maker": "GitHub",
+   "read": "2026-12-30T12:27Z",
+   "http": 200,
+   "sha256": "eda38d583e5e87fc38efab21d7105c222c326b9c8f614fa4cc8682bb7da1d339",
+   "bytes": 301499
+  },
+  {
+   "letter": "H8",
+   "address": "https://docs.github.com/en/actions/reference/limits",
+   "maker": "GitHub",
+   "read": "2026-12-30T12:27Z",
+   "http": 200,
+   "sha256": "21d4dac65f6ac6f6a04bbd1816bd01d58c4d24e82c5e00c221d9071617bc289c",
+   "bytes": 393589
+  },
+  {
+   "letter": "H7",
+   "address": "https://docs.github.com/en/actions/reference/runners/github-hosted-runners",
+   "maker": "GitHub",
+   "read": "2026-12-30T12:27Z",
+   "http": 200,
+   "sha256": "dd8fb7eacbe1d380bb120e5837fae37c1822c02c2aeb66dc23676cfe9df22328",
+   "bytes": 448386
+  },
+  {
+   "letter": "H2",
+   "address": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository",
+   "maker": "GitHub",
+   "read": "2026-12-30T12:27Z",
+   "http": 200,
+   "sha256": "cf5d4bd28fb7885bfb04e9ec3da16d623d074c4aa5b01246e5b1ddb233644f22",
+   "bytes": 455700
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://docs.github.com/en/actions/concepts/runners/github-hosted-runners",
+   "maker": "GitHub",
+   "read": "2026-12-30T12:27Z",
+   "http": 200,
+   "sha256": "8c95116dac8220974d7d7e48b71abc2751fb296869853adb21865299bd76a636",
+   "bytes": 323466
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://docs.github.com/en/actions/concepts/security/secrets",
+   "maker": "GitHub",
+   "read": "2026-12-30T12:27Z",
+   "http": 200,
+   "sha256": "8c8e5c62312aeb9fab25092d9c0e846342d3f6fc120dcbab23027ce733f82e6f",
+   "bytes": 302024
+  },
+  {
+   "letter": "the policy's page",
+   "address": "https://riskmandate.ai/abp-vault-github-actions.html",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T12:27Z",
+   "http": 200,
+   "sha256": "86d37aa13a577798cb076e9f2f76a66189c8d8a6c994500d26e82c47f4914701",
+   "bytes": 177030
+  },
+  {
+   "letter": "H4",
+   "address": "https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax",
+   "maker": "GitHub",
+   "read": "2026-12-30T12:27Z",
+   "http": 200,
+   "sha256": "d88d524278d4d1c858fb658ed57144732141403cf6c308f2cafdf612c4e3aee1",
+   "bytes": 2129257
+  },
+  {
+   "letter": "H9, the list of titles",
+   "address": "https://blog.github.com/changelog/?label=actions",
+   "maker": "GitHub",
+   "read": "2026-12-30T12:27Z",
+   "http": 200,
+   "sha256": "d82a4ee50ef1185aaa97c37952b8252d996c07e16558a443004f2b5f9df341d5",
+   "bytes": 915697
+  },
+  {
+   "letter": "H3",
+   "address": "https://docs.github.com/en/actions/concepts/security/compromised-runners",
+   "maker": "GitHub",
+   "read": "2026-12-30T12:27Z",
+   "http": 200,
+   "sha256": "2a7a001788119c4bfeb577aa135f1b48c683bd59c5ef7a6851b585552286951a",
+   "bytes": 321932
+  },
+  {
+   "letter": "H6",
+   "address": "https://docs.github.com/en/organizations/managing-organization-settings/disabling-or-limiting-github-actions-for-your-organization",
+   "maker": "GitHub",
+   "read": "2026-12-30T12:27Z",
+   "http": 200,
+   "sha256": "f6a11c5767fb0fc005f122b378a7f37a76083dc4e4aa79e3de3791091db9afc0",
+   "bytes": 508646
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://docs.github.com/en/actions/reference/workflows-and-actions/dependency-caching",
+   "maker": "GitHub",
+   "read": "2026-12-30T12:28Z",
+   "http": 200,
+   "sha256": "8c0e36802e21aac383059c656553bc8a44e9050b4a606a51032faeb8ad0e3565",
+   "bytes": 488570
+  },
+  {
+   "letter": "H9",
+   "address": "https://blog.github.com/changelog/2026-06-26-read-only-actions-cache-for-untrusted-triggers/",
+   "maker": "GitHub",
+   "read": "2026-12-30T12:28Z",
+   "http": 200,
+   "sha256": "13fc101bff661a12348923fc8818232948a4f48f358a0cfb7ea9b4e218d632b6",
+   "bytes": 58382
+  },
+  {
+   "letter": "H9",
+   "address": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs/",
+   "maker": "GitHub",
+   "read": "2026-12-30T12:28Z",
+   "http": 200,
+   "sha256": "dcaff82bf0533a1347129f89d0a57145b33ef85d0aae13fde8fba4be5882a104",
+   "bytes": 60300
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://blog.github.com/changelog/2026-09-03-github-actions-early-september-2026-updates/",
+   "maker": "GitHub",
+   "read": "2026-12-30T12:28Z",
+   "http": 200,
+   "sha256": "b060924bee5554c7d07c61dbd0d7eeec24f374dfca3687d2d8434037ee8faca1",
+   "bytes": 60995
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://blog.github.com/changelog/2026-11-19-red-hat-enterprise-linux-runner-images-now-generally-available/",
+   "maker": "GitHub",
+   "read": "2026-12-30T12:28Z",
+   "http": 200,
+   "sha256": "8a5980413079578bca10bc29c083df6b661ecc03a2d4716e3b773e6c6f529279",
+   "bytes": 56979
+  },
+  {
+   "letter": "H9",
+   "address": "https://blog.github.com/changelog/2026-09-10-control-github-actions-cache-access-with-cache-mode/",
+   "maker": "GitHub",
+   "read": "2026-12-30T12:28Z",
+   "http": 200,
+   "sha256": "75db1e7cb3336e67eb62d6f5454772755c9bf09bcb6afa6ec0e2186e3d7a8c51",
+   "bytes": 57676
+  },
+  {
+   "letter": "H9",
+   "address": "https://blog.github.com/changelog/2026-09-17-workflow-execution-protections-in-github-actions-generally-available/",
+   "maker": "GitHub",
+   "read": "2026-12-30T12:28Z",
+   "http": 200,
+   "sha256": "08d0f963042a43ff01a68d4a880348d705033e4a9463d2db10fd4389ece1a245",
+   "bytes": 62076
+  },
+  {
+   "letter": "H9",
+   "address": "https://blog.github.com/changelog/2026-10-28-github-actions-adds-multi-cloud-compute-to-improve-reliability/",
+   "maker": "GitHub",
+   "read": "2026-12-30T12:28Z",
+   "http": 200,
+   "sha256": "e7f06cac3451ceb216107bfa7a221120b3445a73d999b639e03a104799833403",
+   "bytes": 58046
+  },
+  {
+   "letter": "H9",
+   "address": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+   "maker": "GitHub",
+   "read": "2026-12-30T12:28Z",
+   "http": 200,
+   "sha256": "fffc98ce4683c1355eb356bb56fe7787d934dbf56d03002eec4176d73db10d88",
+   "bytes": 58767
+  },
+  {
+   "letter": "H9",
+   "address": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo/",
+   "maker": "GitHub",
+   "read": "2026-12-30T12:28Z",
+   "http": 200,
+   "sha256": "4cdf773a15a8f472ae0c3a85ab9dfc39b6c59b2acbdb2580a4e8db9db126d3ce",
+   "bytes": 57697
+  },
+  {
+   "letter": "H9",
+   "address": "https://blog.github.com/changelog/2026-07-28-github-actions-holds-potentially-malicious-workflows-for-approval/",
+   "maker": "GitHub",
+   "read": "2026-12-30T12:28Z",
+   "http": 200,
+   "sha256": "eda29f0c91e468a7b5ca3af96e4099e7feedc0540f18d5cc61234599b22a86f8",
+   "bytes": 56782
+  },
+  {
+   "letter": "H9",
+   "address": "https://blog.github.com/changelog/2026-10-28-github-actions-workflow-lockfiles-are-generally-available/",
+   "maker": "GitHub",
+   "read": "2026-12-30T12:28Z",
+   "http": 200,
+   "sha256": "8dbc48c3a9e122a3f33e5b5329a134117e2c111fbc7d3a8e378ed0281d77aaeb",
+   "bytes": 57938
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://blog.github.com/changelog/2026-12-14-package-firewall-now-supports-pypi-packages/",
+   "maker": "GitHub",
+   "read": "2026-12-30T12:28Z",
+   "http": 200,
+   "sha256": "f3a37d7c90327c6c7b9fc3be5746c3f2c670ba9da527cce1b0cc84f0acc43c1f",
+   "bytes": 54454
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T12:27Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "task 18 taken; GitHub's pages read, and its changelog from 1 January to 26 December 2026 by its titles"
+  },
+  {
+   "at": "2026-12-30T12:28Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "twelve entries of the changelog read in full, nine of them cited"
+  },
+  {
+   "at": "2026-12-30, before the first commit of this branch",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "reading written; each quotation checked by a program against the pages as they were fetched"
+  }
+ ]
+}
