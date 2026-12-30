@@ -13,7 +13,7 @@ He takes a picture, tries it in an agent, and hands back what happened. All of i
 1. **Once: *Copy my key*.** One picture, one button. He pastes it in the session of cl-1.rm.evidence.
 2. **Once:** he drops the picture that he gets back. The page shows who reads, with the fingerprint, and says *Ready*.
 3. **For each try:** *Copy the picture* is the first button, because a drag into the app beside it did not work for him. Then the sentence, and the sheet with the lists of today's page, such as *a tablet, in a web browser*.
-4. **He adds the debrief, and files:** drop, paste or choose. Pictures, ZIPs, what the agent made. For a ZIP or another file that is no picture and no text, there is one tick: *Please look inside this*. The page says: "It asks you first, in the session."
+4. **He adds the debrief, and files:** drop, paste or choose. Pictures, ZIPs, what the agent made. For a ZIP or another file that is no picture and no text, there is one tick: *Please look inside this*. The page says: "The agent asks you first, in its session."
 5. ***Read it before it goes.*** Then *Send*, with "5 of 9".
 6. **The list** of what this browser sent, each with a short number, and *Sent* when the server has all of it.
 
