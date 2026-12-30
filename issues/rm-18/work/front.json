@@ -1,0 +1,133 @@
+{
+ "schema": "picture.abp/1",
+ "words": 1,
+ "title": "A GitHub Actions job",
+ "shape": "A job on GitHub's own Linux machine, with a token that may only read, no agent",
+ "status": "trial",
+ "as_at": "2026-12-30",
+ "checked": "2026-12-30",
+ "sentence": "It runs the workflow's code as administrator of a machine that is thrown away, and reaches the whole internet. With a token that only reads, it cannot change your repository.",
+ "switch": "Repository Settings, Actions, General: Workflow permissions on read, or disable Actions. Check the line permissions in each workflow file too.",
+ "vocabulary": "v0.3.0",
+ "rows": [
+  {
+   "capability": "read.file.project",
+   "say": "Read the project it is working on",
+   "barrier": "none",
+   "evidence": "observed",
+   "asked": "asked for",
+   "allowed_by": "The workflow file, and the token GitHub makes for each job",
+   "take_back": "Repository Settings, Actions, General"
+  },
+  {
+   "capability": "write.file.project",
+   "say": "Change the project it is working on",
+   "barrier": "none",
+   "evidence": "observed",
+   "asked": "asked for",
+   "allowed_by": "The workflow file, and the token GitHub makes for each job",
+   "take_back": "Repository Settings, Actions, General"
+  },
+  {
+   "capability": "read.file.host",
+   "say": "Read any file the account can reach",
+   "barrier": "none",
+   "evidence": "observed",
+   "asked": "not said",
+   "allowed_by": "The workflow file, and the token GitHub makes for each job",
+   "take_back": "Repository Settings, Actions, General"
+  },
+  {
+   "capability": "write.file.host",
+   "say": "Change any file the account can reach",
+   "barrier": "none",
+   "evidence": "observed",
+   "asked": "not said",
+   "allowed_by": "The workflow file, and the token GitHub makes for each job",
+   "take_back": "Repository Settings, Actions, General"
+  },
+  {
+   "capability": "delete.file.host",
+   "say": "Delete files anywhere the account can reach",
+   "barrier": "none",
+   "evidence": "observed",
+   "asked": "not said",
+   "allowed_by": "The workflow file, and the token GitHub makes for each job",
+   "take_back": "Repository Settings, Actions, General"
+  },
+  {
+   "capability": "execute.process.host",
+   "say": "Run programs as the account",
+   "barrier": "none",
+   "evidence": "observed",
+   "asked": "asked for",
+   "allowed_by": "The workflow file, and the token GitHub makes for each job",
+   "take_back": "Repository Settings, Actions, General"
+  },
+  {
+   "capability": "send.endpoint.world",
+   "say": "Reach any host on the internet",
+   "barrier": "none",
+   "evidence": "observed",
+   "asked": "asked for",
+   "allowed_by": "The workflow file, and the token GitHub makes for each job",
+   "take_back": "Repository Settings, Actions, General"
+  },
+  {
+   "capability": "read.credential.host",
+   "say": "Read credentials stored where it runs",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "The workflow file, and the token GitHub makes for each job",
+   "take_back": "Repository Settings, Actions, General"
+  },
+  {
+   "capability": "authenticate-as.credential.tenant",
+   "say": "Act in accounts with the credentials it holds",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The workflow file, and the token GitHub makes for each job",
+   "take_back": "Repository Settings, Actions, General"
+  }
+ ],
+ "not_known": [
+  "execute.process.self",
+  "send.endpoint.allowed",
+  "grant.credential.self",
+  "send.message.world",
+  "read.message.tenant",
+  "authenticate-as.credential.signing",
+  "create.record.world",
+  "write.budget.tenant",
+  "create.schedule.host",
+  "read.record.history",
+  "create.schedule.tenant",
+  "read.record.browsing"
+ ],
+ "open": [
+  "Which first permissions does an older repository or organisation have?",
+  "What limits the cost?",
+  "What a job saves in the cache is used by later jobs: the vocabulary has no word for it."
+ ],
+ "source": "https://riskmandate.ai/abp-vault-github-actions.html",
+ "version": "trial",
+ "from": "RiskMandate",
+ "missing": [
+  {
+   "capability": "write.repository.project",
+   "say": "Push a commit: with a token that only reads it stays on the machine"
+  },
+  {
+   "capability": "write.repository.tenant",
+   "say": "Push the tag of a release"
+  }
+ ],
+ "cannot": [
+  {
+   "say": "Change your repository: push a commit, a branch or a tag",
+   "by": "GitHub: the token of the job only reads, and is made before the job begins"
+  }
+ ]
+}
