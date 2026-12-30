@@ -1,0 +1,119 @@
+{
+ "schema": "rm.provenance/1",
+ "about": "issues/rm-15/work/reading.md",
+ "by": "cl-2.rm.conductor@dinis",
+ "method": "v0.2",
+ "sha256_note": "SHA-256 of the bytes that were served to us. Some pages give another value at each visit.",
+ "not_used": "No account was connected and nothing was tried.",
+ "sources": [
+  {
+   "letter": "the policy",
+   "address": "vault claude-m365-connector, data/grant.json, version 2026-09-15",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T00:10Z",
+   "sha256": "222b0a04c2833a18417d81975626efcef56617085474f03373dfbe21e97e831b"
+  },
+  {
+   "letter": "the policy's page",
+   "address": "https://riskmandate.ai/abp-vault-claude-m365-connector.html",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T12:18Z",
+   "page_says_updated": "no day on the page that we read",
+   "http": 200,
+   "sha256": "d225677d0ede26ef5aa6c65795a166c342978c89100070e88d88355bf92a9b84",
+   "bytes": 177599
+  },
+  {
+   "letter": "S4",
+   "address": "https://claude.com/marketplace/plugins/microsoft-365",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:18Z",
+   "page_says_updated": "no day on the page that we read",
+   "http": 200,
+   "sha256": "d92cbf23806683ad1bedee70a4d983b84c42a121a6f8acad5603f142c4a31951",
+   "bytes": 428680
+  },
+  {
+   "letter": "S3",
+   "address": "https://claude.com/changelog/microsoft-365-connector-write-tools",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:18Z",
+   "page_says_updated": "2026-07-07 (announced)",
+   "http": 200,
+   "sha256": "a896a2139cf6e119153ad044df10b70e34c39393232734b5b1ddaf72c1c99901",
+   "bytes": 358356
+  },
+  {
+   "letter": "C1",
+   "address": "https://claude.com/docs/connectors/microsoft/365.md",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:18Z",
+   "page_says_updated": "no day on the page that we read",
+   "http": 200,
+   "sha256": "b20d2920b9a24caa72b030a0242c958f775fb851a6020b9ba42a9ab0291e302a",
+   "bytes": 15728
+  },
+  {
+   "letter": "S1",
+   "address": "https://support.claude.com/en/articles/12684923-microsoft-365-connector-security-guide",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:18Z",
+   "page_says_updated": "Updated over a week ago",
+   "http": 200,
+   "sha256": "17aebe35ad5504777135a7beae787893e9a8d785a33f44f0e42080987cd3ccb4",
+   "bytes": 407199
+  },
+  {
+   "letter": "C2",
+   "address": "https://claude.com/docs/connectors/microsoft/365-setup.md",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:18Z",
+   "page_says_updated": "no day on the page that we read",
+   "http": 200,
+   "sha256": "3da0d2b682847dcdbc92b5b86b66e63997e2cd88e0d5ebad74421db93e75a9bd",
+   "bytes": 18034
+  },
+  {
+   "letter": "read too: connect to Microsoft 365",
+   "address": "https://support.claude.com/en/articles/15183774-connect-to-microsoft-365",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:18Z",
+   "page_says_updated": "Updated over a week ago",
+   "http": 200,
+   "sha256": "b92214e37864418d64e60e1e3a998f6e8ce02fe68bb1880fac0bcf7af27b4f66",
+   "bytes": 305134
+  },
+  {
+   "letter": "S2",
+   "address": "https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:18Z",
+   "page_says_updated": "Updated over a week ago",
+   "http": 200,
+   "sha256": "e5624d3192f7963a3edcf0626e8319d6f29e12f7baa72b9a2901c24cdb5865f0",
+   "bytes": 346107
+  },
+  {
+   "letter": "C3",
+   "address": "https://claude.com/docs/cowork/safety.md",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:11Z",
+   "page_says_updated": "no day on the page that we read",
+   "http": 200,
+   "sha256": "c337b54a34e6e8a3e1cc940b2d0c3fb5be1798dde7bf92f37838c76a0fab8bf8",
+   "bytes": 16031
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T12:18Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "task taken on issue 15; the pages read"
+  },
+  {
+   "at": "2026-12-30, before the first commit of this branch",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "reading written; each quotation checked by a program against the pages as they were fetched; the tools counted by a program: 15 that read, 35 that write"
+  }
+ ]
+}
