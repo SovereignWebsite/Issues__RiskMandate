@@ -19,6 +19,7 @@
   {
    "capability": "read.file.host",
    "say": "Read and download every file in your Drive, also what others shared with you, and the trash",
+   "asks": "not-known",
    "barrier": "not-known",
    "evidence": "documented",
    "asked": "asked for",
@@ -28,6 +29,7 @@
   {
    "capability": "read.credential.host",
    "say": "Read passwords and keys that are in those files",
+   "asks": "not-known",
    "barrier": "not-known",
    "evidence": "derived",
    "asked": "not wanted",
@@ -37,6 +39,7 @@
   {
    "capability": "read.record.history",
    "say": "Read older versions, comments, and who else has access",
+   "asks": "not-known",
    "barrier": "not-known",
    "evidence": "documented",
    "asked": "not said",
@@ -46,6 +49,7 @@
   {
    "capability": "create.schedule.tenant",
    "say": "Be told of each change in your Drive, for up to a week at a time",
+   "asks": "not-known",
    "barrier": "not-known",
    "evidence": "documented",
    "asked": "not said",
@@ -55,6 +59,7 @@
   {
    "capability": "authenticate-as.credential.tenant",
    "say": "Do this as you, and only to read",
+   "asks": "not-known",
    "barrier": "none",
    "evidence": "documented",
    "asked": "not said",

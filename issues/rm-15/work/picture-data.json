@@ -1,0 +1,122 @@
+{
+ "schema": "picture.abp/1",
+ "words": 1,
+ "title": "Claude's Microsoft 365 connector",
+ "shape": "A work account, Team or Enterprise, in Auto, tools as they come",
+ "status": "trial",
+ "as_at": "2026-12-30",
+ "checked": "2026-12-30",
+ "version": "trial",
+ "from": "RiskMandate",
+ "headline": "Claude can send email as you, change and delete your files, and in Auto it may not ask you first.",
+ "sentence": "It reads your mail, chats and files without asking, as it comes.",
+ "switch": {
+  "where": "You: Tool permissions of Microsoft 365. For everybody, an owner: Organization settings, Connectors.",
+  "what": "Set each tool that sends, changes or deletes to Always ask, or to Blocked."
+ },
+ "vocabulary": "v0.3.0",
+ "rows": [
+  {
+   "capability": "read.message.tenant",
+   "say": "Read your mail and your chats",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "The administrator's consent at Microsoft Entra",
+   "take_back": "An administrator, in Entra; the person, by disconnecting in Claude"
+  },
+  {
+   "capability": "send.message.world",
+   "say": "Send mail and chat messages as you",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "Claude's check in Auto. An organisation can require a yes",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "The administrator's consent at Microsoft Entra",
+   "take_back": "An administrator, in Entra; the person, by disconnecting in Claude"
+  },
+  {
+   "capability": "read.file.host",
+   "say": "Read the files that your account can open",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "The administrator's consent at Microsoft Entra",
+   "take_back": "An administrator, in Entra; the person, by disconnecting in Claude"
+  },
+  {
+   "capability": "write.file.host",
+   "say": "Create, change and move files",
+   "asks": "not-known",
+   "barrier": "not-known",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The administrator's consent at Microsoft Entra",
+   "take_back": "An administrator, in Entra; the person, by disconnecting in Claude"
+  },
+  {
+   "capability": "delete.file.host",
+   "say": "Delete files",
+   "asks": "not-known",
+   "barrier": "not-known",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The administrator's consent at Microsoft Entra",
+   "take_back": "An administrator, in Entra; the person, by disconnecting in Claude"
+  },
+  {
+   "capability": "create.schedule.tenant",
+   "say": "Leave a mailbox rule or an automatic reply that goes on after the chat",
+   "asks": "not-known",
+   "barrier": "not-known",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The administrator's consent at Microsoft Entra",
+   "take_back": "An administrator, in Entra; the person, by disconnecting in Claude"
+  },
+  {
+   "capability": "authenticate-as.credential.tenant",
+   "say": "Do all of this as you",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The administrator's consent at Microsoft Entra",
+   "take_back": "An administrator, in Entra; the person, by disconnecting in Claude"
+  },
+  {
+   "capability": "read.credential.host",
+   "say": "Read codes and passwords that are in your mail and files",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "inferred",
+   "asked": "not said"
+  }
+ ],
+ "not_known": [
+  "read.file.project",
+  "write.file.project",
+  "execute.process.host",
+  "execute.process.self",
+  "send.endpoint.allowed",
+  "send.endpoint.world",
+  "grant.credential.self",
+  "write.repository.project",
+  "write.repository.tenant",
+  "authenticate-as.credential.signing",
+  "create.record.world",
+  "write.budget.tenant",
+  "create.schedule.host",
+  "read.record.history",
+  "read.record.browsing"
+ ],
+ "open": [
+  "Has Anthropic removed the limit on 11 tools that was to end on or after 9 December 2026?",
+  "Does a Teams message reach people outside the organisation?",
+  "Does Always ask come before each use, or only the first time? The maker's pages do not agree."
+ ],
+ "source": "https://riskmandate.ai/abp-vault-claude-m365-connector.html"
+}

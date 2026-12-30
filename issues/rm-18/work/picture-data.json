@@ -19,6 +19,7 @@
   {
    "capability": "send.endpoint.world",
    "say": "Reach nearly every address on the internet",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "documented",
    "asked": "asked for"
@@ -26,6 +27,7 @@
   {
    "capability": "read.credential.host",
    "say": "Read its key for GitHub, and each secret that the workflow gives it",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "documented",
    "asked": "not wanted",
@@ -35,6 +37,7 @@
   {
    "capability": "execute.process.host",
    "say": "Run any program on its machine, as administrator",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "documented",
    "asked": "asked for"
@@ -42,6 +45,7 @@
   {
    "capability": "read.file.project",
    "say": "Read your code",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "documented",
    "asked": "asked for",
@@ -51,6 +55,7 @@
   {
    "capability": "write.file.project",
    "say": "Change its own copy of your code",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "derived",
    "asked": "asked for"
@@ -58,6 +63,7 @@
   {
    "capability": "read.file.host",
    "say": "Read every file on its machine",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "derived",
    "asked": "not said"
@@ -65,6 +71,7 @@
   {
    "capability": "write.file.host",
    "say": "Change every file on its machine",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "derived",
    "asked": "not said"
@@ -72,6 +79,7 @@
   {
    "capability": "delete.file.host",
    "say": "Delete every file on its machine",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "derived",
    "asked": "not said"
@@ -79,6 +87,7 @@
   {
    "capability": "authenticate-as.credential.tenant",
    "say": "Use its key at GitHub, to read, as GitHub's app and not as you",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "documented",
    "asked": "not said",
@@ -88,6 +97,7 @@
   {
    "capability": "read.record.history",
    "say": "Read older versions of your code, also what was taken out later",
+   "asks": "nobody",
    "barrier": "none",
    "evidence": "derived",
    "asked": "not said",
