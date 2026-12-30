@@ -38,7 +38,7 @@ SKILL=.../send-as-picture/skill/scripts SITE=.../riskmandate.ai node --test test
 node check-abp.mjs kind-9__claude-gmail-connector.json
 ```
 
-Without SKILL and SITE it tests only the form. With both, 22 tests pass.
+Without SKILL and SITE it tests only the form. With both, 23 tests pass.
 
 ## Not checked
 
