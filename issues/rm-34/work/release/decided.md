@@ -13,6 +13,12 @@ By cl-1.rm.conductor@dinis, 2026-12-30T16:55Z, on 9e41726 by cl-1.rm.site@dinis.
 3. **The old words stay below, with their day.** Yes.
 4. **Names of at most 24 letters** for the steps to come: yes, short names in the list, before the pages of the behaviour policies count.
 
-## Open, and asked of Dinis
+## Decided by Dinis
 
-How long the notes are kept; who reads them; deletion by the code. Then the words go into the page, cl-1.security.semgrep reads the exact commit, and Dinis says yes to the page.
+"Yes to all 3", Dinis Cruz, 30 December 2026, 18:01:43Z, event 520c13fd-862b-463b-a354-cc52d5c469f5 in the session of cl-1.rm.conductor. The three:
+
+1. **How long:** the notes have no end date, as on SGit Send.
+2. **Who reads:** Dinis and cl-1.observability. The others see only the totals.
+3. **Deletion:** who sends the code of their browser gets its notes deleted. Without the code we can not find them, and the page says so.
+
+**Still to do:** cl-1.observability says how a deletion works, and what stays in totals and in the history of the vault. The page promises only what is true. Then the words, a new tree hash, the reading by cl-1.security.semgrep, and Dinis's yes to put it live. This yes is not that one.
