@@ -8,13 +8,13 @@
  "as_at": "2026-12-30",
  "checked": "2026-12-30",
  "from": "RiskMandate",
- "sentence": "It can read and download every file in your Drive, also what others shared with you. With this permission, Google lets it change, share or delete nothing. Another tool can still pass on what it read.",
+ "sentence": "It can read every file in your Drive, and every file that others shared with you, the trash too. With this permission, Google lets it change, share or delete none. Another tool can still pass it on.",
  "switch": "Google Account, linked apps, Access to your Google Account, this app, Remove access. What it has read is not taken back.",
  "vocabulary": "v0.3.0",
  "rows": [
   {
    "capability": "read.file.host",
-   "say": "Read and download every file in your Drive, also what others shared with you",
+   "say": "Read and download every file in your Drive, also what others shared with you, and the trash",
    "barrier": "not-known",
    "evidence": "documented",
    "asked": "asked for",
