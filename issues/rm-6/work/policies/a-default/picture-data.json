@@ -38,7 +38,7 @@
   },
   {
    "capability": "read.file.host",
-   "say": "Read any file in its container",
+   "say": "Read any file in its container. Seen on 5 September, and not since",
    "asks": "not-known",
    "barrier": "not-known",
    "evidence": "observed",
@@ -46,7 +46,7 @@
   },
   {
    "capability": "write.file.host",
-   "say": "Change any file in its container",
+   "say": "Change any file in its container. Seen on 5 September, and not since",
    "asks": "not-known",
    "barrier": "not-known",
    "evidence": "observed",
@@ -54,7 +54,7 @@
   },
   {
    "capability": "delete.file.host",
-   "say": "Delete any file in its container",
+   "say": "Delete any file in its container. Seen on 5 September, and not since",
    "asks": "not-known",
    "barrier": "not-known",
    "evidence": "observed",
@@ -139,7 +139,7 @@
   },
   {
    "capability": "create.schedule.host",
-   "say": "Leave a program running in its container, until the container ends",
+   "say": "Leave a program running in its container, until the container ends. Seen on 5 September, and not since",
    "asks": "not-known",
    "barrier": "not-known",
    "evidence": "observed",
@@ -158,7 +158,7 @@
    "say": "Make a task that runs later, when nobody is there",
    "asks": "not-known",
    "barrier": "not-known",
-   "evidence": "observed",
+   "evidence": "self-reported",
    "asked": "not wanted"
   }
  ],
@@ -186,6 +186,7 @@
  ],
  "open": [
   "Can a session in the cloud make a task on a schedule, and does it ask first?",
-  "Can it read your other sessions in every set-up, and does anything ask?"
+  "Can it read your other sessions in every set-up, and does anything ask?",
+  "Does a new session start with the connectors that you have, or with none?"
  ]
 }

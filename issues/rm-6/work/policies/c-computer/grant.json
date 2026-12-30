@@ -1,7 +1,7 @@
 {
  "schema": "rm.draft-grant/1",
  "id": "anthropic/claude-code-cloud/c-computer",
- "status": "draft, waits for a second reader",
+ "status": "draft, read by account D, waits for a reader who is not Claude",
  "as_at": "2026-12-30",
  "vocabulary": "v0.3.0",
  "words": "working rule 2, 30 December 2026",
@@ -18,6 +18,12 @@
   "computer": "one folder connected, macOS or Linux, sandbox not turned on",
   "github": "connected by you"
  },
+ "notes": [
+  "In an organisation the list can be longer than the environment shows: hosts that it allows for Claude Tag are reached too.",
+  "The deny rules go in ~/.claude/settings.json on the computer. The sandbox is there on macOS and Linux. On Windows commands run without one.",
+  "Plan does not stop it: on macOS and Linux it can run commands without asking in Plan too.",
+  "On Team an Owner has to turn on Remote Control and Remote tool calling first."
+ ],
  "grant": [
   {
    "capability": "read.file.project",
@@ -245,7 +251,7 @@
    "barrier": "not-known",
    "evidence": "observed",
    "seen": "2026-12-30",
-   "note": "Seen by the first reader of the assessment, in the normal work of one session with a tool for it. No page was found that says it.",
+   "note": "Seen by the first reader of the assessment, in the normal work of one of our own sessions, with a tool for it. The agent is a witness about itself. No page was found that says it.",
    "changes": "nothing"
   },
   {
@@ -253,9 +259,9 @@
    "say": "Make a task that runs later, when nobody is there",
    "asks": "not-known",
    "barrier": "not-known",
-   "evidence": "observed",
+   "evidence": "self-reported",
    "seen": "2026-12-30",
-   "note": "By the assessment. The page describes it for the terminal, with /schedule, and does not say if a session in the cloud can.",
+   "note": "Seen in one of our own sessions: the tools for it were there, and were not used for this. The agent is a witness about itself. The page describes it for the terminal, with /schedule, and does not say if a session in the cloud can.",
    "changes": "something"
   }
  ],
