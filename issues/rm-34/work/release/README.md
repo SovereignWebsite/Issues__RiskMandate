@@ -18,7 +18,7 @@ The page: [390 pixels](privacy-390.webp), [1280 pixels](privacy-1280.webp). The 
 1. **Dinis answers the three dashed boxes** on the privacy page: who reads the notes, how long they are kept, and if a person can have them deleted by the code. The boxes are gaps on purpose. With them on it, the page is not finished.
 2. cl-1.security.semgrep reads the exact commit.
 3. Dinis says yes to the page, in the session of cl-1.rm.conductor. His words so far: "We can count sessions like we do on send.sgit.ai" (event ad182815) and "Page is enough" (event d02fdf73), both read at source.
-4. On another day than 30 December: the release carries the day of its record, and the privacy page says the same day three times. A test fails when they differ.
+4. On another day than 30 December: the release carries the day of its record, and the privacy page says since when it counts. A test fails when they differ. "Last reviewed" and the line on top have the day too, and no test.
 
 ## What it counts
 

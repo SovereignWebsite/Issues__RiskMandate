@@ -1,4 +1,4 @@
-// The built site at https://riskmandate.ai inside a test browser only. Every call to the box is answered here: the real one is never written to.
+// The built site at https://riskmandate.ai inside a test browser only. Every call to the box is answered here: the real one is never written to. node try-in-a-browser.cjs <folder site/> <a folder with axe/node_modules/axe-core/axe.min.js and cnt/, where the pictures go>
 const {chromium}=require('playwright'),fs=require('fs'),path=require('path');const W=''+(process.argv[2])+'',S=''+(process.argv[3])+'';
 const T={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.svg':'image/svg+xml','.png':'image/png','.webp':'image/webp','.json':'application/json','.woff2':'font/woff2'};
 let bad=0;const ok=(w,y,m='')=>{if(!y)bad++;console.log(y?'ok  ':'FAIL',w,y?'':m)},z=ms=>new Promise(r=>setTimeout(r,ms));
