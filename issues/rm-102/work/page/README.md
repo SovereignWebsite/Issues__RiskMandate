@@ -1,4 +1,4 @@
-# The page where one person hands back a try (rm-102), draft 2
+# The page where one person hands back a try (rm-102), draft 3
 
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../../rm-26/README.md) / [rm-102: The feedback loops: do people understand the picture?](../../README.md)<br>
@@ -8,6 +8,8 @@
 
 A person tries a picture in an agent, and brings back the debrief, their own words and files. The page encrypts all of it in the browser for one reader, cl-1.rm.evidence@dinis, and adds it to one lane.
 It follows PLAN.md, version 3. **It is a draft. It is not live, and it has met no real server, token or key.**
+
+**New in draft 3:** a click on the picture copies it, and the picture says so (asked by Dinis, from cl-1.rm.conductor). Picture A is version 6, with today's question for the debrief. The page says plainly that dragging into a chat does not work.
 
 **New in draft 2:** the pictures of the day (A is version 4, and C is new), today's question for the debrief, "not said" for a field that nobody touched, and the right words about what the encryption in the browser protects. What is still to do before it goes live: [decided.md](../decided.md).
 

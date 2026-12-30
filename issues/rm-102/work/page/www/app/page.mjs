@@ -18,7 +18,7 @@ const btn = (text, press, kind = 'b2', o = {}) => el('button', { type: 'button',
 const kb = n => n < 1e6 ? `${Math.max(1, Math.round(n / 1000))} KB` : `${(n / 1e6).toFixed(1)} MB`, day = at => new Date(at).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })
 const say = (where, text, stop) => { where.className = stop ? 'say stop' : 'say'; where.textContent = text }
 async function copyText(text, where) { try { await navigator.clipboard.writeText(text); say(where, 'Copied.') } catch { say(where, 'Your browser did not let us copy. Select the words and copy them.') } }
-async function copyImage(blob, where, done) { try { await navigator.clipboard.write([new ClipboardItem({ 'image/png': blob })]); say(where, done) } catch { say(where, 'Your browser did not let us copy the picture. Save it, and put the file in the chat.') } }
+async function copyImage(blob, where, done) { try { await navigator.clipboard.write([new ClipboardItem({ 'image/png': blob })]); say(where, done); return true } catch { say(where, 'Your browser did not let us copy the picture. Save it, and put the file in the chat.'); return false } }
 const save = (blob, name) => { const a = el('a', { href: URL.createObjectURL(blob), download: name }); a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 60e3) }
 const b64url = b => btoa(String.fromCharCode(...b)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '')
 
@@ -57,10 +57,12 @@ async function takeSetup(file) {
 
 // ---------- 2. the pictures ----------
 const picSays = el('p', { class: 'say', role: 'status' })
-const pictureOf = x => { const img = el('img', { src: `pictures/${x.file}`, alt: `The picture ${x.name}. Its words are in the file.`, width: 1080 })
-    const front = async () => { await img.decode(); const c = el('canvas'); c.width = img.naturalWidth; c.height = img.naturalHeight; c.getContext('2d').drawImage(img, 0, 0); return new Promise(ok => c.toBlob(ok, 'image/png')) }
-    return el('section', { 'aria-label': x.name }, el('h3', {}, x.name), p(x.about), el('div', { class: 'two' }, el('div', { class: 'im' }, img), el('div', {}, btn('Copy the picture', () => copyImage(front(), picSays, 'Copied. Now paste it in a new chat.'), 'b'), el('a', { class: 'b2', href: `pictures/${x.file}`, download: x.file }, 'Save the file'),
-        k('Copied, only the front arrives, and it has all the steps. The saved file keeps what is inside too: put it in with the + of the app. Dragging it from this page may not work.'), p(el('b', {}, 'Say with it:')), el('blockquote', {}, x.say), btn('Copy the sentence', () => copyText(x.say, picSays)), k('SHA-256 ', el('code', {}, x.sha256.slice(0, 12)), '...')))) }
+const pictureOf = x => { const img = el('img', { src: `pictures/${x.file}`, alt: '', width: 1080, draggable: 'false' })
+    const front = async () => { await img.decode(); const c = el('canvas'); c.width = img.naturalWidth; c.height = img.naturalHeight; c.getContext('2d').drawImage(img, 0, 0); return new Promise(ok => c.toBlob(ok, 'image/png')) }, sign = el('span', { class: 'tip', 'aria-hidden': 'true' }, 'Click to copy'); let back
+    const copy = async () => { const ok = await copyImage(front(), picSays, 'Copied. Now paste it in a new chat.'); clearTimeout(back); press.classList.toggle('done', ok); sign.textContent = ok ? '✓ Copied. Paste it in a new chat' : 'Not copied. Press Save the file'; back = setTimeout(() => { press.classList.remove('done'); sign.textContent = 'Click to copy' }, 4000) }
+    const press = el('button', { type: 'button', class: 'pic', 'aria-label': `Copy the picture ${x.name}. Its words are in the file.`, onclick: copy }, img, sign)
+    return el('section', { 'aria-label': x.name }, el('h3', {}, x.name), p(x.about), el('div', { class: 'two' }, el('div', { class: 'im' }, press), el('div', {}, btn('Copy the picture', copy, 'b'), el('a', { class: 'b2', href: `pictures/${x.file}`, download: x.file }, 'Save the file'),
+        k('Click on the picture to copy it, then paste it in a new chat. Only the front arrives, and it has all the steps. The saved file keeps what is inside too: put it in with the + of the app. Dragging it from this page into a chat does not work.'), p(el('b', {}, 'Say with it:')), el('blockquote', {}, x.say), btn('Copy the sentence', () => copyText(x.say, picSays)), k('SHA-256 ', el('code', {}, x.sha256.slice(0, 12)), '...')))) }
 
 // ---------- 3. the sheet ----------
 const formSays = el('p', { class: 'say', role: 'status' }), form = el('div'), fileList = el('ul', { 'aria-label': 'Your files' })

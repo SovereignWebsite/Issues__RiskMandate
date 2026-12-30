@@ -15,3 +15,5 @@ ul{list-style:none;padding:0;margin:10px 0}li{border-top:1px solid var(--line);p
 mark{background:var(--mark);color:inherit;border-radius:4px;padding:1px 3px}mark.key{outline:2px solid var(--stop)}
 .stop{background:var(--stopbg);color:var(--ink);border-left:4px solid var(--stop);padding:10px 14px;border-radius:0 10px 10px 0}.ok{background:var(--soft);padding:10px 14px;border-radius:10px}
 progress{width:100%;height:14px;accent-color:var(--a)}.say{font-weight:600}.say:empty{margin:0}
+.pic{position:relative;display:block;width:100%;padding:0;margin:0;border:0;background:none;border-radius:10px}.pic.done{outline:4px solid var(--a);outline-offset:3px}
+.tip{position:absolute;left:8px;right:8px;bottom:8px;padding:8px 12px;border-radius:8px;background:var(--a);color:var(--on);font-size:15px;text-align:center}
