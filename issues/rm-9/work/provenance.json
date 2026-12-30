@@ -1,0 +1,138 @@
+{
+ "schema": "rm.provenance/1",
+ "about": "issues/rm-9/work/proposal.md",
+ "by": "cl-2.rm.conductor@dinis",
+ "sources": [
+  {
+   "address": "https://riskmandate.ai/vaults/browser-extension/data/grant.json",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T12:50Z",
+   "http": 200,
+   "sha256": "e0fe8f2f0f2167c9f319a00af9fccda9537ea424f491e781c757fc7ab6918873"
+  },
+  {
+   "address": "https://riskmandate.ai/vaults/chatgpt-web/data/grant.json",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T12:50Z",
+   "http": 200,
+   "sha256": "1dd5a0208c6dbf5a6952fde722d16ac3ecffbfe638bba014c973b8f3a401a9b8"
+  },
+  {
+   "address": "https://riskmandate.ai/vaults/claude-code-cli-confirmations-off/data/grant.json",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T12:50Z",
+   "http": 200,
+   "sha256": "2aaead2281aa1ed79696051b6e7d9231799c069ae5e7d5c11ebda96ff74182b3"
+  },
+  {
+   "address": "https://riskmandate.ai/vaults/claude-code-cli/data/grant.json",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T12:50Z",
+   "http": 200,
+   "sha256": "f141f731da952e5288d32f378ae88ff600f44f0adaa4ef07a88a174bd835f4bd"
+  },
+  {
+   "address": "https://riskmandate.ai/vaults/claude-code-web/data/grant.json",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T12:50Z",
+   "http": 200,
+   "sha256": "6f24509c61e6895e5af3bdb67acecffdb45a4280530751c432783dbd8b328b64"
+  },
+  {
+   "address": "https://riskmandate.ai/vaults/claude-desktop/data/grant.json",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T12:50Z",
+   "http": 200,
+   "sha256": "cc86cb65c5cf9e77ae400c5031489ccf88c7285228d5703fb5909a96fa933dfe"
+  },
+  {
+   "address": "https://riskmandate.ai/vaults/claude-gmail-connector/data/grant.json",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T12:50Z",
+   "http": 200,
+   "sha256": "1ca1e446420cf2f01af4dd9050ea0d9f62ff38cd6e96d357abfd1e85b8f0d0ef"
+  },
+  {
+   "address": "https://riskmandate.ai/vaults/claude-m365-connector/data/grant.json",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T12:50Z",
+   "http": 200,
+   "sha256": "4ead53e4514f0feccdd198a0310a21a368d7d7f4638ff0113e0f8402fc039322"
+  },
+  {
+   "address": "https://riskmandate.ai/vaults/claude-web-connectors/data/grant.json",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T12:50Z",
+   "http": 200,
+   "sha256": "e4e2bcffbad7118bc74e389d941d747d7c690df3e73076beacd672249fdba4d5"
+  },
+  {
+   "address": "https://riskmandate.ai/vaults/dropbox-mcp/data/grant.json",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T12:50Z",
+   "http": 200,
+   "sha256": "aafdca92f9590a9cc725891dd5ba4a1c78bb80faf8f28ff03565ac720d92a3b5"
+  },
+  {
+   "address": "https://riskmandate.ai/vaults/github-actions/data/grant.json",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T12:50Z",
+   "http": 200,
+   "sha256": "01683d5f2ce993f29b807d33633bf819c5549dc3f079ffbeb563f8a18c275b6d"
+  },
+  {
+   "address": "https://riskmandate.ai/vaults/gmail-readonly/data/grant.json",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T12:50Z",
+   "http": 200,
+   "sha256": "e87754fcdaef3ffee5fccb478ea5f5b809512ad4871463d43e9cf937e1b28b02"
+  },
+  {
+   "address": "https://riskmandate.ai/vaults/google-drive-readonly/data/grant.json",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T12:50Z",
+   "http": 200,
+   "sha256": "42ca2c61a7e338dbf43840112accd5f6be9d02649fc6852bb259d7d7466b698a"
+  },
+  {
+   "address": "https://riskmandate.ai/vaults/google-workspace-mcp/data/grant.json",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T12:50Z",
+   "http": 200,
+   "sha256": "8b8965c59ae83651d5065bfdbb41357d9d44be695a60a865de5a00af02438198"
+  },
+  {
+   "address": "https://riskmandate.ai/vaults/n8n-owner-api-key/data/grant.json",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T12:51Z",
+   "http": 200,
+   "sha256": "9f91296bdeb511f6db205a545ede9b9f32edab6a1bbe3f02fb1c340f8328bf08"
+  },
+  {
+   "address": "https://riskmandate.ai/vaults/odoo-bills-integration-user/data/grant.json",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T12:51Z",
+   "http": 200,
+   "sha256": "20a035438d552800ffac8f7de24ffe62f3d86fe2a1cf9adc67e9595f95ef60a4"
+  },
+  {
+   "address": "https://riskmandate.ai/vaults/scheduled-job/data/grant.json",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T12:51Z",
+   "http": 200,
+   "sha256": "f02ef198767a80a1cc7f5c0d4bbec95fe55df591eaef0eb62c2102e7653bb630"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T12:48Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "task 9 taken; the notes of all reading rows read"
+  },
+  {
+   "at": "2026-12-30T12:51Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "the 17 files fetched from riskmandate.ai and found the same as the source at 0f8de7e; rows.json made by make-rows.py; the values follow the rules in the proposal, two exceptions stand in the program with their reasons"
+  }
+ ]
+}
