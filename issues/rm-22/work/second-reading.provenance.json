@@ -119,6 +119,12 @@
    "who": "cl-1.rm.picture@dinis",
    "what": "checked",
    "result": "14 quotations looked up in the saved pages and the policy by a program, 0 not found. picture-data.json checked with check-abp.mjs of rm-30"
+  },
+  {
+   "at": "2026-12-30T13:07Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "compared",
+   "result": "pull request 80 at 3ebde7a opened after my own reading was pushed (bd860fe). comparison.md written. picture-data.json: it is updated by itself, from Chrome's page"
   }
  ],
  "not_opened": [
@@ -131,6 +137,24 @@
    "address": "https://developer.chrome.com/docs/extensions/develop/concepts/update-lifecycle",
    "read_at": "2026-12-30T13:06:04Z",
    "status": "404"
+  }
+ ],
+ "sources_read_after_the_first_reading_was_opened": [
+  {
+   "id": "X1",
+   "maker": "Google",
+   "address": "https://developer.chrome.com/docs/extensions/develop/concepts/extensions-update-lifecycle",
+   "read_at": "2026-12-30T13:07:10Z",
+   "bytes": 103698,
+   "sha256_of_what_was_read": "e7eb1934743d51bc01d3b4db8261dd1bd7afb8d20de539defafeb3942140fab9"
+  },
+  {
+   "id": "X2",
+   "maker": "Google",
+   "address": "https://developer.chrome.com/docs/extensions/develop/security-privacy/stay-secure",
+   "read_at": "2026-12-30T13:07:11Z",
+   "bytes": 154212,
+   "sha256_of_what_was_read": "cef8695a36a68c3079c335170f1e9d665c0992abb683b864e7fc78d96c3cd9a0"
   }
  ]
 }

@@ -9,7 +9,7 @@
  "checked": "2026-12-30",
  "from": "RiskMandate",
  "headline": "It can read and change every page that you open, also those of your bank and your mail.",
- "sentence": "It can send what it reads to any address, and act as you where you are signed in. Chrome asks you when you add it, and not again.",
+ "sentence": "It can send what it reads to any address, and act as you where you are signed in. It is updated by itself. Chrome asks you when you add it, and not again.",
  "switch": {
   "where": "In Chrome, at the top right: Extensions, More, This can read and change site data.",
   "what": "Choose: When you select the extension. Or name the sites where you use it."
