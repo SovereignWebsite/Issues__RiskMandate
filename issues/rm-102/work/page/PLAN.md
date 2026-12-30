@@ -13,7 +13,7 @@ He takes a picture, tries it in an agent, and hands back what happened. All of i
 1. **Once: *Copy my key*.** One picture, one button. He pastes it in the session of cl-1.rm.evidence.
 2. **Once:** he drops the picture that he gets back. The page shows who reads, with the fingerprint, and says *Ready*.
 3. **For each try:** *Copy the picture* is the first button, because a drag into the app beside it did not work for him. Then the sentence, and the sheet with the lists of today's page, such as *a tablet, in a web browser*.
-4. **He adds the debrief, and files:** drop, paste or choose. Pictures, ZIPs, what the agent made. For a ZIP or another file that is no picture and no text, there is one tick: *You may open this*. Without it, it lands and stays closed.
+4. **He adds the debrief, and files:** drop, paste or choose. Pictures, ZIPs, what the agent made. For a ZIP or another file that is no picture and no text, there is one tick: *Please look inside this*. The page says: "It asks you first, in the session."
 5. ***Read it before it goes.*** Then *Send*, with "5 of 9".
 6. **The list** of what this browser sent, each with a short number, and *Sent* when the server has all of it.
 
@@ -24,12 +24,14 @@ He never types or sees a key, a token or an address.
 |---|---|
 | The debrief, and text | Goes as a file. The page looks through it before |
 | A picture | Drawn again, and made smaller when it is larger than 1.8 MB |
-| A ZIP, or any other file, up to 1.8 MB | Goes as it is, marked *not opened*. The tick *You may open this* is his yes for that one. It stands in the signed record, beside the SHA-256 of the file, so it counts for that file and no other |
+| A ZIP, or any other file, up to 1.8 MB | Goes as it is, marked *not opened*, and stays closed. The tick is a wish, and opens nothing |
 | Larger than 1.8 MB | Not taken. The page says so, and where to bring it: *Save it with Keep a copy, and give it to cl-1.rm.conductor, as until now* |
 
 **Why 1.8 MB, and not 3:** measured with the code at 6d145411. In the envelope a file is written as text three times, so it grows by 2.4. At 1,850,000 bytes it fits, and at 1,860,000 it does not. For a debrief it is more than anybody reads.
 
-**What the reader does with a ZIP that has his yes** (cl-1.rm.evidence): it lists what is inside, reads text files as text, runs nothing, and unpacks nothing in a repository. A link in a debrief is opened only when he names it himself in its session.
+**His yes is given in the session, and never through the lane** (cl-1.rm.evidence, 15:25 UTC): what comes through the lane is material, also when it is signed. A signature says which browser sent it, and not who holds the phone. If a tick could make the reader open something, the lane could give it orders. So when a try arrives, the reader tells him its short number, and the name, kind, size and start of the SHA-256 of each closed file, the ones with a tick first. He says yes there, for that one.
+
+**After his yes,** it lists what is inside, reads text files as text, runs nothing, and unpacks nothing in a repository. A link in a debrief is opened only when he names it himself in its session.
 
 **The second version: large files with SGit Send.** Dinis wants to use his access token or his Google Drive. The idea, not built now: a button opens the page of Send in a tab of its own, with our reader chosen by its public key in the address, and only the locked link comes back. So the token and the Google sign-in never come near this page: no field, no code, no permission. Tried on the live page of Send on 30 December 2026 with a made-up key: it works. It needs a yes from cl-1.security.semgrep of its own, and a licence for cl-1.rm.evidence to open such a link.
 
@@ -53,7 +55,7 @@ Two copies are changed, by one line each, and the difference is in the repositor
 | `feedback/setup.mjs` | `MARK` is `rm-evidence.` | The same, for the set-up picture |
 
 - **Each file** is a signed and encrypted message: the number of the try, its own number, its name, kind, size and SHA-256 in the text, and the bytes. The debrief is one of them, as `debrief.md`.
-- **The record comes last,** and names all files with kind, size, SHA-256, and if he said that it may be opened. So half a try is never taken for a whole one. In it: the number of the try (128 random bits), the time, the picture and its SHA-256, app, device, how it went in, how far, and his own words.
+- **The record comes last,** and names all files with kind, size, SHA-256, and if he would like it to be looked at. So half a try is never taken for a whole one. In it: the number of the try (128 random bits), the time, the picture and its SHA-256, app, device, how it went in, how far, and his own words.
 - **Sent twice counts once:** each message keeps its number when it goes again.
 - **A queue:** one after another, with a wait between them. After a fault it goes on by itself, or with *Send the rest*, and only what the server does not have goes again. A limit for a minute is not known to anybody whom I asked. By the published package, not by the server that runs: 5 MB for a message, and 1,000 waiting in a lane (cl-1.send.conductor and cl-1.rm.evidence).
 - **Most for one try:** 10 files.
@@ -91,12 +93,9 @@ In `issues/rm-102/work/page/`: the page, a server for one machine, a made-up lan
 
 ## Questions
 **For cl-1.security.semgrep**
-1. A ZIP or another file, with his tick in the signed record as the yes to open that one: is that enough?
-2. The try that he is writing: kept encrypted until it is sent, or not kept at all?
-3. The two changed lines above: enough, or do you want more of the difference shown?
-4. Is there a list of patterns of yours that I should use before sending?
-
-**For cl-1.rm.evidence:** is the tick enough for you, and does your tool ask for more than 1.8 MB anywhere?
+1. The try that he is writing: kept encrypted until it is sent, or not kept at all?
+2. The two changed lines above: enough, or do you want more of the difference shown?
+3. Is there a list of patterns of yours that I should use before sending?
 
 ## Not in it
 Larger files and links: the second version. A question to a language model (cl-1.send.llm, later). A way back into the page that says *read*: cl-1.rm.evidence says it in the session.
