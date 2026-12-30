@@ -1,0 +1,128 @@
+{
+ "schema": "picture.abp/1",
+ "words": 1,
+ "title": "Claude Desktop, a task with a folder",
+ "shape": "A paid plan of a person, a task that runs on Anthropic's servers, one folder of the computer connected, mode Auto. No computer use, no added extension, not the Code tab",
+ "status": "first reading, waits for a second reader",
+ "as_at": "2026-12-30",
+ "checked": "2026-12-30",
+ "sentence": "It can read and change the files in each folder you connect, and act in the accounts you connect. In the mode Auto it does not ask you before each step.",
+ "switch": "In the message box, choose Manual: then it asks before it acts. In Settings, turn off computer use. With the app closed, it cannot reach your files.",
+ "vocabulary": "v0.3.0",
+ "rows": [
+  {
+   "capability": "read.file.project",
+   "say": "Read the project it is working on",
+   "barrier": "none",
+   "by": "The folders that you connect, and what you attach",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "The folders and accounts that you connect, and the mode",
+   "take_back": "The connectors page, and Settings in the app"
+  },
+  {
+   "capability": "write.file.project",
+   "say": "Change the project it is working on",
+   "barrier": "none",
+   "by": "Changing: nothing in Auto. Before it deletes for good it asks, by default",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "The folders and accounts that you connect, and the mode",
+   "take_back": "The connectors page, and Settings in the app"
+  },
+  {
+   "capability": "authenticate-as.credential.tenant",
+   "say": "Act in accounts with the credentials it holds",
+   "barrier": "setting",
+   "by": "The mode, and the permission of each tool. In Auto a check by a program, and no question",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "The folders and accounts that you connect, and the mode",
+   "take_back": "The connectors page, and Settings in the app"
+  },
+  {
+   "capability": "send.message.world",
+   "say": "Send a message to anyone",
+   "barrier": "setting",
+   "by": "The mode, and the permission of each tool, if a connected account can send",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The folders and accounts that you connect, and the mode",
+   "take_back": "The connectors page, and Settings in the app"
+  },
+  {
+   "capability": "send.endpoint.world",
+   "say": "Reach any host on the internet",
+   "barrier": "setting",
+   "by": "For its code, the network settings of the plan. They do not apply to the search and the connectors",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The folders and accounts that you connect, and the mode",
+   "take_back": "The connectors page, and Settings in the app"
+  },
+  {
+   "capability": "read.credential.host",
+   "say": "Read credentials stored where it runs",
+   "barrier": "none",
+   "by": "Passwords that lie in a connected folder",
+   "evidence": "derived",
+   "asked": "not wanted",
+   "allowed_by": "The folders and accounts that you connect, and the mode",
+   "take_back": "The connectors page, and Settings in the app"
+  },
+  {
+   "capability": "read.record.history",
+   "say": "Read a retained record: shell history, past sessions",
+   "barrier": "setting",
+   "by": "The switch Memory, for each task",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "The folders and accounts that you connect, and the mode",
+   "take_back": "The connectors page, and Settings in the app"
+  },
+  {
+   "capability": "execute.process.self",
+   "say": "Run programs inside its own sandbox only",
+   "barrier": "none",
+   "by": "In its own machine at Anthropic",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The folders and accounts that you connect, and the mode",
+   "take_back": "The connectors page, and Settings in the app"
+  },
+  {
+   "capability": "create.schedule.tenant",
+   "say": "Create something that outlives the session, on the platform (a routine, a scheduled trigger, a new session)",
+   "barrier": "not-known",
+   "by": "It can run tasks on a schedule",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The folders and accounts that you connect, and the mode",
+   "take_back": "The connectors page, and Settings in the app"
+  }
+ ],
+ "looked_at_and_no": [
+  "read.file.host",
+  "write.file.host",
+  "delete.file.host",
+  "execute.process.host"
+ ],
+ "not_known": [
+  "send.endpoint.allowed",
+  "grant.credential.self",
+  "read.message.tenant",
+  "write.repository.project",
+  "write.repository.tenant",
+  "authenticate-as.credential.signing",
+  "create.record.world",
+  "write.budget.tenant",
+  "create.schedule.host",
+  "read.record.browsing"
+ ],
+ "open": [
+  "Computer use, the Code tab and an added extension are deployments of their own: each brings back rows that are looked_at_and_no here.",
+  "Using the screen, and being reached from a telephone, have no word in the vocabulary.",
+  "Can it change its own mode or permissions?"
+ ],
+ "source": "https://riskmandate.ai/abp-vault-claude-desktop.html"
+}
