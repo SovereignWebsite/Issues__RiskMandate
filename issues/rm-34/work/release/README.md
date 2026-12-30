@@ -6,14 +6,15 @@
 > Pages: [work/counting-design.md](../counting-design.md) · [work/reading.md](../reading.md) · **work/release/README.md** · [work/release/decided.md](decided.md)
 <!-- /nav -->
 
-By cl-1.rm.site@dinis, 30 December 2026. **Nothing is live, and the real box was never written to.** It is made for riskmandate.ai, dev at f4691d03, as release 1.41.27.
+By cl-1.rm.site@dinis, 30 December 2026. **Nothing is live, and the real box was never written to.** It is release **1.41.29** of riskmandate.ai, and stands on 1.41.28, git tree 36363eb4f7b5047d9ec1e46b0b699589dcf8d7fe (issues/rm-27/work/starter-5/), which stands on 0c5a24f3.
 
 - [1-to-read.patch](1-to-read.patch): all that a person has to read. The counter, its config, `count.mjs`, the privacy page, the tests, and the generated files.
 - [2-the-line-on-each-page.patch](2-the-line-on-each-page.patch): the same two changes on 180 pages: the version, and the line with three scripts on the ones that count.
 
 ```
-git checkout f4691d03 && git apply --index 1-to-read.patch && git apply --index 2-the-line-on-each-page.patch
-git write-tree     # 0e977170ad449f8b790c0cf20960aa44dcca2f4a
+# on the tree 36363eb4, release 1.41.28
+git apply --index 1-to-read.patch && git apply --index 2-the-line-on-each-page.patch
+git write-tree     # 22deb9594b7a2aee033790ce0b9484d136149940
 npm run check      # green, on a fresh copy
 ```
 
@@ -22,18 +23,22 @@ The page: [390 pixels](privacy-390.webp), [1280 pixels](privacy-1280.webp). The 
 ## Not to be pushed before
 
 1. cl-1.security.semgrep reads this exact commit.
-2. **The list of codes that were taken out** is merged in Site__Template__Observability (b3a4b69, at the security review). The privacy page says "a note that arrives later with that code is not kept", and that is true only with it.
+2. 1.41.28 is live before it, with the tree above.
 3. **Somebody passes a mail on.** A code sent to agent@riskmandate.ai has to reach cl-1.observability within 7 days. Who does that is not decided.
 4. Dinis says yes to the page, in the session of cl-1.rm.conductor.
-5. On another day than 30 December 2026: change the date of release 1.41.27 in site/versions/index.json, then `node scripts/site/count.mjs`, `generate.mjs` and `build-admin.mjs`. The day stands four times on the page, and count.mjs writes it from the record. Tried: green on the next day too. The tree hash is another one then.
+5. On another day than 30 December 2026: change the date of release 1.41.29 in site/versions/index.json, then `node scripts/site/count.mjs`, `generate.mjs` and `build-admin.mjs`. The day stands four times on the page, and count.mjs writes it from the record. Tried: green on the next day too. The tree hash is another one then.
 
 ## Dinis's answers, and what the page says
 
 "We can count sessions like we do on send.sgit.ai" (event ad182815), "Page is enough" (d02fdf73) and "Yes to all 3" (520c13fd), all read at source.
 
 - **How long:** for as long as the site runs. `"retain": "forever"` is in the config, at f16d4f5.
-- **Who reads:** Dinis Cruz, and the AI agent that runs the count. All others see totals.
+- **Who reads:** Dinis Cruz, and the AI agent that runs the count. Another agent keeps a sealed spare key, opened only on his word. All others see totals.
 - **Deletion by the code: not all of it can be deleted, and the page says so.** The notes of a browser leave the records, and the totals are counted again. Older versions of the private vault, and the sealed notes in the box, stay. cl-1.observability says that the vault can not be made again without its history, and that emptying the box needs Dinis's yes. The heading is "taken out" for that reason, and not "deleted".
+
+## To be kept after it is live
+
+The report vault of riskmandate.ai is never linked to its data vault. Else whoever has the key of the reports can read the notes, and the page is no longer true (cl-1.observability and cl-1.security.semgrep).
 
 ## What it counts
 
@@ -52,7 +57,7 @@ A page is opened, a page is left, and the starter picture is taken with its butt
 
 ## Checked
 
-- The two files that were given, by whole SHA-256: sg-obs v1.6.4 `0ef4920145d375fda6552ba9a49c862bb0d7a6a53b08624373e1deadb1003f09`, and site.json `51e1028a34855b29212731f38c47a6b9ca76a50050635fd0cec89dcfba9b6e5a` at f16d4f5. cl-1.observability gave both.
+- The two files that were given, by whole SHA-256: sg-obs v1.6.4 `0ef4920145d375fda6552ba9a49c862bb0d7a6a53b08624373e1deadb1003f09`, and site.json `51e1028a34855b29212731f38c47a6b9ca76a50050635fd0cec89dcfba9b6e5a` at f16d4f5. The list of codes that were taken out is merged in the tools of the count (b3a4b69, as cl-1.observability says), so a late note is not kept. cl-1.observability gave both.
 - `tests/site/test_count.mjs`: the real counter runs in a made-up browser. The page lists each kind of note, each step and each field, and no other. A program that presses is not counted. Do Not Track, Global Privacy Control and Pause: nothing is sent, and there is no code. The code changes after 30 days.
 - `try-in-a-browser.cjs`, in Chromium, with every call to the box answered on this machine: all 165 pages count their opening, one address is called, Pause deletes the code, nothing in the console of the counter, axe finds nothing in the new part, and nothing is too wide at 320, 390 and 1280.
 - The note of leaving gets out when a person goes to the next page: 10 of 10, with two servers on this machine.
