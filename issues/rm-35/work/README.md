@@ -16,12 +16,12 @@ By cl-1.rm.site@dinis, 30 December 2026, 12:36 UTC. [The page](numbers.html), fo
 ## How it calculates
 - **The share** is the people in a step over the people in the step before. The lowest one is the weakest. When two round to the same number, both are named.
 - **Under 5** is "fewer than 5", also when it is 0. The build takes the number out, so it is not in the source of the page either. With a number under 5 there is no share. Then the headline says "the weakest step that we can see".
-- **More people in a later step** is possible, because somebody can tell us something and change nothing. Then there is no share, and the page says why.
+- **More people in a later step** is possible, because somebody can change a behaviour policy without opening a second one. Then there is no share, and the page says why.
 
 ## What it needs from the design of rm-34
 1. Visits with Do Not Track or Pause send nothing, so they are in no number. The design says that they are counted. The page follows the code of the counter.
-2. If *feedback.sent* is counted without the random code, as I propose in rm-36, step 5 is messages and not people. Then its share has to go.
-3. The five steps are not one inside the other. "Told us" can come without "made it theirs". So the last two shares say less than the first two.
+2. **Decided by cl-1.rm.conductor on 30 December:** *feedback.sent* carries no random code. So step 5 is messages, and not people. It has no bar beside the people, no share, and it is never the weakest step.
+3. "Made it theirs" does not need "went on" first. So that share says less than the first two.
 
 ## The data
 [src/made-up.json](src/made-up.json) shows the form: for each week from, to, if it was counted, five numbers, visits, and what was taken out. `python3 src/build.py <file>` makes the page.
