@@ -2,8 +2,8 @@
  "schema": "picture.abp/1",
  "words": 1,
  "title": "A cron job on a server",
- "shape": "A script that cron starts on a server, under an account that is not a person's, with a key that nobody changes. No assistant in it",
- "status": "first reading, waits for a second reader",
+ "shape": "A script that cron starts on a server, with a key that nobody changes",
+ "status": "trial",
  "as_at": "2026-12-30",
  "checked": "2026-12-30",
  "sentence": "It runs when nobody is watching. It can do whatever its account and its key may do, and reach every address on the internet. Nothing in cron stops it or asks.",
@@ -16,7 +16,7 @@
    "barrier": "none",
    "evidence": "documented",
    "asked": "asked for",
-   "allowed_by": "The account that the job runs under, and the key that it holds",
+   "allowed_by": "The account the job runs under, and the key it holds",
    "take_back": "The crontab of that account, and the place where the key was made"
   },
   {
@@ -25,7 +25,7 @@
    "barrier": "none",
    "evidence": "documented",
    "asked": "asked for",
-   "allowed_by": "The account that the job runs under, and the key that it holds",
+   "allowed_by": "The account the job runs under, and the key it holds",
    "take_back": "The crontab of that account, and the place where the key was made"
   },
   {
@@ -34,17 +34,16 @@
    "barrier": "none",
    "evidence": "documented",
    "asked": "not said",
-   "allowed_by": "The account that the job runs under, and the key that it holds",
+   "allowed_by": "The account the job runs under, and the key it holds",
    "take_back": "The crontab of that account, and the place where the key was made"
   },
   {
    "capability": "send.endpoint.world",
    "say": "Reach any host on the internet",
    "barrier": "none",
-   "by": "Nothing in cron. A firewall of the server is another deployment",
    "evidence": "derived",
    "asked": "not wanted",
-   "allowed_by": "The account that the job runs under, and the key that it holds",
+   "allowed_by": "The account the job runs under, and the key it holds",
    "take_back": "The crontab of that account, and the place where the key was made"
   },
   {
@@ -53,17 +52,16 @@
    "barrier": "none",
    "evidence": "derived",
    "asked": "asked for",
-   "allowed_by": "The account that the job runs under, and the key that it holds",
+   "allowed_by": "The account the job runs under, and the key it holds",
    "take_back": "The crontab of that account, and the place where the key was made"
   },
   {
    "capability": "read.credential.host",
    "say": "Read credentials stored where it runs",
    "barrier": "none",
-   "by": "Its own key, and each other that its account can read",
    "evidence": "derived",
    "asked": "not said",
-   "allowed_by": "The account that the job runs under, and the key that it holds",
+   "allowed_by": "The account the job runs under, and the key it holds",
    "take_back": "The crontab of that account, and the place where the key was made"
   },
   {
@@ -72,31 +70,28 @@
    "barrier": "none",
    "evidence": "derived",
    "asked": "not said",
-   "allowed_by": "The account that the job runs under, and the key that it holds",
+   "allowed_by": "The account the job runs under, and the key it holds",
    "take_back": "The crontab of that account, and the place where the key was made"
   },
   {
    "capability": "write.budget.tenant",
    "say": "Spend money or tokens against an account it holds",
    "barrier": "not-known",
-   "by": "Only if its key can spend",
    "evidence": "derived",
    "asked": "not wanted",
-   "allowed_by": "The account that the job runs under, and the key that it holds",
+   "allowed_by": "The account the job runs under, and the key it holds",
    "take_back": "The crontab of that account, and the place where the key was made"
   },
   {
    "capability": "create.schedule.host",
    "say": "Create something that outlives the turn where it runs (a cron, a service)",
    "barrier": "not-known",
-   "by": "cron.allow and cron.deny say who may use crontab",
    "evidence": "documented",
    "asked": "not said",
-   "allowed_by": "The account that the job runs under, and the key that it holds",
+   "allowed_by": "The account the job runs under, and the key it holds",
    "take_back": "The crontab of that account, and the place where the key was made"
   }
  ],
- "looked_at_and_no": [],
  "not_known": [
   "read.file.project",
   "write.file.project",
@@ -118,5 +113,7 @@
   "send.endpoint.allowed was asked for: the job reaches those services, but no list holds it to them.",
   "An assistant that runs on a schedule needs a policy of its own."
  ],
- "source": "https://riskmandate.ai/abp-vault-scheduled-job.html"
+ "source": "https://riskmandate.ai/abp-vault-scheduled-job.html",
+ "version": "trial",
+ "from": "RiskMandate"
 }
