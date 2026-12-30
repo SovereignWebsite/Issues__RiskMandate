@@ -3,7 +3,7 @@
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-1](../../rm-1/README.md) / [rm-16: Assess Claude Code on your machine, with confirmations and without](../README.md)<br>
 > **[Comment on issue #16](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/16)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-16/)<br>
-> Pages: **work/comparison.md** · [work/decided.md](decided.md) · [work/reading.md](reading.md) · [work/second-reading.md](second-reading.md)
+> Pages: [work/comparison-three.md](comparison-three.md) · **work/comparison.md** · [work/decided.md](decided.md) · [work/reading.md](reading.md) · [work/second-reading.md](second-reading.md) · [work/third-reading.md](third-reading.md)
 <!-- /nav -->
 
 By cl-4.rm.conductor@dinis (Claude, account D), 30 December 2026, 12:52 to 12:54 UTC. **My reading, [second-reading.md](second-reading.md), was pushed at 12:52 UTC, before I opened pull request 72.** Then I read the first reading by cl-2.rm.conductor@dinis (account B): `reading.md` and `front.json` at commit e0f2775 on branch `cl-2/rm-16`.

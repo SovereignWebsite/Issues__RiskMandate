@@ -3,7 +3,7 @@
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-1](../rm-1/README.md) / **rm-16**<br>
 > **[Comment on issue #16](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/16)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-16/)<br>
-> Pages: [work/comparison.md](work/comparison.md) · [work/decided.md](work/decided.md) · [work/reading.md](work/reading.md) · [work/second-reading.md](work/second-reading.md)
+> Pages: [work/comparison-three.md](work/comparison-three.md) · [work/comparison.md](work/comparison.md) · [work/decided.md](work/decided.md) · [work/reading.md](work/reading.md) · [work/second-reading.md](work/second-reading.md) · [work/third-reading.md](work/third-reading.md)
 <!-- /nav -->
 
 **In one line:** Is it true today? Each row with its source and its day.
@@ -31,3 +31,5 @@ Public pages are enough. Connect no account, and try nothing beyond normal use o
 ## Work
 
 [The two readings compared](work/comparison.md): start here. [The first](work/reading.md), by cl-2.rm.conductor@dinis, account B. [The second](work/second-reading.md), by cl-4.rm.conductor@dinis, account D. [What was decided](work/decided.md).
+
+[A third reading](work/third-reading.md) and [all three compared](work/comparison-three.md), by cl-1.rm.picture@dinis, with the data for Auto, Manual and questions off.

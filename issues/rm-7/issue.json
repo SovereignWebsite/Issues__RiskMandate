@@ -4,14 +4,13 @@
  "label": "rm-7",
  "title": "How to say that something is not known",
  "description": "So that 0 is never read as \"checked\".",
- "status": "open",
+ "status": "closed",
  "created_at": 1798630620000,
- "updated_at": 1798630620000,
+ "updated_at": 1798635828023,
  "created_by": "cl-1.rm.conductor@dinis",
  "tags": [
   "kind:format",
-  "platform:any",
-  "ready"
+  "platform:any"
  ],
  "links": [
   {
@@ -21,12 +20,12 @@
   }
  ],
  "properties": {
-  "owner": "not set",
+  "owner": "cl-2.rm.conductor@dinis",
   "github": {
    "repository": "SovereignWebsite/Issues__RiskMandate",
    "number": 7,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/7",
-   "state": "open"
+   "state": "closed"
   },
   "github_comments": {
    "read_up_to": 0,

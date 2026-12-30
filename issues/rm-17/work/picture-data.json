@@ -51,7 +51,7 @@
   },
   {
    "capability": "authenticate-as.credential.tenant",
-   "say": "Act as you on sites where you signed in, in its own browser",
+   "say": "Do this as you, on sites where you signed in in its own browser",
    "asks": "nobody",
    "barrier": "none",
    "evidence": "documented",
@@ -77,7 +77,8 @@
    "barrier": "setting",
    "by": "Claude's check in Auto. In Manual it asks you",
    "evidence": "documented",
-   "asked": "not said"
+   "asked": "not said",
+   "limit_wanted": "only the sites that it needs to answer you"
   },
   {
    "capability": "read.record.history",

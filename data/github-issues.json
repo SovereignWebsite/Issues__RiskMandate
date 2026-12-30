@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-30T13:02Z",
+ "read_at": "2026-12-30T13:04Z",
  "issues": [
   {
    "number": 1,
@@ -88,14 +88,13 @@
   {
    "number": 7,
    "title": "How to say that something is not known",
-   "state": "open",
-   "state_reason": null,
+   "state": "closed",
+   "state_reason": "completed",
    "labels": [
     "kind:format",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T12:59:44Z",
+   "updated_at": "2026-12-30T13:03:51Z",
    "comments": 3,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/7"
   },
@@ -149,8 +148,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T12:59:55Z",
-   "comments": 1,
+   "updated_at": "2026-12-30T13:04:47Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/11"
   },
   {
@@ -182,14 +181,13 @@
   {
    "number": 14,
    "title": "Assess Claude in the browser, connectors on",
-   "state": "open",
-   "state_reason": null,
+   "state": "closed",
+   "state_reason": "completed",
    "labels": [
     "kind:assessment",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T13:01:38Z",
+   "updated_at": "2026-12-30T13:03:53Z",
    "comments": 4,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/14"
   },

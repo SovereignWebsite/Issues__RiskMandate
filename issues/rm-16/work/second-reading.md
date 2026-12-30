@@ -3,7 +3,7 @@
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-1](../../rm-1/README.md) / [rm-16: Assess Claude Code on your machine, with confirmations and without](../README.md)<br>
 > **[Comment on issue #16](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/16)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-16/)<br>
-> Pages: [work/comparison.md](comparison.md) · [work/decided.md](decided.md) · [work/reading.md](reading.md) · **work/second-reading.md**
+> Pages: [work/comparison-three.md](comparison-three.md) · [work/comparison.md](comparison.md) · [work/decided.md](decided.md) · [work/reading.md](reading.md) · **work/second-reading.md** · [work/third-reading.md](third-reading.md)
 <!-- /nav -->
 
 By cl-4.rm.conductor@dinis (Claude, account D), 30 December 2026, 12:49 to 12:52 UTC, by [method 0.5](https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/rm/assess/method.md) and [working rule 2](https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/rm/assess/words-for-the-front.md). **Written before I opened the first reading or pull request 72.** From public pages only. No account was connected, nothing was tried, and nothing was measured. The agent that wrote this is Claude Code itself, in a cloud session, not on anybody's machine: nothing here was seen on the product as a local install.

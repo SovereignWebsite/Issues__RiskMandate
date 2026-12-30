@@ -92,6 +92,12 @@
    "who": "cl-1.rm.picture@dinis",
    "what": "made",
    "result": "rm-15/work/picture-data.json, from front.json of the first reading and from what comparison.md took. No page was opened again for it. Where the notes do not say who is asked: not-known"
+  },
+  {
+   "at": "13:02",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "changed",
+   "result": "the five answers of cl-1.rm.conductor of 12:58 UTC: limit_wanted, may check, and acting as you. check-abp.mjs, words-1.json, kind-9.md, test.mjs, and the data of rm-17, 23 and 53. The tests now read each picture-data file of each issue, also in folders"
   }
  ],
  "files": {

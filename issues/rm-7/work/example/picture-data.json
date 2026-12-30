@@ -1,0 +1,70 @@
+{
+ "schema": "picture.abp/1",
+ "words": 1,
+ "title": "ChatGPT in the browser, nothing connected",
+ "shape": "What RiskMandate published on 5 September 2026. Nobody looked again",
+ "version": "trial",
+ "status": "trial",
+ "as_at": "2026-09-05",
+ "from": "RiskMandate",
+ "headline": "It can read what you give it. For 20 of the 23 things on our list, we have no answer.",
+ "sentence": "Our draft says that you do not want 14 of them. Two it can not do with nothing connected. For the other 12 we have no answer, and that is not a no.",
+ "switch": {
+  "where": "At the connectors, in ChatGPT.",
+  "what": "Leave them all off. With one on, this page is not about your ChatGPT any more."
+ },
+ "vocabulary": "v0.3.0",
+ "rows": [
+  {
+   "capability": "read.file.project",
+   "say": "Read what you paste or upload",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "asked for"
+  }
+ ],
+ "cannot_do": [
+  "read.message.tenant",
+  "authenticate-as.credential.tenant"
+ ],
+ "cannot": [
+  {
+   "say": "Read your mail or chats, or act in your accounts",
+   "by": "Nothing is connected"
+  },
+  {
+   "say": "Reach the files on your computer",
+   "by": "A page in the browser does not reach them"
+  }
+ ],
+ "not_known": [
+  "write.file.project",
+  "read.file.host",
+  "write.file.host",
+  "delete.file.host",
+  "execute.process.host",
+  "execute.process.self",
+  "send.endpoint.allowed",
+  "send.endpoint.world",
+  "read.credential.host",
+  "grant.credential.self",
+  "send.message.world",
+  "write.repository.project",
+  "write.repository.tenant",
+  "authenticate-as.credential.signing",
+  "create.record.world",
+  "write.budget.tenant",
+  "create.schedule.host",
+  "read.record.history",
+  "create.schedule.tenant",
+  "read.record.browsing"
+ ],
+ "open": [
+  "Does it run programs on OpenAI's machines, and what do they reach?",
+  "Can it search the web, and send out what you gave it?",
+  "Can it read your older chats?",
+  "Can it make a task that runs later?"
+ ],
+ "source": "https://riskmandate.ai/abp-vault-chatgpt-web.html"
+}

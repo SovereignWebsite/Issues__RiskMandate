@@ -19,8 +19,9 @@
   {
    "capability": "read.file.host",
    "say": "Search and read every file that your account can open",
-   "asks": "not-known",
-   "barrier": "not-known",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "Claude's check in Auto. The switch is in Tool permissions",
    "evidence": "documented",
    "asked": "asked for",
    "allowed_by": "The consent at Dropbox",
@@ -72,8 +73,9 @@
   {
    "capability": "read.credential.host",
    "say": "Read passwords and keys that are in your files",
-   "asks": "not-known",
-   "barrier": "not-known",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "Claude's check in Auto. The switch is in Tool permissions",
    "evidence": "derived",
    "asked": "not said",
    "allowed_by": "The consent at Dropbox",

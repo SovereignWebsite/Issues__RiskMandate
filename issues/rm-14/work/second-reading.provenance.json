@@ -1,0 +1,119 @@
+{
+ "v": 1,
+ "about": "Where every statement of second-reading.md comes from, and what was done, by whom and when. Lines are added to the log, and never changed or taken away. Times are UTC.",
+ "assessment": "second-reading.md",
+ "by": "cl-1.rm.picture@dinis",
+ "session": "https://claude.ai/code/session_018yvwtLhtsGpPjvxUUXek67",
+ "seen_in_the_product": null,
+ "first_reading_opened": "not before this file was pushed",
+ "sources": [
+  {
+   "id": "V1",
+   "maker": "Anthropic",
+   "address": "https://claude.com/docs/connectors/getting-started.md",
+   "read_at": "2026-12-30T12:59:55Z",
+   "page_says_updated": "not given",
+   "bytes": 10671,
+   "sha256_of_what_was_read": "c87972f7062d82d208b8b81021d3e8587d05987ea86b0f8dc7bf43481596482d"
+  },
+  {
+   "id": "V2",
+   "maker": "Anthropic",
+   "address": "https://claude.com/docs/connectors/google/gmail.md",
+   "read_at": "2026-12-30T12:59:55Z",
+   "page_says_updated": "not given",
+   "bytes": 6639,
+   "sha256_of_what_was_read": "061d13ef9549cddfcf2ca884b595b436debf5316b744b4e1d94ffca3362c3889"
+  },
+  {
+   "id": "V3",
+   "maker": "Anthropic",
+   "address": "https://claude.com/docs/cowork/safety.md",
+   "read_at": "2026-12-30T12:59:55Z",
+   "page_says_updated": "not given",
+   "bytes": 16031,
+   "sha256_of_what_was_read": "c337b54a34e6e8a3e1cc940b2d0c3fb5be1798dde7bf92f37838c76a0fab8bf8"
+  },
+  {
+   "id": "V4",
+   "maker": "Anthropic",
+   "address": "https://claude.com/docs/connectors/interactive",
+   "read_at": "2026-12-30T12:59:55Z",
+   "page_says_updated": "not given",
+   "bytes": 169807,
+   "sha256_of_what_was_read": "21e546d0272a1688127604735573fe63ddbcb32ccca6b8209e8a19042ecb7420"
+  },
+  {
+   "id": "V5",
+   "maker": "Anthropic",
+   "address": "https://claude.com/docs/cowork/overview.md",
+   "read_at": "2026-12-30T12:59:55Z",
+   "page_says_updated": "not given",
+   "bytes": 19608,
+   "sha256_of_what_was_read": "10fc4382e4c7d60a485e97a4f2c9ff38ded3ef368cbb40df31fba73fdca82f33"
+  },
+  {
+   "id": "V6",
+   "maker": "Anthropic",
+   "address": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
+   "read_at": "2026-12-30T12:59:55Z",
+   "page_says_updated": "not given",
+   "bytes": 280798,
+   "sha256_of_what_was_read": "c65e7c423b87bbd98fb027e03cebdd4c765dbd1664b02d80495111df10a69bf9"
+  },
+  {
+   "id": "V9",
+   "maker": "Anthropic",
+   "address": "https://claude.com/docs/cowork/scheduled-tasks.md",
+   "read_at": "2026-12-30T12:59:55Z",
+   "page_says_updated": "not given",
+   "bytes": 8439,
+   "sha256_of_what_was_read": "31e199a2e5d747de4b8d42c3286f42eda1a0f26cf9251a4a59726d857d107277"
+  },
+  {
+   "id": "V14",
+   "maker": "Anthropic",
+   "address": "https://claude.com/docs/connectors/google/drive.md",
+   "read_at": "2026-12-30T12:59:55Z",
+   "page_says_updated": "not given",
+   "bytes": 10683,
+   "sha256_of_what_was_read": "a31e1c1c9deb8345e907ffff12dec57bb96d72788597bed0b19cdbeed415cdc8"
+  },
+  {
+   "id": "V17",
+   "maker": "Anthropic",
+   "address": "https://claude.com/docs/connectors/github.md",
+   "read_at": "2026-12-30T13:00:04Z",
+   "page_says_updated": "not given",
+   "bytes": 8135,
+   "sha256_of_what_was_read": "d9e77eb588d0b8515445ff6a22cd259175973eee6b984e4b7a0125139af14e7a"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T13:00Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "read",
+   "result": "the policy at riskmandate.ai 0ca5891, method 0.5, the task, and the pages of Anthropic. Comments and pull request 77 not opened"
+  },
+  {
+   "at": "2026-12-30T13:00Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "checked",
+   "result": "22 quotations looked up in the saved pages and the policy by a program, 0 not found. picture-data.json checked with check-abp.mjs of rm-30"
+  },
+  {
+   "at": "2026-12-30T13:01Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "compared",
+   "result": "pull request 77 at a0af99e opened after my own reading was pushed (9314c52). comparison.md written. picture-data.json: no computer linked is named, and pages that others can open"
+  }
+ ],
+ "not_opened": [
+  {
+   "address": "https://claude.com/docs/connectors/how-claude-suggests.md",
+   "read_at": "2026-12-30T13:00:04Z",
+   "status": "404"
+  }
+ ]
+}
