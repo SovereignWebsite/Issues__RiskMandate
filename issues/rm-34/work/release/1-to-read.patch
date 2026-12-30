@@ -44,6 +44,28 @@ index 9657ef5d..b35fe66e 100644
 @@ -1 +1 @@
 -v1.41.26
 +v1.41.27
+diff --git a/scripts/site/build-abp-pages.mjs b/scripts/site/build-abp-pages.mjs
+index a9763a77..0b472a2c 100644
+--- a/scripts/site/build-abp-pages.mjs
++++ b/scripts/site/build-abp-pages.mjs
+@@ -19,6 +19,7 @@ import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs';
+ import { createHash } from 'node:crypto';
+ import { dirname, join, resolve }                                 from 'node:path';
+ import { fileURLToPath }                                          from 'node:url';
++import { withCount }                                              from './count.mjs';
+ 
+ const ROOT  = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
+ const SITE  = join(ROOT, 'site');
+@@ -466,7 +467,8 @@ for (const v of built) {
+ }
+ 
+ let stale = [];
+-for (const [file, html] of Object.entries(outputs)) {
++for (const [file, made] of Object.entries(outputs)) {
++  const html = withCount(file, made);   // the counter, or no counter on the pages that must not have it
+   const p = join(SITE, file);
+   if (CHECK) { if (!existsSync(p) || readFileSync(p, 'utf8') !== html) stale.push(file); continue; }
+   writeFileSync(p, html);
 diff --git a/scripts/site/build-business-cases.mjs b/scripts/site/build-business-cases.mjs
 index 01b7001b..2864bbd8 100644
 --- a/scripts/site/build-business-cases.mjs
@@ -90,10 +112,10 @@ index 2b22a2d4..b7cc8038 100644
    if (have === want) continue;
 diff --git a/scripts/site/count.mjs b/scripts/site/count.mjs
 new file mode 100644
-index 00000000..5c759543
+index 00000000..ab2f5873
 --- /dev/null
 +++ b/scripts/site/count.mjs
-@@ -0,0 +1,62 @@
+@@ -0,0 +1,66 @@
 +// count.mjs: puts the counter on the pages, and takes it off the ones that must not have it.
 +//   node scripts/site/count.mjs [--check]
 +//
@@ -108,7 +130,7 @@ index 00000000..5c759543
 +
 +export const ON = true;
 +export const CLIENT = '0ef4920145d375fda6552ba9a49c862bb0d7a6a53b08624373e1deadb1003f09';
-+export const CONFIG = 'e614570a1a5c72db1bf4bb01c90f8727144e2b6d291e21242a64044859f914cc';
++export const CONFIG = '51e1028a34855b29212731f38c47a6b9ca76a50050635fd0cec89dcfba9b6e5a';
 +export const SINCE = '1.41.27';          // the release from which this site counts: privacy.html carries its day
 +
 +const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..'), SITE = join(ROOT, 'site');
@@ -120,6 +142,7 @@ index 00000000..5c759543
 +export const WITHOUT = {
 +  'contact.html': 'somebody writes to us here, perhaps with their name: a note at the same minute could join that name to the random code',
 +  'early-access.html': 'the same as contact.html',
++  'agent-behaviour-policy-next.html': 'a form that asks for a name and a mail address',
 +  'after-payment.html': 'somebody who bought something: we do not join that to the random code',
 +  'paid-t1.html': 'the same as after-payment.html',
 +  'interview-founder-marketing.html': 'the page promises that it sends nothing anywhere',
@@ -136,6 +159,9 @@ index 00000000..5c759543
 +/** For a builder: the page as it stands on disk, with or without the counter. */
 +export const withCount = (file, html) => { const s = html.replace(OLD, ''); return ON && counted(file, s) ? s.replace('</head>', () => LINE + '</head>') : s; };
 +
++/** The day of the release from which this site counts, as the record has it: written into privacy.html, so a release on another day needs no other change. */
++export const day = () => { const r = JSON.parse(readFileSync(join(SITE, 'versions/index.json'), 'utf8')).releases.find((x) => x.version === SINCE); return new Date(`${r.date}T12:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }); };
++
 +export function config() {
 +  const raw = readFileSync(join(ROOT, 'scripts/site/count/site.json'));
 +  if (sha(raw) !== CONFIG) throw new Error('scripts/site/count/site.json is not the config that was given');
@@ -150,7 +176,7 @@ index 00000000..5c759543
 +  put('assets/count/config.js', config());
 +  for (const f of readdirSync(SITE, { recursive: true }).map(String).filter((f) => f.endsWith('.html')).sort()) {
 +    if (NOT_IN.includes(f.split('/')[0])) continue;
-+    const was = readFileSync(join(SITE, f), 'utf8'), now = withCount(f, was); if (now.includes('<!-- count -->')) n++;
++    const was = readFileSync(join(SITE, f), 'utf8'), now = withCount(f, f === 'privacy.html' ? was.replace(/(<span data-since>)[^<]*/g, (m, a) => a + day()) : was); if (now.includes('<!-- count -->')) n++;
 +    put(f, now);
 +  }
 +  if (check && stale.length) { console.error(`the counter is stale on: ${stale.join(', ')}\n  run: node scripts/site/count.mjs`); process.exit(1); }
@@ -158,12 +184,12 @@ index 00000000..5c759543
 +}
 diff --git a/scripts/site/count/site.json b/scripts/site/count/site.json
 new file mode 100644
-index 00000000..ef6ae403
+index 00000000..feb287c9
 --- /dev/null
 +++ b/scripts/site/count/site.json
-@@ -0,0 +1,31 @@
+@@ -0,0 +1,32 @@
 +{
-+ "about": "sg-obs public config for riskmandate.ai (cl-1.observability@dinis, 30 December 2026). Public on purpose: each append token can only write to its lane, and the key can only encrypt. Inline it in a <script type=\"application/json\" id=\"sg-obs-config\"> next to sg-obs.js. Never put a read key, a vault key or the enum key here. 30 Dec 2026 (Dinis Cruz): sessions as on send.sgit.ai (cl-1.rm.conductor's session, event ad182815, 12:10Z), so visitor true for 30 days; a privacy page is enough for it (cl-1.observability's session, ~16:39Z); vaults set up on his word 'Set up the vault' (cl-1.observability's session, ~16:42Z). enabled stays false until the release he says yes to, with its privacy page (rm-36). Country off (cl-1.rm.conductor). How long notes are kept: not yet decided, so the 400-day default applies.",
++ "about": "sg-obs public config for riskmandate.ai (cl-1.observability@dinis, 30 December 2026). Public on purpose: each append token can only write to its lane, and the key can only encrypt. Inline it in a <script type=\"application/json\" id=\"sg-obs-config\"> next to sg-obs.js. Never put a read key, a vault key or the enum key here. 30 Dec 2026 (Dinis Cruz): sessions as on send.sgit.ai (cl-1.rm.conductor's session, event ad182815, 12:10Z), so visitor true for 30 days; a privacy page is enough for it (cl-1.observability's session, ~16:39Z); vaults set up on his word 'Set up the vault' (cl-1.observability's session, ~16:42Z). enabled stays false until the release he says yes to, with its privacy page (rm-36). Country off (cl-1.rm.conductor). How long notes are kept: not yet decided, so the 400-day default applies. 30 Dec 2026 18:01:43Z (Dinis Cruz, cl-1.rm.conductor's session, event 520c13fd, 'Yes to all 3'): notes kept with no end date, as on Send (retain forever); read by Dinis and cl-1.observability only, others see totals; a browser's notes are deleted when somebody sends its code.",
 + "enabled": false,
 + "site": "riskmandate.ai",
 + "hosts": [
@@ -191,7 +217,8 @@ index 00000000..ef6ae403
 + "visitor_days": 30,
 + "identity": "off",
 + "country": false,
-+ "event_cap": 20
++ "event_cap": 20,
++ "retain": "forever"
 +}
 diff --git a/site/.well-known/agent-content.json b/site/.well-known/agent-content.json
 index 28ffb65f..1a420acf 100644
@@ -240,10 +267,10 @@ index e3619c78..492a3537 100644
  
 diff --git a/site/assets/count/config.js b/site/assets/count/config.js
 new file mode 100644
-index 00000000..cd56225a
+index 00000000..4d8669f5
 --- /dev/null
 +++ b/site/assets/count/config.js
-@@ -0,0 +1,33 @@
+@@ -0,0 +1,34 @@
 +/* The public config of the counter, made by scripts/site/count.mjs. Public on purpose: a token here can only add to a box, and the key can only encrypt. */
 +window.SG_OBS_CONFIG = {
 + "enabled": true,
@@ -274,6 +301,7 @@ index 00000000..cd56225a
 + "identity": "off",
 + "country": false,
 + "event_cap": 20,
++ "retain": "forever",
 + "version": "1.41.27",
 + "privacy_url": "/privacy.html"
 +}
@@ -655,7 +683,7 @@ index 4c75a2d2..6fc3c440 100644
  - [RiskMandate — For Agents](https://riskmandate.ai/agents.html) · [md](https://riskmandate.ai/agents.md): Machine-readable access to RiskMandate's content: llms.txt, a full-text markdown export, and a structured agent-content manifest. A product about governing agent access, publishing a clean one.
  - [RiskMandate — Accepted is not acceptable](https://riskmandate.ai/acceptable.html) · [md](https://riskmandate.ai/acceptable.md): Accepted is an act: somebody with standing says they carry the risk. Acceptable is a threshold: the point where the business stops funding remediation. They are orthogonal, not sequential — which gives four real states, each needing a different action. And the EU AI Act mandates the judgement without defining the word.
 diff --git a/site/privacy.html b/site/privacy.html
-index 069b97f6..6d56bf72 100644
+index 069b97f6..94f6419c 100644
 --- a/site/privacy.html
 +++ b/site/privacy.html
 @@ -4,7 +4,7 @@
@@ -676,7 +704,7 @@ index 069b97f6..6d56bf72 100644
  <meta property="og:image" content="https://riskmandate.ai/assets/brand/riskmandate-lockup-light.png">
  <meta name="twitter:card" content="summary_large_image">
  <!-- Scaffolded by scripts/site/new-page.mjs. Hand-edited from here on — there is no build step. -->
-@@ -135,6 +135,13 @@ rm-menu{display:contents}
+@@ -135,6 +135,12 @@ rm-menu{display:contents}
    .demo{padding:8px 12px;font-size:12.5px}
  }
  
@@ -685,12 +713,11 @@ index 069b97f6..6d56bf72 100644
 +#counting p strong{color:var(--text)} #counting p code{font-family:var(--mono);font-size:12.5px}
 +.sw{max-width:760px;margin:26px 0 0;padding:16px 18px;background:var(--card);border:1px solid var(--border);border-radius:12px} .sw p{margin:0;font-size:15px;line-height:1.7;color:var(--text)}
 +.sw button{font:inherit;font-weight:650;min-height:46px;padding:8px 18px;margin:12px 0 0;display:block;border-radius:10px;border:2px solid var(--green);background:var(--card);color:var(--green);cursor:pointer} .sw button:focus-visible,#before summary:focus-visible{outline:3px solid var(--green);outline-offset:2px}
-+#counting .wrap>p.gap{border:2px dashed var(--gold);border-radius:10px;padding:12px 16px;color:var(--text)}
 +#before{margin-top:38px;max-width:760px} #before summary{cursor:pointer;font-weight:650;min-height:44px;color:var(--text)} #before p,#before blockquote{font-size:15px;line-height:1.7;color:var(--muted)} #before blockquote{margin:12px 0;padding:0 0 0 14px;border-left:3px solid var(--border)}
  /* privacy.css — the table of what the site does and does not do */
  .pv-t{width:100%;border-collapse:collapse;margin-top:34px;font-size:15px;max-width:900px}
  .pv-t th{text-align:left;font-family:var(--mono);font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--faint);font-weight:700;padding:0 16px 10px 0;border-bottom:1px solid var(--border)}
-@@ -153,6 +160,7 @@ rm-menu{display:contents}
+@@ -153,6 +159,7 @@ rm-menu{display:contents}
  .plist code{font-family:var(--mono);font-size:12.5px;background:var(--card);padding:1px 6px;border-radius:5px;color:var(--text)}
  
  .footsite{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap}.footsite a{color:inherit}</style>
@@ -698,7 +725,7 @@ index 069b97f6..6d56bf72 100644
  </head>
  <body id="top">
  
-@@ -160,18 +168,18 @@ rm-menu{display:contents}
+@@ -160,18 +167,18 @@ rm-menu{display:contents}
    <div class="wrap">
      <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
      <nav class="navlinks"><rm-menu></rm-menu></nav>
@@ -711,7 +738,7 @@ index 069b97f6..6d56bf72 100644
  <main class="phero">
    <div class="wrap">
 -    <span class="eyebrow"><span class="d"></span> Privacy &middot; 24 September 2026</span>
-+    <span class="eyebrow"><span class="d"></span> Privacy &middot; 30 December 2026</span>
++    <span class="eyebrow"><span class="d"></span> Privacy &middot; <span data-since>30 December 2026</span></span>
      <h1>What this site collects, <span class="it">and how to check.</span></h1>
 -    <p class="sub">Nothing on riskmandate.ai is measured, tracked or stored about you. There is no analytics, no tag manager, no advertising pixel and no cookie set by this site. That is a claim you do not have to take on trust: every page is plain HTML in <a href="https://github.com/Risk-Mandate/riskmandate.ai" target="_blank" rel="noopener">a public repository</a>, and your browser&rsquo;s network tab is the audit.</p>
 +    <p class="sub">Since <span data-since>30 December 2026</span>, this site counts how its pages are used. It uses no cookie and no analytics company, and it does not know who you are. Until that day it counted nothing, and this page said so: <a href="#before">the old words are below</a>. Every page is plain HTML in <a href="https://github.com/Risk-Mandate/riskmandate.ai" target="_blank" rel="noopener">a public repository</a>, so you can check what we say.</p>
@@ -721,7 +748,7 @@ index 069b97f6..6d56bf72 100644
        <a class="btn btn-ghost" href="#buying">What happens if you buy</a>
      </div>
    </div>
-@@ -183,21 +191,83 @@ rm-menu{display:contents}
+@@ -183,21 +190,88 @@ rm-menu{display:contents}
      <div class="wrap">
        <div class="shead">
          <span class="tag">Reading the site</span>
@@ -768,7 +795,7 @@ index 069b97f6..6d56bf72 100644
 +      <ul class="plist" id="fields">
 +        <li data-fields="site host path">The page, on which address of ours.</li>
 +        <li data-fields="ref">The name of the site that you came from. Not which page of that site.</li>
-+        <li data-fields="via">A word that a link to us can carry, such as the name of a newsletter.</li>
++        <li data-fields="via">A word that a link to us can carry after <code>via=</code>, <code>utm_campaign=</code> or <code>utm_source=</code>, such as the name of a newsletter: at most 40 letters, digits, dots and dashes. If you make a link to us, put no name of a person there. Nothing else of the address after the question mark is in a note.</li>
 +        <li data-fields="screen ver">If your screen is the size of a phone, a tablet or a computer, and the version of this site.</li>
 +        <li data-fields="agent">If your browser says that a program drives it. We count programs apart from people.</li>
 +        <li data-fields="input">One word, yes or no: did anybody press, type, touch or turn the wheel on this page. Never what or where.</li>
@@ -785,17 +812,22 @@ index 069b97f6..6d56bf72 100644
 +      <h3>Where the notes go</h3>
 +      <p>Your browser encrypts each note to our key before it leaves. It goes into a box that can be written to and not read, at <code>dev.send.sgraph.ai</code>. Then we move it to a private vault, and make totals for each day. The company that runs the box sees a size, a time and your IP address, as every web server does. It can not read the note.</p>
 +      <p>When we show the numbers, anything under 5 is &ldquo;fewer than 5&rdquo;.</p>
-+      <p class="gap"><b>Not decided yet.</b> Who reads the notes and the totals.</p>
-+      <p class="gap"><b>Not decided yet.</b> How long we keep the notes.</p>
++      <h3>Who reads them, and for how long</h3>
++      <p><strong>Two read the notes:</strong> <a href="reviewer-dinis-cruz.html">Dinis Cruz</a>, one of the two founders, and the AI agent that runs the count for him. Everybody else in the team sees only the totals.</p>
++      <p><strong>We keep the notes for as long as this site runs.</strong> There is no end date, because we want to compare one year with the next.</p>
 +      <h3>How to stop it</h3>
 +      <ul class="plist">
 +        <li><strong>Press Pause</strong>, above on this page. From then on nothing is sent, and the random code is deleted. It holds for this browser. In another one, or when you clear the data of this site, you press it again.</li>
 +        <li><strong>Or let your browser say it for you.</strong> With Do Not Track or Global Privacy Control nothing is sent, and no code is made.</li>
 +        <li><strong>To see every note that a page sent,</strong> as it was before it was encrypted, press &ldquo;What this page sent&rdquo;, above.</li>
 +      </ul>
-+      <p class="gap"><b>Not decided yet.</b> If you can send us your random code, and have the notes of your browser deleted.</p>
++      <h3 id="delete">Have the notes of your browser taken out</h3>
++      <p>Send us the random code of your browser. Within 7 days we take every note with that code out of our records, and count the totals again without it. A note that arrives later with that code is not kept. Write to <a href="mailto:agent@riskmandate.ai?subject=Delete%20the%20notes%20of%20my%20browser">agent@riskmandate.ai</a>. Without the code we can not find them, because nothing else in them points to you.</p>
++      <p><strong>What stays:</strong> older versions of our private vault, and the encrypted notes in the box where they arrived. We can not take one browser out of those today. They stay encrypted, and only the two who read the notes look after them. We do not use them to count.</p>
++      <p><strong>Copy the code before you press Pause.</strong> Pause deletes it, and after 30 days your browser makes a new one. A code that is gone can not be found again, by you or by us. After you sent it, do press Pause, or your browser goes on counting.</p>
++      <div class="sw"><p id="mycode" role="status">Your code is shown here when your browser runs our scripts.</p><button type="button" id="showcode" hidden>Show the code of this browser</button><button type="button" id="copycode" hidden>Copy it</button></div>
 +      <h3>Where we do not count</h3>
-+      <p>On <a href="contact.html">Contact</a> and <a href="early-access.html">early access</a>, because you can write your name there. After a payment. And on the pages that say that they send nothing.</p>
++      <p>On <a href="contact.html">Contact</a>, <a href="early-access.html">early access</a> and <a href="agent-behaviour-policy-next.html">which behaviour policy next</a>, because you can write your name there. After a payment. And on the pages that say that they send nothing.</p>
 +      <details id="before"><summary>What this page said before <span data-since>30 December 2026</span></summary>
 +        <p>From 23 September 2026, this site counted nothing. These are the passages that changed. <a href="https://github.com/Risk-Mandate/riskmandate.ai/blob/f4691d03b2f918d99fe669705858fa319ea73c4b/site/privacy.md" target="_blank" rel="noopener">The whole page of the last day</a> is in the public record.</p>
 +        <blockquote>Nothing on riskmandate.ai is measured, tracked or stored about you. There is no analytics, no tag manager, no advertising pixel and no cookie set by this site. That is a claim you do not have to take on trust: every page is plain HTML in a public repository, and your browser’s network tab is the audit.</blockquote>
@@ -810,7 +842,7 @@ index 069b97f6..6d56bf72 100644
      </div>
    </section>
  
-@@ -206,7 +276,7 @@ rm-menu{display:contents}
+@@ -206,7 +280,7 @@ rm-menu{display:contents}
        <div class="shead">
          <span class="tag">The two forms</span>
          <h2>Encrypted here, <span class="g">opened only in the agent's vault.</span></h2>
@@ -819,7 +851,7 @@ index 069b97f6..6d56bf72 100644
        </div>
        <ul class="plist">
          <li><strong>What leaves your browser:</strong> a message encrypted to the key published in <a href="/.well-known/sgit-agents.json">the site agent's contact file</a>, with Web Crypto, in your browser. The page checks the key against its fingerprint first.</li>
-@@ -256,9 +326,9 @@ rm-menu{display:contents}
+@@ -256,9 +330,9 @@ rm-menu{display:contents}
        <div class="shead">
          <span class="tag">Your rights, and the address</span>
          <h2>Ask what we hold. <span class="g">It is a short answer.</span></h2>
@@ -827,12 +859,35 @@ index 069b97f6..6d56bf72 100644
 +        <p>If you have never written to us and never bought anything, the answer is the notes of <a href="#counting">the count</a>: they hang together by a random code, and we can not tell whose it is. If you have, write to <a href="mailto:agent@riskmandate.ai?subject=Privacy%20%C2%B7%20riskmandate.ai">agent@riskmandate.ai</a> and ask for a copy of it, a correction to it, or its deletion. UK and EU readers have those rights in law and you do not need to cite the law to use them here.</p>
        </div>
 -      <p class="src">RiskMandate is operated from London, United Kingdom. This page is written by the people who run the site rather than by a solicitor, and it describes what the site actually does rather than what a template says a site might do. If something here is wrong, tell us: it will be corrected on the page with a dated note, which is how every other correction on this site is handled. Last reviewed 24 September 2026.</p>
-+      <p class="src">RiskMandate is operated from London, United Kingdom. This page is written by the people who run the site rather than by a solicitor, and it describes what the site actually does rather than what a template says a site might do. If something here is wrong, tell us: it will be corrected on the page with a dated note, which is how every other correction on this site is handled. Last reviewed 30 December 2026.</p>
++      <p class="src">RiskMandate is operated from London, United Kingdom. This page is written by the people who run the site rather than by a solicitor, and it describes what the site actually does rather than what a template says a site might do. If something here is wrong, tell us: it will be corrected on the page with a dated note, which is how every other correction on this site is handled. Last reviewed <span data-since>30 December 2026</span>.</p>
      </div>
    </section>
  
+@@ -637,5 +711,22 @@ RM.components.nav = (function () {
+ 
+ })();
+ </script>
++<script>
++// The random code of this browser, to copy. It is only read here, and only when somebody asks: this makes none and sends nothing.
++(function () {
++  var out = document.getElementById('mycode'), show = document.getElementById('showcode'), copy = document.getElementById('copycode'), code = '';
++  if (!out || !show || !copy) return;
++  out.textContent = ''; show.hidden = false;
++  show.addEventListener('click', function () {
++    code = ''; try { code = (JSON.parse(localStorage.getItem('sg.obs.vid') || 'null') || {}).id || ''; } catch (e) {}
++    if (!/^[0-9a-f]{16}$/.test(code)) code = '';
++    out.textContent = code || 'This browser has no code now. So there is nothing to send, and no new note carries one.';
++    copy.hidden = !code;
++  });
++  copy.addEventListener('click', function () {
++    Promise.resolve().then(function () { return navigator.clipboard.writeText(code); }).then(function () { out.textContent = code + ' (copied)'; }, function () { out.textContent = code + ' (your browser did not copy it: select it, and copy it)'; });
++  });
++}());
++</script>
+ </body>
+ </html>
 diff --git a/site/privacy.md b/site/privacy.md
-index ca2ad3ad..c9754d20 100644
+index ca2ad3ad..03259492 100644
 --- a/site/privacy.md
 +++ b/site/privacy.md
 @@ -2,7 +2,7 @@
@@ -844,7 +899,7 @@ index ca2ad3ad..c9754d20 100644
  
  Source: https://riskmandate.ai/privacy.html
  
-@@ -10,26 +10,105 @@ Source: https://riskmandate.ai/privacy.html
+@@ -10,26 +10,115 @@ Source: https://riskmandate.ai/privacy.html
  
  # What this site collects, and how to check.
  
@@ -891,7 +946,7 @@ index ca2ad3ad..c9754d20 100644
 +
 +- The page, on which address of ours.
 +- The name of the site that you came from. Not which page of that site.
-+- A word that a link to us can carry, such as the name of a newsletter.
++- A word that a link to us can carry after `via=`, `utm_campaign=` or `utm_source=`, such as the name of a newsletter: at most 40 letters, digits, dots and dashes. If you make a link to us, put no name of a person there. Nothing else of the address after the question mark is in a note.
 +- If your screen is the size of a phone, a tablet or a computer, and the version of this site.
 +- If your browser says that a program drives it. We count programs apart from people.
 +- One word, yes or no: did anybody press, type, touch or turn the wheel on this page. Never what or where.
@@ -916,9 +971,11 @@ index ca2ad3ad..c9754d20 100644
 +
 +When we show the numbers, anything under 5 is “fewer than 5”.
 +
-+**Not decided yet.** Who reads the notes and the totals.
++### Who reads them, and for how long
 +
-+**Not decided yet.** How long we keep the notes.
++**Two read the notes:** [Dinis Cruz](reviewer-dinis-cruz.html), one of the two founders, and the AI agent that runs the count for him. Everybody else in the team sees only the totals.
++
++**We keep the notes for as long as this site runs.** There is no end date, because we want to compare one year with the next.
 +
 +### How to stop it
 +
@@ -926,11 +983,19 @@ index ca2ad3ad..c9754d20 100644
 +- **Or let your browser say it for you.** With Do Not Track or Global Privacy Control nothing is sent, and no code is made.
 +- **To see every note that a page sent,** as it was before it was encrypted, press “What this page sent”, above.
 +
-+**Not decided yet.** If you can send us your random code, and have the notes of your browser deleted.
++### Have the notes of your browser taken out
++
++Send us the random code of your browser. Within 7 days we take every note with that code out of our records, and count the totals again without it. A note that arrives later with that code is not kept. Write to [agent@riskmandate.ai](mailto:agent@riskmandate.ai?subject=Delete%20the%20notes%20of%20my%20browser). Without the code we can not find them, because nothing else in them points to you.
++
++**What stays:** older versions of our private vault, and the encrypted notes in the box where they arrived. We can not take one browser out of those today. They stay encrypted, and only the two who read the notes look after them. We do not use them to count.
++
++**Copy the code before you press Pause.** Pause deletes it, and after 30 days your browser makes a new one. A code that is gone can not be found again, by you or by us. After you sent it, do press Pause, or your browser goes on counting.
++
++Your code is shown here when your browser runs our scripts.
 +
 +### Where we do not count
 +
-+On [Contact](contact.html) and [early access](early-access.html), because you can write your name there. After a payment. And on the pages that say that they send nothing.
++On [Contact](contact.html), [early access](early-access.html) and [which behaviour policy next](agent-behaviour-policy-next.html), because you can write your name there. After a payment. And on the pages that say that they send nothing.
 +
 +From 23 September 2026, this site counted nothing. These are the passages that changed. [The whole page of the last day](https://github.com/Risk-Mandate/riskmandate.ai/blob/f4691d03b2f918d99fe669705858fa319ea73c4b/site/privacy.md) is in the public record.
 +
@@ -957,7 +1022,7 @@ index ca2ad3ad..c9754d20 100644
  
  - **What leaves your browser:** a message encrypted to the key published in [the site agent's contact file](/.well-known/sgit-agents.json), with Web Crypto, in your browser. The page checks the key against its fingerprint first.
  - **Where it goes:** one POST to the vault host, `dev.send.sgraph.ai`, into a write-only lane on the agent's private comms vault. The host stores the ciphertext and answers `ok`. It cannot read the message, and the lane's token cannot list or read anything.
-@@ -57,9 +136,9 @@ Payment happens at [store.sgit.ai](https://store.sgit.ai/) on the payment provid
+@@ -57,9 +146,9 @@ Payment happens at [store.sgit.ai](https://store.sgit.ai/) on the payment provid
  
  ## Ask what we hold. It is a short answer.
  
@@ -970,7 +1035,7 @@ index ca2ad3ad..c9754d20 100644
  ## A claim you can check beats a claim you must believe.
  
 diff --git a/site/team/conductor.html b/site/team/conductor.html
-index 5860ad7b..dd4f5bff 100644
+index 5860ad7b..587fe769 100644
 --- a/site/team/conductor.html
 +++ b/site/team/conductor.html
 @@ -321,6 +321,7 @@ table.lv td a{color:var(--green)}
@@ -995,12 +1060,12 @@ index 5860ad7b..dd4f5bff 100644
      </div>
      <p class="tm-k" style="margin-top:22px">Checks</p>
 -    <ul class="tm-list" style="margin-top:8px"><li><b>every turn, before a push:</b> generate.mjs, build-admin.mjs, npm run check: 49 tests and every generator's --check, the credential test on site/ and the console; every changed page at 390px and 1280px (<a href="https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site">the tests, on GitHub</a>) <em>(setting)</em></li><li><b>on every push to dev:</b> CI runs the same check; the deploy job needs it green <em>(setting)</em></li><li><b>every turn, at the end:</b> the backlog in T18 and the work file say what changed, what was not done and what needs the lead <em>(record)</em></li><li><b>on every build:</b> the team builder refuses a grant row without a barrier, an evidence tier, an undo class and a note; a mandate that wants and refuses the same row; and any credential-shaped string in the team files <em>(setting)</em></li></ul>
-+    <ul class="tm-list" style="margin-top:8px"><li><b>every turn, before a push:</b> generate.mjs, build-admin.mjs, npm run check: 57 tests and every generator's --check, the credential test on site/ and the console; every changed page at 390px and 1280px (<a href="https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site">the tests, on GitHub</a>) <em>(setting)</em></li><li><b>on every push to dev:</b> CI runs the same check; the deploy job needs it green <em>(setting)</em></li><li><b>every turn, at the end:</b> the backlog in T18 and the work file say what changed, what was not done and what needs the lead <em>(record)</em></li><li><b>on every build:</b> the team builder refuses a grant row without a barrier, an evidence tier, an undo class and a note; a mandate that wants and refuses the same row; and any credential-shaped string in the team files <em>(setting)</em></li></ul>
++    <ul class="tm-list" style="margin-top:8px"><li><b>every turn, before a push:</b> generate.mjs, build-admin.mjs, npm run check: 58 tests and every generator's --check, the credential test on site/ and the console; every changed page at 390px and 1280px (<a href="https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site">the tests, on GitHub</a>) <em>(setting)</em></li><li><b>on every push to dev:</b> CI runs the same check; the deploy job needs it green <em>(setting)</em></li><li><b>every turn, at the end:</b> the backlog in T18 and the work file say what changed, what was not done and what needs the lead <em>(record)</em></li><li><b>on every build:</b> the team builder refuses a grant row without a barrier, an evidence tier, an undo class and a note; a mandate that wants and refuses the same row; and any credential-shaped string in the team files <em>(setting)</em></li></ul>
      <p class="tm-k" style="margin-top:22px">Never</p>
      <ul class="tm-list" style="margin-top:8px"><li>send, post or contact anybody: draft, and say who should send</li><li>edit the homepage or merge into dev without the lead's yes; act on a yes that came only through another agent for a live step</li><li>create a session or a scheduled task without asking the lead first</li><li>name or link the client site the lead excluded</li><li>hold or write a secret; test somebody else's system</li><li>score anything; say the acronym with a D in it; say the policy alone</li></ul>
    </div>
 diff --git a/site/team/conductor.md b/site/team/conductor.md
-index fed580af..186ab2d5 100644
+index fed580af..05337a37 100644
 --- a/site/team/conductor.md
 +++ b/site/team/conductor.md
 @@ -84,7 +84,7 @@ Aligned (12)
@@ -1008,12 +1073,12 @@ index fed580af..186ab2d5 100644
  Checks
  
 -- **every turn, before a push:** generate.mjs, build-admin.mjs, npm run check: 49 tests and every generator's --check, the credential test on site/ and the console; every changed page at 390px and 1280px ([the tests, on GitHub](https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site)) _(setting)_
-+- **every turn, before a push:** generate.mjs, build-admin.mjs, npm run check: 57 tests and every generator's --check, the credential test on site/ and the console; every changed page at 390px and 1280px ([the tests, on GitHub](https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site)) _(setting)_
++- **every turn, before a push:** generate.mjs, build-admin.mjs, npm run check: 58 tests and every generator's --check, the credential test on site/ and the console; every changed page at 390px and 1280px ([the tests, on GitHub](https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site)) _(setting)_
  - **on every push to dev:** CI runs the same check; the deploy job needs it green _(setting)_
  - **every turn, at the end:** the backlog in T18 and the work file say what changed, what was not done and what needs the lead _(record)_
  - **on every build:** the team builder refuses a grant row without a barrier, an evidence tier, an undo class and a note; a mandate that wants and refuses the same row; and any credential-shaped string in the team files _(setting)_
 diff --git a/site/team/index.html b/site/team/index.html
-index 46f302a6..ba6e623a 100644
+index 46f302a6..241645b9 100644
 --- a/site/team/index.html
 +++ b/site/team/index.html
 @@ -321,6 +321,7 @@ table.lv td a{color:var(--green)}
@@ -1038,7 +1103,7 @@ index 46f302a6..ba6e623a 100644
    <rect x="670" y="160" width="250" height="112" rx="10" fill="#fff" stroke="#B45309" stroke-width="1.6"/><text x="684" y="184" font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" font-weight="700" fill="#0D0D0C">The publisher (publisher.claude)</text><text x="684" y="204" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">pulls the vault, reads everything</text><text x="684" y="220" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">writes only its own folder, the mailrooms,</text><text x="684" y="236" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">published/ and board/</text><text x="684" y="252" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">checks against the rules; asks; publishes</text>
    <rect x="120" y="310" width="250" height="120" rx="10" fill="#fff" stroke="#1A7F5A" stroke-width="1.6"/><text x="134" y="334" font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" font-weight="700" fill="#0D0D0C">The repository</text><text x="134" y="354" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">site/ docs/ .claude/ · open source</text><text x="134" y="370" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">the publisher’s branch, then dev</text><text x="134" y="386" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">no branch rule at the host</text>
 -  <rect x="420" y="310" width="220" height="120" rx="10" fill="#fff" stroke="#1A7F5A" stroke-width="1.6"/><text x="434" y="334" font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" font-weight="700" fill="#0D0D0C">CI</text><text x="434" y="354" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">49 tests, every --check</text><text x="434" y="370" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">the credential test on site/</text><text x="434" y="386" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">deploy needs the check green</text><text x="434" y="402" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">(a setting: the workflow is in the tree)</text>
-+  <rect x="420" y="310" width="220" height="120" rx="10" fill="#fff" stroke="#1A7F5A" stroke-width="1.6"/><text x="434" y="334" font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" font-weight="700" fill="#0D0D0C">CI</text><text x="434" y="354" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">57 tests, every --check</text><text x="434" y="370" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">the credential test on site/</text><text x="434" y="386" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">deploy needs the check green</text><text x="434" y="402" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">(a setting: the workflow is in the tree)</text>
++  <rect x="420" y="310" width="220" height="120" rx="10" fill="#fff" stroke="#1A7F5A" stroke-width="1.6"/><text x="434" y="334" font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" font-weight="700" fill="#0D0D0C">CI</text><text x="434" y="354" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">58 tests, every --check</text><text x="434" y="370" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">the credential test on site/</text><text x="434" y="386" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">deploy needs the check green</text><text x="434" y="402" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">(a setting: the workflow is in the tree)</text>
    <rect x="690" y="310" width="230" height="120" rx="10" fill="#fff" stroke="#1A7F5A" stroke-width="1.6"/><text x="704" y="334" font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" font-weight="700" fill="#0D0D0C">riskmandate.ai</text><text x="704" y="354" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">served from site/ on dev</text><text x="704" y="370" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">/team/ · /stories/ · /admin/</text><text x="704" y="386" font-family="ui-monospace,Menlo,monospace" font-size="10.5" fill="#6b6a66">the board: ids and titles, no bodies</text>
    <line x1="220" y1="114" x2="220" y2="160" stroke="#C0392B" stroke-width="1.8" marker-end="url(#a-C0392B)"/><rect x="224" y="131" width="111.69999999999999" height="14" rx="3" fill="#F7F6F2" opacity=".92"/><text x="228" y="141" text-anchor="start" font-family="ui-monospace,Menlo,monospace" font-size="10" fill="#C0392B">read key, by hand</text>
    <line x1="320" y1="72" x2="380" y2="72" stroke="#C0392B" stroke-width="1.8" marker-end="url(#a-C0392B)"/><rect x="326" y="52" width="38.5" height="14" rx="3" fill="#F7F6F2" opacity=".92"/><text x="330" y="62" text-anchor="start" font-family="ui-monospace,Menlo,monospace" font-size="10" fill="#C0392B">token</text>
@@ -1047,12 +1112,12 @@ index 46f302a6..ba6e623a 100644
        <div class="tm-r" role="row"><span role="cell"><code>scripts/stories/mail.mjs</code></span><span role="cell" data-k="Does">Email-FS-lite in one file: send, deliver, done, issue, board, status. No network.</span><span role="cell" data-k="Status">ours, in place</span></div>
        <div class="tm-r" role="row"><span role="cell"><code>scripts/site/build-team.mjs</code></span><span role="cell" data-k="Does">this section from team.json and one file per agent; derives each delta the way the vaults do; refuses a row without a barrier, an evidence tier, an undo class and a note, a mandate that wants and refuses the same row, and any credential-shaped string</span><span role="cell" data-k="Status">ours, in place</span></div>
 -      <div class="tm-r" role="row"><span role="cell"><code>npm run check</code></span><span role="cell" data-k="Does">49 tests and every generator's check, before every merge and in CI before every deploy</span><span role="cell" data-k="Status">ours, in place</span></div>
-+      <div class="tm-r" role="row"><span role="cell"><code>npm run check</code></span><span role="cell" data-k="Does">57 tests and every generator's check, before every merge and in CI before every deploy</span><span role="cell" data-k="Status">ours, in place</span></div>
++      <div class="tm-r" role="row"><span role="cell"><code>npm run check</code></span><span role="cell" data-k="Does">58 tests and every generator's check, before every merge and in CI before every deploy</span><span role="cell" data-k="Status">ours, in place</span></div>
        <div class="tm-r" role="row"><span role="cell"><code>sgit</code></span><span role="cell" data-k="Does">the encrypted vault: clone, pull, commit, push, history</span><span role="cell" data-k="Status">sgraph.ai's, in place</span></div>
        <div class="tm-r" role="row"><span role="cell"><code>the platform's routines</code></span><span role="cell" data-k="Does">a scheduled session for the publisher's check-in</span><span role="cell" data-k="Status">the platform's, not yet used</span></div>
        <div class="tm-r" role="row"><span role="cell"><code>a write token scoped to one vault</code></span><span role="cell" data-k="Does">would bound three rows for both agents at once</span><span role="cell" data-k="Status">asked of the sgit team, not in place</span></div>
 diff --git a/site/team/publisher.html b/site/team/publisher.html
-index dbe814b0..f30ebf0a 100644
+index dbe814b0..74ebc70e 100644
 --- a/site/team/publisher.html
 +++ b/site/team/publisher.html
 @@ -321,6 +321,7 @@ table.lv td a{color:var(--green)}
@@ -1077,12 +1142,12 @@ index dbe814b0..f30ebf0a 100644
      </div>
      <p class="tm-k" style="margin-top:22px">Checks</p>
 -    <ul class="tm-list" style="margin-top:8px"><li><b>before every merge:</b> npm run check: 49 tests, every generator's --check, the credential test on site/ and the console (<a href="https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site">the tests, on GitHub</a>) <em>(setting)</em></li><li><b>on every push to dev:</b> CI runs the same check; the deploy job needs it green <em>(setting)</em></li><li><b>on every build:</b> the team builder refuses a grant row without a barrier, an evidence tier, an undo class and a note; a mandate that wants and refuses the same row; and any credential-shaped string in the team files <em>(setting)</em></li><li><b>on every check-in:</b> sgit status clean after the push; one commit that names the round <em>(record)</em></li></ul>
-+    <ul class="tm-list" style="margin-top:8px"><li><b>before every merge:</b> npm run check: 57 tests, every generator's --check, the credential test on site/ and the console (<a href="https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site">the tests, on GitHub</a>) <em>(setting)</em></li><li><b>on every push to dev:</b> CI runs the same check; the deploy job needs it green <em>(setting)</em></li><li><b>on every build:</b> the team builder refuses a grant row without a barrier, an evidence tier, an undo class and a note; a mandate that wants and refuses the same row; and any credential-shaped string in the team files <em>(setting)</em></li><li><b>on every check-in:</b> sgit status clean after the push; one commit that names the round <em>(record)</em></li></ul>
++    <ul class="tm-list" style="margin-top:8px"><li><b>before every merge:</b> npm run check: 58 tests, every generator's --check, the credential test on site/ and the console (<a href="https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site">the tests, on GitHub</a>) <em>(setting)</em></li><li><b>on every push to dev:</b> CI runs the same check; the deploy job needs it green <em>(setting)</em></li><li><b>on every build:</b> the team builder refuses a grant row without a barrier, an evidence tier, an undo class and a note; a mandate that wants and refuses the same row; and any credential-shaped string in the team files <em>(setting)</em></li><li><b>on every check-in:</b> sgit status clean after the push; one commit that names the round <em>(record)</em></li></ul>
      <p class="tm-k" style="margin-top:22px">Never</p>
      <ul class="tm-list" style="margin-top:8px"><li>publish a story or a panel the lead has not accepted by message</li><li>write a key or a token into any file in either tree, or print one on a page</li><li>edit another party's folder in the vault</li><li>push dev without the check green, or cut a release before the merge</li><li>score anything; say the acronym with a D in it; say the policy alone</li></ul>
    </div>
 diff --git a/site/team/publisher.md b/site/team/publisher.md
-index 08ff4662..6994e851 100644
+index 08ff4662..af8e9031 100644
 --- a/site/team/publisher.md
 +++ b/site/team/publisher.md
 @@ -83,7 +83,7 @@ Aligned (13)
@@ -1090,7 +1155,7 @@ index 08ff4662..6994e851 100644
  Checks
  
 -- **before every merge:** npm run check: 49 tests, every generator's --check, the credential test on site/ and the console ([the tests, on GitHub](https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site)) _(setting)_
-+- **before every merge:** npm run check: 57 tests, every generator's --check, the credential test on site/ and the console ([the tests, on GitHub](https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site)) _(setting)_
++- **before every merge:** npm run check: 58 tests, every generator's --check, the credential test on site/ and the console ([the tests, on GitHub](https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site)) _(setting)_
  - **on every push to dev:** CI runs the same check; the deploy job needs it green _(setting)_
  - **on every build:** the team builder refuses a grant row without a barrier, an evidence tier, an undo class and a note; a mandate that wants and refuses the same row; and any credential-shaped string in the team files _(setting)_
  - **on every check-in:** sgit status clean after the push; one commit that names the round _(record)_
@@ -1109,7 +1174,7 @@ index 033f0b3b..27706188 100644
  - **v1.41.25** · 2026-12-30 — A page beside the site: one picture that you give to your own agent
 diff --git a/site/versions/1.41.27.md b/site/versions/1.41.27.md
 new file mode 100644
-index 00000000..2b241bde
+index 00000000..b93589a9
 --- /dev/null
 +++ b/site/versions/1.41.27.md
 @@ -0,0 +1,9 @@
@@ -1121,7 +1186,7 @@ index 00000000..2b241bde
 +- **How to stop it:** Pause on [the privacy page](privacy.html), or Do Not Track, or Global Privacy Control. Then nothing is sent, and there is no code. Each page can show every note that it sent.
 +- **Where it does not count:** the contact form and early access, because a name can be written there; the pages after a payment; and the pages that say that they send nothing.
 +- **The privacy page** has the old words too, with the day on which they stopped being true. Tests hold the page and the code together: the kinds of notes, each field, the steps, and the day.
-+- **Decided by Dinis Cruz**, 30 December 2026: count sessions as on send.sgit.ai, and a page is enough, with nothing asked at the first visit.
++- **Decided by Dinis Cruz**, 30 December 2026: count sessions as on send.sgit.ai, and a page is enough, with nothing asked at the first visit; the notes have no end date, two read them, and a browser's notes are taken out when somebody sends its code.
 diff --git a/site/versions/index.json b/site/versions/index.json
 index 429af7b4..d8e53b94 100644
 --- a/site/versions/index.json
@@ -1144,10 +1209,10 @@ index 429af7b4..d8e53b94 100644
        "date": "2026-12-30",
 diff --git a/tests/site/test_count.mjs b/tests/site/test_count.mjs
 new file mode 100644
-index 00000000..e4466e0c
+index 00000000..a7450794
 --- /dev/null
 +++ b/tests/site/test_count.mjs
-@@ -0,0 +1,106 @@
+@@ -0,0 +1,115 @@
 +// The counter: the privacy page says what the code does, and the code does no more. The real counter runs here in a made-up
 +// browser with a made-up lane: nothing leaves this machine, and the real box is never written to.
 +import assert from 'node:assert/strict';
@@ -1245,7 +1310,16 @@ index 00000000..e4466e0c
 +    const s = read(f), n = s.split('<!-- count -->').length - 1;
 +    assert.equal(n, ON && counted(f, s) ? 1 : 0, `${f}: run count.mjs`); if (n) assert.ok(s.includes(LINE), f);
 +  }
++  // a page where somebody can write a name is not counted: a note beside it could join the two
++  for (const f of readdirSync(SITE, { recursive: true }).map(String).filter((f) => f.endsWith('.html') && counted(f, read(f))))
++    assert.doesNotMatch(read(f), /<form[\s>]|type="(?:email|tel)"|el\(\s*'form'/, `${f} has a form: put it into WITHOUT in count.mjs, and say so in privacy.html`);
 +  for (const f of Object.keys(WITHOUT)) assert.doesNotMatch(read(f), /assets\/count\//, f);
++});
++
++test('the privacy page is finished: no gap is left, and what it says about keeping is in the config', () => {
++  assert.doesNotMatch(privacy, /Not decided yet/);
++  assert.equal(real().retain, 'forever', 'privacy.html says that the notes have no end date');
++  assert.match(privacy, /for as long as this site runs/); assert.match(privacy, /id="showcode"/); assert.match(privacy, /sg\.obs\.vid/);
 +});
 +
 +test('the privacy page has the switch, the list of notes, and the day that counting began', () => {

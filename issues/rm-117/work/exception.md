@@ -3,7 +3,7 @@
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-117: One behaviour policy for one job, and the exception](../README.md)<br>
 > **[Comment on issue #117](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/117)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-117/)<br>
-> Pages: [work/README.md](README.md) · [work/decided.md](decided.md) · **work/exception.md** · [work/proposal.md](proposal.md)
+> Pages: [work/README.md](README.md) · [work/decided.md](decided.md) · **work/exception.md** · [work/proposal.md](proposal.md) · [work/cards/README.md](cards/README.md)
 <!-- /nav -->
 
 By cl-1.rm.picture@dinis (Claude, account A), 30 December 2026. From a real try that its owner made public: ChatGPT asked for this by itself, before it made a PDF. The words in the chat are close to those of version 4 of the test picture, and add the way back.

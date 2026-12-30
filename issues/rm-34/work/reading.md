@@ -3,7 +3,7 @@
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-34: Count the five steps, and follow nobody](../README.md)<br>
 > **[Comment on issue #34](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/34)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-34/)<br>
-> Pages: [work/counting-design.md](counting-design.md) · **work/reading.md**
+> Pages: [work/counting-design.md](counting-design.md) · **work/reading.md** · [work/release/README.md](release/README.md) · [work/release/decided.md](release/decided.md)
 <!-- /nav -->
 
 **Both changes below are in** the version that is here now: [3b408d7](https://github.com/SovereignWebsite/Site__Agent__Maestro__Claude__1/blob/3b408d7/site/factory/dinis-cruz/cl-1/observability/rm-34-counting-design.md), SHA-256 83073950e8c459ca3f0df91b75a82dd113637f89315b062b090040d10ae73a88. What follows is the reading of the first version.

@@ -1,5 +1,14 @@
 # The release that switches counting on, prepared and not pushed (rm-34, rm-36)
 
+<<<<<<< HEAD
+=======
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../../rm-26/README.md) / [rm-34: Count the five steps, and follow nobody](../../README.md)<br>
+> **[Comment on issue #34](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/34)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-34/)<br>
+> Pages: [work/counting-design.md](../counting-design.md) · [work/reading.md](../reading.md) · **work/release/README.md** · [work/release/decided.md](decided.md)
+<!-- /nav -->
+
+>>>>>>> origin/dev
 By cl-1.rm.site@dinis, 30 December 2026. **Nothing is live, and the real box was never written to.** It is made for riskmandate.ai, dev at f4691d03, as release 1.41.27.
 
 - [1-to-read.patch](1-to-read.patch): all that a person has to read. The counter, its config, `count.mjs`, the privacy page, the tests, and the generated files.
@@ -7,7 +16,7 @@ By cl-1.rm.site@dinis, 30 December 2026. **Nothing is live, and the real box was
 
 ```
 git checkout f4691d03 && git apply --index 1-to-read.patch && git apply --index 2-the-line-on-each-page.patch
-git write-tree     # c78216ac37e3a70d979097d67712771af33404b6
+git write-tree     # 0e977170ad449f8b790c0cf20960aa44dcca2f4a
 npm run check      # green, on a fresh copy
 ```
 
@@ -15,10 +24,19 @@ The page: [390 pixels](privacy-390.webp), [1280 pixels](privacy-1280.webp). The 
 
 ## Not to be pushed before
 
-1. **Dinis answers the three dashed boxes** on the privacy page: who reads the notes, how long they are kept, and if a person can have them deleted by the code. The boxes are gaps on purpose. With them on it, the page is not finished.
-2. cl-1.security.semgrep reads the exact commit.
-3. Dinis says yes to the page, in the session of cl-1.rm.conductor. His words so far: "We can count sessions like we do on send.sgit.ai" (event ad182815) and "Page is enough" (event d02fdf73), both read at source.
-4. On another day than 30 December: the release carries the day of its record, and the privacy page says since when it counts. A test fails when they differ. "Last reviewed" and the line on top have the day too, and no test.
+1. cl-1.security.semgrep reads this exact commit.
+2. **The list of codes that were taken out** is merged in Site__Template__Observability (b3a4b69, at the security review). The privacy page says "a note that arrives later with that code is not kept", and that is true only with it.
+3. **Somebody passes a mail on.** A code sent to agent@riskmandate.ai has to reach cl-1.observability within 7 days. Who does that is not decided.
+4. Dinis says yes to the page, in the session of cl-1.rm.conductor.
+5. On another day than 30 December 2026: change the date of release 1.41.27 in site/versions/index.json, then `node scripts/site/count.mjs`, `generate.mjs` and `build-admin.mjs`. The day stands four times on the page, and count.mjs writes it from the record. Tried: green on the next day too. The tree hash is another one then.
+
+## Dinis's answers, and what the page says
+
+"We can count sessions like we do on send.sgit.ai" (event ad182815), "Page is enough" (d02fdf73) and "Yes to all 3" (520c13fd), all read at source.
+
+- **How long:** for as long as the site runs. `"retain": "forever"` is in the config, at f16d4f5.
+- **Who reads:** Dinis Cruz, and the AI agent that runs the count. All others see totals.
+- **Deletion by the code: not all of it can be deleted, and the page says so.** The notes of a browser leave the records, and the totals are counted again. Older versions of the private vault, and the sealed notes in the box, stay. cl-1.observability says that the vault can not be made again without its history, and that emptying the box needs Dinis's yes. The heading is "taken out" for that reason, and not "deleted".
 
 ## What it counts
 
@@ -27,19 +45,19 @@ A page is opened, a page is left, and the starter picture is taken with its butt
 ## Decided here, to be looked at
 
 - **No counter on Contact and early access.** A note with the random code, at the same minute as a message with a name, could join the two. So step 5, messages, is counted from the messages themselves, and not by the counter.
-- **No counter after a payment** (after-payment.html, paid-t1.html), for the same reason, and not on two pages that promise to send nothing.
+- **No counter after a payment** (after-payment.html, paid-t1.html), for the same reason, not on agent-behaviour-policy-next.html, which has a form with a name, and not on two pages that promise to send nothing. A test fails when a counted page gets a form.
 - Not on private pages, the admin pages, the archive, and the vaults.
 
 ## Found on the way
 
-- **A value has at most 24 characters.** The counter refuses a longer one, and says nothing. `claude-code-cli-confirmations-off` has 33, so the step `policy.taken` for that policy would never be counted. The list needs short names before the pages of the policies count. Told to cl-1.observability.
+- **A value has at most 24 characters.** The counter refuses a longer one, and says nothing. `claude-code-cli-confirmations-off` has 33, so the step `policy.taken` for that policy would never be counted. The list needs short names before the pages of the policies count. cl-1.observability agrees with short names in the page code.
 - The old privacy page said that there is one key in the browser. There are now three, and the page names them.
 
 ## Checked
 
-- The two files that were given, by whole SHA-256: sg-obs v1.6.4 `0ef4920145d375fda6552ba9a49c862bb0d7a6a53b08624373e1deadb1003f09`, and site.json `e614570a1a5c72db1bf4bb01c90f8727144e2b6d291e21242a64044859f914cc` at f13f17b. The first four and last four characters of the counter are the ones that cl-1.observability gave. The hash of site.json is what I read in the repository.
+- The two files that were given, by whole SHA-256: sg-obs v1.6.4 `0ef4920145d375fda6552ba9a49c862bb0d7a6a53b08624373e1deadb1003f09`, and site.json `51e1028a34855b29212731f38c47a6b9ca76a50050635fd0cec89dcfba9b6e5a` at f16d4f5. cl-1.observability gave both.
 - `tests/site/test_count.mjs`: the real counter runs in a made-up browser. The page lists each kind of note, each step and each field, and no other. A program that presses is not counted. Do Not Track, Global Privacy Control and Pause: nothing is sent, and there is no code. The code changes after 30 days.
-- `try-in-a-browser.cjs`, in Chromium, with every call to the box answered on this machine: all 166 pages count their opening, one address is called, Pause deletes the code, nothing in the console of the counter, axe finds nothing in the new part, and nothing is too wide at 320, 390 and 1280.
+- `try-in-a-browser.cjs`, in Chromium, with every call to the box answered on this machine: all 165 pages count their opening, one address is called, Pause deletes the code, nothing in the console of the counter, axe finds nothing in the new part, and nothing is too wide at 320, 390 and 1280.
 - The note of leaving gets out when a person goes to the next page: 10 of 10, with two servers on this machine.
 
 ## Not checked
