@@ -1,0 +1,178 @@
+{
+ "v": 1,
+ "about": "Where every statement of second-reading.md comes from, and what was done, by whom and when. Lines are added to the log, and never changed or taken away. Times are UTC.",
+ "assessment": "second-reading.md",
+ "by": "cl-1.rm.picture@dinis",
+ "session": "https://claude.ai/code/session_018yvwtLhtsGpPjvxUUXek67",
+ "seen_in_the_product": null,
+ "first_reading_opened": "not before this file was pushed",
+ "sources": [
+  {
+   "id": "W1",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+   "read_at": "2026-12-30T12:31:18Z",
+   "page_says_updated": "2026-12-18",
+   "bytes": 254149,
+   "sha256_of_what_was_read": "16df3d72faa778d6e87025dd6bb9bc02243e1fc5aea3f503b8dd978fb23aecff"
+  },
+  {
+   "id": "W2",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server",
+   "read_at": "2026-12-30T12:31:18Z",
+   "page_says_updated": "2026-12-18",
+   "bytes": 200984,
+   "sha256_of_what_was_read": "b3631303734da381ff76ca0fd701ae6deed937dbd1fafa605a378df6d76dc2d2"
+  },
+  {
+   "id": "W5",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp",
+   "read_at": "2026-12-30T12:31:18Z",
+   "page_says_updated": "2026-11-26",
+   "bytes": 164395,
+   "sha256_of_what_was_read": "01c267701d69726ec4de876d966b09ff71d345e837c3b7bbf6ece8cc63e86095"
+  },
+  {
+   "id": "W6",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/drive/api/reference/mcp",
+   "read_at": "2026-12-30T12:31:18Z",
+   "page_says_updated": "2026-12-04",
+   "bytes": 156318,
+   "sha256_of_what_was_read": "55eb6cc591a3008e594a63e77c081294a7cc53c90cd19cf9a3fc0f628e93eff3"
+  },
+  {
+   "id": "W9",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/chat/api/reference/mcp",
+   "read_at": "2026-12-30T12:31:18Z",
+   "page_says_updated": "2026-12-17",
+   "bytes": 158984,
+   "sha256_of_what_was_read": "d11a9694885e0799494ba2409b7ecb33297421a5de000e7d3af0c51f2a69ad24"
+  },
+  {
+   "id": "W11",
+   "maker": "Google",
+   "address": "https://knowledge.workspace.google.com/admin/apps/control-which-apps-access-google-workspace-data",
+   "read_at": "2026-12-30T12:31:18Z",
+   "page_says_updated": "2026-12-18",
+   "bytes": 216119,
+   "sha256_of_what_was_read": "ad1d51958062865123d5ace55426eaa5021323d47b4478c0dd364c9328d2d4e6"
+  },
+  {
+   "id": "W15",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/calendar/api/v3/reference/mcp",
+   "read_at": "2026-12-30T12:31:33Z",
+   "page_says_updated": "2026-11-24",
+   "bytes": 154948,
+   "sha256_of_what_was_read": "9f1b74a8f666bd1b17dc8065cc44dddd00f0f73ac6822bbdaea2c46dc4018203"
+  },
+  {
+   "id": "W16",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/docs/api/reference/mcp",
+   "read_at": "2026-12-30T12:31:33Z",
+   "page_says_updated": "2026-11-24",
+   "bytes": 153011,
+   "sha256_of_what_was_read": "947ba4859c6f5173aae209d81ae3a110c36fc59b2a7e9ac59a5c10d1c6e0b8ad"
+  },
+  {
+   "id": "W17",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/sheets/api/reference/mcp",
+   "read_at": "2026-12-30T12:31:33Z",
+   "page_says_updated": "2026-11-27",
+   "bytes": 156335,
+   "sha256_of_what_was_read": "55b1ac65295e02e1a721b5362d12a826f184d0b2f672f838e9246da2b63527a1"
+  },
+  {
+   "id": "W18",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/slides/api/reference/mcp",
+   "read_at": "2026-12-30T12:31:33Z",
+   "page_says_updated": "2026-11-24",
+   "bytes": 154273,
+   "sha256_of_what_was_read": "ec74f18eaae65fab616746c7fb3dbd141495fed4cb5ce9e01109f41e92462f03"
+  },
+  {
+   "id": "W19",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/tasks/reference/mcp",
+   "read_at": "2026-12-30T12:31:33Z",
+   "page_says_updated": "2026-12-16",
+   "bytes": 154724,
+   "sha256_of_what_was_read": "a581f9d6b239146afa583bd3796e2429b6b35283540ad03012e687c605dc941b"
+  },
+  {
+   "id": "W20",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/guides/mcp-elicitation",
+   "read_at": "2026-12-30T12:31:40Z",
+   "page_says_updated": "2026-12-18",
+   "bytes": 430449,
+   "sha256_of_what_was_read": "ce502b0cd6410d7c07e21d1f1e95c8bff7059141949d24357f36b0afe45eabc2"
+  },
+  {
+   "id": "W23",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/drive/api/guides/api-specific-auth",
+   "read_at": "2026-12-30T12:31:40Z",
+   "page_says_updated": "2026-09-03",
+   "bytes": 188956,
+   "sha256_of_what_was_read": "6738175c22afca417f5096af44221ab486835a24ddc244ce95bf3f6d1ca30e02"
+  },
+  {
+   "id": "W25",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/drive/api/reference/mcp/tools_list/share_file",
+   "read_at": "2026-12-30T12:31:40Z",
+   "page_says_updated": "2026-12-17",
+   "bytes": 164594,
+   "sha256_of_what_was_read": "0d552d95e14074850437a9c8d2018a63d2d20ff77905aa588f8301ecf0a75ab1"
+  },
+  {
+   "id": "W26",
+   "maker": "Google",
+   "address": "https://developers.google.com/workspace/drive/api/reference/mcp/tools_list/search_files",
+   "read_at": "2026-12-30T12:31:40Z",
+   "page_says_updated": "2026-12-17",
+   "bytes": 258554,
+   "sha256_of_what_was_read": "c9274f26547550a008d65d9442392e9adde76af138d2dc6d59794e017d6f3c24"
+  },
+  {
+   "id": "W28",
+   "maker": "Anthropic",
+   "address": "https://claude.com/docs/connectors/building/elicitation",
+   "read_at": "2026-12-30T12:31:52Z",
+   "page_says_updated": "not given",
+   "bytes": 174926,
+   "sha256_of_what_was_read": "7dc3c57d37ac237975f53689fec74754418c01afaa23faef95f70e87bd5e33c2"
+  },
+  {
+   "id": "A1",
+   "maker": "Anthropic",
+   "address": "https://claude.com/docs/cowork/safety.md",
+   "read_at": "2026-12-30T12:31:53Z",
+   "page_says_updated": "not given",
+   "bytes": 16031,
+   "sha256_of_what_was_read": "c337b54a34e6e8a3e1cc940b2d0c3fb5be1798dde7bf92f37838c76a0fab8bf8"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T12:31Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "read",
+   "result": "the policy of 15 September at riskmandate.ai 0ca5891, method 0.3, the task, and the makers' pages. Comments and pull request 51 not opened"
+  },
+  {
+   "at": "2026-12-30T12:33Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "checked",
+   "result": "17 quotations and the names of the tools looked up in the saved pages by a program, 0 not found. picture-data.json passes check-abp.mjs"
+  }
+ ]
+}
