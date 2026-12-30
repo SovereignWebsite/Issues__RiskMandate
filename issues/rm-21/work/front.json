@@ -3,7 +3,7 @@
  "words": 1,
  "title": "Google Drive with the read-only permission",
  "shape": "What Google's permission drive.readonly means, for any assistant",
- "status": "first reading, waits for a second reader",
+ "status": "trial",
  "as_at": "2026-12-30",
  "checked": "2026-12-30",
  "sentence": "It can read every file in your Drive and every file that others shared with you, the trash too. With this permission Google lets it change, share or delete none.",
@@ -14,7 +14,6 @@
    "capability": "read.file.host",
    "say": "Read any file the account can reach",
    "barrier": "not-known",
-   "by": "The assistant is not named. An administrator can restrict Drive, and the owner of a file can bar its download",
    "evidence": "documented",
    "asked": "asked for",
    "allowed_by": "The consent at Google",
@@ -24,7 +23,6 @@
    "capability": "authenticate-as.credential.tenant",
    "say": "Act in accounts with the credentials it holds",
    "barrier": "not-known",
-   "by": "The assistant is not named. With this permission it can only read",
    "evidence": "documented",
    "asked": "not said",
    "allowed_by": "The consent at Google",
@@ -34,18 +32,11 @@
    "capability": "read.record.history",
    "say": "Read a retained record: shell history, past sessions",
    "barrier": "not-known",
-   "by": "The same permission: it lists the earlier versions of a file",
    "evidence": "documented",
    "asked": "not said",
    "allowed_by": "The consent at Google",
    "take_back": "In your Google Account, linked apps"
   }
- ],
- "looked_at_and_no": [
-  "write.file.host",
-  "delete.file.host",
-  "send.message.world",
-  "create.record.world"
  ],
  "not_known": [
   "read.file.project",
@@ -71,5 +62,13 @@
   "Which assistants ask for this permission, and which for the narrower drive.file?",
   "How long does the assistant's maker keep what it reads?"
  ],
- "source": "https://riskmandate.ai/abp-vault-google-drive-readonly.html"
+ "source": "https://riskmandate.ai/abp-vault-google-drive-readonly.html",
+ "cannot_do": [
+  "write.file.host",
+  "delete.file.host",
+  "send.message.world",
+  "create.record.world"
+ ],
+ "version": "trial",
+ "from": "RiskMandate"
 }
