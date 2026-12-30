@@ -72,7 +72,7 @@ The rule says of an administrator: "While it can only be set, it is not in the w
 
    Then `asks-each-time` is not a sixth word for a barrier, but a value here. The trash at Google becomes: asks you each time, and Google holds the question. **On the front, `asks` comes first.**
 
-2. **The weakest way wins.** If a row has two ways, the word is that of the way with the least in it. The note names the other. **The published files already say this** of their own rows: "the WEAKEST barrier is kept, because the agent takes the easier path". The working rule only has to say it too.
+2. **The weakest way wins.** If a row has two ways, the word is that of the way with the least in it. The note names the other. **Nine of the sixteen published files already say this** of their own rows: "where two tools reach the same capability the WEAKEST barrier is kept, because the agent takes the easier path". It is in `provenance.note` of their `grant.json`, for example `site/vaults/claude-code-web/data/grant.json` in the source of riskmandate.ai at 0f8de7e. The working rule only has to say it too.
 3. **What it is today, on the first day.** What could be set goes to the switch.
 4. **`boundary` only under *it cannot*,** with who holds it. In a row it is refused by the check.
 5. **A person's own block counts as an administrator's does,** if the agent can not change it. If no page says so: not known.

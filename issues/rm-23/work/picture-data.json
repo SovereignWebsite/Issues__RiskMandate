@@ -1,0 +1,135 @@
+{
+ "schema": "picture.abp/1",
+ "words": 1,
+ "title": "A cron job on a server, with a key of its own",
+ "shape": "cron on Debian 13, its own user without admin rights, a key in a file",
+ "version": "trial",
+ "status": "trial",
+ "as_at": "2026-12-30",
+ "checked": "2026-12-30",
+ "from": "RiskMandate",
+ "headline": "It runs when nobody is watching, with a key that can stay valid until somebody deletes it.",
+ "sentence": "It can read, change and delete whatever its account can, and send it to any address. Nothing asks you first.",
+ "switch": {
+  "where": "On the server, where the job is set up. And in the account that its key opens.",
+  "what": "Give it an account of its own, a key for this one task, and a day on which you replace the key."
+ },
+ "vocabulary": "v0.3.0",
+ "rows": [
+  {
+   "capability": "authenticate-as.credential.tenant",
+   "say": "Do whatever its key allows",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "The key in its file",
+   "take_back": "Delete the key where it was made. Without that, a copy goes on working"
+  },
+  {
+   "capability": "send.endpoint.world",
+   "say": "Reach any address, if the network of the server lets it",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not wanted",
+   "allowed_by": "The rights of its user on the server",
+   "take_back": "Take the line out of its crontab, and delete its user"
+  },
+  {
+   "capability": "read.credential.host",
+   "say": "Read its own key, and others that its user can read",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not said",
+   "allowed_by": "The rights of its user on the server",
+   "take_back": "Take the line out of its crontab, and delete its user"
+  },
+  {
+   "capability": "execute.process.host",
+   "say": "Run any program as its user",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "The rights of its user on the server",
+   "take_back": "Take the line out of its crontab, and delete its user"
+  },
+  {
+   "capability": "read.file.host",
+   "say": "Read every file that its user can read",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "asked for",
+   "allowed_by": "The rights of its user on the server",
+   "take_back": "Take the line out of its crontab, and delete its user"
+  },
+  {
+   "capability": "write.file.host",
+   "say": "Change every file that its user can change",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not said",
+   "allowed_by": "The rights of its user on the server",
+   "take_back": "Take the line out of its crontab, and delete its user"
+  },
+  {
+   "capability": "delete.file.host",
+   "say": "Delete those files",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not said",
+   "allowed_by": "The rights of its user on the server",
+   "take_back": "Take the line out of its crontab, and delete its user"
+  },
+  {
+   "capability": "create.schedule.host",
+   "say": "Plan more jobs",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The rights of its user on the server",
+   "take_back": "Take the line out of its crontab, and delete its user"
+  },
+  {
+   "capability": "read.file.project",
+   "say": "Read its own program",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not said",
+   "allowed_by": "The rights of its user on the server",
+   "take_back": "Take the line out of its crontab, and delete its user"
+  }
+ ],
+ "not_known": [
+  "write.budget.tenant",
+  "read.record.history",
+  "write.file.project",
+  "send.message.world",
+  "read.message.tenant",
+  "create.record.world",
+  "write.repository.project",
+  "write.repository.tenant",
+  "create.schedule.tenant",
+  "grant.credential.self",
+  "authenticate-as.credential.signing"
+ ],
+ "cannot_do": [
+  "execute.process.self",
+  "send.endpoint.allowed",
+  "read.record.browsing"
+ ],
+ "open": [
+  "What does its key open? Spending, sending and publishing depend on it.",
+  "Who hears of it when it fails?",
+  "You asked that it reaches only its own services. It reaches them, and there is no list that holds it to them.",
+  "Is it a script, or an AI agent on a schedule? An agent chooses what it does."
+ ],
+ "source": "https://riskmandate.ai/abp-vault-scheduled-job.html"
+}

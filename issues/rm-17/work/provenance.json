@@ -1,0 +1,259 @@
+{
+ "schema": "rm.provenance/1",
+ "about": "issues/rm-17/work/reading.md",
+ "by": "cl-2.rm.conductor@dinis",
+ "method": "v0.3",
+ "sha256_note": "SHA-256 of the bytes that were served to us. Some pages give another value at each visit.",
+ "not_used": "The app was not installed or started. The reader is Claude: nothing here rests on what it believes about itself.",
+ "sources": [
+  {
+   "letter": "the policy",
+   "address": "vault claude-desktop, data/grant.json, version 2026-09-05",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T00:10Z",
+   "sha256": "fa337944ea855d644d6f6bcb8062d112add395d7ea5cd7c1f6ca9981defbff88"
+  },
+  {
+   "letter": "the policy's page",
+   "address": "https://riskmandate.ai/abp-vault-claude-desktop.html",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T12:33Z",
+   "http": 200,
+   "sha256": "32c906d61e51d24354fffc52e7629016560c5e33851d592c999b1fa4007be850",
+   "bytes": 177129
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://code.claude.com/docs/llms.txt",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:33Z",
+   "http": 200,
+   "sha256": "31360bf85b5afa3025972933be2034d0087e089b49099db448298ddec79dc6d8",
+   "bytes": 57352
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://claude.com/download",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:33Z",
+   "http": 200,
+   "sha256": "c7e49dbcb7314ab9185b5a178e80e5f7fdb67a243a3c391f7e887989745050ac",
+   "bytes": 561578
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://support.claude.com/en/collections/16163169-claude-desktop",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:33Z",
+   "http": 200,
+   "sha256": "a687f46243279455c9b3b6854e0564da090d924013e25b5e9ebce285b23ce128",
+   "bytes": 190739
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://support.claude.com/en/",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:33Z",
+   "http": 200,
+   "sha256": "67cdeafec8a885833ad13590152c15e31f3cee03dee7a4b5285365210f97f3c1",
+   "bytes": 211994
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://support.claude.com/en/collections/16163169-claude-desktop",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:33Z",
+   "http": 200,
+   "sha256": "ab096a4fee1955d680bb71d17c33ee8e0e3f6cfa0b348e1a1971dd78c507460d",
+   "bytes": 190739
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://support.claude.com/en/collections/19667525-claude-cowork",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:33Z",
+   "http": 200,
+   "sha256": "7ed929f7f99db31777fba902ae93ae826466f73a83d7119d605f48c9944a4cca",
+   "bytes": 208390
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://support.claude.com/en/collections/17879568-general",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:33Z",
+   "http": 200,
+   "sha256": "5680afb9c0c7d92a817ace74dc2eca15ad0961dd7c62904f318ccb77d467292b",
+   "bytes": 198142
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://support.claude.com/en/collections/17879657-desktop-extensions",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:33Z",
+   "http": 200,
+   "sha256": "1397e3a21fac129af04e16531d5b2dfafba73f4ef1ec7a94a19ceff1ed60c8d5",
+   "bytes": 192337
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://code.claude.com/docs/en/desktop-quickstart.md",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:33Z",
+   "http": 200,
+   "sha256": "f921b857e15e3587a4859bd8106faf29ddc8516de788562c61528cc855d20c72",
+   "bytes": 12411
+  },
+  {
+   "letter": "D6",
+   "address": "https://code.claude.com/docs/en/desktop.md",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:33Z",
+   "http": 200,
+   "sha256": "62800377540a264ff9b74684c87e361a8b0db8349a738bce240d3a5346bfebcc",
+   "bytes": 159791
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://claude.com/changelog",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:33Z",
+   "http": 200,
+   "sha256": "2bab95fbd81f02156ede4d133f100ade56ad41dd8d1e101923a1aa61b842b555",
+   "bytes": 868783
+  },
+  {
+   "letter": "D4",
+   "address": "https://support.claude.com/en/articles/13364135-use-claude-cowork-safely",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:34Z",
+   "http": 200,
+   "sha256": "d71a1ecf3fa23360fb132476fad298e31889769059e95f9e23d6726211e62016",
+   "bytes": 273684
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://support.claude.com/en/articles/13455879-use-claude-cowork-on-team-and-enterprise-plans",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:34Z",
+   "http": 200,
+   "sha256": "b2fe4d0b46e74a24dfcd78c3c0cb4eef2c4a991243e514e5aaa30085af95ae00",
+   "bytes": 265471
+  },
+  {
+   "letter": "D5",
+   "address": "https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:34Z",
+   "http": 200,
+   "sha256": "1fda5b5e3d02260b6bbc9f30194d47666e78b61e124fb973d6873601ebbb4f12",
+   "bytes": 264479
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://support.claude.com/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:34Z",
+   "http": 200,
+   "sha256": "014a3e950c93c413f362edc55b3aba7a56e2be0b88c9841557706b57d0d1b163",
+   "bytes": 243948
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://support.claude.com/en/articles/12592343-enabling-and-using-the-desktop-extension-allowlist",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:34Z",
+   "http": 200,
+   "sha256": "9540dc456ccfece25f647c29b13fc79d90b4a4435b13a1756c8333e2ae68a8b0",
+   "bytes": 224669
+  },
+  {
+   "letter": "D2",
+   "address": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:34Z",
+   "http": 200,
+   "sha256": "1bde6b0e3081b02618afb34794124c152803aed766d4f0a70bbe451db93bf3e3",
+   "bytes": 248033
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://support.claude.com/en/articles/16607400-use-the-built-in-browser-in-claude-cowork",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:34Z",
+   "http": 200,
+   "sha256": "8f2ec63de735c335de9bbc82664115cbed3f2caf3ff779e5242531170eb9190b",
+   "bytes": 236035
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:34Z",
+   "http": 200,
+   "sha256": "4010121ebd7cc8d923bde9d7596aa07f84aec757ae9c406c476a157e462e8733",
+   "bytes": 232814
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://support.claude.com/en/articles/11725091-when-to-use-desktop-and-web-connectors",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:34Z",
+   "http": 200,
+   "sha256": "b77ee1ece71dc692d353ddb664a47cf979325e54ef5e3b0a0ab0b156b0465330",
+   "bytes": 217738
+  },
+  {
+   "letter": "D8",
+   "address": "https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:34Z",
+   "http": 200,
+   "sha256": "ae9df64ddc999e0c671cf7e3d0aba6b3972aa5a6dfb242256719ab8c00300231",
+   "bytes": 308570
+  },
+  {
+   "letter": "D3",
+   "address": "https://support.claude.com/en/articles/15520349-use-claude-cowork-on-web-desktop-and-mobile",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:34Z",
+   "http": 200,
+   "sha256": "13e0b2f04a45213fd97a5e0631f8af195023cfa36ebf8a8293f1db8e3d0acf88",
+   "bytes": 251828
+  },
+  {
+   "letter": "D1",
+   "address": "https://support.claude.com/en/articles/10065433-install-claude-desktop",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:34Z",
+   "http": 200,
+   "sha256": "c3544d09d05085c6df31e0a53b3a2678f405edf9f42f759472caa27e58b4c6ea",
+   "bytes": 260816
+  },
+  {
+   "letter": "D7",
+   "address": "https://support.claude.com/en/articles/12622667-enterprise-configuration-for-claude-desktop",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:34Z",
+   "http": 200,
+   "sha256": "8cea843df3b01d835a72da9d3b81332c12bb2ea85274ecbe69fce9ae85c3ada0",
+   "bytes": 263577
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T12:33Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "task 17 taken; the lists of help articles read, thirteen articles and two pages of Claude Code's documentation fetched"
+  },
+  {
+   "at": "2026-12-30T12:34Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "four articles read whole; the others searched by words. The release notes that were served go back to 18 December only"
+  },
+  {
+   "at": "2026-12-30, before the first commit of this branch",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "reading written; each quotation checked by a program against the pages as they were fetched"
+  }
+ ]
+}
