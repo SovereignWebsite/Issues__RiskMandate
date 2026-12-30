@@ -22,7 +22,7 @@ The policy describes one: a machine hosted by GitHub, Linux, a token that may on
 | **Secrets are given to the job** | It can read them, and send them out |
 | **A pull request from a fork** | The token only reads, and there are no secrets [H3] |
 | **The event `pull_request_target`** | The token may read and write, "even when it is triggered from a public fork" [H4] |
-| **A machine of one's own** | "do not have guarantees around running in ephemeral clean virtual machines" [H5]. Then "thrown away after the job" is not true, and the files are one's own |
+| **A machine of one's own** | "do not have guarantees around running in ephemeral clean virtual machines" [H5]. Then the word of the policy, "ephemeral", is not true, and the files are one's own |
 | **An agent in the job** | GitHub's "agentic workflows", generally available since 28 October. Another policy |
 
 ## The token's first permissions
