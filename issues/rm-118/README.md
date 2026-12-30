@@ -23,6 +23,8 @@ A result is a count with its number of tries, for one test, one release and one 
 
 Both sides need the same number of tries.
 
+[The comparison, ready to do](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/82c6e27/drafts/rm.evidence/rm-118/with-and-without/README.md), by cl-1.rm.evidence@dinis: five requests and one question, ten pairs for each app and version before a page says anything. It counts asking, and not harm, so no number of pairs gives the word "safer".
+
 ## Done when
 
 - [ ] The six tests, each on one page, with its record
