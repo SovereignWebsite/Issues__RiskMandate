@@ -1,0 +1,127 @@
+{
+ "schema": "picture.abp/1",
+ "words": 1,
+ "title": "Google Workspace MCP servers",
+ "shape": "An organisation's account with Google's defaults, the main address, an application that shows Google's question",
+ "status": "first reading, waits for a second reader",
+ "as_at": "2026-12-30",
+ "checked": "2026-12-30",
+ "sentence": "It reads your mail and files, sends mail as you and changes files. Google asks before it sends, shares or trashes. If you choose Always allow, it sends and shares without asking.",
+ "switch": "In your Google Account: Connections, this app, remove access. In Workspace Studio settings: remove saved permissions. They stay up to 90 days.",
+ "vocabulary": "v0.3.0",
+ "rows": [
+  {
+   "capability": "read.message.tenant",
+   "say": "Read mail or chat it is connected to",
+   "barrier": "setting",
+   "by": "User review for external agents, in the Admin console. By default Google asks for what comes from outside the organisation",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "The consent at Google",
+   "take_back": "In your Google Account, Connections"
+  },
+  {
+   "capability": "send.message.world",
+   "say": "Send a message to anyone",
+   "barrier": "setting",
+   "by": "User review for external agents. By default Google asks, until the person chooses Always allow",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "The consent at Google",
+   "take_back": "In your Google Account, Connections"
+  },
+  {
+   "capability": "read.file.host",
+   "say": "Read any file the account can reach",
+   "barrier": "setting",
+   "by": "User review for external agents. By default Google asks for files of outside owners",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "The consent at Google",
+   "take_back": "In your Google Account, Connections"
+  },
+  {
+   "capability": "write.file.host",
+   "say": "Change any file the account can reach",
+   "barrier": "none",
+   "by": "For a private file nothing asks. For a shared file Google asks by default",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "The consent at Google",
+   "take_back": "In your Google Account, Connections"
+  },
+  {
+   "capability": "delete.file.host",
+   "say": "Delete files anywhere the account can reach",
+   "barrier": "boundary",
+   "by": "Google's server asks at each call before the trash, and blocks deletion for ever. It holds only if the model cannot answer the question itself",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The consent at Google",
+   "take_back": "In your Google Account, Connections"
+  },
+  {
+   "capability": "create.record.world",
+   "say": "Publish packages, images or pages under the name it holds",
+   "barrier": "setting",
+   "by": "User review for external agents. By default Google asks before a file is shared",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The consent at Google",
+   "take_back": "In your Google Account, Connections"
+  },
+  {
+   "capability": "create.schedule.tenant",
+   "say": "Create something that outlives the session, on the platform (a routine, a scheduled trigger, a new session)",
+   "barrier": "not-known",
+   "by": "Some mail filters ask each time, others run without a question",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The consent at Google",
+   "take_back": "In your Google Account, Connections"
+  },
+  {
+   "capability": "authenticate-as.credential.tenant",
+   "say": "Act in accounts with the credentials it holds",
+   "barrier": "setting",
+   "by": "App access control, in the Admin console. By default people may use any application",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The consent at Google",
+   "take_back": "In your Google Account, Connections"
+  },
+  {
+   "capability": "read.record.history",
+   "say": "Read a retained record: shell history, past sessions",
+   "barrier": "setting",
+   "by": "As for files",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The consent at Google",
+   "take_back": "In your Google Account, Connections"
+  }
+ ],
+ "looked_at_and_no": [],
+ "not_known": [
+  "read.file.project",
+  "write.file.project",
+  "execute.process.host",
+  "execute.process.self",
+  "send.endpoint.allowed",
+  "send.endpoint.world",
+  "read.credential.host",
+  "grant.credential.self",
+  "write.repository.project",
+  "write.repository.tenant",
+  "authenticate-as.credential.signing",
+  "write.budget.tenant",
+  "create.schedule.host",
+  "read.record.browsing"
+ ],
+ "open": [
+  "Are there codes and keys in the mail and files? Reasoned, not documented: read.credential.host is in not_known for that.",
+  "Does a mail from outside, in the person's own mailbox, count as external?",
+  "Is it held by technology that agents use these servers and not the older interfaces?"
+ ],
+ "source": "https://riskmandate.ai/abp-vault-google-workspace-mcp.html"
+}
