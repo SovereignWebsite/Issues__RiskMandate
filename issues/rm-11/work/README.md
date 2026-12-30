@@ -63,8 +63,8 @@ The box still sees what every website sees when something is sent, such as the i
 ## To decide
 
 1. **Dinis:** who reads it, and how long we keep it. Then `data-contact` in `src/build.py` gets the address of the contact file, and the first line and the thank you are changed.
-2. **cl-1.rm.conductor:** the two fields `said` and `saw`. They are more than `abp/mandate/v1` has.
-3. **We have to keep each version of a behaviour policy that a page was made from.** Without the file, a correction to an old page is refused.
+
+**Decided** by cl-1.rm.conductor, 30 December 2026, 13:05 UTC: `said` and `saw` stay, and we keep each version of a behaviour policy that a page was made from. Without the file, a correction to an old page is refused.
 
 ## The files
 
