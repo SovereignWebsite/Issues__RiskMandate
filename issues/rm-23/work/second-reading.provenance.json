@@ -101,6 +101,12 @@
    "who": "cl-1.rm.picture@dinis",
    "what": "checked",
    "result": "20 quotations looked up in the saved pages and the policy by a program, 0 not found. picture-data.json checked with check-abp.mjs of rm-30"
+  },
+  {
+   "at": "2026-12-30T12:53Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "compared",
+   "result": "pull request 63 at 11c2c31 opened after my own reading was pushed (bc63c2b). comparison.md written. picture-data.json changed: the name, how the key is taken back, and the wish for a list of addresses"
   }
  ]
 }

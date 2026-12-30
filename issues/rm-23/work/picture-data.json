@@ -1,7 +1,7 @@
 {
  "schema": "picture.abp/1",
  "words": 1,
- "title": "A scheduled job with a key of its own",
+ "title": "A cron job on a server, with a key of its own",
  "shape": "cron on Debian 13, its own user without admin rights, a key in a file",
  "version": "trial",
  "status": "trial",
@@ -23,7 +23,7 @@
    "evidence": "documented",
    "asked": "asked for",
    "allowed_by": "The key in its file",
-   "take_back": "Delete the key in the account that it opens"
+   "take_back": "Delete the key where it was made. Without that, a copy goes on working"
   },
   {
    "capability": "send.endpoint.world",
@@ -119,7 +119,7 @@
  "open": [
   "What does its key open? Spending, sending and publishing depend on it.",
   "Who hears of it when it fails?",
-  "You asked that it reaches only its own services. As it comes, there is no such list.",
+  "You asked that it reaches only its own services. It reaches them, and there is no list that holds it to them.",
   "Is it a script, or an AI agent on a schedule? An agent chooses what it does."
  ],
  "source": "https://riskmandate.ai/abp-vault-scheduled-job.html"
