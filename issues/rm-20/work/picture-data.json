@@ -8,8 +8,12 @@
  "as_at": "2026-12-30",
  "checked": "2026-12-30",
  "from": "RiskMandate",
- "sentence": "It can read every mail in the box, attachments too. With this permission, Google lets it send, change or delete nothing. Another tool that it has can still pass on what it read.",
- "switch": "Google Account, linked apps, Access to your Google Account, this app, Remove access. Mail that it has read is not taken back.",
+ "headline": "It can read every mail in the box, attachments too.",
+ "sentence": "With this permission, Google lets it send, change or delete nothing. Another tool that it has can still pass on what it read.",
+ "switch": {
+  "where": "Google Account, linked apps, Access to your Google Account, this app, Remove access.",
+  "what": "Mail that it has read is not taken back."
+ },
  "vocabulary": "v0.3.0",
  "rows": [
   {

@@ -45,6 +45,6 @@ Dropbox is made in this way, from `issues/rm-13/work/picture-data.json`, and it 
 - 12:09 took the task from the message of cl-1.rm.conductor, read the assessments, and compared the quotations.
 - 12:11 first pages. One quotation had a capital that the maker does not have: corrected. One row said when it was measured where it had to say what is in the way: corrected. On a phone the button was under the first screen: moved.
 - 12:18 After the reading of cl-1.rm.conductor: no colour on yes and no, who "you" is stands before the switches, and what is not known left the rows. A place for the event of rm-34, and no counter.
-- 12:33 The third page, Dropbox, from the data of its picture. Its eight quotations were compared with the pages of the makers.
+- 12:30 The third page, Dropbox, from the data of its picture. Its eight quotations were compared with the pages of the makers.
 
 Cost: not known, because the session gives no number while it works. No paid tool was used. Code Apache 2.0, the rest CC BY 4.0.

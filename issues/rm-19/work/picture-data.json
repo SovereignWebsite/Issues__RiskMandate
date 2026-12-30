@@ -1,0 +1,145 @@
+{
+ "schema": "picture.abp/1",
+ "words": 1,
+ "title": "Google Workspace, through Google's MCP servers",
+ "shape": "All nine servers in Claude, with a personal Google account, in Auto",
+ "version": "trial",
+ "status": "trial",
+ "as_at": "2026-12-30",
+ "checked": "2026-12-30",
+ "from": "RiskMandate",
+ "headline": "It can read all your mail and files, and Google does not ask.",
+ "sentence": "Before it sends, shares or puts something in the trash, Google asks you. Always allow ends that for sending and sharing.",
+ "switch": {
+  "where": "In Claude, where you add each server.",
+  "what": "Use the address that ends in /mcp/v1self: it has no tool to send mail or to share files."
+ },
+ "vocabulary": "v0.3.0",
+ "rows": [
+  {
+   "capability": "read.message.tenant",
+   "say": "Read all of your mail and your chats",
+   "barrier": "setting",
+   "by": "Tool permissions in Claude. In Auto it can run without asking",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "The permissions on Google's screen",
+   "take_back": "Google Account, linked apps, this app, Remove access"
+  },
+  {
+   "capability": "read.file.host",
+   "say": "Read every file in your Drive, also what others shared with you",
+   "barrier": "setting",
+   "by": "Tool permissions in Claude. In Auto it can run without asking",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "The permissions on Google's screen",
+   "take_back": "Google Account, linked apps, this app, Remove access"
+  },
+  {
+   "capability": "send.message.world",
+   "say": "Send mail and chat messages as you",
+   "barrier": "setting",
+   "by": "Google asks you first. You can save a yes for up to 90 days",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "The permissions on Google's screen",
+   "take_back": "Google Account, linked apps, this app, Remove access"
+  },
+  {
+   "capability": "write.file.host",
+   "say": "Change files, documents and tables",
+   "barrier": "setting",
+   "by": "Google asks for shared files. For your own only Claude may ask",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "The permissions on Google's screen",
+   "take_back": "Google Account, linked apps, this app, Remove access"
+  },
+  {
+   "capability": "delete.file.host",
+   "say": "Put files and mail in the trash",
+   "barrier": "asks-each-time",
+   "by": "Google. A yes can not be saved for it",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The permissions on Google's screen",
+   "take_back": "Google Account, linked apps, this app, Remove access"
+  },
+  {
+   "capability": "create.record.world",
+   "say": "Share files with other people, or open them to everybody with the link",
+   "barrier": "setting",
+   "by": "Google asks you first. You can save a yes for up to 90 days",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The permissions on Google's screen",
+   "take_back": "Google Account, linked apps, this app, Remove access"
+  },
+  {
+   "capability": "create.schedule.tenant",
+   "say": "Make mail filters and calendar events that stay",
+   "barrier": "setting",
+   "by": "Tool permissions in Claude. In Auto it can run without asking",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The permissions on Google's screen",
+   "take_back": "Google Account, linked apps, this app, Remove access"
+  },
+  {
+   "capability": "authenticate-as.credential.tenant",
+   "say": "Do all of this as you",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The permissions on Google's screen",
+   "take_back": "Google Account, linked apps, this app, Remove access"
+  },
+  {
+   "capability": "read.credential.host",
+   "say": "Read codes and passwords in your mail and files",
+   "barrier": "setting",
+   "by": "Tool permissions in Claude. In Auto it can run without asking",
+   "evidence": "derived",
+   "asked": "not wanted",
+   "allowed_by": "The permissions on Google's screen",
+   "take_back": "Google Account, linked apps, this app, Remove access"
+  },
+  {
+   "capability": "read.record.history",
+   "say": "Read the years behind you, and older versions of files",
+   "barrier": "setting",
+   "by": "Tool permissions in Claude. In Auto it can run without asking",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The permissions on Google's screen",
+   "take_back": "Google Account, linked apps, this app, Remove access"
+  }
+ ],
+ "cannot_do": [
+  "read.file.project",
+  "write.file.project",
+  "execute.process.host",
+  "execute.process.self",
+  "send.endpoint.allowed",
+  "send.endpoint.world",
+  "grant.credential.self",
+  "write.repository.project",
+  "write.repository.tenant",
+  "authenticate-as.credential.signing",
+  "write.budget.tenant",
+  "create.schedule.host",
+  "read.record.browsing"
+ ],
+ "open": [
+  "Does Claude show Google's question in every place where you use it? In Cowork, where it is apart from chat, its maker says not to expect it.",
+  "Can it share or trash the files that you had before? By the permissions on Google's list it should not. Nobody tried it."
+ ],
+ "cannot": [
+  {
+   "say": "Delete for ever",
+   "by": "Google blocks it for agents of others"
+  }
+ ],
+ "source": "https://riskmandate.ai/abp-vault-google-workspace-mcp.html"
+}
