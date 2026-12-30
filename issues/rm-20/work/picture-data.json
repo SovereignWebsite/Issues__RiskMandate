@@ -8,7 +8,7 @@
  "as_at": "2026-12-30",
  "checked": "2026-12-30",
  "from": "RiskMandate",
- "sentence": "It can read all of your mail, also from people who never agreed, and codes for your accounts. No permission of Gmail narrows that for it. With this one, Google does not let it send, change or delete.",
+ "sentence": "It can read every mail in the box, attachments too. With this permission, Google lets it send, change or delete nothing. Another tool that it has can still pass on what it read.",
  "switch": "Google Account, linked apps, Access to your Google Account, this app, Remove access. Mail that it has read is not taken back.",
  "vocabulary": "v0.3.0",
  "rows": [
