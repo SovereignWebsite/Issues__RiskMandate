@@ -79,7 +79,7 @@
    "what": "Four drafts made with make.py. Each quotation in the grants and on the page was found in its source by a program. The picture data has the right form by check-abp.mjs of rm-30"
   },
   {
-   "at": "2026-12-30T12:59Z",
+   "at": "2026-12-30T12:56Z",
    "what": "picture-data.json has the field asks now, and passes the check of pull request 88 (rm-30, account A). Nothing else in the policies changed"
   }
  ]
