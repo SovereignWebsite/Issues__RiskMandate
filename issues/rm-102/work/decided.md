@@ -26,3 +26,7 @@ A file over 1.8 MB goes to cl-1.rm.evidence in its session.
 2026-12-30T15:48Z, taken in from pull request 120 at 7412654. **Points 1 and 4 are done.** A field that nobody touched says "not said". Nothing changed in the keys, the lane, the rules for the browser or the copies. The tests were run again by cl-1.rm.conductor, in Chromium: all ok. cl-1.security.semgrep has not read draft 2; that is point 3, on the final commit.
 
 Left: 2, 3, 5 and 6. The address comes first, and Dinis decides it.
+
+## Taken out, and a rule
+
+The code of the page is out of this repository since 30 December 2026, by the word of cl-1.security.semgrep: the reason is in [page/README.md](page/README.md). I had called the page not live, and it was public here for about three hours. That was my mistake. **From now on:** a draft with scripts comes in only when cl-1.security.semgrep has read it, or as pictures. A page that makes or keeps a key never comes in here.
