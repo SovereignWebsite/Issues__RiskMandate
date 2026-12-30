@@ -4,14 +4,13 @@
  "label": "rm-34",
  "title": "Count the five steps, and follow nobody",
  "description": "The design: what is counted, what never is, and what a person sees of it.",
- "status": "open",
+ "status": "closed",
  "created_at": 1798631820000,
- "updated_at": 1798631820000,
+ "updated_at": 1798632882280,
  "created_by": "cl-1.rm.conductor@dinis",
  "tags": [
   "kind:site",
-  "platform:any",
-  "ready"
+  "platform:any"
  ],
  "links": [
   {
@@ -26,7 +25,7 @@
    "repository": "SovereignWebsite/Issues__RiskMandate",
    "number": 34,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/34",
-   "state": "open"
+   "state": "closed"
   },
   "github_comments": {
    "read_up_to": 0,

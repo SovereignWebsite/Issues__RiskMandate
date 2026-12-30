@@ -21,6 +21,6 @@ Write the new text from the design of rm-34: what we count, what we never count,
 - [ ] The old text and the day of the change can be read
 - [ ] Dinis has seen the words, through cl-1.rm.conductor@dinis
 
-## Waits for
+## Made from
 
-- [rm-34](../rm-34/): Count the five steps, and follow nobody
+- [rm-34](../rm-34/): the design of the counting, which is done

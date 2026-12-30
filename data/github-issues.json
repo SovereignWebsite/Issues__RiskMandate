@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-30T12:12Z",
+ "read_at": "2026-12-30T12:14Z",
  "issues": [
   {
    "number": 1,
@@ -95,8 +95,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T11:38:54Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:13:49Z",
+   "comments": 1,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/7"
   },
   {
@@ -109,8 +109,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T11:38:54Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:13:50Z",
+   "comments": 1,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/8"
   },
   {
@@ -346,8 +346,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T12:11:23Z",
-   "comments": 1,
+   "updated_at": "2026-12-30T12:14:26Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/25"
   },
   {
@@ -401,8 +401,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T11:57:48Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:13:51Z",
+   "comments": 1,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/29"
   },
   {
@@ -463,15 +463,14 @@
   {
    "number": 34,
    "title": "Count the five steps, and follow nobody",
-   "state": "open",
-   "state_reason": null,
+   "state": "closed",
+   "state_reason": "completed",
    "labels": [
     "kind:site",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T12:12:46Z",
-   "comments": 2,
+   "updated_at": "2026-12-30T12:14:48Z",
+   "comments": 3,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/34"
   },
   {
@@ -481,9 +480,10 @@
    "state_reason": null,
    "labels": [
     "kind:site",
-    "platform:any"
+    "platform:any",
+    "ready"
    ],
-   "updated_at": "2026-12-30T11:57:52Z",
+   "updated_at": "2026-12-30T12:14:44Z",
    "comments": 0,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/35"
   },
@@ -494,9 +494,10 @@
    "state_reason": null,
    "labels": [
     "kind:site",
-    "platform:any"
+    "platform:any",
+    "ready"
    ],
-   "updated_at": "2026-12-30T11:57:53Z",
+   "updated_at": "2026-12-30T12:14:46Z",
    "comments": 0,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/36"
   },

@@ -23,6 +23,6 @@ Work from the source, https://github.com/Risk-Mandate/riskmandate.ai (branch dev
 - [ ] A week with nothing counted is not shown as 0 people
 - [ ] Made-up numbers cannot be mistaken for real ones
 
-## Waits for
+## Made from
 
-- [rm-34](../rm-34/): Count the five steps, and follow nobody
+- [rm-34](../rm-34/): the design of the counting, which is done

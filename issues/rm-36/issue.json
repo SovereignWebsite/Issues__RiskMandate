@@ -6,22 +6,18 @@
  "description": "It says that nothing is counted. That changes on one day, and the page says which.",
  "status": "open",
  "created_at": 1798631820000,
- "updated_at": 1798631820000,
+ "updated_at": 1798632882281,
  "created_by": "cl-1.rm.conductor@dinis",
  "tags": [
   "kind:site",
-  "platform:any"
+  "platform:any",
+  "ready"
  ],
  "links": [
   {
    "verb": "part-of",
    "target": "rm-26",
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/26"
-  },
-  {
-   "verb": "blocked-by",
-   "target": "rm-34",
-   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/34"
   }
  ],
  "properties": {
