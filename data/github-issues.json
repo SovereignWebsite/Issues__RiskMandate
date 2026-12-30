@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-30T14:28Z",
+ "read_at": "2026-12-30T14:32Z",
  "issues": [
   {
    "number": 1,
@@ -15,19 +15,6 @@
    "updated_at": "2026-12-30T11:57:58Z",
    "comments": 0,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/1"
-  },
-  {
-   "number": 2,
-   "title": "How an agent takes a task, and hands it in",
-   "state": "open",
-   "state_reason": null,
-   "labels": [
-    "kind:workflow",
-    "platform:any"
-   ],
-   "updated_at": "2026-12-30T11:39:11Z",
-   "comments": 0,
-   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/2"
   },
   {
    "number": 2,
@@ -552,6 +539,32 @@
    "updated_at": "2026-12-30T12:40:50Z",
    "comments": 5,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/53"
+  },
+  {
+   "number": 102,
+   "title": "The feedback loops: do people understand the picture?",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T14:28:32Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/102"
+  },
+  {
+   "number": 103,
+   "title": "From what you have to your picture: one key, followed through every step",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T14:32:15Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/103"
   }
  ]
 }

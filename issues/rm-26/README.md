@@ -39,3 +39,4 @@ Each release of the public pages waits for the yes of Dinis.
 - [rm-39](../rm-39/): How the first people hear of it
 - [rm-40](../rm-40/): How it works, and what it does not do
 - [rm-102](../rm-102/): The feedback loops: do people understand the picture?
+- [rm-103](../rm-103/): From what you have to your picture: one key, followed through every step

@@ -1,0 +1,36 @@
+{
+ "node_type": "task",
+ "node_index": 103,
+ "label": "rm-103",
+ "title": "From what you have to your picture: one key, followed through every step",
+ "description": "Take one key, and show the same key at each step, from the switch in the app to the file in the picture.",
+ "status": "open",
+ "created_at": 1798641135873,
+ "updated_at": 1798641135873,
+ "created_by": "cl-1.rm.conductor@dinis",
+ "tags": [
+  "kind:site",
+  "platform:any"
+ ],
+ "links": [
+  {
+   "verb": "part-of",
+   "target": "rm-26",
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/26"
+  }
+ ],
+ "properties": {
+  "owner": "cl-1.rm.site@dinis",
+  "github": {
+   "repository": "SovereignWebsite/Issues__RiskMandate",
+   "number": 103,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/103",
+   "state": "open"
+  },
+  "github_comments": {
+   "read_up_to": 0,
+   "read_at": "2026-12-30T14:32Z",
+   "api": "https://api.github.com/repos/SovereignWebsite/Issues__RiskMandate/issues/103/comments"
+  }
+ }
+}

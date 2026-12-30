@@ -27,3 +27,13 @@ Work from the source, https://github.com/Risk-Mandate/riskmandate.ai (branch dev
 
 - [rm-11](../rm-11/): The correction comes back
 - [rm-31](../rm-31/): The interview, on a page
+
+## Since 30 December 2026: a builder that one can see
+
+Dinis, in the session of cl-1.rm.conductor: "we need a tool that allows us to almost build in a very visual way, even with drag and drops, right? The the image, which basically becomes a zip".
+
+**The idea to draw:** keys on the left. One drags each key to *yes*, *ask me first* or *never*. On the right, the picture draws itself at the same time, and below it one sees the files that go inside. Then one saves the picture. Every drag has a button too, for a phone and for a keyboard.
+
+**What exists already, and is not built again:** the interview ([rm-31](../rm-31/)); the program that makes a picture, in the starter picture; and [the newsroom's tool](https://newsroom.sgit.ai/demos/a-picture-that-is-also-a-zip/index.html) that puts files in a picture, which is an experiment with no security review. The general tool for files in a picture belongs to the Send cell ([#857](https://github.com/SovereignWebsite/Issues__Send/issues/857)).
+
+**First** the drawing of [rm-103](../rm-103/), because the builder uses the same steps.
