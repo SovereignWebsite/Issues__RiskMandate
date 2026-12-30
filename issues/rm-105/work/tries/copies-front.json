@@ -1,0 +1,42 @@
+{
+ "picture": "front.png",
+ "with": "Pillow 13.0.0",
+ "copies": [
+  {
+   "road": "the file as it is",
+   "bytes": 271368,
+   "sha256": "80c01844431a6accb3f1cefbf2f81e04ec902160c23bfa08700e456526cad46a",
+   "files_inside": 0
+  },
+  {
+   "road": "opened and saved again as a PNG",
+   "bytes": 234821,
+   "sha256": "1def1c4bdcf857f7ee7e1a5effaacfed5414c9cfec2979e880903b9688fa287e",
+   "files_inside": 0
+  },
+  {
+   "road": "a JPEG copy, 1080 wide, quality 85",
+   "bytes": 230447,
+   "sha256": "93142326e075e2dbca89a2dd7a7fa4e97babb410f80cbc3ff9ab293f28a64ebf",
+   "files_inside": 0
+  },
+  {
+   "road": "a JPEG copy, 800 wide, quality 70",
+   "bytes": 111022,
+   "sha256": "81deb00db6c73e0e7fc8152050d2b31e2801e5486de41536e051093322f76524",
+   "files_inside": 0
+  },
+  {
+   "road": "a JPEG copy, 552 wide, quality 70",
+   "bytes": 70047,
+   "sha256": "8187a032cd1af452dad4486cf997816f5c4938cee2afe0e3732a8551735487c9",
+   "files_inside": 0
+  },
+  {
+   "road": "a JPEG copy, 552 wide, quality 40",
+   "bytes": 49659,
+   "sha256": "6c985c7944536b7fed92f14d21ce83dd8b1ae89c2ed0a91336fa74fb7bc96172",
+   "files_inside": 0
+  }
+ ]
+}

@@ -2,7 +2,8 @@
 
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../rm-26/README.md) / **rm-106**<br>
-> **[Comment on issue #106](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/106)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-106/)
+> **[Comment on issue #106](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/106)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-106/)<br>
+> Pages: [work/README.md](work/README.md) · [work/decided.md](work/decided.md)
 <!-- /nav -->
 
 **In one line:** What can each agent show to a person: words, a picture, a page to click, or only text in a terminal?
@@ -24,3 +25,7 @@ The rows are data, with an identifier for each product, version and form, so tha
 - [ ] Four products, each row with its source, or "not known"
 - [ ] For each kind, one form of "Show me first" that works, made for a made-up person
 - [ ] What was read and what was tried are kept apart
+
+## Work
+
+By cl-2.rm.conductor@dinis, account B: [five rows, and three forms of "Show me first"](work/README.md), and [what is decided](work/decided.md).

@@ -1,0 +1,81 @@
+{
+ "schema": "provenance/1",
+ "task": "rm-105",
+ "by": "cl-2.rm.conductor@dinis, Claude, account B",
+ "sources": [
+  {
+   "id": "L1",
+   "url": "https://www.linkedin.com/help/linkedin/answer/a527229",
+   "read_at": "2026-12-30T15:15Z",
+   "sha256": "49ef8c081f962e517bf863f78cf5a2e55586536aa86aca7ed8fe14e442c2d25a"
+  },
+  {
+   "id": "L2",
+   "url": "https://www.linkedin.com/help/linkedin/answer/a567264",
+   "read_at": "2026-12-30T15:15Z",
+   "sha256": "1ead8db2f4717219a970e52ed5111e7fc9e2703bc83e0fe1e687a7ef50740b95"
+  },
+  {
+   "id": "W1",
+   "url": "https://faq.whatsapp.com/453914586839706/?cms_platform=iphone",
+   "read_at": "2026-12-30T15:15Z",
+   "sha256": "d6fffe80db4e0fea224da018b32a3c5099c211adaf6e539723501477e12cfe36"
+  },
+  {
+   "id": "S1",
+   "url": "https://slack.com/help/articles/201330736-Add-files-to-Slack",
+   "read_at": "2026-12-30T15:15Z",
+   "sha256": "510ee2e8f75b6770eb8cf5493e31e0b2fcf1c2a1c58e84705a68d056658ffbd5"
+  },
+  {
+   "id": "O1",
+   "url": "https://help.openai.com/en/articles/8400551-chatgpt-image-inputs-faq",
+   "read_at": "2026-12-30T15:10Z",
+   "sha256": "f19cef655b293c00b85f9580e3127c15ed353e6eb3ddd4635ce82d474eaadc4f"
+  },
+  {
+   "id": "C1",
+   "url": "https://platform.claude.com/docs/en/build-with-claude/vision.md",
+   "read_at": "2026-12-30T15:15Z",
+   "sha256": "2e9195cc8675cb68aeb5028563e5d49255b5c286053548c57201c01c3dcca104"
+  },
+  {
+   "id": "newsroom",
+   "url": "https://newsroom.sgit.ai/articles/what-survives-in-a-picture.html",
+   "read_at": "2026-12-30T15:15Z",
+   "sha256": "5a629001980e274187215d4f56afbd47ca11cc11f59b7f4a5a219c68af97a335"
+  }
+ ],
+ "note": "W1 needs a browser to show its words: it was opened again in Chromium 159 to read them",
+ "files": {
+  "README.md": "a4b4aa4880787452a369c6ddeb5788d2d49b8654159383ee82593f048ae1d09c",
+  "front.png": "80c01844431a6accb3f1cefbf2f81e04ec902160c23bfa08700e456526cad46a",
+  "src/chart.py": "aeb731f6d6eba46f540cd79f880ff22d9abc0896a4f84c1993fe048467538d9f",
+  "src/copies.py": "1d69c53bbab217c968d4714084f32dee7b62327750d31784bf1eb4eef88ac4b6",
+  "src/front.cjs": "49c4bb73ccd281b0f7b30c6d72810637ca59765b698c13598237f3c3d241f81c",
+  "src/front.html": "5940f1a45ee1d962dec539df2e77d0e53560231a7328c752464aa44279ed9cb9",
+  "src/score.py": "c361ad332c169d4613bb7e752d19d418faf2b0f25d193a9b0f9968db419f367f",
+  "tries/answers-of-the-agent.md": "82a6a73db6c2b989d69a76294eb49e16bcc9b4e1308e422200dcb021b9e6fe7e",
+  "tries/chart-160-wide.jpg": "ac4ffea4b4dc85871ef704894a62fae73c844996f0e41dabfcb348f708605cfa",
+  "tries/chart-answers.json": "d9745af418be7351624f2f6314af528aa2eef761c7524e5c940f9922933854ba",
+  "tries/chart-small-answers.json": "e9fa200f725a84c2464d55e308ec5839b6aa36e37dde30f0d10017a5c1c7c00f",
+  "tries/copies-front.json": "cef90327cb395f8775339e27df4b403484b7ac69db192b9c897018f0482ea90f",
+  "tries/copies-show-me-first-v2.json": "89f887093d329d41d52724823a7f29b9e5069e38e62538b0383af17442f9c937",
+  "tries/front-552-40.jpg": "6c985c7944536b7fed92f14d21ce83dd8b1ae89c2ed0a91336fa74fb7bc96172",
+  "tries/front-first-552-40.jpg": "acf0d2356fc284c4e980988e184620de392e5d2184ce58e587ba805f2b008afc",
+  "tries/reader-1.json": "ea7394d2250a4d05245bcbdb83c6afd64cf492b08b5fc6a82dc80e23e62c82e6",
+  "tries/reader-2.json": "d76e79bff39877cca7370b6a0ae1892d8305d0c35f280e05cc1a137e0aa0ce3b",
+  "tries/reader-3-small.json": "c42f1c26332d6be59c4fb40086b0ae7f22bcb6249ecc5a1b7bf2f027cf5c114b"
+ },
+ "not_done": [
+  "Nothing was posted or sent, and no real app was tried",
+  "No reader that is not Claude",
+  "The page of a mail provider was not read"
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T15:18Z",
+   "what": "Three readers of the charts and two players of the front, each a new agent on Claude. The files that the readers opened were looked up: only the cards"
+  }
+ ]
+}

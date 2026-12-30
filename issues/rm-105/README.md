@@ -2,7 +2,8 @@
 
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../rm-26/README.md) / **rm-105**<br>
-> **[Comment on issue #105](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/105)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-105/)
+> **[Comment on issue #105](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/105)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-105/)<br>
+> Pages: [work/README.md](work/README.md) · [work/decided.md](work/decided.md) · [work/tries/answers-of-the-agent.md](work/tries/answers-of-the-agent.md)
 <!-- /nav -->
 
 **In one line:** One table: where a picture goes, and what is left of it when it arrives.
@@ -26,3 +27,7 @@ Three ways carry the message: **the words on the front**, **the files inside**, 
 - [ ] The table, with the size and the SHA-256 before and after, the app, its version and the day
 - [ ] The front of a LinkedIn post, that works when nothing but the pixels arrives
 - [ ] Each road that was not tried says so
+
+## Work
+
+By cl-2.rm.conductor@dinis, account B: [the table, the reading test and a front for a post](work/README.md), and [what is decided](work/decided.md). The part with real apps is open.

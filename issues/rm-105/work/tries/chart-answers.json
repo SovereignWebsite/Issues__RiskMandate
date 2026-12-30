@@ -1,0 +1,1352 @@
+{
+ "card-1.jpg": {
+  "wide": 552,
+  "quality": 70,
+  "lines": [
+   {
+    "size": 48,
+    "on": "light",
+    "words": [
+     "ladder",
+     "cotton",
+     "copper",
+     "candle",
+     "turnip",
+     "505"
+    ]
+   },
+   {
+    "size": 40,
+    "on": "light",
+    "words": [
+     "ladder",
+     "cotton",
+     "needle",
+     "spider",
+     "marble",
+     "950"
+    ]
+   },
+   {
+    "size": 34,
+    "on": "light",
+    "words": [
+     "paddle",
+     "pencil",
+     "velvet",
+     "falcon",
+     "walnut",
+     "287"
+    ]
+   },
+   {
+    "size": 28,
+    "on": "light",
+    "words": [
+     "spider",
+     "island",
+     "planet",
+     "ginger",
+     "beacon",
+     "435"
+    ]
+   },
+   {
+    "size": 24,
+    "on": "light",
+    "words": [
+     "spider",
+     "carpet",
+     "ladder",
+     "window",
+     "velvet",
+     "290"
+    ]
+   },
+   {
+    "size": 20,
+    "on": "light",
+    "words": [
+     "winter",
+     "meadow",
+     "pocket",
+     "pepper",
+     "saddle",
+     "878"
+    ]
+   },
+   {
+    "size": 48,
+    "on": "dark",
+    "words": [
+     "statue",
+     "pencil",
+     "spider",
+     "pepper",
+     "marble",
+     "704"
+    ]
+   },
+   {
+    "size": 40,
+    "on": "dark",
+    "words": [
+     "harbour",
+     "planet",
+     "violin",
+     "carpet",
+     "saddle",
+     "529"
+    ]
+   },
+   {
+    "size": 34,
+    "on": "dark",
+    "words": [
+     "ladder",
+     "harbour",
+     "walnut",
+     "ginger",
+     "saddle",
+     "230"
+    ]
+   },
+   {
+    "size": 28,
+    "on": "dark",
+    "words": [
+     "carpet",
+     "ribbon",
+     "parrot",
+     "meadow",
+     "ladder",
+     "970"
+    ]
+   },
+   {
+    "size": 24,
+    "on": "dark",
+    "words": [
+     "shadow",
+     "amber",
+     "ribbon",
+     "engine",
+     "fabric",
+     "158"
+    ]
+   },
+   {
+    "size": 20,
+    "on": "dark",
+    "words": [
+     "spider",
+     "dragon",
+     "jacket",
+     "window",
+     "needle",
+     "562"
+    ]
+   }
+  ]
+ },
+ "card-2.jpg": {
+  "wide": 400,
+  "quality": 40,
+  "lines": [
+   {
+    "size": 48,
+    "on": "light",
+    "words": [
+     "shadow",
+     "pepper",
+     "cotton",
+     "turnip",
+     "basket",
+     "176"
+    ]
+   },
+   {
+    "size": 40,
+    "on": "light",
+    "words": [
+     "violin",
+     "statue",
+     "bridge",
+     "ladder",
+     "saddle",
+     "414"
+    ]
+   },
+   {
+    "size": 34,
+    "on": "light",
+    "words": [
+     "hammer",
+     "turnip",
+     "garden",
+     "tunnel",
+     "lantern",
+     "523"
+    ]
+   },
+   {
+    "size": 28,
+    "on": "light",
+    "words": [
+     "island",
+     "button",
+     "carpet",
+     "candle",
+     "pencil",
+     "915"
+    ]
+   },
+   {
+    "size": 24,
+    "on": "light",
+    "words": [
+     "cotton",
+     "needle",
+     "spider",
+     "kettle",
+     "button",
+     "351"
+    ]
+   },
+   {
+    "size": 20,
+    "on": "light",
+    "words": [
+     "basket",
+     "harbour",
+     "fabric",
+     "garden",
+     "carpet",
+     "982"
+    ]
+   },
+   {
+    "size": 48,
+    "on": "dark",
+    "words": [
+     "lantern",
+     "dragon",
+     "violin",
+     "planet",
+     "fabric",
+     "732"
+    ]
+   },
+   {
+    "size": 40,
+    "on": "dark",
+    "words": [
+     "hammer",
+     "carpet",
+     "pencil",
+     "velvet",
+     "planet",
+     "647"
+    ]
+   },
+   {
+    "size": 34,
+    "on": "dark",
+    "words": [
+     "parrot",
+     "amber",
+     "silver",
+     "cotton",
+     "violin",
+     "246"
+    ]
+   },
+   {
+    "size": 28,
+    "on": "dark",
+    "words": [
+     "fabric",
+     "saddle",
+     "violin",
+     "beacon",
+     "tunnel",
+     "864"
+    ]
+   },
+   {
+    "size": 24,
+    "on": "dark",
+    "words": [
+     "orange",
+     "jacket",
+     "garden",
+     "turnip",
+     "ladder",
+     "456"
+    ]
+   },
+   {
+    "size": 20,
+    "on": "dark",
+    "words": [
+     "lantern",
+     "amber",
+     "engine",
+     "jacket",
+     "tunnel",
+     "497"
+    ]
+   }
+  ]
+ },
+ "card-3.jpg": {
+  "wide": 320,
+  "quality": 70,
+  "lines": [
+   {
+    "size": 48,
+    "on": "light",
+    "words": [
+     "kettle",
+     "tunnel",
+     "candle",
+     "falcon",
+     "garden",
+     "369"
+    ]
+   },
+   {
+    "size": 40,
+    "on": "light",
+    "words": [
+     "button",
+     "hammer",
+     "bridge",
+     "turnip",
+     "fabric",
+     "136"
+    ]
+   },
+   {
+    "size": 34,
+    "on": "light",
+    "words": [
+     "velvet",
+     "basket",
+     "ribbon",
+     "button",
+     "ladder",
+     "858"
+    ]
+   },
+   {
+    "size": 28,
+    "on": "light",
+    "words": [
+     "button",
+     "velvet",
+     "jacket",
+     "orange",
+     "parrot",
+     "770"
+    ]
+   },
+   {
+    "size": 24,
+    "on": "light",
+    "words": [
+     "parrot",
+     "dragon",
+     "amber",
+     "anchor",
+     "statue",
+     "939"
+    ]
+   },
+   {
+    "size": 20,
+    "on": "light",
+    "words": [
+     "cellar",
+     "island",
+     "orange",
+     "window",
+     "dragon",
+     "290"
+    ]
+   },
+   {
+    "size": 48,
+    "on": "dark",
+    "words": [
+     "saddle",
+     "garden",
+     "bridge",
+     "violin",
+     "anchor",
+     "470"
+    ]
+   },
+   {
+    "size": 40,
+    "on": "dark",
+    "words": [
+     "fabric",
+     "marble",
+     "silver",
+     "velvet",
+     "basket",
+     "839"
+    ]
+   },
+   {
+    "size": 34,
+    "on": "dark",
+    "words": [
+     "mirror",
+     "button",
+     "pocket",
+     "orange",
+     "winter",
+     "879"
+    ]
+   },
+   {
+    "size": 28,
+    "on": "dark",
+    "words": [
+     "winter",
+     "orange",
+     "pepper",
+     "bridge",
+     "marble",
+     "156"
+    ]
+   },
+   {
+    "size": 24,
+    "on": "dark",
+    "words": [
+     "winter",
+     "spider",
+     "ladder",
+     "silver",
+     "walnut",
+     "689"
+    ]
+   },
+   {
+    "size": 20,
+    "on": "dark",
+    "words": [
+     "velvet",
+     "paddle",
+     "pocket",
+     "saddle",
+     "tunnel",
+     "198"
+    ]
+   }
+  ]
+ },
+ "card-4.jpg": {
+  "wide": 320,
+  "quality": 40,
+  "lines": [
+   {
+    "size": 48,
+    "on": "light",
+    "words": [
+     "window",
+     "dragon",
+     "violin",
+     "amber",
+     "candle",
+     "637"
+    ]
+   },
+   {
+    "size": 40,
+    "on": "light",
+    "words": [
+     "pocket",
+     "saddle",
+     "tunnel",
+     "bridge",
+     "velvet",
+     "124"
+    ]
+   },
+   {
+    "size": 34,
+    "on": "light",
+    "words": [
+     "parrot",
+     "pencil",
+     "needle",
+     "pepper",
+     "ginger",
+     "387"
+    ]
+   },
+   {
+    "size": 28,
+    "on": "light",
+    "words": [
+     "ribbon",
+     "paddle",
+     "jacket",
+     "candle",
+     "pencil",
+     "626"
+    ]
+   },
+   {
+    "size": 24,
+    "on": "light",
+    "words": [
+     "dragon",
+     "turnip",
+     "violin",
+     "pocket",
+     "ginger",
+     "817"
+    ]
+   },
+   {
+    "size": 20,
+    "on": "light",
+    "words": [
+     "fabric",
+     "marble",
+     "ladder",
+     "harbour",
+     "kettle",
+     "125"
+    ]
+   },
+   {
+    "size": 48,
+    "on": "dark",
+    "words": [
+     "kettle",
+     "fabric",
+     "parrot",
+     "ginger",
+     "shadow",
+     "518"
+    ]
+   },
+   {
+    "size": 40,
+    "on": "dark",
+    "words": [
+     "meadow",
+     "paddle",
+     "mirror",
+     "planet",
+     "jacket",
+     "993"
+    ]
+   },
+   {
+    "size": 34,
+    "on": "dark",
+    "words": [
+     "jacket",
+     "bridge",
+     "spider",
+     "amber",
+     "garden",
+     "167"
+    ]
+   },
+   {
+    "size": 28,
+    "on": "dark",
+    "words": [
+     "island",
+     "window",
+     "needle",
+     "marble",
+     "parrot",
+     "994"
+    ]
+   },
+   {
+    "size": 24,
+    "on": "dark",
+    "words": [
+     "parrot",
+     "ginger",
+     "violin",
+     "needle",
+     "winter",
+     "464"
+    ]
+   },
+   {
+    "size": 20,
+    "on": "dark",
+    "words": [
+     "statue",
+     "shadow",
+     "kettle",
+     "basket",
+     "bridge",
+     "589"
+    ]
+   }
+  ]
+ },
+ "card-5.jpg": {
+  "wide": 552,
+  "quality": 40,
+  "lines": [
+   {
+    "size": 48,
+    "on": "light",
+    "words": [
+     "amber",
+     "parrot",
+     "marble",
+     "cellar",
+     "orange",
+     "290"
+    ]
+   },
+   {
+    "size": 40,
+    "on": "light",
+    "words": [
+     "hammer",
+     "jacket",
+     "needle",
+     "engine",
+     "candle",
+     "658"
+    ]
+   },
+   {
+    "size": 34,
+    "on": "light",
+    "words": [
+     "ginger",
+     "dragon",
+     "hammer",
+     "falcon",
+     "meadow",
+     "826"
+    ]
+   },
+   {
+    "size": 28,
+    "on": "light",
+    "words": [
+     "silver",
+     "saddle",
+     "beacon",
+     "cotton",
+     "planet",
+     "146"
+    ]
+   },
+   {
+    "size": 24,
+    "on": "light",
+    "words": [
+     "meadow",
+     "carpet",
+     "basket",
+     "paddle",
+     "beacon",
+     "142"
+    ]
+   },
+   {
+    "size": 20,
+    "on": "light",
+    "words": [
+     "jacket",
+     "paddle",
+     "parrot",
+     "beacon",
+     "island",
+     "278"
+    ]
+   },
+   {
+    "size": 48,
+    "on": "dark",
+    "words": [
+     "kettle",
+     "dragon",
+     "window",
+     "amber",
+     "ribbon",
+     "566"
+    ]
+   },
+   {
+    "size": 40,
+    "on": "dark",
+    "words": [
+     "walnut",
+     "orange",
+     "harbour",
+     "fabric",
+     "tunnel",
+     "435"
+    ]
+   },
+   {
+    "size": 34,
+    "on": "dark",
+    "words": [
+     "pocket",
+     "saddle",
+     "ginger",
+     "lantern",
+     "winter",
+     "569"
+    ]
+   },
+   {
+    "size": 28,
+    "on": "dark",
+    "words": [
+     "cotton",
+     "marble",
+     "needle",
+     "parrot",
+     "ladder",
+     "962"
+    ]
+   },
+   {
+    "size": 24,
+    "on": "dark",
+    "words": [
+     "jacket",
+     "silver",
+     "saddle",
+     "winter",
+     "fabric",
+     "945"
+    ]
+   },
+   {
+    "size": 20,
+    "on": "dark",
+    "words": [
+     "ladder",
+     "harbour",
+     "window",
+     "velvet",
+     "candle",
+     "595"
+    ]
+   }
+  ]
+ },
+ "card-6.jpg": {
+  "wide": 800,
+  "quality": 40,
+  "lines": [
+   {
+    "size": 48,
+    "on": "light",
+    "words": [
+     "kettle",
+     "paddle",
+     "statue",
+     "marble",
+     "shadow",
+     "270"
+    ]
+   },
+   {
+    "size": 40,
+    "on": "light",
+    "words": [
+     "dragon",
+     "cellar",
+     "kettle",
+     "meadow",
+     "jacket",
+     "220"
+    ]
+   },
+   {
+    "size": 34,
+    "on": "light",
+    "words": [
+     "candle",
+     "walnut",
+     "marble",
+     "dragon",
+     "ribbon",
+     "498"
+    ]
+   },
+   {
+    "size": 28,
+    "on": "light",
+    "words": [
+     "meadow",
+     "harbour",
+     "mirror",
+     "engine",
+     "violin",
+     "729"
+    ]
+   },
+   {
+    "size": 24,
+    "on": "light",
+    "words": [
+     "beacon",
+     "tunnel",
+     "violin",
+     "cellar",
+     "kettle",
+     "627"
+    ]
+   },
+   {
+    "size": 20,
+    "on": "light",
+    "words": [
+     "fabric",
+     "candle",
+     "shadow",
+     "walnut",
+     "pepper",
+     "920"
+    ]
+   },
+   {
+    "size": 48,
+    "on": "dark",
+    "words": [
+     "button",
+     "velvet",
+     "harbour",
+     "lantern",
+     "planet",
+     "997"
+    ]
+   },
+   {
+    "size": 40,
+    "on": "dark",
+    "words": [
+     "carpet",
+     "button",
+     "jacket",
+     "spider",
+     "silver",
+     "146"
+    ]
+   },
+   {
+    "size": 34,
+    "on": "dark",
+    "words": [
+     "shadow",
+     "engine",
+     "fabric",
+     "pencil",
+     "candle",
+     "742"
+    ]
+   },
+   {
+    "size": 28,
+    "on": "dark",
+    "words": [
+     "cotton",
+     "pepper",
+     "paddle",
+     "statue",
+     "amber",
+     "932"
+    ]
+   },
+   {
+    "size": 24,
+    "on": "dark",
+    "words": [
+     "turnip",
+     "shadow",
+     "marble",
+     "ribbon",
+     "cotton",
+     "269"
+    ]
+   },
+   {
+    "size": 20,
+    "on": "dark",
+    "words": [
+     "pepper",
+     "pocket",
+     "statue",
+     "hammer",
+     "button",
+     "938"
+    ]
+   }
+  ]
+ },
+ "card-7.jpg": {
+  "wide": 1080,
+  "quality": 70,
+  "lines": [
+   {
+    "size": 48,
+    "on": "light",
+    "words": [
+     "ribbon",
+     "falcon",
+     "engine",
+     "cellar",
+     "harbour",
+     "960"
+    ]
+   },
+   {
+    "size": 40,
+    "on": "light",
+    "words": [
+     "anchor",
+     "engine",
+     "orange",
+     "paddle",
+     "fabric",
+     "544"
+    ]
+   },
+   {
+    "size": 34,
+    "on": "light",
+    "words": [
+     "garden",
+     "engine",
+     "kettle",
+     "spider",
+     "saddle",
+     "506"
+    ]
+   },
+   {
+    "size": 28,
+    "on": "light",
+    "words": [
+     "spider",
+     "statue",
+     "hammer",
+     "amber",
+     "bridge",
+     "654"
+    ]
+   },
+   {
+    "size": 24,
+    "on": "light",
+    "words": [
+     "needle",
+     "statue",
+     "pepper",
+     "walnut",
+     "planet",
+     "894"
+    ]
+   },
+   {
+    "size": 20,
+    "on": "light",
+    "words": [
+     "anchor",
+     "pencil",
+     "velvet",
+     "beacon",
+     "button",
+     "644"
+    ]
+   },
+   {
+    "size": 48,
+    "on": "dark",
+    "words": [
+     "carpet",
+     "planet",
+     "ladder",
+     "amber",
+     "meadow",
+     "791"
+    ]
+   },
+   {
+    "size": 40,
+    "on": "dark",
+    "words": [
+     "kettle",
+     "copper",
+     "pepper",
+     "island",
+     "velvet",
+     "805"
+    ]
+   },
+   {
+    "size": 34,
+    "on": "dark",
+    "words": [
+     "velvet",
+     "saddle",
+     "pencil",
+     "planet",
+     "copper",
+     "267"
+    ]
+   },
+   {
+    "size": 28,
+    "on": "dark",
+    "words": [
+     "island",
+     "falcon",
+     "winter",
+     "spider",
+     "fabric",
+     "862"
+    ]
+   },
+   {
+    "size": 24,
+    "on": "dark",
+    "words": [
+     "window",
+     "bridge",
+     "turnip",
+     "pepper",
+     "island",
+     "232"
+    ]
+   },
+   {
+    "size": 20,
+    "on": "dark",
+    "words": [
+     "lantern",
+     "parrot",
+     "violin",
+     "cotton",
+     "winter",
+     "310"
+    ]
+   }
+  ]
+ },
+ "card-8.jpg": {
+  "wide": 800,
+  "quality": 70,
+  "lines": [
+   {
+    "size": 48,
+    "on": "light",
+    "words": [
+     "meadow",
+     "marble",
+     "copper",
+     "mirror",
+     "needle",
+     "373"
+    ]
+   },
+   {
+    "size": 40,
+    "on": "light",
+    "words": [
+     "garden",
+     "saddle",
+     "engine",
+     "beacon",
+     "lantern",
+     "614"
+    ]
+   },
+   {
+    "size": 34,
+    "on": "light",
+    "words": [
+     "amber",
+     "pocket",
+     "falcon",
+     "orange",
+     "turnip",
+     "615"
+    ]
+   },
+   {
+    "size": 28,
+    "on": "light",
+    "words": [
+     "violin",
+     "pocket",
+     "spider",
+     "cellar",
+     "falcon",
+     "123"
+    ]
+   },
+   {
+    "size": 24,
+    "on": "light",
+    "words": [
+     "meadow",
+     "garden",
+     "carpet",
+     "cellar",
+     "kettle",
+     "265"
+    ]
+   },
+   {
+    "size": 20,
+    "on": "light",
+    "words": [
+     "velvet",
+     "hammer",
+     "island",
+     "window",
+     "button",
+     "371"
+    ]
+   },
+   {
+    "size": 48,
+    "on": "dark",
+    "words": [
+     "pocket",
+     "winter",
+     "engine",
+     "walnut",
+     "shadow",
+     "278"
+    ]
+   },
+   {
+    "size": 40,
+    "on": "dark",
+    "words": [
+     "statue",
+     "falcon",
+     "cellar",
+     "shadow",
+     "walnut",
+     "907"
+    ]
+   },
+   {
+    "size": 34,
+    "on": "dark",
+    "words": [
+     "saddle",
+     "tunnel",
+     "ginger",
+     "falcon",
+     "turnip",
+     "152"
+    ]
+   },
+   {
+    "size": 28,
+    "on": "dark",
+    "words": [
+     "mirror",
+     "tunnel",
+     "falcon",
+     "fabric",
+     "violin",
+     "554"
+    ]
+   },
+   {
+    "size": 24,
+    "on": "dark",
+    "words": [
+     "pocket",
+     "harbour",
+     "meadow",
+     "silver",
+     "pepper",
+     "180"
+    ]
+   },
+   {
+    "size": 20,
+    "on": "dark",
+    "words": [
+     "needle",
+     "turnip",
+     "tunnel",
+     "button",
+     "mirror",
+     "369"
+    ]
+   }
+  ]
+ },
+ "card-9.jpg": {
+  "wide": 400,
+  "quality": 70,
+  "lines": [
+   {
+    "size": 48,
+    "on": "light",
+    "words": [
+     "anchor",
+     "walnut",
+     "spider",
+     "meadow",
+     "falcon",
+     "292"
+    ]
+   },
+   {
+    "size": 40,
+    "on": "light",
+    "words": [
+     "silver",
+     "kettle",
+     "mirror",
+     "hammer",
+     "pepper",
+     "595"
+    ]
+   },
+   {
+    "size": 34,
+    "on": "light",
+    "words": [
+     "silver",
+     "orange",
+     "velvet",
+     "harbour",
+     "falcon",
+     "653"
+    ]
+   },
+   {
+    "size": 28,
+    "on": "light",
+    "words": [
+     "paddle",
+     "kettle",
+     "needle",
+     "jacket",
+     "pocket",
+     "293"
+    ]
+   },
+   {
+    "size": 24,
+    "on": "light",
+    "words": [
+     "harbour",
+     "ginger",
+     "ribbon",
+     "ladder",
+     "copper",
+     "306"
+    ]
+   },
+   {
+    "size": 20,
+    "on": "light",
+    "words": [
+     "parrot",
+     "saddle",
+     "marble",
+     "button",
+     "harbour",
+     "371"
+    ]
+   },
+   {
+    "size": 48,
+    "on": "dark",
+    "words": [
+     "cotton",
+     "hammer",
+     "marble",
+     "copper",
+     "pepper",
+     "536"
+    ]
+   },
+   {
+    "size": 40,
+    "on": "dark",
+    "words": [
+     "harbour",
+     "beacon",
+     "ribbon",
+     "garden",
+     "ladder",
+     "980"
+    ]
+   },
+   {
+    "size": 34,
+    "on": "dark",
+    "words": [
+     "kettle",
+     "button",
+     "carpet",
+     "island",
+     "candle",
+     "834"
+    ]
+   },
+   {
+    "size": 28,
+    "on": "dark",
+    "words": [
+     "marble",
+     "dragon",
+     "velvet",
+     "bridge",
+     "spider",
+     "572"
+    ]
+   },
+   {
+    "size": 24,
+    "on": "dark",
+    "words": [
+     "shadow",
+     "cotton",
+     "copper",
+     "needle",
+     "violin",
+     "519"
+    ]
+   },
+   {
+    "size": 20,
+    "on": "dark",
+    "words": [
+     "paddle",
+     "lantern",
+     "cellar",
+     "tunnel",
+     "falcon",
+     "441"
+    ]
+   }
+  ]
+ }
+}
