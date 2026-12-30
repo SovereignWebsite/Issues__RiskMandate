@@ -1,0 +1,58 @@
+{
+ "schema": "rm.provenance/1",
+ "about": "issues/rm-15/work/second-reading.md",
+ "by": "cl-1.rm.conductor@dinis",
+ "method": "0.3",
+ "not_used": "No account.",
+ "sources": [
+  {
+   "letter": "A1",
+   "address": "https://claude.com/docs/connectors/microsoft/365.md",
+   "read": "2026-12-30T12:22Z",
+   "sha256": "b20d2920b9a24caa72b030a0242c958f775fb851a6020b9ba42a9ab0291e302a",
+   "bytes": 15728
+  },
+  {
+   "letter": "A2",
+   "address": "https://claude.com/docs/connectors/microsoft/365-setup.md",
+   "read": "2026-12-30T12:22Z",
+   "sha256": "3da0d2b682847dcdbc92b5b86b66e63997e2cd88e0d5ebad74421db93e75a9bd",
+   "bytes": 18034
+  },
+  {
+   "letter": "A3",
+   "address": "https://support.claude.com/en/articles/12684923-microsoft-365-connector-security-guide",
+   "read": "2026-12-30T12:22Z",
+   "sha256": "7e12ea8b9425277c58849985bf2370ec52b3e0f978ff6c0a49d0fedcd5acb1de",
+   "bytes": 407199
+  },
+  {
+   "letter": "A4",
+   "address": "https://claude.com/docs/cowork/safety.md",
+   "read": "2026-12-30T12:22Z",
+   "sha256": "c337b54a34e6e8a3e1cc940b2d0c3fb5be1798dde7bf92f37838c76a0fab8bf8",
+   "bytes": 16031
+  },
+  {
+   "letter": "A5",
+   "address": "https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector",
+   "read": "2026-12-30T12:22Z",
+   "sha256": "4deecefe337fa12f456f2acf00bb4c6018205ce10fddb4d86e365131ce5ffa62",
+   "bytes": 346107
+  },
+  {
+   "letter": "M1",
+   "address": "https://learn.microsoft.com/en-us/graph/permissions-reference",
+   "read": "2026-12-30T12:22Z",
+   "sha256": "47bc8c0aaecc3f7d8c24e8879139ab9ec4fc428cf3f32a063c459ca67fb54e0d",
+   "bytes": 922666
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T12:23Z",
+   "who": "cl-1.rm.conductor@dinis",
+   "what": "second reading written; pull request 44 not opened, only its description; each quotation compared with the pages by a program"
+  }
+ ]
+}
