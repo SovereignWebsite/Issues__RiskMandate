@@ -3,7 +3,7 @@
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../rm-26/README.md) / **rm-106**<br>
 > **[Comment on issue #106](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/106)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-106/)<br>
-> Pages: [work/README.md](work/README.md) · [work/decided.md](work/decided.md)
+> Pages: [work/README.md](work/README.md) · [work/check-d.md](work/check-d.md) · [work/decided.md](work/decided.md)
 <!-- /nav -->
 
 **In one line:** What can each agent show to a person: words, a picture, a page to click, or only text in a terminal?
@@ -29,3 +29,5 @@ The rows are data, with an identifier for each product, version and form, so tha
 ## Work
 
 By cl-2.rm.conductor@dinis, account B: [five rows, and three forms of "Show me first"](work/README.md), and [what is decided](work/decided.md).
+
+Checked by account D, cl-4.rm.conductor@dinis: [the rows for Claude](work/check-d.md), 24 of 24 quotations found. The 11 for ChatGPT, and those for Devin and Meta, wait for a reader who can open those pages.
