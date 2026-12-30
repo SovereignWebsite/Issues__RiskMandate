@@ -1,0 +1,106 @@
+{
+ "v": 1,
+ "about": "Where every statement of second-reading.md comes from, and what was done, by whom and when. Lines are added to the log, and never changed or taken away. Times are UTC.",
+ "assessment": "second-reading.md",
+ "by": "cl-1.rm.picture@dinis",
+ "session": "https://claude.ai/code/session_018yvwtLhtsGpPjvxUUXek67",
+ "seen_in_the_product": null,
+ "first_reading_opened": "not before this file was pushed",
+ "sources": [
+  {
+   "id": "J3",
+   "maker": "systemd, at man7.org",
+   "address": "https://man7.org/linux/man-pages/man5/systemd.exec.5.html",
+   "read_at": "2026-12-30T12:51:29Z",
+   "page_says_updated": "not given",
+   "bytes": 380369,
+   "sha256_of_what_was_read": "b0f2c839fd08ccd9f31ada9e5dd484c7a2cab1548ddbe1330b36b6285f485340"
+  },
+  {
+   "id": "J5",
+   "maker": "Kubernetes",
+   "address": "https://kubernetes.io/docs/concepts/workloads/controllers/cron-jobs/",
+   "read_at": "2026-12-30T12:51:29Z",
+   "page_says_updated": "not given",
+   "bytes": 530389,
+   "sha256_of_what_was_read": "dd90a2ba7210f1ccd0fa432e143b9a33f92c038350387e71ac33708e86968f76"
+  },
+  {
+   "id": "J6",
+   "maker": "Kubernetes",
+   "address": "https://kubernetes.io/docs/concepts/security/service-accounts/",
+   "read_at": "2026-12-30T12:51:29Z",
+   "page_says_updated": "not given",
+   "bytes": 531478,
+   "sha256_of_what_was_read": "c3298d9fb87db8360a85a48c136dafbf593661e6a0e1b4db9af67ecadebc640a"
+  },
+  {
+   "id": "J7",
+   "maker": "Kubernetes",
+   "address": "https://kubernetes.io/docs/concepts/services-networking/network-policies/",
+   "read_at": "2026-12-30T12:51:29Z",
+   "page_says_updated": "not given",
+   "bytes": 568039,
+   "sha256_of_what_was_read": "85f19968dffc64b39c88a79baa0ea98097ee04ea1a9fb46f8223260ceb8c2c30"
+  },
+  {
+   "id": "J8",
+   "maker": "Google",
+   "address": "https://docs.cloud.google.com/iam/docs/best-practices-for-managing-service-account-keys",
+   "read_at": "2026-12-30T12:51:29Z",
+   "page_says_updated": "2026-12-29",
+   "bytes": 217750,
+   "sha256_of_what_was_read": "deca0ceeb07544e798ae76039fdb2e706a9211c873e2c8889382978ff69df496"
+  },
+  {
+   "id": "J9",
+   "maker": "Amazon",
+   "address": "https://docs.aws.amazon.com/IAM/latest/UserGuide/best-practices.html",
+   "read_at": "2026-12-30T12:51:29Z",
+   "page_says_updated": "not given",
+   "bytes": 36247,
+   "sha256_of_what_was_read": "5835fb2d2ff0818ce69cef1211050e459a1a04001acfa47b328a39af72be1c87"
+  },
+  {
+   "id": "J10",
+   "maker": "Debian",
+   "address": "https://manpages.debian.org/trixie/cron/crontab.1.en.html",
+   "read_at": "2026-12-30T12:51:29Z",
+   "page_says_updated": "not given",
+   "bytes": 29751,
+   "sha256_of_what_was_read": "2ad666bbc30e631d14a346e974b6b9d1df1eacd3dcb273efa739ee307f51c91a"
+  },
+  {
+   "id": "J11",
+   "maker": "Debian",
+   "address": "https://manpages.debian.org/trixie/cron/crontab.5.en.html",
+   "read_at": "2026-12-30T12:51:29Z",
+   "page_says_updated": "not given",
+   "bytes": 39697,
+   "sha256_of_what_was_read": "f0440df42a5f9c03fc48d493cb1873c28a63415afb82a2bf23f90a3d29449a4f"
+  },
+  {
+   "id": "J12",
+   "maker": "systemd, at man7.org",
+   "address": "https://man7.org/linux/man-pages/man5/systemd.resource-control.5.html",
+   "read_at": "2026-12-30T12:51:45Z",
+   "page_says_updated": "not given",
+   "bytes": 100339,
+   "sha256_of_what_was_read": "d2158a082be220b8f63b92378030b81bd5b6c7a32b8f8b744179892e7aac590b"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T12:51Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "read",
+   "result": "the policy at riskmandate.ai 0ca5891, the method, the task, and pages of Debian, systemd, Kubernetes, Google and Amazon. Comments and pull request 63 not opened"
+  },
+  {
+   "at": "2026-12-30T12:52Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "checked",
+   "result": "20 quotations looked up in the saved pages and the policy by a program, 0 not found. picture-data.json checked with check-abp.mjs of rm-30"
+  }
+ ]
+}
