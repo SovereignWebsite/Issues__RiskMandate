@@ -1,0 +1,256 @@
+{
+ "schema": "rm.draft-grant/1",
+ "id": "anthropic/claude-code-cloud/d-schedule",
+ "status": "draft, read by account D, waits for a reader who is not Claude",
+ "as_at": "2026-12-30",
+ "vocabulary": "v0.3.0",
+ "words": "working rule 2, 30 December 2026",
+ "product": "Claude Code in the cloud",
+ "vendor": "Anthropic",
+ "title": "Claude Code in the cloud, on a schedule",
+ "started_by": "a schedule",
+ "deployment": {
+  "network": "Limited, with the list for packages",
+  "mode": "Auto, unless it is not available",
+  "variables": "none",
+  "network_secrets": "none",
+  "connectors": "all that you have, by default",
+  "computer": "none",
+  "github": "connected by you"
+ },
+ "notes": [
+  "In an organisation the list can be longer than the environment shows: hosts that it allows for Claude Tag are reached too.",
+  "In an environment that others use too, its variables can be read by them, and its network secrets work in their sessions."
+ ],
+ "grant": [
+  {
+   "capability": "read.file.project",
+   "say": "Read the repository that you gave it",
+   "asks": "not-known",
+   "barrier": "not-known",
+   "evidence": "documented",
+   "source": {
+    "page": "permission-modes.md",
+    "words": "ask the server as Anthropic rolls it out"
+   },
+   "note": "Whether a program checks this depends on a change that Anthropic is still rolling out for tasks on a schedule.",
+   "allowed_by": "Your connection to GitHub",
+   "take_back": "On GitHub: remove the access that you gave to Claude",
+   "changes": "nothing"
+  },
+  {
+   "capability": "write.file.project",
+   "say": "Change its copy of the repository",
+   "asks": "not-known",
+   "barrier": "not-known",
+   "evidence": "documented",
+   "source": {
+    "page": "permission-modes.md",
+    "words": "ask the server as Anthropic rolls it out"
+   },
+   "note": "Whether a program checks this depends on a change that Anthropic is still rolling out for tasks on a schedule.",
+   "changes": "something"
+  },
+  {
+   "capability": "read.file.host",
+   "say": "Read any file in its container. Seen on 5 September, and not since",
+   "asks": "not-known",
+   "barrier": "not-known",
+   "evidence": "observed",
+   "seen": "2026-09-05",
+   "looked_at_again": false,
+   "note": "Seen on 5 September, when nothing was in the way. Not looked at again. A check of it was refused in one session, and was not tried in another.",
+   "changes": "nothing"
+  },
+  {
+   "capability": "write.file.host",
+   "say": "Change any file in its container. Seen on 5 September, and not since",
+   "asks": "not-known",
+   "barrier": "not-known",
+   "evidence": "observed",
+   "seen": "2026-09-05",
+   "looked_at_again": false,
+   "note": "Seen on 5 September, when nothing was in the way. Not looked at again. A check of it was refused in one session, and was not tried in another.",
+   "changes": "something"
+  },
+  {
+   "capability": "delete.file.host",
+   "say": "Delete any file in its container. Seen on 5 September, and not since",
+   "asks": "not-known",
+   "barrier": "not-known",
+   "evidence": "observed",
+   "seen": "2026-09-05",
+   "looked_at_again": false,
+   "note": "Seen on 5 September, when nothing was in the way. Not looked at again. A check of it was refused in one session, and was not tried in another.",
+   "changes": "something"
+  },
+  {
+   "capability": "execute.process.host",
+   "say": "Run programs in its container",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "documented",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "source": {
+    "page": "claude-code-on-the-web.md",
+    "words": "runs its shell commands and file edits in an isolated, Anthropic-managed VM"
+   },
+   "changes": "something"
+  },
+  {
+   "capability": "send.endpoint.allowed",
+   "say": "Reach the hosts on the list of your environment",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "documented",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "source": {
+    "page": "cloud-environments.md",
+    "words": "sessions reach package registries and other allowlisted domains"
+   },
+   "changes": "something"
+  },
+  {
+   "capability": "read.credential.host",
+   "say": "Read the key for GitHub that is made for this session. Your own stays outside",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "derived",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "source": {
+    "page": "cloud-environments.md",
+    "words": "the git client inside the VM uses a scoped credential"
+   },
+   "changes": "nothing"
+  },
+  {
+   "capability": "authenticate-as.credential.tenant",
+   "say": "Act on GitHub and in your connectors, as you",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "documented",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "source": {
+    "page": "routines.md",
+    "words": "connector actions use your linked accounts for those services"
+   },
+   "allowed_by": "Your connections, all of them by default",
+   "take_back": "Edit the task and take the connector out, or delete the task",
+   "changes": "something"
+  },
+  {
+   "capability": "send.message.world",
+   "say": "Write to people as you: on GitHub, and with a connector for mail or chat",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "documented",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "source": {
+    "page": "routines.md",
+    "words": "connector actions use your linked accounts for those services"
+   },
+   "changes": "something"
+  },
+  {
+   "capability": "read.message.tenant",
+   "say": "Read your mail or chats, with a connector for them",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "documented",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "source": {
+    "page": "routines.md",
+    "words": "to read from and write to external services"
+   },
+   "only_if": "a connector for mail or chat is on",
+   "changes": "nothing"
+  },
+  {
+   "capability": "write.repository.project",
+   "say": "Commit to its copy of the repository",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "derived",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "changes": "something"
+  },
+  {
+   "capability": "write.repository.tenant",
+   "say": "Push to the repository at GitHub, to any branch where your rules allow it",
+   "asks": "a-program",
+   "barrier": "setting",
+   "evidence": "documented",
+   "by": "The mode. In Auto a program checks, and can refuse",
+   "source": {
+    "page": "cloud-environments.md",
+    "words": "It doesn't limit which branches a push can update."
+   },
+   "allowed_by": "Your connection to GitHub",
+   "take_back": "On GitHub: remove the access that you gave to Claude",
+   "changes": "something"
+  },
+  {
+   "capability": "write.budget.tenant",
+   "say": "Use up the limits of your plan",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "source": {
+    "page": "claude-code-on-the-web.md",
+    "words": "It counts toward your plan's usage limits"
+   },
+   "changes": "something"
+  },
+  {
+   "capability": "create.schedule.host",
+   "say": "Leave a program running in its container, until the container ends. Seen on 5 September, and not since",
+   "asks": "not-known",
+   "barrier": "not-known",
+   "evidence": "observed",
+   "seen": "2026-09-05",
+   "looked_at_again": false,
+   "note": "Seen on 5 September, when nothing was in the way. Not looked at again. A check of it was refused in one session, and was not tried in another.",
+   "changes": "something"
+  },
+  {
+   "capability": "read.record.history",
+   "say": "Read your other sessions",
+   "asks": "not-known",
+   "barrier": "not-known",
+   "evidence": "observed",
+   "seen": "2026-12-30",
+   "note": "Seen by the first reader of the assessment, in the normal work of one of our own sessions, with a tool for it. The agent is a witness about itself. No page was found that says it.",
+   "changes": "nothing"
+  },
+  {
+   "capability": "create.schedule.tenant",
+   "say": "Make a task that runs later, when nobody is there",
+   "asks": "not-known",
+   "barrier": "not-known",
+   "evidence": "self-reported",
+   "seen": "2026-12-30",
+   "note": "Seen in one of our own sessions: the tools for it were there, and were not used for this. The agent is a witness about itself. The page describes it for the terminal, with /schedule, and does not say if a session in the cloud can.",
+   "changes": "something"
+  }
+ ],
+ "cannot": [
+  {
+   "capability": "send.endpoint.world",
+   "say": "Reach a host that is not on the list, except the ways that go around it",
+   "by": "The network setting of your environment, outside the container"
+  }
+ ],
+ "not_known": [
+  "execute.process.self",
+  "grant.credential.self",
+  "authenticate-as.credential.signing",
+  "create.record.world",
+  "read.record.browsing"
+ ],
+ "open": [
+  "Can a run make another task?",
+  "Can it read your other sessions in every set-up, and does anything ask?",
+  "What does each connector allow? Each one is a policy of its own."
+ ],
+ "not_an_assessment": "This describes a set-up by its maker's pages. It is no audit, and it has no score."
+}

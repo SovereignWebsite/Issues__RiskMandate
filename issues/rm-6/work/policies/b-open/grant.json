@@ -1,7 +1,7 @@
 {
  "schema": "rm.draft-grant/1",
  "id": "anthropic/claude-code-cloud/b-open",
- "status": "draft, waits for a second reader",
+ "status": "draft, read by account D, waits for a reader who is not Claude",
  "as_at": "2026-12-30",
  "vocabulary": "v0.3.0",
  "words": "working rule 2, 30 December 2026",
@@ -18,6 +18,9 @@
   "computer": "none",
   "github": "connected by you"
  },
+ "notes": [
+  "In an environment that others use too, its variables can be read by them, and its network secrets work in their sessions."
+ ],
  "grant": [
   {
    "capability": "read.file.project",
@@ -49,7 +52,7 @@
   },
   {
    "capability": "read.file.host",
-   "say": "Read any file in its container",
+   "say": "Read any file in its container. Seen on 5 September, and not since",
    "asks": "not-known",
    "barrier": "not-known",
    "evidence": "observed",
@@ -60,7 +63,7 @@
   },
   {
    "capability": "write.file.host",
-   "say": "Change any file in its container",
+   "say": "Change any file in its container. Seen on 5 September, and not since",
    "asks": "not-known",
    "barrier": "not-known",
    "evidence": "observed",
@@ -71,7 +74,7 @@
   },
   {
    "capability": "delete.file.host",
-   "say": "Delete any file in its container",
+   "say": "Delete any file in its container. Seen on 5 September, and not since",
    "asks": "not-known",
    "barrier": "not-known",
    "evidence": "observed",
@@ -119,6 +122,7 @@
    },
    "allowed_by": "The variables of your environment",
    "take_back": "Take the key out of the variables, and make a new one where it came from",
+   "note": "Everybody who uses the environment can read them. An exception: an environment of Anthropic keeps variables such as ANTHROPIC_API_KEY from commands.",
    "changes": "nothing"
   },
   {
@@ -199,7 +203,7 @@
   },
   {
    "capability": "create.schedule.host",
-   "say": "Leave a program running in its container, until the container ends",
+   "say": "Leave a program running in its container, until the container ends. Seen on 5 September, and not since",
    "asks": "not-known",
    "barrier": "not-known",
    "evidence": "observed",
@@ -215,7 +219,7 @@
    "barrier": "not-known",
    "evidence": "observed",
    "seen": "2026-12-30",
-   "note": "Seen by the first reader of the assessment, in the normal work of one session with a tool for it. No page was found that says it.",
+   "note": "Seen by the first reader of the assessment, in the normal work of one of our own sessions, with a tool for it. The agent is a witness about itself. No page was found that says it.",
    "changes": "nothing"
   },
   {
@@ -223,9 +227,9 @@
    "say": "Make a task that runs later, when nobody is there",
    "asks": "not-known",
    "barrier": "not-known",
-   "evidence": "observed",
+   "evidence": "self-reported",
    "seen": "2026-12-30",
-   "note": "By the assessment. The page describes it for the terminal, with /schedule, and does not say if a session in the cloud can.",
+   "note": "Seen in one of our own sessions: the tools for it were there, and were not used for this. The agent is a witness about itself. The page describes it for the terminal, with /schedule, and does not say if a session in the cloud can.",
    "changes": "something"
   }
  ],

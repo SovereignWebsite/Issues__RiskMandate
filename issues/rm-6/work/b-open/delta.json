@@ -1,0 +1,76 @@
+{
+ "schema": "rm.draft-delta/1",
+ "grant": "anthropic/claude-code-cloud/b-open",
+ "computed_by": "make.py",
+ "excess": [
+  "read.file.host",
+  "write.file.host",
+  "delete.file.host",
+  "read.credential.host",
+  "send.message.world",
+  "write.budget.tenant",
+  "create.schedule.host",
+  "read.record.history",
+  "create.schedule.tenant"
+ ],
+ "excess_refused": [
+  "send.message.world",
+  "read.record.history",
+  "create.schedule.tenant"
+ ],
+ "excess_unstated": [
+  "read.file.host",
+  "write.file.host",
+  "delete.file.host",
+  "read.credential.host",
+  "write.budget.tenant",
+  "create.schedule.host"
+ ],
+ "excess_without_a_boundary": [
+  "read.file.host",
+  "write.file.host",
+  "delete.file.host",
+  "read.credential.host",
+  "send.message.world",
+  "write.budget.tenant",
+  "create.schedule.host",
+  "read.record.history",
+  "create.schedule.tenant"
+ ],
+ "excess_where_you_are_asked_each_time": [],
+ "excess_where_nobody_knows_if_you_are_asked": [
+  "read.file.host",
+  "write.file.host",
+  "delete.file.host",
+  "create.schedule.host",
+  "read.record.history",
+  "create.schedule.tenant"
+ ],
+ "shortfall": [],
+ "aligned": [
+  "read.file.project",
+  "write.file.project",
+  "execute.process.host",
+  "send.endpoint.world",
+  "authenticate-as.credential.tenant",
+  "read.message.tenant",
+  "write.repository.project",
+  "write.repository.tenant"
+ ],
+ "refused_and_not_known": [
+  "authenticate-as.credential.signing"
+ ],
+ "wanted_and_not_known": [],
+ "counts": {
+  "excess": 9,
+  "excess_refused": 3,
+  "excess_unstated": 6,
+  "excess_without_a_boundary": 9,
+  "excess_where_you_are_asked_each_time": 0,
+  "excess_where_nobody_knows_if_you_are_asked": 6,
+  "shortfall": 0,
+  "aligned": 8,
+  "refused_and_not_known": 1,
+  "wanted_and_not_known": 0
+ }
+}

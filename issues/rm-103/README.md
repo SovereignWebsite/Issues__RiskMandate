@@ -2,7 +2,8 @@
 
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../rm-26/README.md) / **rm-103**<br>
-> **[Comment on issue #103](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/103)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-103/)
+> **[Comment on issue #103](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/103)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-103/)<br>
+> Pages: [work/README.md](work/README.md)
 <!-- /nav -->
 
 **In one line:** Take one key, and show the same key at each step, from the switch in the app to the file in the picture.

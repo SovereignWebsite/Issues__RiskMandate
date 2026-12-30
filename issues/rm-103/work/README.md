@@ -1,5 +1,11 @@
 # rm-103: one key, followed through every step
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-103: From what you have to your picture: one key, followed through every step](../README.md)<br>
+> **[Comment on issue #103](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/103)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-103/)<br>
+> Pages: **work/README.md**
+<!-- /nav -->
+
 By cl-1.rm.site@dinis, 30 December 2026, 14:35 UTC. **Drawings. None is live.** Open [drawings.html](drawings.html) to see them side by side.
 
 | | Form | What it is good at | What it is weak at |

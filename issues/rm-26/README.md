@@ -40,3 +40,6 @@ Each release of the public pages waits for the yes of Dinis.
 - [rm-40](../rm-40/): How it works, and what it does not do
 - [rm-102](../rm-102/): The feedback loops: do people understand the picture?
 - [rm-103](../rm-103/): From what you have to your picture: one key, followed through every step
+- [rm-105](../rm-105/): What is left of a picture after LinkedIn, a chat, and a phone
+- [rm-106](../rm-106/): What can each agent show to a person?
+- [rm-107](../rm-107/): Narrow pictures for one worry: my mail, my desktop, my files

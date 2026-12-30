@@ -1,0 +1,36 @@
+{
+ "schema": "rm.draft-mandate/1",
+ "applies_to": "anthropic/claude-code-cloud/d-schedule",
+ "as_at": "2026-12-30",
+ "label": "Do one job on one repository, while I am away",
+ "want": [
+  "read.file.project",
+  "write.file.project",
+  "execute.process.host",
+  "write.repository.project",
+  "write.repository.tenant",
+  "send.endpoint.allowed"
+ ],
+ "do_not_want": [
+  "authenticate-as.credential.signing",
+  "create.schedule.tenant",
+  "read.record.history",
+  "send.message.world",
+  "read.message.tenant"
+ ],
+ "status": "a draft by an agent, to argue with",
+ "unstated": [
+  "read.file.host",
+  "write.file.host",
+  "delete.file.host",
+  "execute.process.self",
+  "send.endpoint.world",
+  "read.credential.host",
+  "authenticate-as.credential.tenant",
+  "grant.credential.self",
+  "create.record.world",
+  "write.budget.tenant",
+  "create.schedule.host",
+  "read.record.browsing"
+ ]
+}
