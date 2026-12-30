@@ -180,6 +180,10 @@
   {
    "at": "2026-12-30, before the first commit of this branch",
    "what": "reading written, the first reading not opened; quotations checked by a program against the bytes"
+  },
+  {
+   "at": "2026-12-30, after 4b9be54 was pushed",
+   "what": "the first reading opened, and compared: comparison.md"
   }
  ]
 }
