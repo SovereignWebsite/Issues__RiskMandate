@@ -1,0 +1,1673 @@
+diff --git a/scripts/site/apps/share.html b/scripts/site/apps/share.html
+new file mode 100644
+index 00000000..33bbb4f2
+--- /dev/null
++++ b/scripts/site/apps/share.html
+@@ -0,0 +1 @@
++<!doctype html><meta charset="utf-8"><style>*{box-sizing:border-box;margin:0}body{width:1200px;height:630px;background:#FBF7EA;color:#191816;font-family:Inter,system-ui,"Segoe UI",Roboto,sans-serif;padding:38px 56px 34px;display:flex;flex-direction:column}h1{font-size:70px;line-height:1.03;letter-spacing:-.035em;font-weight:800}h1 span{color:var(--c)}img{display:block;width:100%;height:100%;object-fit:contain}.s{flex:1;margin-top:20px;border-radius:22px;overflow:hidden;background:var(--p);min-height:0}.f{display:flex;justify-content:space-between;align-items:center;margin-top:18px;font-size:25px}.f b{background:var(--c);color:#fff;border-radius:12px;padding:8px 18px}</style><h1 id="h"></h1><div class="s"><img id="i"></div><div class="f"><b id="b"></b><span>A picture for a new chat. Words, not a lock.</span><strong>RiskMandate</strong></div>
+diff --git a/site/404.html b/site/404.html
+index 36d748cf..6c34d096 100644
+--- a/site/404.html
++++ b/site/404.html
+@@ -136,2 +136,4 @@ li a:hover{border-color:var(--green);color:var(--green)}
+     <li><a href="/about.html">RiskMandate — about: the company, who runs it, and the investor deck</a></li>
++    <li><a href="/claude.html">Just a chat, for Claude. RiskMandate</a></li>
++    <li><a href="/chatgpt.html">Just a chat, for ChatGPT. RiskMandate</a></li>
+     <li><a href="/what-can-your-agent-do.html">Do you know what your agent can do? RiskMandate</a></li>
+diff --git a/site/about.html b/site/about.html
+index 943570dd..21d92a2c 100644
+--- a/site/about.html
++++ b/site/about.html
+@@ -214,3 +214,3 @@ code{font-family:var(--mono);font-size:12.5px;background:var(--bg2);padding:1px
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/abp-reviewed.html b/site/abp-reviewed.html
+index 189ba367..74be010b 100644
+--- a/site/abp-reviewed.html
++++ b/site/abp-reviewed.html
+@@ -173,3 +173,3 @@ rm-menu{display:contents}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/abp-vault-browser-extension.html b/site/abp-vault-browser-extension.html
+index 4aa1cd25..199403ab 100644
+--- a/site/abp-vault-browser-extension.html
++++ b/site/abp-vault-browser-extension.html
+@@ -675,3 +675,3 @@ blockquote.q cite a{color:var(--green);text-decoration:underline;text-underline-
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/abp-vault-chatgpt-web.html b/site/abp-vault-chatgpt-web.html
+index 0363934a..107842f2 100644
+--- a/site/abp-vault-chatgpt-web.html
++++ b/site/abp-vault-chatgpt-web.html
+@@ -675,3 +675,3 @@ blockquote.q cite a{color:var(--green);text-decoration:underline;text-underline-
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/abp-vault-claude-code-cli-confirmations-off.html b/site/abp-vault-claude-code-cli-confirmations-off.html
+index ee1ed315..84894f98 100644
+--- a/site/abp-vault-claude-code-cli-confirmations-off.html
++++ b/site/abp-vault-claude-code-cli-confirmations-off.html
+@@ -675,3 +675,3 @@ blockquote.q cite a{color:var(--green);text-decoration:underline;text-underline-
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/abp-vault-claude-code-cli.html b/site/abp-vault-claude-code-cli.html
+index 0171d757..874d6bd1 100644
+--- a/site/abp-vault-claude-code-cli.html
++++ b/site/abp-vault-claude-code-cli.html
+@@ -675,3 +675,3 @@ blockquote.q cite a{color:var(--green);text-decoration:underline;text-underline-
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/abp-vault-claude-code-web.html b/site/abp-vault-claude-code-web.html
+index 2168d90b..8fcfbbab 100644
+--- a/site/abp-vault-claude-code-web.html
++++ b/site/abp-vault-claude-code-web.html
+@@ -675,3 +675,3 @@ blockquote.q cite a{color:var(--green);text-decoration:underline;text-underline-
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/abp-vault-claude-desktop.html b/site/abp-vault-claude-desktop.html
+index ef797d6c..767d398f 100644
+--- a/site/abp-vault-claude-desktop.html
++++ b/site/abp-vault-claude-desktop.html
+@@ -675,3 +675,3 @@ blockquote.q cite a{color:var(--green);text-decoration:underline;text-underline-
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/abp-vault-claude-gmail-connector.html b/site/abp-vault-claude-gmail-connector.html
+index 8ab77fca..4cd75074 100644
+--- a/site/abp-vault-claude-gmail-connector.html
++++ b/site/abp-vault-claude-gmail-connector.html
+@@ -675,3 +675,3 @@ blockquote.q cite a{color:var(--green);text-decoration:underline;text-underline-
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/abp-vault-claude-m365-connector.html b/site/abp-vault-claude-m365-connector.html
+index 7a2fb11c..689e708c 100644
+--- a/site/abp-vault-claude-m365-connector.html
++++ b/site/abp-vault-claude-m365-connector.html
+@@ -675,3 +675,3 @@ blockquote.q cite a{color:var(--green);text-decoration:underline;text-underline-
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/abp-vault-claude-web-connectors.html b/site/abp-vault-claude-web-connectors.html
+index 13ca242a..6388d437 100644
+--- a/site/abp-vault-claude-web-connectors.html
++++ b/site/abp-vault-claude-web-connectors.html
+@@ -675,3 +675,3 @@ blockquote.q cite a{color:var(--green);text-decoration:underline;text-underline-
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/abp-vault-dropbox-mcp.html b/site/abp-vault-dropbox-mcp.html
+index 2f77c9e6..4f795633 100644
+--- a/site/abp-vault-dropbox-mcp.html
++++ b/site/abp-vault-dropbox-mcp.html
+@@ -675,3 +675,3 @@ blockquote.q cite a{color:var(--green);text-decoration:underline;text-underline-
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/abp-vault-github-actions.html b/site/abp-vault-github-actions.html
+index 6b12e98a..7f69d91a 100644
+--- a/site/abp-vault-github-actions.html
++++ b/site/abp-vault-github-actions.html
+@@ -675,3 +675,3 @@ blockquote.q cite a{color:var(--green);text-decoration:underline;text-underline-
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/abp-vault-gmail-readonly.html b/site/abp-vault-gmail-readonly.html
+index 3237b4ec..556ebf87 100644
+--- a/site/abp-vault-gmail-readonly.html
++++ b/site/abp-vault-gmail-readonly.html
+@@ -675,3 +675,3 @@ blockquote.q cite a{color:var(--green);text-decoration:underline;text-underline-
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/abp-vault-google-drive-readonly.html b/site/abp-vault-google-drive-readonly.html
+index 5df18891..e9fda520 100644
+--- a/site/abp-vault-google-drive-readonly.html
++++ b/site/abp-vault-google-drive-readonly.html
+@@ -675,3 +675,3 @@ blockquote.q cite a{color:var(--green);text-decoration:underline;text-underline-
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/abp-vault-google-workspace-mcp.html b/site/abp-vault-google-workspace-mcp.html
+index e5ceb763..0514ef15 100644
+--- a/site/abp-vault-google-workspace-mcp.html
++++ b/site/abp-vault-google-workspace-mcp.html
+@@ -675,3 +675,3 @@ blockquote.q cite a{color:var(--green);text-decoration:underline;text-underline-
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/abp-vault-n8n-owner-api-key.html b/site/abp-vault-n8n-owner-api-key.html
+index dce4cabe..213fc476 100644
+--- a/site/abp-vault-n8n-owner-api-key.html
++++ b/site/abp-vault-n8n-owner-api-key.html
+@@ -675,3 +675,3 @@ blockquote.q cite a{color:var(--green);text-decoration:underline;text-underline-
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/abp-vault-scheduled-job.html b/site/abp-vault-scheduled-job.html
+index 11e66d43..6888406c 100644
+--- a/site/abp-vault-scheduled-job.html
++++ b/site/abp-vault-scheduled-job.html
+@@ -675,3 +675,3 @@ blockquote.q cite a{color:var(--green);text-decoration:underline;text-underline-
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/abp.html b/site/abp.html
+index 9e444e84..8de18acc 100644
+--- a/site/abp.html
++++ b/site/abp.html
+@@ -211,3 +211,3 @@ table.m .no{color:var(--faint)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/acceptable.html b/site/acceptable.html
+index 0f529a8e..bb0cbded 100644
+--- a/site/acceptable.html
++++ b/site/acceptable.html
+@@ -279,3 +279,3 @@ a.ds{display:block;text-decoration:none;color:inherit}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/acceptance.html b/site/acceptance.html
+index 42080280..cd0e9cb2 100644
+--- a/site/acceptance.html
++++ b/site/acceptance.html
+@@ -328,3 +328,3 @@ a.ds{display:block;text-decoration:none;color:inherit}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/admin/agents/01-map/index.html b/site/admin/agents/01-map/index.html
+index b1afb961..b94ba456 100644
+--- a/site/admin/agents/01-map/index.html
++++ b/site/admin/agents/01-map/index.html
+@@ -35,3 +35,3 @@
+ <h2 id="the-site-site-by-family">The site (<code>site/</code>), by family</h2>
+-<div class="tablewrap"><table><thead><tr><th>Family</th><th>Files</th><th>Source of truth</th></tr></thead><tbody><tr><td>Rules</td><td><code>site/rules/</code> (unlisted, linked first from <code>try-it.html</code>): <code>index.html</code>, <code>method.html</code>, one page per rule, <code>sets/&lt;agent&gt;.md</code>, and the data <code>&lt;slug&gt;.json</code></td><td><strong>generated</strong> by <code>build-rules.mjs</code> from the JSON, the vocabulary and the vault grants; edit the JSON, never the pages</td></tr><tr><td>Review pages</td><td><code>home-diff.html</code> (private): the home page now and proposed, side by side, slider and four steps, with A/B/C/D questions and feedback sent encrypted to the review vault <code>ao0lynta</code> (lane file <code>assets/review/lane.json</code>, read with <code>scripts/review/read-feedback.mjs</code> and <code>REVIEW_KEY</code>); screenshots and marks in <code>assets/review/home-diff/</code>, generated by <code>scripts/review/capture-home-diff.mjs</code> (run with a local server). The page's code is <code>assets/review/{envelope,identity,review}.js</code> and <code>review.css</code>; its body is <code>scripts/review/home-diff/body.html</code>, built with <code>python3 scripts/review/flat-page.py scripts/review/home-diff/page.json</code>. Each browser signs its sends with its own key; <code>scripts/review/reply.mjs</code> publishes a note only that browser can read (<code>assets/review/replies/</code>). The drain rebuilds the vault's dashboard, a vault app (<code>scripts/review/build-dashboard.mjs</code>, sources in <code>scripts/review/dashboard/</code>). <code>engagements.html</code> (private): the proposed £5,000 and £25,000 engagements</td><td>hand-assembled from the pricing page's chrome; recapture after either home page changes</td></tr><tr><td>LinkedIn and the newsroom</td><td><code>linkedin.html</code> (private): the LinkedIn desk, every item in order, copied as LinkedIn takes it; source <code>scripts/linkedin/items.mjs</code>, pictures <code>scripts/linkedin/capture.mjs</code> into <code>assets/linkedin/</code>, page <code>scripts/linkedin/build.mjs</code> (<code>--check</code>, <code>--todo</code>). <code>newsroom.html</code>: the newsroom's articles on the ABP retold, from <code>scripts/site/newsroom/items.mjs</code></td><td><code>05-workflows.md</code>, <em>Publish on LinkedIn</em></td></tr><tr><td>SHarness, the film and the demo</td><td><code>secure-harness.html</code>: the open-source secure harness that holds an ABP's rules in the customer's environment, built by <code>scripts/review/flat-page.py scripts/site/secure-harness/page.json</code>. The film <em>Reach, Mandate, Gap</em> (Silvio Switha) in <code>assets/media/film/</code> (MP4 + WebM + poster), on the home page at <code>#film</code>. <code>walkthrough.html</code> (private): the twenty-minute demo, from <code>scripts/site/walkthrough/</code>. The deck: <code>assets/deck/positioning/index.html</code>, hand-written, N for notes</td><td>brief <code>handover__the-customers-site-sharness-the-film-and-web-summit.md</code></td></tr><tr><td>Home</td><td><code>index.html</code></td><td>hand-authored. Leads with the ABP; the ladder says we are on the first step</td></tr><tr><td>The problem</td><td><code>plug</code>, <code>acceptable</code>, <code>acceptance</code>, <code>grant-gap</code></td><td>hand-authored, older voice</td></tr><tr><td>Insurance, the answer page</td><td><code>insure-a-program.html</code></td><td>hand-authored, 18 Sept 2026; every claim dated and linked to its source; the AIUC blueprint (July 2026) and RAND RR-A5130-1 (16 Sept 2026) are the two anchors</td></tr><tr><td>The model</td><td><code>abp.html</code> (the ABP page), <code>how-it-works</code>, <code>agents</code> (llms.txt etc.), <code>ramm</code>, <code>scenarios</code>, <code>statics</code></td><td>hand-authored</td></tr><tr><td>Behaviour policies</td><td><code>agent-behaviour-policy.html</code> (the library, top-level), <code>agent-behaviour-policy-next.html</code> (asked for, vote, suggest), <code>abp-vault-&lt;slug&gt;.html</code> ×15</td><td><strong>generated</strong> by <code>build-abp-pages.mjs</code> from <code>site/vaults/index.json</code> and each vault's data. <code>abp-vaults.html</code> and <code>abp/</code> redirect</td></tr><tr><td>Vaults</td><td><code>site/vaults/&lt;slug&gt;/</code> ×15 pushed + <code>claude-gmail-connector</code> built and unpushed, <code>_template/</code>, <code>_app/</code>; instances (a customer's copy, anonymised) under <code>vaults-instances/</code>, built with <code>ABP_VAULT_DIR=…</code> and never deployed</td><td>inputs: <code>vault.json</code>, <code>data/grant.json</code>, <code>data/mandate.json</code>, <code>data/scenarios.json</code>, <code>data/vocabulary/</code>. Everything else <strong>generated</strong> by <code>build-abp-vault.mjs</code></td></tr><tr><td>Live demos</td><td><code>demos.html</code>, <code>demo-*.html</code> ×6</td><td>hand-authored; each embeds an sgit vault with a public read key</td></tr><tr><td>Lab</td><td><code>lab.html</code> (in <em>More</em>), <code>lab-*.html</code> ×7 (unlisted, linked from <code>lab.html</code>)</td><td>hand-authored; every meaningful state cut as a dated PDF in <code>assets/lab/</code>, registered in <code>lab-editions.json</code></td></tr><tr><td>The team</td><td><code>site/team/</code> (in <em>Behaviour policies</em>): <code>index.html</code>, <code>publisher.html</code>, <code>studio.html</code>, their twins, and the data <code>team.json</code>, <code>publisher.json</code>, <code>studio.json</code></td><td><strong>generated</strong> by <code>build-team.mjs</code>. Our own agents' ABPs, the three tiers (public, private, secret), the surfaces, the workflow from private to public, the controls and tooling in place and not. The publisher's role for a clean session is <code>.claude/agents/publisher.md</code>; the check-in prompt is <code>.claude/commands/publisher-check-in.md</code></td></tr><tr><td>Stories</td><td><code>site/stories/</code> (in <em>Reading</em>, with Articles): <code>index.html</code>, <code>&lt;slug&gt;.html</code>, their twins, <code>images/</code>, and the data <code>cast.json</code>, <code>&lt;slug&gt;.json</code>, <code>board.json</code></td><td><strong>generated</strong> by <code>build-stories.mjs</code> from the JSON; the old flat addresses (<code>stories.html</code>, <code>story-*.html</code>) are redirect stubs. Brief D29; <code>architecture__the-stories-vault-…</code></td></tr><tr><td>OWASP (superseded)</td><td><code>site/owasp/</code> (off the menu since v1.40.1, every page carries a <em>superseded</em> banner from <code>project.json → superseded</code>; the proposal moved to the Open Security Summit, <code>open-security-summit.html</code>): <code>index.html</code>, <code>charter</code>, <code>riskmandate</code>, <code>contributions</code>, <code>ecosystem</code>, <code>lessons</code>, <code>application</code>, <code>tracker</code>, their twins; the record <code>project.json</code>; <code>contribution-inventory.csv</code></td><td><strong>generated</strong> by <code>build-owasp.mjs</code> from <code>docs/owasp/pages/&lt;slug&gt;.html</code> (bodies with <code>&lt;!--owasp:name--&gt;</code> placeholders) and <code>project.json</code>. Briefs D30, D31; <code>direction__owasp-agent-behaviour-policies.md</code></td></tr><tr><td>Try it</td><td><code>try-it.html</code> (top-level, between Pricing and Articles)</td><td>hand-authored. The free step below the store's ladder: the four-step, thirteen-prompt workflow a person runs in their own assistant, hosted at <a href="https://abp.sgit.ai/gmail/index.html" target="_blank" rel="noopener">abp.sgit.ai/gmail</a>. Says before the reader finds out that the result is a self report. <code>direction__the-next-phase-is-users.md</code></td></tr><tr><td>The starter picture</td><td><code>what-can-your-agent-do.html</code> (public, unlisted, not on the home page: the lead, 30 December 2026), <code>site/assets/starter/riskmandate-starter.png</code></td><td>hand-authored; the keys, the short talk, the size and the SHA-256 are written into it by <code>build-starter.mjs</code> from the ZIP inside the picture. A new picture: replace the file, write its SHA-256 in the script (it stops on any other), run <code>build-starter.mjs</code>, then <code>generate.mjs</code>. If its front changed, look at <code>.wa-art</code> in the page's CSS, which shows only the drawings</td></tr><tr><td>Articles</td><td><code>articles.html</code> (top-level), <code>article-&lt;slug&gt;.html</code> (unlisted, group <em>Articles</em>)</td><td>hand-authored, scaffolded with <code>new-page.mjs</code> from <code>insure-a-program.html</code>. One argument per page, built on one deployment shape's behaviour policy and linking to it; every claim sourced and dated; the queue of unwritten ones is listed on the index, marked <em>not written</em>; <code>article-abp-for-chatgpt-dots.html</code> (30 Sept: OpenAI's dots as the case for an ABP, documented from eight vendor pages)</td></tr><tr><td>Summit</td><td><code>summit.html</code>, <code>summit-booth.html</code> (private)</td><td>hand-authored</td></tr><tr><td>More</td><td><code>lab</code> (the Lab moved here from the top level in v1.19.0), <code>questions</code>, <code>briefs</code> (the register page), <code>work</code>, <code>work-abp-power-user</code>, <code>library</code>, <code>partners</code>, <code>business-cases</code> and <code>owasp-graph</code> (Insurance group; cases are <code>business-case-&lt;slug&gt;</code>, commercial drafts private; the OWASP graph is <code>site/business-case/owasp/graph.json</code>), <code>uk-support</code> (the UK support register, rendered from <code>uk-support.json</code>), <code>feedback</code>, <code>brand</code>, <code>admin/</code> (a <code>link</code> entry: a folder, not a page)</td><td>hand-authored</td></tr><tr><td>Pricing</td><td><code>pricing.html</code></td><td>hand-authored; the store's four levels, each linked to <code>store.sgit.ai/d/t&lt;n&gt;/</code>; the level-3 prompt workflow; the plus-one-thing rule and a definition of done per level (v1.19.1)</td></tr><tr><td>After payment</td><td><code>paid-t1.html</code> … <code>paid-t4.html</code> (unlisted, noindex)</td><td>hand-authored (scaffolded with <code>new-page.mjs</code>); one per level, the payment link's success address: what arrives and when, what you do next, how the key reaches you, the definition of done, who to write to. <code>paid-t1.html</code> is the download: its zip manifest (<code>/*__DIST__*/</code>) is <strong>stamped</strong> by <code>build-abp-pages.mjs</code> from <code>site/vaults/*/dist/</code>. <code>after-payment.html</code> (in <em>More</em>) is the debrief for the store team: the link contract and what the store has to do. Brief D9</td></tr><tr><td>Home</td><td><code>index.html</code>: hand-authored since v1.36.0 from a React mock the lead sent, ported to plain HTML/CSS/script under <code>.rmx</code>, in the shared chrome; the model section carries the previous home page's blocks; <code>home-next.html</code> is a redirect stub</td><td>the four counts and the template count are held true by the tests; the pitch-deck renderer reads the gap figure from it</td></tr><tr><td>About, the deck</td><td><code>about.html</code> (in <em>More</em>, hand-assembled from the early-access donor): the company, the two founders as the investor deck states them, the deck read slide by slide; <code>site/assets/deck/riskmandate-investor-deck-v3.pdf</code> (the file; only its footers changed, <em>Confidential</em> to <em>CC BY 4.0</em>) and <code>site/assets/deck/investor-v3/slide-NN.webp</code> (18 slides, 1600×900)</td><td>the bios are quoted from the deck, dated; the fourteen-slide deck rendered from the site is a different file, <code>riskmandate-deck.pdf</code></td></tr><tr><td>Agents, contact, early access</td><td><code>agents/index.html</code> (<strong>generated</strong> by <code>build-agents.mjs</code> from <code>.well-known/sgit-agents.json</code>), <code>contact.html</code>, <code>early-access.html</code> (hand-authored, forms over the comms vault's <code>site</code> lane), <code>scripts/intake/</code> (drain, configure, README)</td><td>the contact file is the source; the vault key is never in a file</td></tr><tr><td>Records</td><td><code>versions.html</code> + <code>versions/index.json</code> + <code>versions/&lt;v&gt;.md</code>; <code>briefs.html</code> + <code>briefs-register.json</code> + <code>assets/briefs/</code>; <code>lab-editions.json</code>; <code>vaults/index.json</code></td><td>append-only. Never rewrite an entry</td></tr><tr><td>Machine-readable</td><td><code>llms.txt</code>, <code>llms-full.txt</code>, <code>.well-known/agent-content.json</code>, <code>sitemap.xml</code>, <code>robots.txt</code>, <code>404.html</code>, every <code>&lt;page&gt;.md</code></td><td><strong>generated</strong> by <code>generate.mjs</code> (the manifest and full text are partly hand-written and restamped)</td></tr><tr><td>Scenarios pilot</td><td><code>site/scenarios/</code></td><td>reads vault <code>dm42qcaw</code> in the browser; needs <code>localhost</code></td></tr><tr><td>Admin console</td><td><code>site/admin/**</code> (53 pages + twins) and <code>site/admin/console.css</code></td><td><strong>generated</strong> by <code>build-admin.mjs</code> from <code>docs/</code>, <code>.claude/</code>, the brief register, the state file, the catalogue and each vault's data; public, noindex, not in <code>pages.json</code>, its own rail. <code>admin.html</code> is a redirect stub. Adopted from <code>store.sgit.ai/admin/</code></td></tr></tbody></table></div>
++<div class="tablewrap"><table><thead><tr><th>Family</th><th>Files</th><th>Source of truth</th></tr></thead><tbody><tr><td>Rules</td><td><code>site/rules/</code> (unlisted, linked first from <code>try-it.html</code>): <code>index.html</code>, <code>method.html</code>, one page per rule, <code>sets/&lt;agent&gt;.md</code>, and the data <code>&lt;slug&gt;.json</code></td><td><strong>generated</strong> by <code>build-rules.mjs</code> from the JSON, the vocabulary and the vault grants; edit the JSON, never the pages</td></tr><tr><td>Review pages</td><td><code>home-diff.html</code> (private): the home page now and proposed, side by side, slider and four steps, with A/B/C/D questions and feedback sent encrypted to the review vault <code>ao0lynta</code> (lane file <code>assets/review/lane.json</code>, read with <code>scripts/review/read-feedback.mjs</code> and <code>REVIEW_KEY</code>); screenshots and marks in <code>assets/review/home-diff/</code>, generated by <code>scripts/review/capture-home-diff.mjs</code> (run with a local server). The page's code is <code>assets/review/{envelope,identity,review}.js</code> and <code>review.css</code>; its body is <code>scripts/review/home-diff/body.html</code>, built with <code>python3 scripts/review/flat-page.py scripts/review/home-diff/page.json</code>. Each browser signs its sends with its own key; <code>scripts/review/reply.mjs</code> publishes a note only that browser can read (<code>assets/review/replies/</code>). The drain rebuilds the vault's dashboard, a vault app (<code>scripts/review/build-dashboard.mjs</code>, sources in <code>scripts/review/dashboard/</code>). <code>engagements.html</code> (private): the proposed £5,000 and £25,000 engagements</td><td>hand-assembled from the pricing page's chrome; recapture after either home page changes</td></tr><tr><td>LinkedIn and the newsroom</td><td><code>linkedin.html</code> (private): the LinkedIn desk, every item in order, copied as LinkedIn takes it; source <code>scripts/linkedin/items.mjs</code>, pictures <code>scripts/linkedin/capture.mjs</code> into <code>assets/linkedin/</code>, page <code>scripts/linkedin/build.mjs</code> (<code>--check</code>, <code>--todo</code>). <code>newsroom.html</code>: the newsroom's articles on the ABP retold, from <code>scripts/site/newsroom/items.mjs</code></td><td><code>05-workflows.md</code>, <em>Publish on LinkedIn</em></td></tr><tr><td>SHarness, the film and the demo</td><td><code>secure-harness.html</code>: the open-source secure harness that holds an ABP's rules in the customer's environment, built by <code>scripts/review/flat-page.py scripts/site/secure-harness/page.json</code>. The film <em>Reach, Mandate, Gap</em> (Silvio Switha) in <code>assets/media/film/</code> (MP4 + WebM + poster), on the home page at <code>#film</code>. <code>walkthrough.html</code> (private): the twenty-minute demo, from <code>scripts/site/walkthrough/</code>. The deck: <code>assets/deck/positioning/index.html</code>, hand-written, N for notes</td><td>brief <code>handover__the-customers-site-sharness-the-film-and-web-summit.md</code></td></tr><tr><td>Home</td><td><code>index.html</code></td><td>hand-authored. Leads with the ABP; the ladder says we are on the first step</td></tr><tr><td>The problem</td><td><code>plug</code>, <code>acceptable</code>, <code>acceptance</code>, <code>grant-gap</code></td><td>hand-authored, older voice</td></tr><tr><td>Insurance, the answer page</td><td><code>insure-a-program.html</code></td><td>hand-authored, 18 Sept 2026; every claim dated and linked to its source; the AIUC blueprint (July 2026) and RAND RR-A5130-1 (16 Sept 2026) are the two anchors</td></tr><tr><td>The model</td><td><code>abp.html</code> (the ABP page), <code>how-it-works</code>, <code>agents</code> (llms.txt etc.), <code>ramm</code>, <code>scenarios</code>, <code>statics</code></td><td>hand-authored</td></tr><tr><td>Behaviour policies</td><td><code>agent-behaviour-policy.html</code> (the library, top-level), <code>agent-behaviour-policy-next.html</code> (asked for, vote, suggest), <code>abp-vault-&lt;slug&gt;.html</code> ×15</td><td><strong>generated</strong> by <code>build-abp-pages.mjs</code> from <code>site/vaults/index.json</code> and each vault's data. <code>abp-vaults.html</code> and <code>abp/</code> redirect</td></tr><tr><td>Vaults</td><td><code>site/vaults/&lt;slug&gt;/</code> ×15 pushed + <code>claude-gmail-connector</code> built and unpushed, <code>_template/</code>, <code>_app/</code>; instances (a customer's copy, anonymised) under <code>vaults-instances/</code>, built with <code>ABP_VAULT_DIR=…</code> and never deployed</td><td>inputs: <code>vault.json</code>, <code>data/grant.json</code>, <code>data/mandate.json</code>, <code>data/scenarios.json</code>, <code>data/vocabulary/</code>. Everything else <strong>generated</strong> by <code>build-abp-vault.mjs</code></td></tr><tr><td>Live demos</td><td><code>demos.html</code>, <code>demo-*.html</code> ×6</td><td>hand-authored; each embeds an sgit vault with a public read key</td></tr><tr><td>Lab</td><td><code>lab.html</code> (in <em>More</em>), <code>lab-*.html</code> ×7 (unlisted, linked from <code>lab.html</code>)</td><td>hand-authored; every meaningful state cut as a dated PDF in <code>assets/lab/</code>, registered in <code>lab-editions.json</code></td></tr><tr><td>The team</td><td><code>site/team/</code> (in <em>Behaviour policies</em>): <code>index.html</code>, <code>publisher.html</code>, <code>studio.html</code>, their twins, and the data <code>team.json</code>, <code>publisher.json</code>, <code>studio.json</code></td><td><strong>generated</strong> by <code>build-team.mjs</code>. Our own agents' ABPs, the three tiers (public, private, secret), the surfaces, the workflow from private to public, the controls and tooling in place and not. The publisher's role for a clean session is <code>.claude/agents/publisher.md</code>; the check-in prompt is <code>.claude/commands/publisher-check-in.md</code></td></tr><tr><td>Stories</td><td><code>site/stories/</code> (in <em>Reading</em>, with Articles): <code>index.html</code>, <code>&lt;slug&gt;.html</code>, their twins, <code>images/</code>, and the data <code>cast.json</code>, <code>&lt;slug&gt;.json</code>, <code>board.json</code></td><td><strong>generated</strong> by <code>build-stories.mjs</code> from the JSON; the old flat addresses (<code>stories.html</code>, <code>story-*.html</code>) are redirect stubs. Brief D29; <code>architecture__the-stories-vault-…</code></td></tr><tr><td>OWASP (superseded)</td><td><code>site/owasp/</code> (off the menu since v1.40.1, every page carries a <em>superseded</em> banner from <code>project.json → superseded</code>; the proposal moved to the Open Security Summit, <code>open-security-summit.html</code>): <code>index.html</code>, <code>charter</code>, <code>riskmandate</code>, <code>contributions</code>, <code>ecosystem</code>, <code>lessons</code>, <code>application</code>, <code>tracker</code>, their twins; the record <code>project.json</code>; <code>contribution-inventory.csv</code></td><td><strong>generated</strong> by <code>build-owasp.mjs</code> from <code>docs/owasp/pages/&lt;slug&gt;.html</code> (bodies with <code>&lt;!--owasp:name--&gt;</code> placeholders) and <code>project.json</code>. Briefs D30, D31; <code>direction__owasp-agent-behaviour-policies.md</code></td></tr><tr><td>Try it</td><td><code>try-it.html</code> (top-level, between Pricing and Articles)</td><td>hand-authored. The free step below the store's ladder: the four-step, thirteen-prompt workflow a person runs in their own assistant, hosted at <a href="https://abp.sgit.ai/gmail/index.html" target="_blank" rel="noopener">abp.sgit.ai/gmail</a>. Says before the reader finds out that the result is a self report. <code>direction__the-next-phase-is-users.md</code></td></tr><tr><td>The starter picture</td><td><code>what-can-your-agent-do.html</code> (public, unlisted, not on the home page: the lead, 30 December 2026), <code>site/assets/starter/riskmandate-starter.png</code></td><td>hand-authored; the keys, the short talk, the size and the SHA-256 are written into it by <code>build-starter.mjs</code> from the ZIP inside the picture. A new picture: replace the file, write its SHA-256 in the script (it stops on any other), run <code>build-starter.mjs</code>, then <code>generate.mjs</code>. If its front changed, look at <code>.wa-art</code> in the page's CSS, which shows only the drawings</td></tr><tr><td>A page for each AI app</td><td><code>claude.html</code>, <code>chatgpt.html</code> (public, unlisted: the lead, 30 December 2026), <code>site/assets/just-a-chat/</code></td><td>built by <code>build-app-pages.mjs</code> from one template and <code>scripts/site/apps/&lt;app&gt;.json</code>. The next app is a new data file, its picture and preview, and its entry in <code>pages.json</code>. The picture is <em>Just a chat</em> by cl-1.rm.evidence, held to its SHA-256. A fact about a product has the maker's words, page and day: read them again before you change the day</td></tr><tr><td>Articles</td><td><code>articles.html</code> (top-level), <code>article-&lt;slug&gt;.html</code> (unlisted, group <em>Articles</em>)</td><td>hand-authored, scaffolded with <code>new-page.mjs</code> from <code>insure-a-program.html</code>. One argument per page, built on one deployment shape's behaviour policy and linking to it; every claim sourced and dated; the queue of unwritten ones is listed on the index, marked <em>not written</em>; <code>article-abp-for-chatgpt-dots.html</code> (30 Sept: OpenAI's dots as the case for an ABP, documented from eight vendor pages)</td></tr><tr><td>Summit</td><td><code>summit.html</code>, <code>summit-booth.html</code> (private)</td><td>hand-authored</td></tr><tr><td>More</td><td><code>lab</code> (the Lab moved here from the top level in v1.19.0), <code>questions</code>, <code>briefs</code> (the register page), <code>work</code>, <code>work-abp-power-user</code>, <code>library</code>, <code>partners</code>, <code>business-cases</code> and <code>owasp-graph</code> (Insurance group; cases are <code>business-case-&lt;slug&gt;</code>, commercial drafts private; the OWASP graph is <code>site/business-case/owasp/graph.json</code>), <code>uk-support</code> (the UK support register, rendered from <code>uk-support.json</code>), <code>feedback</code>, <code>brand</code>, <code>admin/</code> (a <code>link</code> entry: a folder, not a page)</td><td>hand-authored</td></tr><tr><td>Pricing</td><td><code>pricing.html</code></td><td>hand-authored; the store's four levels, each linked to <code>store.sgit.ai/d/t&lt;n&gt;/</code>; the level-3 prompt workflow; the plus-one-thing rule and a definition of done per level (v1.19.1)</td></tr><tr><td>After payment</td><td><code>paid-t1.html</code> … <code>paid-t4.html</code> (unlisted, noindex)</td><td>hand-authored (scaffolded with <code>new-page.mjs</code>); one per level, the payment link's success address: what arrives and when, what you do next, how the key reaches you, the definition of done, who to write to. <code>paid-t1.html</code> is the download: its zip manifest (<code>/*__DIST__*/</code>) is <strong>stamped</strong> by <code>build-abp-pages.mjs</code> from <code>site/vaults/*/dist/</code>. <code>after-payment.html</code> (in <em>More</em>) is the debrief for the store team: the link contract and what the store has to do. Brief D9</td></tr><tr><td>Home</td><td><code>index.html</code>: hand-authored since v1.36.0 from a React mock the lead sent, ported to plain HTML/CSS/script under <code>.rmx</code>, in the shared chrome; the model section carries the previous home page's blocks; <code>home-next.html</code> is a redirect stub</td><td>the four counts and the template count are held true by the tests; the pitch-deck renderer reads the gap figure from it</td></tr><tr><td>About, the deck</td><td><code>about.html</code> (in <em>More</em>, hand-assembled from the early-access donor): the company, the two founders as the investor deck states them, the deck read slide by slide; <code>site/assets/deck/riskmandate-investor-deck-v3.pdf</code> (the file; only its footers changed, <em>Confidential</em> to <em>CC BY 4.0</em>) and <code>site/assets/deck/investor-v3/slide-NN.webp</code> (18 slides, 1600×900)</td><td>the bios are quoted from the deck, dated; the fourteen-slide deck rendered from the site is a different file, <code>riskmandate-deck.pdf</code></td></tr><tr><td>Agents, contact, early access</td><td><code>agents/index.html</code> (<strong>generated</strong> by <code>build-agents.mjs</code> from <code>.well-known/sgit-agents.json</code>), <code>contact.html</code>, <code>early-access.html</code> (hand-authored, forms over the comms vault's <code>site</code> lane), <code>scripts/intake/</code> (drain, configure, README)</td><td>the contact file is the source; the vault key is never in a file</td></tr><tr><td>Records</td><td><code>versions.html</code> + <code>versions/index.json</code> + <code>versions/&lt;v&gt;.md</code>; <code>briefs.html</code> + <code>briefs-register.json</code> + <code>assets/briefs/</code>; <code>lab-editions.json</code>; <code>vaults/index.json</code></td><td>append-only. Never rewrite an entry</td></tr><tr><td>Machine-readable</td><td><code>llms.txt</code>, <code>llms-full.txt</code>, <code>.well-known/agent-content.json</code>, <code>sitemap.xml</code>, <code>robots.txt</code>, <code>404.html</code>, every <code>&lt;page&gt;.md</code></td><td><strong>generated</strong> by <code>generate.mjs</code> (the manifest and full text are partly hand-written and restamped)</td></tr><tr><td>Scenarios pilot</td><td><code>site/scenarios/</code></td><td>reads vault <code>dm42qcaw</code> in the browser; needs <code>localhost</code></td></tr><tr><td>Admin console</td><td><code>site/admin/**</code> (53 pages + twins) and <code>site/admin/console.css</code></td><td><strong>generated</strong> by <code>build-admin.mjs</code> from <code>docs/</code>, <code>.claude/</code>, the brief register, the state file, the catalogue and each vault's data; public, noindex, not in <code>pages.json</code>, its own rail. <code>admin.html</code> is a redirect stub. Adopted from <code>store.sgit.ai/admin/</code></td></tr></tbody></table></div>
+ <p><code>site/pages.json</code> lists every page with its menu group and <code>section</code>. <code>unlisted</code> = real page, not in the menu. <code>private</code> = also out of the sitemap, llms.txt and the twins, and noindex. The header is <strong>three entries and one button</strong> (Product · How it works · Open source; Try it free), since v1.40.3 and a partner's review: a new page goes into a section of one of the three, never a fourth entry, and a test fails if it does. Desk pages (walkthrough, LinkedIn desk, home drafts, engagements) and Admin are off the menu; Admin is in every footer.</p>
+diff --git a/site/admin/index.html b/site/admin/index.html
+index e05e0f6d..6e5f9635 100644
+--- a/site/admin/index.html
++++ b/site/admin/index.html
+@@ -39,3 +39,3 @@
+   <div class="tile r4"><b>17</b><span>vaults built and pushed</span><em>5 measured · 9 asked for</em></div>
+-  <div class="tile r4"><b>184</b><span>releases</span><em>8 Lab editions</em></div>
++  <div class="tile r4"><b>185</b><span>releases</span><em>8 Lab editions</em></div>
+ </div>
+diff --git a/site/admin/records/index.html b/site/admin/records/index.html
+index a45bf567..8907c8c1 100644
+--- a/site/admin/records/index.html
++++ b/site/admin/records/index.html
+@@ -29,3 +29,3 @@
+ <p class="crumb"><a href="../../admin/">admin</a> / The records</p>
+-<div class="page-head"><div><h1>Everything the site keeps, and where it is kept</h1><p><strong>184 releases, 42 registered items, 8 Lab editions, 17 vaults.</strong> Append-only, every one.</p></div></div>
++<div class="page-head"><div><h1>Everything the site keeps, and where it is kept</h1><p><strong>185 releases, 42 registered items, 8 Lab editions, 17 vaults.</strong> Append-only, every one.</p></div></div>
+ 
+diff --git a/site/after-payment.html b/site/after-payment.html
+index 99fe63ee..3bdcc28d 100644
+--- a/site/after-payment.html
++++ b/site/after-payment.html
+@@ -195,3 +195,3 @@ table.t td.n{font-family:var(--mono);font-size:12px;color:var(--faint);white-spa
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/agent-behaviour-policy-next.html b/site/agent-behaviour-policy-next.html
+index d2db1b6c..d512dbac 100644
+--- a/site/agent-behaviour-policy-next.html
++++ b/site/agent-behaviour-policy-next.html
+@@ -675,3 +675,3 @@ blockquote.q cite a{color:var(--green);text-decoration:underline;text-underline-
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/agent-behaviour-policy.html b/site/agent-behaviour-policy.html
+index 86b2fae8..90a6a5a0 100644
+--- a/site/agent-behaviour-policy.html
++++ b/site/agent-behaviour-policy.html
+@@ -675,3 +675,3 @@ blockquote.q cite a{color:var(--green);text-decoration:underline;text-underline-
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/agents.html b/site/agents.html
+index b103357e..a3925c4d 100644
+--- a/site/agents.html
++++ b/site/agents.html
+@@ -199,3 +199,3 @@ a.ds{display:block;text-decoration:none;color:inherit}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/agents/index.html b/site/agents/index.html
+index c1f44cf6..090aef10 100644
+--- a/site/agents/index.html
++++ b/site/agents/index.html
+@@ -299,3 +299,3 @@ table.ag code,.ag-sec code{font-family:var(--mono);font-size:12px;background:var
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/archive/home-2026-11-16.html b/site/archive/home-2026-11-16.html
+index b68a99f8..7c70a2c9 100644
+--- a/site/archive/home-2026-11-16.html
++++ b/site/archive/home-2026-11-16.html
+@@ -1432,3 +1432,3 @@ rm-menu{display:contents}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/archive/index.html b/site/archive/index.html
+index 15b507b2..53426860 100644
+--- a/site/archive/index.html
++++ b/site/archive/index.html
+@@ -179,3 +179,3 @@ rm-menu{display:contents}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-    <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++    <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/article-abp-for-chatgpt-dots.html b/site/article-abp-for-chatgpt-dots.html
+index 8cae8838..a22498d4 100644
+--- a/site/article-abp-for-chatgpt-dots.html
++++ b/site/article-abp-for-chatgpt-dots.html
+@@ -266,3 +266,3 @@ table.t td em{color:var(--text);font-style:italic}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/article-approval-prompts.html b/site/article-approval-prompts.html
+index daf3e3fc..8679088d 100644
+--- a/site/article-approval-prompts.html
++++ b/site/article-approval-prompts.html
+@@ -237,3 +237,3 @@ table.t td b{color:var(--text)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/article-calendar-edits-cannot-be-undone.html b/site/article-calendar-edits-cannot-be-undone.html
+index cd986c17..80fad5ab 100644
+--- a/site/article-calendar-edits-cannot-be-undone.html
++++ b/site/article-calendar-edits-cannot-be-undone.html
+@@ -195,3 +195,3 @@ rm-menu{display:contents}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/article-pilots-do-not-stay-in-production.html b/site/article-pilots-do-not-stay-in-production.html
+index baf19fa1..5594428d 100644
+--- a/site/article-pilots-do-not-stay-in-production.html
++++ b/site/article-pilots-do-not-stay-in-production.html
+@@ -202,3 +202,3 @@ rm-menu{display:contents}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/article-risk-propagation-visualiser.html b/site/article-risk-propagation-visualiser.html
+index e52ea940..9fda4ff1 100644
+--- a/site/article-risk-propagation-visualiser.html
++++ b/site/article-risk-propagation-visualiser.html
+@@ -212,3 +212,3 @@ rm-menu{display:contents}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/article-union-of-every-session.html b/site/article-union-of-every-session.html
+index 3c6cb674..cc08f1d1 100644
+--- a/site/article-union-of-every-session.html
++++ b/site/article-union-of-every-session.html
+@@ -265,3 +265,3 @@ table.t td b{color:var(--text)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/article-what-is-an-abp.html b/site/article-what-is-an-abp.html
+index 73771dfb..767eeb13 100644
+--- a/site/article-what-is-an-abp.html
++++ b/site/article-what-is-an-abp.html
+@@ -245,3 +245,3 @@ table.t td b{color:var(--text)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/article-who-owns-what-in-ai.html b/site/article-who-owns-what-in-ai.html
+index c4b0ace8..63acfcf0 100644
+--- a/site/article-who-owns-what-in-ai.html
++++ b/site/article-who-owns-what-in-ai.html
+@@ -405,3 +405,3 @@ rm-menu{display:contents}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/articles.html b/site/articles.html
+index 5cc44709..d223e21d 100644
+--- a/site/articles.html
++++ b/site/articles.html
+@@ -186,3 +186,3 @@ rm-menu{display:contents}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/brand.html b/site/brand.html
+index 1fb96144..462c4df6 100644
+--- a/site/brand.html
++++ b/site/brand.html
+@@ -501,3 +501,3 @@ a.ds{display:block;text-decoration:none;color:inherit}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/briefs.html b/site/briefs.html
+index 195eb5af..548aee8e 100644
+--- a/site/briefs.html
++++ b/site/briefs.html
+@@ -267,3 +267,3 @@ table.t code{font-family:var(--mono);font-size:11.5px;background:var(--bg2);padd
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/business-case-agentgateway.html b/site/business-case-agentgateway.html
+index a0e44b33..0f302622 100644
+--- a/site/business-case-agentgateway.html
++++ b/site/business-case-agentgateway.html
+@@ -414,3 +414,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/business-case-auth0-for-ai-agents.html b/site/business-case-auth0-for-ai-agents.html
+index 9d342400..d549674c 100644
+--- a/site/business-case-auth0-for-ai-agents.html
++++ b/site/business-case-auth0-for-ai-agents.html
+@@ -414,3 +414,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/business-case-cedar.html b/site/business-case-cedar.html
+index 40248cc3..d8c02401 100644
+--- a/site/business-case-cedar.html
++++ b/site/business-case-cedar.html
+@@ -414,3 +414,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/business-case-cilium.html b/site/business-case-cilium.html
+index ea1b7fb0..245a62e9 100644
+--- a/site/business-case-cilium.html
++++ b/site/business-case-cilium.html
+@@ -414,3 +414,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/business-case-cloudgeni.html b/site/business-case-cloudgeni.html
+index a5bce4bc..a5185390 100644
+--- a/site/business-case-cloudgeni.html
++++ b/site/business-case-cloudgeni.html
+@@ -414,3 +414,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/business-case-falco.html b/site/business-case-falco.html
+index 494fe701..b49cd459 100644
+--- a/site/business-case-falco.html
++++ b/site/business-case-falco.html
+@@ -414,3 +414,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/business-case-gvisor.html b/site/business-case-gvisor.html
+index 5670a0ee..f95790fb 100644
+--- a/site/business-case-gvisor.html
++++ b/site/business-case-gvisor.html
+@@ -414,3 +414,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/business-case-keycloak.html b/site/business-case-keycloak.html
+index ab140c09..8748a6f4 100644
+--- a/site/business-case-keycloak.html
++++ b/site/business-case-keycloak.html
+@@ -414,3 +414,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/business-case-langfuse.html b/site/business-case-langfuse.html
+index 55ad8a9a..fc9d27c4 100644
+--- a/site/business-case-langfuse.html
++++ b/site/business-case-langfuse.html
+@@ -414,3 +414,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/business-case-langgraph-hitl.html b/site/business-case-langgraph-hitl.html
+index e2a3d004..79fa1018 100644
+--- a/site/business-case-langgraph-hitl.html
++++ b/site/business-case-langgraph-hitl.html
+@@ -414,3 +414,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/business-case-litellm.html b/site/business-case-litellm.html
+index 560f457a..2e915b6a 100644
+--- a/site/business-case-litellm.html
++++ b/site/business-case-litellm.html
+@@ -414,3 +414,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/business-case-open-policy-agent.html b/site/business-case-open-policy-agent.html
+index d4ff951c..5b8f1a69 100644
+--- a/site/business-case-open-policy-agent.html
++++ b/site/business-case-open-policy-agent.html
+@@ -414,3 +414,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/business-case-openbao.html b/site/business-case-openbao.html
+index ddc8f8c4..9cd388f3 100644
+--- a/site/business-case-openbao.html
++++ b/site/business-case-openbao.html
+@@ -414,3 +414,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/business-case-openfga.html b/site/business-case-openfga.html
+index 0100ac56..558d3304 100644
+--- a/site/business-case-openfga.html
++++ b/site/business-case-openfga.html
+@@ -414,3 +414,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/business-case-owasp-coraza.html b/site/business-case-owasp-coraza.html
+index 8f6abb4a..bb15fda7 100644
+--- a/site/business-case-owasp-coraza.html
++++ b/site/business-case-owasp-coraza.html
+@@ -414,3 +414,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/business-case-owasp-threat-dragon.html b/site/business-case-owasp-threat-dragon.html
+index cef01901..2c7cf63b 100644
+--- a/site/business-case-owasp-threat-dragon.html
++++ b/site/business-case-owasp-threat-dragon.html
+@@ -414,3 +414,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/business-case-postgresql-pitr.html b/site/business-case-postgresql-pitr.html
+index 0961af5c..c7ecbaa2 100644
+--- a/site/business-case-postgresql-pitr.html
++++ b/site/business-case-postgresql-pitr.html
+@@ -414,3 +414,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/business-case-riskmandate-abp.html b/site/business-case-riskmandate-abp.html
+index 45b6dd80..6b123f8f 100644
+--- a/site/business-case-riskmandate-abp.html
++++ b/site/business-case-riskmandate-abp.html
+@@ -414,3 +414,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/business-case-squid.html b/site/business-case-squid.html
+index e68932a9..12bde38e 100644
+--- a/site/business-case-squid.html
++++ b/site/business-case-squid.html
+@@ -414,3 +414,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/business-case-topgent.html b/site/business-case-topgent.html
+index 37babef7..de24a3b6 100644
+--- a/site/business-case-topgent.html
++++ b/site/business-case-topgent.html
+@@ -414,3 +414,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/business-case-unleash.html b/site/business-case-unleash.html
+index 126e7f41..978b0e01 100644
+--- a/site/business-case-unleash.html
++++ b/site/business-case-unleash.html
+@@ -414,3 +414,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/business-case-velero.html b/site/business-case-velero.html
+index b5f1e77b..7263f911 100644
+--- a/site/business-case-velero.html
++++ b/site/business-case-velero.html
+@@ -414,3 +414,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/business-cases.html b/site/business-cases.html
+index 474600aa..52e69a17 100644
+--- a/site/business-cases.html
++++ b/site/business-cases.html
+@@ -414,3 +414,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/contact.html b/site/contact.html
+index e065e994..6a263175 100644
+--- a/site/contact.html
++++ b/site/contact.html
+@@ -191,3 +191,3 @@ code{font-family:var(--mono);font-size:12.5px;background:var(--bg2);padding:1px
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/demo-agent-permission-games.html b/site/demo-agent-permission-games.html
+index 3cb7850b..c9bea7cf 100644
+--- a/site/demo-agent-permission-games.html
++++ b/site/demo-agent-permission-games.html
+@@ -271,3 +271,3 @@ a.ds{display:block;text-decoration:none;color:inherit}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/demo-agentic-browser-isolation.html b/site/demo-agentic-browser-isolation.html
+index 88852c56..0afb1db8 100644
+--- a/site/demo-agentic-browser-isolation.html
++++ b/site/demo-agentic-browser-isolation.html
+@@ -271,3 +271,3 @@ a.ds{display:block;text-decoration:none;color:inherit}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/demo-file-security.html b/site/demo-file-security.html
+index df7a426d..62fe3a10 100644
+--- a/site/demo-file-security.html
++++ b/site/demo-file-security.html
+@@ -271,3 +271,3 @@ a.ds{display:block;text-decoration:none;color:inherit}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/demo-licence-to-operate.html b/site/demo-licence-to-operate.html
+index 804bdb93..fdff8203 100644
+--- a/site/demo-licence-to-operate.html
++++ b/site/demo-licence-to-operate.html
+@@ -271,3 +271,3 @@ a.ds{display:block;text-decoration:none;color:inherit}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/demo-risk-graph-explorer.html b/site/demo-risk-graph-explorer.html
+index b78a308a..b84f04f5 100644
+--- a/site/demo-risk-graph-explorer.html
++++ b/site/demo-risk-graph-explorer.html
+@@ -271,3 +271,3 @@ a.ds{display:block;text-decoration:none;color:inherit}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/demo-risk-mandate-field.html b/site/demo-risk-mandate-field.html
+index ca5585a9..74f4568e 100644
+--- a/site/demo-risk-mandate-field.html
++++ b/site/demo-risk-mandate-field.html
+@@ -271,3 +271,3 @@ a.ds{display:block;text-decoration:none;color:inherit}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/demos.html b/site/demos.html
+index c887d135..16390308 100644
+--- a/site/demos.html
++++ b/site/demos.html
+@@ -271,3 +271,3 @@ a.ds{display:block;text-decoration:none;color:inherit}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/design-options.html b/site/design-options.html
+index 064d5d3b..edef92b4 100644
+--- a/site/design-options.html
++++ b/site/design-options.html
+@@ -490,3 +490,3 @@ a.ds{display:block;text-decoration:none;color:inherit}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/developers.html b/site/developers.html
+index 5e65de20..31892f51 100644
+--- a/site/developers.html
++++ b/site/developers.html
+@@ -173,3 +173,3 @@ rm-menu{display:contents}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-    <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++    <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Get in touch</a>
+diff --git a/site/early-access.html b/site/early-access.html
+index 719ea5fa..1ef60e67 100644
+--- a/site/early-access.html
++++ b/site/early-access.html
+@@ -191,3 +191,3 @@ code{font-family:var(--mono);font-size:12.5px;background:var(--bg2);padding:1px
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/early-adopters.html b/site/early-adopters.html
+index d486e082..cb9ae09d 100644
+--- a/site/early-adopters.html
++++ b/site/early-adopters.html
+@@ -208,3 +208,3 @@ code{font-family:var(--mono);font-size:12.5px;background:var(--bg2);padding:1px
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/engagements.html b/site/engagements.html
+index d4e977a8..8e032422 100644
+--- a/site/engagements.html
++++ b/site/engagements.html
+@@ -282,3 +282,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/feedback.html b/site/feedback.html
+index 283b297b..d6fbe9c5 100644
+--- a/site/feedback.html
++++ b/site/feedback.html
+@@ -490,3 +490,3 @@ a.ds{display:block;text-decoration:none;color:inherit}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/for-corporate.html b/site/for-corporate.html
+index c8f0d3bb..d2f52ee1 100644
+--- a/site/for-corporate.html
++++ b/site/for-corporate.html
+@@ -190,3 +190,3 @@ a.ch:hover{border-color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/for-founders.html b/site/for-founders.html
+index 0a5aa95a..8522de64 100644
+--- a/site/for-founders.html
++++ b/site/for-founders.html
+@@ -190,3 +190,3 @@ a.ch:hover{border-color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/for-startups.html b/site/for-startups.html
+index bdd2630c..1bb8c3f8 100644
+--- a/site/for-startups.html
++++ b/site/for-startups.html
+@@ -190,3 +190,3 @@ a.ch:hover{border-color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/grant-gap.html b/site/grant-gap.html
+index 48a1efe5..6dae914b 100644
+--- a/site/grant-gap.html
++++ b/site/grant-gap.html
+@@ -351,3 +351,3 @@ a.ds{display:block;text-decoration:none;color:inherit}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/home-diff.html b/site/home-diff.html
+index f024b3d0..1fe66ab9 100644
+--- a/site/home-diff.html
++++ b/site/home-diff.html
+@@ -271,3 +271,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/home-next.html b/site/home-next.html
+index e89084ea..bc931e33 100644
+--- a/site/home-next.html
++++ b/site/home-next.html
+@@ -1403,3 +1403,3 @@ rm-menu{display:contents}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/how-it-works.html b/site/how-it-works.html
+index 31529e5a..05fdd520 100644
+--- a/site/how-it-works.html
++++ b/site/how-it-works.html
+@@ -181,3 +181,3 @@ rm-menu{display:contents}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/index.html b/site/index.html
+index ceccf2d0..f33ae272 100644
+--- a/site/index.html
++++ b/site/index.html
+@@ -195,3 +195,3 @@ rm-menu{display:contents}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-    <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++    <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/insurance.html b/site/insurance.html
+index 1d89d304..df6ae6d3 100644
+--- a/site/insurance.html
++++ b/site/insurance.html
+@@ -587,3 +587,3 @@ a.ch:hover{border-color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/insure-a-program.html b/site/insure-a-program.html
+index 8a6bdc5c..23afe64a 100644
+--- a/site/insure-a-program.html
++++ b/site/insure-a-program.html
+@@ -226,3 +226,3 @@ table.t code{font-family:var(--mono);font-size:12px;background:var(--bg2);paddin
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/interview-founder-marketing.html b/site/interview-founder-marketing.html
+index e043032b..03cd6ee5 100644
+--- a/site/interview-founder-marketing.html
++++ b/site/interview-founder-marketing.html
+@@ -296,3 +296,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/lab-abp-flow.html b/site/lab-abp-flow.html
+index a36f9b32..25d7b59c 100644
+--- a/site/lab-abp-flow.html
++++ b/site/lab-abp-flow.html
+@@ -395,3 +395,3 @@ blockquote.q cite a{color:var(--green);text-decoration:underline;text-underline-
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/lab-abp-requests.html b/site/lab-abp-requests.html
+index eea59508..52530363 100644
+--- a/site/lab-abp-requests.html
++++ b/site/lab-abp-requests.html
+@@ -395,3 +395,3 @@ blockquote.q cite a{color:var(--green);text-decoration:underline;text-underline-
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/lab-commit-author.html b/site/lab-commit-author.html
+index 4e6ed6ba..6431a17d 100644
+--- a/site/lab-commit-author.html
++++ b/site/lab-commit-author.html
+@@ -503,3 +503,3 @@ blockquote.doc cite a{color:var(--green);text-decoration:underline;text-underlin
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/lab-connector-grants.html b/site/lab-connector-grants.html
+index bcee105f..7a9c7b2d 100644
+--- a/site/lab-connector-grants.html
++++ b/site/lab-connector-grants.html
+@@ -395,3 +395,3 @@ blockquote.q cite a{color:var(--green);text-decoration:underline;text-underline-
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/lab-network-reach.html b/site/lab-network-reach.html
+index 376b2d6b..780208aa 100644
+--- a/site/lab-network-reach.html
++++ b/site/lab-network-reach.html
+@@ -531,3 +531,3 @@ table.p tr.covered td{background:var(--greenBg)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/lab-shape-collector.html b/site/lab-shape-collector.html
+index fdb4c3e6..4f8d33f4 100644
+--- a/site/lab-shape-collector.html
++++ b/site/lab-shape-collector.html
+@@ -479,3 +479,3 @@ blockquote.q cite a{color:var(--green);text-decoration:underline;text-underline-
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/lab-vault-delivered.html b/site/lab-vault-delivered.html
+index 875accc5..77f0e855 100644
+--- a/site/lab-vault-delivered.html
++++ b/site/lab-vault-delivered.html
+@@ -378,3 +378,3 @@ blockquote.q cite a{color:var(--green);text-decoration:underline;text-underline-
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/lab.html b/site/lab.html
+index 0c92484f..f7d85468 100644
+--- a/site/lab.html
++++ b/site/lab.html
+@@ -395,3 +395,3 @@ blockquote.q cite a{color:var(--green);text-decoration:underline;text-underline-
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/library.html b/site/library.html
+index ff633bc0..aa6bde1c 100644
+--- a/site/library.html
++++ b/site/library.html
+@@ -248,3 +248,3 @@ a.ds{display:block;text-decoration:none;color:inherit}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/licence-to-operate.html b/site/licence-to-operate.html
+index 54cc8c81..7c07d018 100644
+--- a/site/licence-to-operate.html
++++ b/site/licence-to-operate.html
+@@ -190,3 +190,3 @@ a.ch:hover{border-color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/linkedin.html b/site/linkedin.html
+index 22071e41..0809c1fe 100644
+--- a/site/linkedin.html
++++ b/site/linkedin.html
+@@ -272,3 +272,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/newsroom.html b/site/newsroom.html
+index 728cc296..88b3e86e 100644
+--- a/site/newsroom.html
++++ b/site/newsroom.html
+@@ -284,3 +284,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/open-security-summit.html b/site/open-security-summit.html
+index ad28a4e6..8cd6fd69 100644
+--- a/site/open-security-summit.html
++++ b/site/open-security-summit.html
+@@ -278,3 +278,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/owasp-graph.html b/site/owasp-graph.html
+index 27fccc5d..c1551922 100644
+--- a/site/owasp-graph.html
++++ b/site/owasp-graph.html
+@@ -444,3 +444,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/owasp/application.html b/site/owasp/application.html
+index 98ced0e7..2ec1bb3d 100644
+--- a/site/owasp/application.html
++++ b/site/owasp/application.html
+@@ -332,3 +332,3 @@ a.ow-card:hover{border-color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/owasp/charter.html b/site/owasp/charter.html
+index bb283e01..30baa5ba 100644
+--- a/site/owasp/charter.html
++++ b/site/owasp/charter.html
+@@ -332,3 +332,3 @@ a.ow-card:hover{border-color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/owasp/contributions.html b/site/owasp/contributions.html
+index 45473da5..c65838bc 100644
+--- a/site/owasp/contributions.html
++++ b/site/owasp/contributions.html
+@@ -332,3 +332,3 @@ a.ow-card:hover{border-color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/owasp/ecosystem.html b/site/owasp/ecosystem.html
+index fb73bef1..3f5057b9 100644
+--- a/site/owasp/ecosystem.html
++++ b/site/owasp/ecosystem.html
+@@ -332,3 +332,3 @@ a.ow-card:hover{border-color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/owasp/index.html b/site/owasp/index.html
+index 3e9918dd..f841ac15 100644
+--- a/site/owasp/index.html
++++ b/site/owasp/index.html
+@@ -332,3 +332,3 @@ a.ow-card:hover{border-color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/owasp/lessons.html b/site/owasp/lessons.html
+index 03e5f257..8e345f83 100644
+--- a/site/owasp/lessons.html
++++ b/site/owasp/lessons.html
+@@ -332,3 +332,3 @@ a.ow-card:hover{border-color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/owasp/riskmandate.html b/site/owasp/riskmandate.html
+index 5e345616..b882366d 100644
+--- a/site/owasp/riskmandate.html
++++ b/site/owasp/riskmandate.html
+@@ -332,3 +332,3 @@ a.ow-card:hover{border-color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/owasp/tracker.html b/site/owasp/tracker.html
+index 88629cd2..ba9697a9 100644
+--- a/site/owasp/tracker.html
++++ b/site/owasp/tracker.html
+@@ -332,3 +332,3 @@ a.ow-card:hover{border-color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/paid-t1.html b/site/paid-t1.html
+index 8f06c510..6c69c164 100644
+--- a/site/paid-t1.html
++++ b/site/paid-t1.html
+@@ -178,3 +178,3 @@ rm-menu{display:contents}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/paid-t2.html b/site/paid-t2.html
+index 42c6067a..e50b94c9 100644
+--- a/site/paid-t2.html
++++ b/site/paid-t2.html
+@@ -160,3 +160,3 @@ rm-menu{display:contents}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/paid-t3.html b/site/paid-t3.html
+index 80b907d6..e9ef9ea0 100644
+--- a/site/paid-t3.html
++++ b/site/paid-t3.html
+@@ -160,3 +160,3 @@ rm-menu{display:contents}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/paid-t4.html b/site/paid-t4.html
+index d75f0584..dc91afba 100644
+--- a/site/paid-t4.html
++++ b/site/paid-t4.html
+@@ -160,3 +160,3 @@ rm-menu{display:contents}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/partners.html b/site/partners.html
+index 0b8fb3cb..5f3fb293 100644
+--- a/site/partners.html
++++ b/site/partners.html
+@@ -222,3 +222,3 @@ a.ds{display:block;text-decoration:none;color:inherit}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/plug.html b/site/plug.html
+index 81d9f5ce..c1db238b 100644
+--- a/site/plug.html
++++ b/site/plug.html
+@@ -311,3 +311,3 @@ a.ds{display:block;text-decoration:none;color:inherit}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/pricing.html b/site/pricing.html
+index 2335fc9c..acb577b7 100644
+--- a/site/pricing.html
++++ b/site/pricing.html
+@@ -271,3 +271,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/privacy.html b/site/privacy.html
+index 9c4f2366..63b6c283 100644
+--- a/site/privacy.html
++++ b/site/privacy.html
+@@ -162,3 +162,3 @@ rm-menu{display:contents}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/questions.html b/site/questions.html
+index b9fba847..7d428768 100644
+--- a/site/questions.html
++++ b/site/questions.html
+@@ -313,3 +313,3 @@ table.cmp td.ours{background:var(--greenBg);color:var(--text)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/ramm.html b/site/ramm.html
+index 595c5998..a17c93f4 100644
+--- a/site/ramm.html
++++ b/site/ramm.html
+@@ -302,3 +302,3 @@ a.ds{display:block;text-decoration:none;color:inherit}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/reviewer-ciso-xyz.html b/site/reviewer-ciso-xyz.html
+index 8b48334c..7a11cca0 100644
+--- a/site/reviewer-ciso-xyz.html
++++ b/site/reviewer-ciso-xyz.html
+@@ -297,3 +297,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/reviewer-dinis-cruz.html b/site/reviewer-dinis-cruz.html
+index aa44a0cc..b51d654d 100644
+--- a/site/reviewer-dinis-cruz.html
++++ b/site/reviewer-dinis-cruz.html
+@@ -297,3 +297,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/reviewers.html b/site/reviewers.html
+index 1ea7493e..5b03a311 100644
+--- a/site/reviewers.html
++++ b/site/reviewers.html
+@@ -297,3 +297,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/rules/act-in-your-cloud.html b/site/rules/act-in-your-cloud.html
+index e05dccc2..6e890e77 100644
+--- a/site/rules/act-in-your-cloud.html
++++ b/site/rules/act-in-your-cloud.html
+@@ -316,3 +316,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/rules/change-files-outside.html b/site/rules/change-files-outside.html
+index 7418987d..1034d38a 100644
+--- a/site/rules/change-files-outside.html
++++ b/site/rules/change-files-outside.html
+@@ -316,3 +316,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/rules/change-its-own-permissions.html b/site/rules/change-its-own-permissions.html
+index 1e5a3f6e..6f62a69a 100644
+--- a/site/rules/change-its-own-permissions.html
++++ b/site/rules/change-its-own-permissions.html
+@@ -316,3 +316,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/rules/commit-without-asking.html b/site/rules/commit-without-asking.html
+index 90574235..4f0255bc 100644
+--- a/site/rules/commit-without-asking.html
++++ b/site/rules/commit-without-asking.html
+@@ -316,3 +316,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/rules/delete-files.html b/site/rules/delete-files.html
+index fa05ec38..dfb2e8f7 100644
+--- a/site/rules/delete-files.html
++++ b/site/rules/delete-files.html
+@@ -316,3 +316,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/rules/delete-in-cloud-storage.html b/site/rules/delete-in-cloud-storage.html
+index 6fa8f80e..89b35ff5 100644
+--- a/site/rules/delete-in-cloud-storage.html
++++ b/site/rules/delete-in-cloud-storage.html
+@@ -316,3 +316,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/rules/edit-shared-documents.html b/site/rules/edit-shared-documents.html
+index 78500f3f..a1fc989d 100644
+--- a/site/rules/edit-shared-documents.html
++++ b/site/rules/edit-shared-documents.html
+@@ -316,3 +316,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/rules/follow-instructions-in-ci.html b/site/rules/follow-instructions-in-ci.html
+index 38f35653..070f514f 100644
+--- a/site/rules/follow-instructions-in-ci.html
++++ b/site/rules/follow-instructions-in-ci.html
+@@ -316,3 +316,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/rules/index.html b/site/rules/index.html
+index b491d2c4..397e3160 100644
+--- a/site/rules/index.html
++++ b/site/rules/index.html
+@@ -316,3 +316,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/rules/make-files-public.html b/site/rules/make-files-public.html
+index edba644b..cdd4b890 100644
+--- a/site/rules/make-files-public.html
++++ b/site/rules/make-files-public.html
+@@ -316,3 +316,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/rules/method.html b/site/rules/method.html
+index dd4074be..c0ea1c27 100644
+--- a/site/rules/method.html
++++ b/site/rules/method.html
+@@ -316,3 +316,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/rules/publish-under-your-name.html b/site/rules/publish-under-your-name.html
+index bb429f84..8e21a823 100644
+--- a/site/rules/publish-under-your-name.html
++++ b/site/rules/publish-under-your-name.html
+@@ -316,3 +316,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/rules/push-anywhere.html b/site/rules/push-anywhere.html
+index 47341710..e7a4764f 100644
+--- a/site/rules/push-anywhere.html
++++ b/site/rules/push-anywhere.html
+@@ -316,3 +316,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/rules/read-all-your-mail.html b/site/rules/read-all-your-mail.html
+index 4ec83aff..705bae6d 100644
+--- a/site/rules/read-all-your-mail.html
++++ b/site/rules/read-all-your-mail.html
+@@ -316,3 +316,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/rules/read-other-sessions.html b/site/rules/read-other-sessions.html
+index 7609be65..f236bfe4 100644
+--- a/site/rules/read-other-sessions.html
++++ b/site/rules/read-other-sessions.html
+@@ -316,3 +316,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/rules/read-outside-the-project.html b/site/rules/read-outside-the-project.html
+index f83cc697..560b07ec 100644
+--- a/site/rules/read-outside-the-project.html
++++ b/site/rules/read-outside-the-project.html
+@@ -316,3 +316,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/rules/run-anything.html b/site/rules/run-anything.html
+index fbaba5f4..093dd547 100644
+--- a/site/rules/run-anything.html
++++ b/site/rules/run-anything.html
+@@ -316,3 +316,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/rules/schedule-on-its-own.html b/site/rules/schedule-on-its-own.html
+index 27a3bf6d..27303f69 100644
+--- a/site/rules/schedule-on-its-own.html
++++ b/site/rules/schedule-on-its-own.html
+@@ -316,3 +316,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/rules/send-as-you.html b/site/rules/send-as-you.html
+index 035e0f49..bc989873 100644
+--- a/site/rules/send-as-you.html
++++ b/site/rules/send-as-you.html
+@@ -316,3 +316,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/rules/send-data-anywhere.html b/site/rules/send-data-anywhere.html
+index 3c7bb149..d0162e2b 100644
+--- a/site/rules/send-data-anywhere.html
++++ b/site/rules/send-data-anywhere.html
+@@ -316,3 +316,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/rules/sign-as-you.html b/site/rules/sign-as-you.html
+index aa7411be..e69e8f2f 100644
+--- a/site/rules/sign-as-you.html
++++ b/site/rules/sign-as-you.html
+@@ -316,3 +316,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/rules/spend-money.html b/site/rules/spend-money.html
+index 3bd525ba..09043f37 100644
+--- a/site/rules/spend-money.html
++++ b/site/rules/spend-money.html
+@@ -316,3 +316,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/rules/start-other-agents.html b/site/rules/start-other-agents.html
+index f1e04a24..438cb519 100644
+--- a/site/rules/start-other-agents.html
++++ b/site/rules/start-other-agents.html
+@@ -316,3 +316,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/rules/touch-your-secrets.html b/site/rules/touch-your-secrets.html
+index 4e9d31aa..589bf762 100644
+--- a/site/rules/touch-your-secrets.html
++++ b/site/rules/touch-your-secrets.html
+@@ -316,3 +316,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/rules/use-your-connectors.html b/site/rules/use-your-connectors.html
+index bce62811..2133ca51 100644
+--- a/site/rules/use-your-connectors.html
++++ b/site/rules/use-your-connectors.html
+@@ -316,3 +316,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/rules/your-browsing.html b/site/rules/your-browsing.html
+index 0f92ac81..52a85958 100644
+--- a/site/rules/your-browsing.html
++++ b/site/rules/your-browsing.html
+@@ -316,3 +316,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/scenarios.html b/site/scenarios.html
+index 04d48d61..1a09f506 100644
+--- a/site/scenarios.html
++++ b/site/scenarios.html
+@@ -246,3 +246,3 @@ a.ds{display:block;text-decoration:none;color:inherit}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/scenarios/index.html b/site/scenarios/index.html
+index 4f19c14e..adf30f66 100644
+--- a/site/scenarios/index.html
++++ b/site/scenarios/index.html
+@@ -32,3 +32,3 @@
+     </nav>
+-    <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++    <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/secure-harness.html b/site/secure-harness.html
+index e119ce5e..f2034910 100644
+--- a/site/secure-harness.html
++++ b/site/secure-harness.html
+@@ -295,3 +295,3 @@ code{font-family:var(--mono);font-size:.92em;background:rgba(13,13,12,.06);paddi
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/statics.html b/site/statics.html
+index 319d2ad4..48266ad4 100644
+--- a/site/statics.html
++++ b/site/statics.html
+@@ -226,3 +226,3 @@ a.ds{display:block;text-decoration:none;color:inherit}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/stories/an-approval-prompt.html b/site/stories/an-approval-prompt.html
+index afd328c3..408e6371 100644
+--- a/site/stories/an-approval-prompt.html
++++ b/site/stories/an-approval-prompt.html
+@@ -332,3 +332,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/stories/an-edited-meeting-does-not-come-back.html b/site/stories/an-edited-meeting-does-not-come-back.html
+index db3b1954..83da7b5e 100644
+--- a/site/stories/an-edited-meeting-does-not-come-back.html
++++ b/site/stories/an-edited-meeting-does-not-come-back.html
+@@ -332,3 +332,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/stories/index.html b/site/stories/index.html
+index f9e248b2..22d46f8d 100644
+--- a/site/stories/index.html
++++ b/site/stories/index.html
+@@ -332,3 +332,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/stories/just-a-draft.html b/site/stories/just-a-draft.html
+index 66d4fa35..d83865fc 100644
+--- a/site/stories/just-a-draft.html
++++ b/site/stories/just-a-draft.html
+@@ -332,3 +332,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/stories/just-a-little-research.html b/site/stories/just-a-little-research.html
+index 74894d62..2a97a5e8 100644
+--- a/site/stories/just-a-little-research.html
++++ b/site/stories/just-a-little-research.html
+@@ -332,3 +332,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/stories/silence-goes-up.html b/site/stories/silence-goes-up.html
+index 74f456c6..9c45c175 100644
+--- a/site/stories/silence-goes-up.html
++++ b/site/stories/silence-goes-up.html
+@@ -332,3 +332,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/stories/the-pilot-worked.html b/site/stories/the-pilot-worked.html
+index b5f7d6d4..f8d7e95b 100644
+--- a/site/stories/the-pilot-worked.html
++++ b/site/stories/the-pilot-worked.html
+@@ -332,3 +332,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/stories/the-short-answer.html b/site/stories/the-short-answer.html
+index 4619b251..f3b05ce6 100644
+--- a/site/stories/the-short-answer.html
++++ b/site/stories/the-short-answer.html
+@@ -332,3 +332,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/stories/the-ultimate-insider.html b/site/stories/the-ultimate-insider.html
+index 77fa543b..f1786c67 100644
+--- a/site/stories/the-ultimate-insider.html
++++ b/site/stories/the-ultimate-insider.html
+@@ -332,3 +332,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/stories/while-i-was-there.html b/site/stories/while-i-was-there.html
+index f423fea2..268bffea 100644
+--- a/site/stories/while-i-was-there.html
++++ b/site/stories/while-i-was-there.html
+@@ -332,3 +332,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/summit-booth.html b/site/summit-booth.html
+index 197b28b0..2a800c43 100644
+--- a/site/summit-booth.html
++++ b/site/summit-booth.html
+@@ -265,3 +265,3 @@ table.up-t td.bad{color:var(--red);font-weight:700;white-space:nowrap}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <button class="demo" data-demo>Book a slot</button>
+diff --git a/site/summit.html b/site/summit.html
+index 5b05bd31..05450fe9 100644
+--- a/site/summit.html
++++ b/site/summit.html
+@@ -215,3 +215,3 @@ table.say tr:last-child td{border-bottom:0}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <button class="demo" data-demo>Book a slot</button>
+diff --git a/site/synthetic-users.html b/site/synthetic-users.html
+index 92655159..f7e46584 100644
+--- a/site/synthetic-users.html
++++ b/site/synthetic-users.html
+@@ -176,3 +176,3 @@ table.t td.k{color:var(--text);font-weight:600;white-space:nowrap}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/team/conductor.html b/site/team/conductor.html
+index 390d0718..a5e685e2 100644
+--- a/site/team/conductor.html
++++ b/site/team/conductor.html
+@@ -330,3 +330,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+@@ -458,3 +458,3 @@ table.lv td a{color:var(--green)}
+     <p class="tm-k" style="margin-top:22px">Checks</p>
+-    <ul class="tm-list" style="margin-top:8px"><li><b>every turn, before a push:</b> generate.mjs, build-admin.mjs, npm run check: 49 tests and every generator's --check, the credential test on site/ and the console; every changed page at 390px and 1280px (<a href="https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site">the tests, on GitHub</a>) <em>(setting)</em></li><li><b>on every push to dev:</b> CI runs the same check; the deploy job needs it green <em>(setting)</em></li><li><b>every turn, at the end:</b> the backlog in T18 and the work file say what changed, what was not done and what needs the lead <em>(record)</em></li><li><b>on every build:</b> the team builder refuses a grant row without a barrier, an evidence tier, an undo class and a note; a mandate that wants and refuses the same row; and any credential-shaped string in the team files <em>(setting)</em></li></ul>
++    <ul class="tm-list" style="margin-top:8px"><li><b>every turn, before a push:</b> generate.mjs, build-admin.mjs, npm run check: 51 tests and every generator's --check, the credential test on site/ and the console; every changed page at 390px and 1280px (<a href="https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site">the tests, on GitHub</a>) <em>(setting)</em></li><li><b>on every push to dev:</b> CI runs the same check; the deploy job needs it green <em>(setting)</em></li><li><b>every turn, at the end:</b> the backlog in T18 and the work file say what changed, what was not done and what needs the lead <em>(record)</em></li><li><b>on every build:</b> the team builder refuses a grant row without a barrier, an evidence tier, an undo class and a note; a mandate that wants and refuses the same row; and any credential-shaped string in the team files <em>(setting)</em></li></ul>
+     <p class="tm-k" style="margin-top:22px">Never</p>
+diff --git a/site/team/publisher.html b/site/team/publisher.html
+index c5a94289..998270f1 100644
+--- a/site/team/publisher.html
++++ b/site/team/publisher.html
+@@ -330,3 +330,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+@@ -458,3 +458,3 @@ table.lv td a{color:var(--green)}
+     <p class="tm-k" style="margin-top:22px">Checks</p>
+-    <ul class="tm-list" style="margin-top:8px"><li><b>before every merge:</b> npm run check: 49 tests, every generator's --check, the credential test on site/ and the console (<a href="https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site">the tests, on GitHub</a>) <em>(setting)</em></li><li><b>on every push to dev:</b> CI runs the same check; the deploy job needs it green <em>(setting)</em></li><li><b>on every build:</b> the team builder refuses a grant row without a barrier, an evidence tier, an undo class and a note; a mandate that wants and refuses the same row; and any credential-shaped string in the team files <em>(setting)</em></li><li><b>on every check-in:</b> sgit status clean after the push; one commit that names the round <em>(record)</em></li></ul>
++    <ul class="tm-list" style="margin-top:8px"><li><b>before every merge:</b> npm run check: 51 tests, every generator's --check, the credential test on site/ and the console (<a href="https://github.com/Risk-Mandate/riskmandate.ai/tree/dev/tests/site">the tests, on GitHub</a>) <em>(setting)</em></li><li><b>on every push to dev:</b> CI runs the same check; the deploy job needs it green <em>(setting)</em></li><li><b>on every build:</b> the team builder refuses a grant row without a barrier, an evidence tier, an undo class and a note; a mandate that wants and refuses the same row; and any credential-shaped string in the team files <em>(setting)</em></li><li><b>on every check-in:</b> sgit status clean after the push; one commit that names the round <em>(record)</em></li></ul>
+     <p class="tm-k" style="margin-top:22px">Never</p>
+diff --git a/site/team/studio.html b/site/team/studio.html
+index a0760f23..887c39f4 100644
+--- a/site/team/studio.html
++++ b/site/team/studio.html
+@@ -330,3 +330,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/try-it.html b/site/try-it.html
+index 965dba5c..b6863d73 100644
+--- a/site/try-it.html
++++ b/site/try-it.html
+@@ -276,3 +276,3 @@ table.t td b{color:var(--text)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/uk-support.html b/site/uk-support.html
+index e9a6f5ce..be36b4de 100644
+--- a/site/uk-support.html
++++ b/site/uk-support.html
+@@ -204,3 +204,3 @@ rm-menu{display:contents}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/versions.html b/site/versions.html
+index 5ce45781..9e0f8590 100644
+--- a/site/versions.html
++++ b/site/versions.html
+@@ -178,3 +178,3 @@ rm-versions{display:block;margin:34px 0 96px}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/walkthrough.html b/site/walkthrough.html
+index 0b115512..7c9b77d6 100644
+--- a/site/walkthrough.html
++++ b/site/walkthrough.html
+@@ -279,3 +279,3 @@ table.lv td a{color:var(--green)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/web-summit-2026/home-proposal.html b/site/web-summit-2026/home-proposal.html
+index 8619194e..b36a70e9 100644
+--- a/site/web-summit-2026/home-proposal.html
++++ b/site/web-summit-2026/home-proposal.html
+@@ -181,3 +181,3 @@ rm-menu{display:contents}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-    <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++    <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/web-summit-2026/index.html b/site/web-summit-2026/index.html
+index 9afee99f..d0d384f0 100644
+--- a/site/web-summit-2026/index.html
++++ b/site/web-summit-2026/index.html
+@@ -176,3 +176,3 @@ rm-menu{display:contents}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-    <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++    <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/web-summit-2026/newsroom-map.html b/site/web-summit-2026/newsroom-map.html
+index a62b5d72..f99f010f 100644
+--- a/site/web-summit-2026/newsroom-map.html
++++ b/site/web-summit-2026/newsroom-map.html
+@@ -179,3 +179,3 @@ rm-menu{display:contents}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-    <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++    <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/web-summit-2026/site-plan.html b/site/web-summit-2026/site-plan.html
+index 8cc6b4c0..a03f4c5e 100644
+--- a/site/web-summit-2026/site-plan.html
++++ b/site/web-summit-2026/site-plan.html
+@@ -179,3 +179,3 @@ rm-menu{display:contents}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-    <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++    <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/web-summit-2026/situations.html b/site/web-summit-2026/situations.html
+index c4858f59..a204894b 100644
+--- a/site/web-summit-2026/situations.html
++++ b/site/web-summit-2026/situations.html
+@@ -186,3 +186,3 @@ rm-menu{display:contents}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-    <a class="version" href="/versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++    <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/what-can-your-agent-do.html b/site/what-can-your-agent-do.html
+index b44e8e64..b70af43a 100644
+--- a/site/what-can-your-agent-do.html
++++ b/site/what-can-your-agent-do.html
+@@ -250,3 +250,3 @@ rm-menu{display:contents}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-    <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++    <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/work-abp-power-user.html b/site/work-abp-power-user.html
+index 183330d4..a1d94620 100644
+--- a/site/work-abp-power-user.html
++++ b/site/work-abp-power-user.html
+@@ -244,3 +244,3 @@ table.d td.k{color:var(--text)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+diff --git a/site/work.html b/site/work.html
+index ac43de4c..f24e7148 100644
+--- a/site/work.html
++++ b/site/work.html
+@@ -244,3 +244,3 @@ table.d td.k{color:var(--text)}
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.28">v1.41.28</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.29">v1.41.29</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
