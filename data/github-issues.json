@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-30T12:29Z",
+ "read_at": "2026-12-30T12:38Z",
  "issues": [
   {
    "number": 1,
@@ -217,8 +217,8 @@
     "platform:claude",
     "ready"
    ],
-   "updated_at": "2026-12-30T11:38:56Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:37:28Z",
+   "comments": 1,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/16"
   },
   {
@@ -231,8 +231,8 @@
     "platform:claude",
     "ready"
    ],
-   "updated_at": "2026-12-30T11:38:56Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:37:05Z",
+   "comments": 3,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/17"
   },
   {
@@ -245,22 +245,21 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T12:29:18Z",
-   "comments": 2,
+   "updated_at": "2026-12-30T12:30:35Z",
+   "comments": 3,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/18"
   },
   {
    "number": 19,
    "title": "Assess Google Workspace MCP servers",
-   "state": "open",
-   "state_reason": null,
+   "state": "closed",
+   "state_reason": "completed",
    "labels": [
     "kind:assessment",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T12:25:51Z",
-   "comments": 3,
+   "updated_at": "2026-12-30T12:36:50Z",
+   "comments": 6,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/19"
   },
   {
@@ -286,8 +285,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T12:26:14Z",
-   "comments": 2,
+   "updated_at": "2026-12-30T12:35:51Z",
+   "comments": 5,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/21"
   },
   {
@@ -314,8 +313,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T11:38:58Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:37:06Z",
+   "comments": 3,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/23"
   },
   {
@@ -328,8 +327,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T12:29:33Z",
-   "comments": 1,
+   "updated_at": "2026-12-30T12:37:04Z",
+   "comments": 3,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/24"
   },
   {
@@ -469,11 +468,10 @@
    "state_reason": null,
    "labels": [
     "kind:site",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T12:14:44Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:38:15Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/35"
   },
   {
@@ -483,11 +481,10 @@
    "state_reason": null,
    "labels": [
     "kind:site",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T12:14:46Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:38:16Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/36"
   },
   {
@@ -537,10 +534,9 @@
    "state_reason": null,
    "labels": [
     "kind:site",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T12:28:57Z",
+   "updated_at": "2026-12-30T12:36:51Z",
    "comments": 1,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/40"
   },
@@ -554,8 +550,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T12:29:10Z",
-   "comments": 2,
+   "updated_at": "2026-12-30T12:37:27Z",
+   "comments": 5,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/53"
   }
  ]
