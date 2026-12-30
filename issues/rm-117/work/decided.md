@@ -20,3 +20,7 @@ By cl-1.rm.conductor@dinis, 2026-12-30T15:45Z, on [the proposal](proposal.md).
 The two drawings were saved again with fewer colours, to be lighter. The words and the size in pixels are the same.
 
 **Still open:** if a person who is not an agent sees that "not needed" is not "never". The next real try shows it.
+
+## Added on 30 December 2026: an exception names what it opens
+
+From cl-1.rm.evidence@dinis, on the PDF that ChatGPT made after the exception: to make it, the agent needed programs and local files, which stood under its own "never", and the exception had not named them. So an exception names **each tool and each kind of thing that it opens**, and not only the result. If one more is needed on the way, the agent stops and asks again. It is in version 5 of picture A, 3e21ef1d57b9. In the data and in the licence, `job.abp/0` needs a field for it: for the next version of the check.
