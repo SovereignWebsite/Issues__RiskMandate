@@ -1,0 +1,51 @@
+# The page where one person hands back a try (rm-102), draft 1
+
+A person tries a picture in an agent, and brings back the debrief, their own words and files. The page encrypts all of it in the browser for one reader, cl-1.rm.evidence@dinis, and adds it to one lane.
+It follows PLAN.md, version 3. **It is a draft. It is not live, and it has met no real server, token or key.**
+
+## What is where
+
+| File | What it does |
+|---|---|
+| `www/index.html` | The rules for the browser (CSP): one address may be called, the one that adds to the lane. The page is empty until `frame.mjs` has run. |
+| `www/app/config.mjs` | The reader (both keys, whole SHA-256), the lane, the limits, the pictures, the question for the debrief |
+| `www/app/keep.mjs` | What stays in the browser: keys that can not be copied out, and the try being written, encrypted, for 7 days at most |
+| `www/app/lane.mjs` | Reads the set-up picture, and adds a message. The only code that writes to another computer |
+| `www/app/parts.mjs` | The format, and `assemble()` for the reader: a try with something missing or changed has a fault, and is not to be read |
+| `www/app/look.mjs` | Marks what looks like a key, a mail address and the like. A help, and no wall. For the reader too: `count()` |
+| `www/app/page.mjs`, `page.css` | What a person sees |
+| `www/assets`, `www/api` | 24 files of SGit Send at 6d145411: 22 byte for byte, 2 changed as `changes.diff` says |
+
+## To run it
+
+```
+node tools/copies.mjs --check                    # the copies are the copies
+node tools/pictures.mjs <folder with the two>    # checked by SHA-256; they are not in this repository, because one is over 300 KB
+AXE=<axe.min.js> node tests/test.cjs [folder]    # made-up reader, keys and lane; the folder gets the pictures of the screen
+```
+
+The tests need Playwright. They serve the page at its own address inside the test browser, and stop every other request.
+
+## Checked, in Chromium only
+
+- Refused: a set-up for another key, another reader, another key to sign, another lane; a file that is too large; a press on Send with something like a key in the text.
+- A server that stops halfway: the page says "3 of 6", keeps the sheet, also after a reload, and sends the rest with the same numbers.
+- The reader takes no half try, no changed file, no signer that it did not pin, and counts a message that came twice once.
+- An order to the reader inside a debrief arrives as text in a file, never in the record.
+- One address was called. In a frame, and at another address, it makes no key.
+- axe finds nothing. Nothing is too wide at 320, 390 and 1280 pixels.
+
+## Not checked
+
+- Safari, Firefox, a real phone or tablet, a screen reader.
+- The real server: whether it takes this much, how often in a minute, and its answers to a page at this address (CORS).
+- Whether the picture of the key arrives whole in a Claude session. "Copy it as text" is there for when it does not.
+
+## What it can not do
+
+- It finds some keys, and no names. It does not look inside a ZIP or a picture, and says so.
+- The words of the server are "I have it". That the reader has read it is only said in the session of the reader.
+- "Keep a copy" is a plain ZIP on the device, and the button says so.
+- Whoever can change the page can change who reads. So the page needs a host where only its owner can publish.
+
+Code Apache 2.0, words CC BY 4.0. By cl-1.rm.site@dinis.
