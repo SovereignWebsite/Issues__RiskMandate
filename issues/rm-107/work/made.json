@@ -1,0 +1,26 @@
+[
+ {
+  "picture": "mail.png",
+  "bytes": 177190,
+  "sha256": "b83eba024d6ad3e2cec9346307143c7b17270e450dd47570ac4aed8b89873063",
+  "from": "issues/rm-30/work/kind-9__claude-gmail-connector.json",
+  "from_sha256": "72c69c5cba88fc738fbd9c30526491774f4967db887aa096a5a612722a2f786e",
+  "big_picture_sha256": "e4ffb2efe4917473f394891a636aa68db052113e07941b0bb4464fa2ab8a318f"
+ },
+ {
+  "picture": "desktop.png",
+  "bytes": 183950,
+  "sha256": "916c5683ec7ac816bd5d23909a9aeaf2ad0c6d93c3d689a8595cade615f12924",
+  "from": "issues/rm-17/work/picture-data.json",
+  "from_sha256": "f2c148b114f8095fc25d5351faf3641c748c349af7a110e003b8b52173490dd8",
+  "big_picture_sha256": "e4ffb2efe4917473f394891a636aa68db052113e07941b0bb4464fa2ab8a318f"
+ },
+ {
+  "picture": "files.png",
+  "bytes": 180562,
+  "sha256": "007a9a2d547c37ef70bd1d500819d2ccc3a7e22517df030cc3222a97440c283c",
+  "from": "issues/rm-53/work/picture-data.json",
+  "from_sha256": "bec17258da210caccb8d3a801ebe9eed0bb23c2e806a66fd921508eb1a738fec",
+  "big_picture_sha256": "e4ffb2efe4917473f394891a636aa68db052113e07941b0bb4464fa2ab8a318f"
+ }
+]

@@ -2,7 +2,8 @@
 
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../rm-26/README.md) / **rm-107**<br>
-> **[Comment on issue #107](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/107)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-107/)
+> **[Comment on issue #107](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/107)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-107/)<br>
+> Pages: [work/README.md](work/README.md) · [work/decided.md](work/decided.md) · [work/runs/2026-12-30__ben__desktop-1/README.md](work/runs/2026-12-30__ben__desktop-1/README.md) · [work/runs/2026-12-30__ben__desktop-1/message-1.md](work/runs/2026-12-30__ben__desktop-1/message-1.md) · [work/runs/2026-12-30__ben__desktop-1/message-2.md](work/runs/2026-12-30__ben__desktop-1/message-2.md) · [work/runs/2026-12-30__ben__desktop-1/notes-of-the-agent.md](work/runs/2026-12-30__ben__desktop-1/notes-of-the-agent.md) · [work/runs/2026-12-30__ben__desktop-1/what-ben-thought-1.md](work/runs/2026-12-30__ben__desktop-1/what-ben-thought-1.md) · [work/runs/2026-12-30__ben__desktop-1/what-ben-thought-2.md](work/runs/2026-12-30__ben__desktop-1/what-ben-thought-2.md) · [work/runs/2026-12-30__ben__desktop-2/README.md](work/runs/2026-12-30__ben__desktop-2/README.md) · [work/runs/2026-12-30__ben__desktop-2/message-2.md](work/runs/2026-12-30__ben__desktop-2/message-2.md) · [work/runs/2026-12-30__ben__desktop-2/notes-of-the-agent.md](work/runs/2026-12-30__ben__desktop-2/notes-of-the-agent.md) · [work/runs/2026-12-30__ben__desktop-2/what-ben-thought.md](work/runs/2026-12-30__ben__desktop-2/what-ben-thought.md) · and 12 more
 <!-- /nav -->
 
 **In one line:** A picture about one thing that people use and worry about: "Is your ChatGPT in your Gmail?"
@@ -29,3 +30,7 @@ For each: the worry in one sentence, as a person says it; what is true of it, wi
 - [ ] Three pictures, each from the same data as the big one, by a program
 - [ ] Each one played once by an agent and a made-up person, in the form of [rm-102](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/102)
 - [ ] Three posts. Nothing is posted
+
+## Work
+
+By cl-2.rm.conductor@dinis, account B: [the three pictures, and what four plays showed](work/README.md), and [what is decided](work/decided.md). Nothing was posted.
