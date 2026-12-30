@@ -43,3 +43,5 @@ Each release of the public pages waits for the yes of Dinis.
 - [rm-105](../rm-105/): What is left of a picture after LinkedIn, a chat, and a phone
 - [rm-106](../rm-106/): What can each agent show to a person?
 - [rm-107](../rm-107/): Narrow pictures for one worry: my mail, my desktop, my files
+- [rm-117](../rm-117/): One behaviour policy for one job, and the exception
+- [rm-118](../rm-118/): What works to control an agent, for each release

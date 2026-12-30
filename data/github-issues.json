@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-30T15:20Z",
+ "read_at": "2026-12-30T15:38Z",
  "issues": [
   {
    "number": 1,
@@ -604,9 +604,35 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T15:19:16Z",
-   "comments": 1,
+   "updated_at": "2026-12-30T15:26:30Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/107"
+  },
+  {
+   "number": 117,
+   "title": "One behaviour policy for one job, and the exception",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T15:38:15Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/117"
+  },
+  {
+   "number": 118,
+   "title": "What works to control an agent, for each release",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T15:38:16Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/118"
   }
  ]
 }
