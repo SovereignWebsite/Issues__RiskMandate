@@ -16,7 +16,10 @@
   }
   const pretend = async () => { const k = await crypto.subtle.generateKey({ name: "RSA-OAEP", modulusLength: 2048, publicExponent: new Uint8Array([1, 0, 1]), hash: "SHA-256" }, true, ["encrypt", "decrypt"]); return { key: btoa(String.fromCharCode(...new Uint8Array(await crypto.subtle.exportKey("spki", k.publicKey)))) } }
   // "click" and not "change": a person who presses the answer that is marked already agrees with it, and that counts
-  form.addEventListener("click", e => { const c = e.target.name; if (!(c in now)) return; now[c] = e.target.value; said.add(c); e.target.closest("fieldset").querySelector("small").textContent = "You said this."; show(); status.textContent = "" })
+  const press = r => { const c = r.name; if (!(c in now)) return; now[c] = r.value; said.add(c); r.closest("fieldset").querySelector("small").textContent = "You said this."; show(); status.textContent = ""; $("c-what").textContent = JSON.stringify(record(), null, 1) }
+  form.addEventListener("click", e => press(e.target))
+  // The space bar on an answer that is marked already makes no click in Chromium
+  form.addEventListener("keydown", e => { if (e.key === " " && e.target.checked) press(e.target) })
   form.addEventListener("submit", async e => {
     e.preventDefault(); if (!said.size) { status.textContent = "You have not changed or confirmed anything yet. Press an answer first."; return }
     const send = $("c-send"); let lost = false; send.disabled = true; status.textContent = "Encrypting…"
@@ -28,6 +31,6 @@
     send.disabled = false
   })
   $("c-copy").onclick = async () => { const t = JSON.stringify(record(), null, 1); try { await navigator.clipboard.writeText(t); status.textContent = "Copied." } catch { $("c-out").hidden = false; $("c-out").textContent = t; status.textContent = "Copy the text below." } }
-  $("c-see").addEventListener("toggle", () => { $("c-what").textContent = JSON.stringify(record(), null, 1) }); form.addEventListener("click", () => { $("c-what").textContent = JSON.stringify(record(), null, 1) })
+  $("c-see").addEventListener("toggle", () => { $("c-what").textContent = JSON.stringify(record(), null, 1) })
   show()
 })()

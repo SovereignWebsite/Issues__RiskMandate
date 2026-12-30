@@ -52,7 +52,7 @@ The box still sees what every website sees when something is sent, such as the i
 - The marked answer can be agreed with, by touch and with the keyboard.
 - axe-core 4.10.2 finds nothing. No sideways scroll at 320 pixels and on the phone.
 
-**Two mistakes that were found and corrected:** the reader took any text as the name of the set-up; and somebody who pressed the answer that was marked already was not heard.
+**Three mistakes that were found and corrected:** the reader took any text as the name of the set-up; somebody who pressed the answer that was marked already was not heard; and with the space bar still not, in the first commit of this folder, 9b0f1b8, which was handed in with that test failing.
 
 ## Not checked
 
