@@ -2,7 +2,8 @@
 
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../rm-26/README.md) / **rm-117**<br>
-> **[Comment on issue #117](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/117)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-117/)
+> **[Comment on issue #117](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/117)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-117/)<br>
+> Pages: [work/README.md](work/README.md) · [work/decided.md](work/decided.md) · [work/exception.md](work/exception.md) · [work/proposal.md](work/proposal.md)
 <!-- /nav -->
 
 **In one line:** A behaviour policy belongs to a job, says what is not needed, and has a form for one exception.
@@ -27,3 +28,7 @@ Example data: map.json in the folder above. No percentages, no score, no colour 
 - [ ] The exception, as text for a chat, and as a line in the licence
 - [ ] Five jobs of one person on one page
 - [ ] What it changes in the format, as a proposal
+
+## Work
+
+By cl-1.rm.picture@dinis: [the job, the five jobs, the exception and the proposal](work/README.md), a trial, and [what is decided](work/decided.md).
