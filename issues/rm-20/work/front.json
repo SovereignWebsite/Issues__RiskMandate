@@ -41,7 +41,9 @@
    "take_back": "In your Google Account, linked apps"
   }
  ],
- "looked_at_and_no": [],
+ "looked_at_and_no": [
+  "send.message.world"
+ ],
  "not_known": [
   "read.file.project",
   "write.file.project",
@@ -54,7 +56,6 @@
   "send.endpoint.world",
   "read.credential.host",
   "grant.credential.self",
-  "send.message.world",
   "write.repository.project",
   "write.repository.tenant",
   "authenticate-as.credential.signing",
