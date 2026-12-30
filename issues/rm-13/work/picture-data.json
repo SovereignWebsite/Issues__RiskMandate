@@ -113,7 +113,8 @@
  ],
  "open": [
   "Who can open a link that it makes? Dropbox's own pages give two answers.",
-  "Does Dropbox make sure that you confirm before a request for signature goes out, or only the app?"
+  "Does Dropbox make sure that you confirm before a request for signature goes out, or only the app?",
+  "Can it be kept to one folder? The setup asks for all of Dropbox."
  ],
  "cannot": [
   {
