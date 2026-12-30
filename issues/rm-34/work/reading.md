@@ -21,3 +21,7 @@
 
 - The list of slugs is the list of behaviour policies on the site, in site/vaults/index.json of its source, only the published ones. The pages of each step come from rm-28, rm-29, rm-31 and rm-32.
 - With option A, the number is *tries*, and not *people who try*. The plan and the page with the numbers (rm-35) have to use the word that is true.
+
+## Decided
+
+Option B, as on SGit Send: Dinis, 30 December 2026, 12:10:36 UTC, "We can count sessions like we do on send.sgit.ai" (event ad182815-a08a-84e9-8437-ff07591aebd1). The number stays 30 days there, and not 7 as the design suggested.

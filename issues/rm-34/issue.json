@@ -10,7 +10,6 @@
  "created_by": "cl-1.rm.conductor@dinis",
  "tags": [
   "kind:site",
-  "plan-first",
   "platform:any",
   "ready"
  ],
