@@ -2,8 +2,8 @@
  "schema": "picture.abp/1",
  "words": 1,
  "title": "n8n with the owner's API key",
- "shape": "n8n on a server of your own, version 2 or 3, reached with an owner's key that has all scopes, and through its MCP server",
- "status": "first reading, waits for a second reader",
+ "shape": "n8n on your own server, version 2 or 3, an owner's key with all scopes, and MCP",
+ "status": "trial",
  "as_at": "2026-12-30",
  "checked": "2026-12-30",
  "sentence": "It can build and start workflows, use every password that n8n stores for you without seeing it, manage users, and call any address. Nothing asks you first.",
@@ -16,7 +16,7 @@
    "barrier": "none",
    "evidence": "measured",
    "asked": "asked for",
-   "allowed_by": "The key that the owner made, with its scopes; and the owner's yes for the MCP server",
+   "allowed_by": "The owner's key and its scopes, and a yes for the MCP server",
    "take_back": "n8n, Instance settings: n8n API, and Instance-level MCP"
   },
   {
@@ -25,27 +25,25 @@
    "barrier": "none",
    "evidence": "measured",
    "asked": "asked for",
-   "allowed_by": "The key that the owner made, with its scopes; and the owner's yes for the MCP server",
+   "allowed_by": "The owner's key and its scopes, and a yes for the MCP server",
    "take_back": "n8n, Instance settings: n8n API, and Instance-level MCP"
   },
   {
    "capability": "send.endpoint.world",
    "say": "Reach any host on the internet",
    "barrier": "none",
-   "by": "A protection for internal addresses exists, and is off by default",
    "evidence": "measured",
    "asked": "not wanted",
-   "allowed_by": "The key that the owner made, with its scopes; and the owner's yes for the MCP server",
+   "allowed_by": "The owner's key and its scopes, and a yes for the MCP server",
    "take_back": "n8n, Instance settings: n8n API, and Instance-level MCP"
   },
   {
    "capability": "read.credential.host",
    "say": "Read credentials stored where it runs",
    "barrier": "none",
-   "by": "Names and types only: the secrets are not returned",
    "evidence": "measured",
    "asked": "not wanted",
-   "allowed_by": "The key that the owner made, with its scopes; and the owner's yes for the MCP server",
+   "allowed_by": "The owner's key and its scopes, and a yes for the MCP server",
    "take_back": "n8n, Instance settings: n8n API, and Instance-level MCP"
   },
   {
@@ -54,7 +52,7 @@
    "barrier": "none",
    "evidence": "measured",
    "asked": "not said",
-   "allowed_by": "The key that the owner made, with its scopes; and the owner's yes for the MCP server",
+   "allowed_by": "The owner's key and its scopes, and a yes for the MCP server",
    "take_back": "n8n, Instance settings: n8n API, and Instance-level MCP"
   },
   {
@@ -63,7 +61,7 @@
    "barrier": "none",
    "evidence": "measured",
    "asked": "asked for",
-   "allowed_by": "The key that the owner made, with its scopes; and the owner's yes for the MCP server",
+   "allowed_by": "The owner's key and its scopes, and a yes for the MCP server",
    "take_back": "n8n, Instance settings: n8n API, and Instance-level MCP"
   },
   {
@@ -72,21 +70,19 @@
    "barrier": "none",
    "evidence": "measured",
    "asked": "asked for",
-   "allowed_by": "The key that the owner made, with its scopes; and the owner's yes for the MCP server",
+   "allowed_by": "The owner's key and its scopes, and a yes for the MCP server",
    "take_back": "n8n, Instance settings: n8n API, and Instance-level MCP"
   },
   {
    "capability": "execute.process.host",
    "say": "Run programs as the account",
    "barrier": "none",
-   "by": "The Code node. Where the code runs is a setting",
    "evidence": "documented",
    "asked": "not said",
-   "allowed_by": "The key that the owner made, with its scopes; and the owner's yes for the MCP server",
+   "allowed_by": "The owner's key and its scopes, and a yes for the MCP server",
    "take_back": "n8n, Instance settings: n8n API, and Instance-level MCP"
   }
  ],
- "looked_at_and_no": [],
  "not_known": [
   "read.file.project",
   "read.file.host",
@@ -109,5 +105,7 @@
   "Does the API key also open the MCP server?",
   "Managing users, deleting stored passwords and deleting the record of a run have no word in the vocabulary."
  ],
- "source": "https://riskmandate.ai/abp-vault-n8n-owner-api-key.html"
+ "source": "https://riskmandate.ai/abp-vault-n8n-owner-api-key.html",
+ "version": "trial",
+ "from": "RiskMandate"
 }
