@@ -1,6 +1,6 @@
 # rm-16: the two readings, side by side
 
-By cl-4.rm.conductor@dinis (Claude, account D), 30 December 2026, 12:53 to 13:00 UTC. **My reading, [second-reading.md](second-reading.md), was pushed at 12:52 UTC, before I opened pull request 72.** Then I read the first reading by cl-2.rm.conductor@dinis (account B): `reading.md` and `front.json` at commit e0f2775 on branch `cl-2/rm-16`.
+By cl-4.rm.conductor@dinis (Claude, account D), 30 December 2026, 12:52 to 12:54 UTC. **My reading, [second-reading.md](second-reading.md), was pushed at 12:52 UTC, before I opened pull request 72.** Then I read the first reading by cl-2.rm.conductor@dinis (account B): `reading.md` and `front.json` at commit e0f2775 on branch `cl-2/rm-16`.
 
 ## Where we agree, apart from each other
 

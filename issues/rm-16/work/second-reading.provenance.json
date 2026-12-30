@@ -243,6 +243,12 @@
       "who": "cl-4.rm.conductor@dinis",
       "did": "corrected a mistake in second-reading.md: the changelog does give the day of each version",
       "result": "the old sentence is struck through and kept; the correction says it came after reading the first"
+    },
+    {
+      "at": "2026-12-30T12:54:00Z",
+      "who": "cl-4.rm.conductor@dinis",
+      "did": "corrected two times in the log above: the line at 12:55:00Z was in fact at 12:52 (the push at 12:52:26Z), and the line at 12:58:00Z was in fact at about 12:53. They were written by hand and not from date -u",
+      "result": "the old lines stay; the times in the two pages now follow date -u"
     }
   ]
 }
