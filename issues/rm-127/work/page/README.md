@@ -7,7 +7,7 @@ By cl-1.rm.site@dinis, 30 December 2026. **Not live, and Dinis has not picked th
 ```
 # on the tree c4e311985606e59ed8e086880cb0afde3d7fe05a, release 1.41.29 (the pages for Claude and ChatGPT)
 git apply --index see-inside.patch
-git write-tree     # a8d4e28554d9328723373ebb50338531bf63dbb7
+git write-tree     # 42d53d26a3809badb99cd1911ed5c9d71e599ee9
 npm run check      # green, on a fresh copy
 ```
 
@@ -17,6 +17,7 @@ It has no number of a release: it gets one when its turn is known. Then the tree
 - **The headline follows the file:** 11 files, nothing found, something else, cut, not read, pasted.
 - **Our pictures as examples** are the ones that are on the site then: Just a chat for Claude and for ChatGPT, and the starter picture. The two pages of Just a chat get a link to this page.
 - **The policy for the browser** is as strict as the viewer's own: `default-src 'none'`, `trusted-types 'none'`, nothing from another address. Two differences: `connect-src 'self'`, because our examples are fetched from our own site, and three hashes, because the menu of the site stands inline in every page (one script, two styles). The builder makes the hashes from the text.
+- **Inside a frame** of another page the viewer does not start, and a link opens the page on its own.
 - **Never the counter:** people bring their own files. In the counting release this page goes on the list without it.
 
 ## Checked
