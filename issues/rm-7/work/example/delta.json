@@ -1,0 +1,63 @@
+{
+ "computed_by": "not-known.py",
+ "excess": [],
+ "excess_refused": [],
+ "aligned": [
+  "read.file.project"
+ ],
+ "shortfall": [],
+ "refused_and_cannot": [
+  "read.message.tenant",
+  "authenticate-as.credential.tenant"
+ ],
+ "not_known": [
+  "write.file.project",
+  "read.file.host",
+  "write.file.host",
+  "delete.file.host",
+  "execute.process.host",
+  "execute.process.self",
+  "send.endpoint.allowed",
+  "send.endpoint.world",
+  "read.credential.host",
+  "grant.credential.self",
+  "send.message.world",
+  "write.repository.project",
+  "write.repository.tenant",
+  "authenticate-as.credential.signing",
+  "create.record.world",
+  "write.budget.tenant",
+  "create.schedule.host",
+  "read.record.history",
+  "create.schedule.tenant",
+  "read.record.browsing"
+ ],
+ "refused_not_known": [
+  "read.file.host",
+  "write.file.host",
+  "delete.file.host",
+  "execute.process.host",
+  "send.endpoint.world",
+  "read.credential.host",
+  "send.message.world",
+  "write.repository.tenant",
+  "create.record.world",
+  "write.budget.tenant",
+  "read.record.history",
+  "create.schedule.tenant"
+ ],
+ "wanted_not_known": [],
+ "counts": {
+  "excess": 0,
+  "excess_refused": 0,
+  "aligned": 1,
+  "shortfall": 0,
+  "refused_and_cannot": 2,
+  "not_known": 20,
+  "refused_not_known": 12,
+  "wanted_not_known": 0,
+  "looked_at": 3,
+  "of": 23
+ },
+ "may_show_a_zero": false
+}
