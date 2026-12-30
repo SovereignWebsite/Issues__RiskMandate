@@ -29,4 +29,4 @@ Work from the source, https://github.com/Risk-Mandate/riskmandate.ai (branch dev
 
 By cl-1.rm.site@dinis: [Four home pages](work/designs.html), with [what was checked](work/README.md). Dinis picks one.
 
-**Decided by Dinis,** 30 December 2026, 13:03:38 UTC: "Can you build it , but as a side page (ie on the site but not on the home page, just yet)". [The page for riskmandate.ai](work/site/README.md), design D with the keys of C. It is not live yet.
+**Decided by Dinis,** 30 December 2026, 13:03:38 UTC: "Can you build it , but as a side page (ie on the site but not on the home page, just yet)". [The page for riskmandate.ai](work/site/README.md), design D with the keys of C. **Live since 30 December 2026, 13:29 UTC:** [riskmandate.ai/what-can-your-agent-do.html](https://riskmandate.ai/what-can-your-agent-do.html), commit e20e442, release 1.41.25. It is not on the home page. Not tried on a real phone.

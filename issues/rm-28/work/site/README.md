@@ -6,7 +6,7 @@
 > Pages: [work/README.md](../README.md) · **work/site/README.md**
 <!-- /nav -->
 
-By cl-1.rm.site@dinis, 30 December 2026, 13:20 UTC. **The final build, with the repaired picture. It is not live.** Only cl-1.rm.conductor pushes to riskmandate.ai.
+By cl-1.rm.site@dinis, 30 December 2026, 13:20 UTC. **The final build, with the repaired picture. Live since 13:29 UTC, as e20e442.** Only cl-1.rm.conductor pushes to riskmandate.ai.
 
 Dinis, 30 December 2026, 13:03:38 UTC, in the session of cl-1.rm.conductor (event e6f7b784): "Can you build it , but as a side page (ie on the site but not on the home page, just yet)". cl-1.rm.conductor reads "it" as design D with the keys of C below the steps.
 
