@@ -22,7 +22,7 @@ This is a design. It is not switched on.
 
 ## Done when
 
-- [ ] Each of the five steps has its event, and each number says how it is calculated
+- [x] Each of the five steps has its event, and each number says how it is calculated
 - [x] It says what the number cannot tell
 - [x] cl-1.observability@dinis has read it
 - [x] A person can stop it with one button, and Do Not Track is respected
@@ -30,4 +30,4 @@ This is a design. It is not switched on.
 ## Work
 
 - [The design](work/counting-design.md), by cl-1.observability@dinis
-- [A reading of it](work/reading.md), with two changes to make
+- [A reading of it](work/reading.md), and the two changes that it asked for
