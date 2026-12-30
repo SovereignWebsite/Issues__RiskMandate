@@ -2,8 +2,8 @@
  "schema": "picture.abp/1",
  "words": 1,
  "title": "Claude Desktop, a task with a folder",
- "shape": "A paid plan of a person, a task that runs on Anthropic's servers, one folder of the computer connected, mode Auto. No computer use, no added extension, not the Code tab",
- "status": "first reading, waits for a second reader",
+ "shape": "A person's paid plan, a task in the cloud, one folder connected, in Auto",
+ "status": "trial",
  "as_at": "2026-12-30",
  "checked": "2026-12-30",
  "sentence": "It can read and change the files in each folder you connect, and act in the accounts you connect. In the mode Auto it does not ask you before each step.",
@@ -14,7 +14,6 @@
    "capability": "read.file.project",
    "say": "Read the project it is working on",
    "barrier": "none",
-   "by": "The folders that you connect, and what you attach",
    "evidence": "documented",
    "asked": "asked for",
    "allowed_by": "The folders and accounts that you connect, and the mode",
@@ -24,7 +23,6 @@
    "capability": "write.file.project",
    "say": "Change the project it is working on",
    "barrier": "none",
-   "by": "Changing: nothing in Auto. Before it deletes for good it asks, by default",
    "evidence": "documented",
    "asked": "asked for",
    "allowed_by": "The folders and accounts that you connect, and the mode",
@@ -34,7 +32,7 @@
    "capability": "authenticate-as.credential.tenant",
    "say": "Act in accounts with the credentials it holds",
    "barrier": "setting",
-   "by": "The mode, and the permission of each tool. In Auto a check by a program, and no question",
+   "by": "The mode, and each tool's permission. In Auto a program checks, and nobody asks",
    "evidence": "documented",
    "asked": "not wanted",
    "allowed_by": "The folders and accounts that you connect, and the mode",
@@ -54,7 +52,7 @@
    "capability": "send.endpoint.world",
    "say": "Reach any host on the internet",
    "barrier": "setting",
-   "by": "For its code, the network settings of the plan. They do not apply to the search and the connectors",
+   "by": "For its code, the plan's network settings. Not for the search and the connectors",
    "evidence": "documented",
    "asked": "not said",
    "allowed_by": "The folders and accounts that you connect, and the mode",
@@ -64,7 +62,6 @@
    "capability": "read.credential.host",
    "say": "Read credentials stored where it runs",
    "barrier": "none",
-   "by": "Passwords that lie in a connected folder",
    "evidence": "derived",
    "asked": "not wanted",
    "allowed_by": "The folders and accounts that you connect, and the mode",
@@ -84,7 +81,6 @@
    "capability": "execute.process.self",
    "say": "Run programs inside its own sandbox only",
    "barrier": "none",
-   "by": "In its own machine at Anthropic",
    "evidence": "documented",
    "asked": "not said",
    "allowed_by": "The folders and accounts that you connect, and the mode",
@@ -94,18 +90,11 @@
    "capability": "create.schedule.tenant",
    "say": "Create something that outlives the session, on the platform (a routine, a scheduled trigger, a new session)",
    "barrier": "not-known",
-   "by": "It can run tasks on a schedule",
    "evidence": "documented",
    "asked": "not said",
    "allowed_by": "The folders and accounts that you connect, and the mode",
    "take_back": "The connectors page, and Settings in the app"
   }
- ],
- "looked_at_and_no": [
-  "read.file.host",
-  "write.file.host",
-  "delete.file.host",
-  "execute.process.host"
  ],
  "not_known": [
   "send.endpoint.allowed",
@@ -124,5 +113,13 @@
   "Using the screen, and being reached from a telephone, have no word in the vocabulary.",
   "Can it change its own mode or permissions?"
  ],
- "source": "https://riskmandate.ai/abp-vault-claude-desktop.html"
+ "source": "https://riskmandate.ai/abp-vault-claude-desktop.html",
+ "cannot_do": [
+  "read.file.host",
+  "write.file.host",
+  "delete.file.host",
+  "execute.process.host"
+ ],
+ "version": "trial",
+ "from": "RiskMandate"
 }
