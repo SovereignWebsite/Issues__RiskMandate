@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-30T12:32Z",
+ "read_at": "2026-12-30T12:36Z",
  "issues": [
   {
    "number": 1,
@@ -231,8 +231,8 @@
     "platform:claude",
     "ready"
    ],
-   "updated_at": "2026-12-30T11:38:56Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T12:35:15Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/17"
   },
   {
@@ -252,15 +252,14 @@
   {
    "number": 19,
    "title": "Assess Google Workspace MCP servers",
-   "state": "open",
-   "state_reason": null,
+   "state": "closed",
+   "state_reason": "completed",
    "labels": [
     "kind:assessment",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T12:31:17Z",
-   "comments": 5,
+   "updated_at": "2026-12-30T12:36:50Z",
+   "comments": 6,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/19"
   },
   {
@@ -286,8 +285,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T12:31:17Z",
-   "comments": 4,
+   "updated_at": "2026-12-30T12:35:51Z",
+   "comments": 5,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/21"
   },
   {
@@ -314,8 +313,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T12:31:51Z",
-   "comments": 1,
+   "updated_at": "2026-12-30T12:33:28Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/23"
   },
   {
@@ -537,10 +536,9 @@
    "state_reason": null,
    "labels": [
     "kind:site",
-    "platform:any",
-    "ready"
+    "platform:any"
    ],
-   "updated_at": "2026-12-30T12:28:57Z",
+   "updated_at": "2026-12-30T12:36:51Z",
    "comments": 1,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/40"
   },
@@ -554,8 +552,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T12:30:45Z",
-   "comments": 3,
+   "updated_at": "2026-12-30T12:35:25Z",
+   "comments": 4,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/53"
   }
  ]

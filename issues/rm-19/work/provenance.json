@@ -1,0 +1,216 @@
+{
+ "schema": "rm.provenance/1",
+ "about": "issues/rm-19/work/reading.md",
+ "by": "cl-2.rm.conductor@dinis",
+ "method": "v0.3",
+ "sha256_note": "SHA-256 of the bytes that were served to us. Some pages give another value at each visit.",
+ "not_used": "No account was connected, no tool was called and nothing was tried.",
+ "sources": [
+  {
+   "letter": "the policy",
+   "address": "vault google-workspace-mcp, data/grant.json, version 2026-09-15",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T00:10Z",
+   "sha256": "4352221640d51df7dba42e3693401fe59f8cf56dfefce05249ff8b8bbe57c2e4"
+  },
+  {
+   "letter": "the policy's page",
+   "address": "https://riskmandate.ai/abp-vault-google-workspace-mcp.html",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T12:22Z",
+   "http": 200,
+   "sha256": "8a2db9ff8816b97223e68d29eff074e8705bd8b83d3c3625518626dc80e6e78b",
+   "bytes": 177410
+  },
+  {
+   "letter": "W1",
+   "address": "https://developers.google.com/workspace/guides/configure-mcp-servers",
+   "maker": "Google",
+   "read": "2026-12-30T12:22Z",
+   "http": 200,
+   "sha256": "a631efb5b78fefd21e6d4b627a837fbf3bb33f78d7d9294678243edeb691e55f",
+   "bytes": 254149,
+   "page_says_updated": "2026-12-18"
+  },
+  {
+   "letter": "W2",
+   "address": "https://developers.google.com/workspace/guides/mcp-elicitation.md.txt",
+   "maker": "Google",
+   "read": "2026-12-30T12:22Z",
+   "http": 200,
+   "sha256": "eefdb82acc37cdf1341fedfd393de471855a53cb09198f6ed4d8883b2bb8c427",
+   "bytes": 96202
+  },
+  {
+   "letter": "W9",
+   "address": "https://developers.google.com/workspace/guides/configure-mcp-security.md.txt",
+   "maker": "Google",
+   "read": "2026-12-30T12:22Z",
+   "http": 200,
+   "sha256": "e7676155bd3b1d8211663eccb069d6d550e2de77d12f0a5cc5ed23faa9c88003",
+   "bytes": 9720
+  },
+  {
+   "letter": "W4",
+   "address": "https://developers.google.com/workspace/guides/mcp-server-tools.md.txt",
+   "maker": "Google",
+   "read": "2026-12-30T12:22Z",
+   "http": 200,
+   "sha256": "dcb642614f98b2eda6ba341df2badcc644be5553fa8e07923f12a468fdcd68c1",
+   "bytes": 37233
+  },
+  {
+   "letter": "W1, as text",
+   "address": "https://developers.google.com/workspace/guides/configure-mcp-servers.md.txt",
+   "maker": "Google",
+   "read": "2026-12-30T12:22Z",
+   "http": 200,
+   "sha256": "fd17986119ad9b4076b07dedd8c92989fe403f8917b3dca63bb6dea77c820dde",
+   "bytes": 58585,
+   "page_says_updated": "2026-12-18"
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://developers.google.com/workspace/calendar/api/v3/reference/mcp/tools_list/delete_event.md.txt",
+   "maker": "Google",
+   "read": "2026-12-30T12:22Z",
+   "http": 200,
+   "sha256": "89cfcadf3b3c55792eedcb2f045d457721eada12a8e425297c0e66610166f8a1",
+   "bytes": 18379
+  },
+  {
+   "letter": "W6",
+   "address": "https://developers.google.com/workspace/drive/api/reference/mcp/tools_list/share_file.md.txt",
+   "maker": "Google",
+   "read": "2026-12-30T12:22Z",
+   "http": 200,
+   "sha256": "facdebd6e565dcc262372ec5004fd7d0f0a85e763d3174250cd84e4bb500a185",
+   "bytes": 5574
+  },
+  {
+   "letter": "W7",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/create_filter.md.txt",
+   "maker": "Google",
+   "read": "2026-12-30T12:22Z",
+   "http": 200,
+   "sha256": "eb6e65cf3414eef6bcb83e644d94b0117514cf1e3c247aa568c4c54eb689bf27",
+   "bytes": 12255
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://developers.google.com/workspace/drive/api/reference/mcp/tools_list/trash_file.md.txt",
+   "maker": "Google",
+   "read": "2026-12-30T12:22Z",
+   "http": 200,
+   "sha256": "7d8f97edfb0b9cade4aa6f052540ae5fc8f2793e81b41778421ecb5e3b71c518",
+   "bytes": 2346
+  },
+  {
+   "letter": "W5",
+   "address": "https://knowledge.workspace.google.com/admin/apps/control-which-apps-access-google-workspace-data",
+   "maker": "Google",
+   "read": "2026-12-30T12:22Z",
+   "http": 200,
+   "sha256": "c1c1842a8891f4aeefec450ba4fb41c70922a3e91f75411d5499cec10e7e068d",
+   "bytes": 216041
+  },
+  {
+   "letter": "for question 2",
+   "address": "https://developers.google.com/workspace/drive/api/reference/mcp/tools_list/search_files.md.txt",
+   "maker": "Google",
+   "read": "2026-12-30T12:22Z",
+   "http": 200,
+   "sha256": "67b0ac23d82e4624affa5667e87f81e5fc228ac55ea6870067fb7d04cbed304f",
+   "bytes": 25908
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/send_message.md.txt",
+   "maker": "Google",
+   "read": "2026-12-30T12:22Z",
+   "http": 200,
+   "sha256": "ddee669fe820ce69f17d9957bf7b8cd4e078864def16c3d6a53ef6e612869f82",
+   "bytes": 12088
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://developers.google.com/workspace/gmail/api/reference/mcp/tools_list/forward.md.txt",
+   "maker": "Google",
+   "read": "2026-12-30T12:22Z",
+   "http": 200,
+   "sha256": "20ea5a3df73aa968565fcf63a3064d2e9bcdcf75e72ae9e3d009ddaebf2877a6",
+   "bytes": 10885
+  },
+  {
+   "letter": "W3",
+   "address": "https://developers.google.com/workspace/release-notes",
+   "maker": "Google",
+   "read": "2026-12-30T12:22Z",
+   "http": 200,
+   "sha256": "9cf7d31cfca295aaa0dae7f41919fe2120092c5dd38453006d2f2808cea7c88e",
+   "bytes": 1070619
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://developers.google.com/workspace/drive/api/reference/mcp/tools_list/list_shared_drives.md.txt",
+   "maker": "Google",
+   "read": "2026-12-30T12:23Z",
+   "http": 200,
+   "sha256": "5dad1428583677460d89102d01390189df9473a5351d7d94403da9fd2c8dfe81",
+   "bytes": 6241
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://developers.google.com/workspace/calendar/api/v3/reference/mcp/tools_list/create_event.md.txt",
+   "maker": "Google",
+   "read": "2026-12-30T12:23Z",
+   "http": 200,
+   "sha256": "16554f68a9a822e09f02979bb455a80a83f830c460d02251f372993a535c4b5a",
+   "bytes": 30697
+  },
+  {
+   "letter": "not found",
+   "address": "https://developers.google.com/workspace/workspace-ai-tools-addendum.md.txt",
+   "maker": "Google",
+   "read": "2026-12-30T12:23Z",
+   "http": 404,
+   "sha256": "971455cc61b69fadfe2d26944ba0208a1b54121ab081cd453b14404bbc1969b3",
+   "bytes": 47262
+  },
+  {
+   "letter": "read, not cited",
+   "address": "https://developers.google.com/workspace/docs/api/reference/mcp/tools_list/update_doc.md.txt",
+   "maker": "Google",
+   "read": "2026-12-30T12:23Z",
+   "http": 200,
+   "sha256": "76309aa6204cb197acf6af7195b52946aa5bd44c9deee8cc178c0fcd933282ce",
+   "bytes": 44308
+  },
+  {
+   "letter": "W8",
+   "address": "https://developers.google.com/workspace/gmail/api/guides/configure-mcp-server.md.txt",
+   "maker": "Google",
+   "read": "2026-12-30T12:23Z",
+   "http": 200,
+   "sha256": "c4472e6eabca1746399b24b9cf0683c2346f7aca13ef908dc70636d9803de276",
+   "bytes": 34312
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T12:22Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "task taken on issue 19; the pages read; the tools counted by a program from W4"
+  },
+  {
+   "at": "2026-12-30T12:22Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "the address tried for the new addendum to the terms does not exist (404); the addendum was not read"
+  },
+  {
+   "at": "2026-12-30, before the first commit of this branch",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "reading written; each quotation checked by a program against the pages as they were fetched"
+  }
+ ]
+}
