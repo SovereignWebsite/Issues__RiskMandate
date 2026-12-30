@@ -93,7 +93,7 @@ async function takeOne(file, whole = null) {
     if (D.out) return say(formSays, 'This try is on its way. Send the rest of it first, or stop it.', true)
     if (D.files.length >= F.MOST.files) return say(formSays, `${F.MOST.files} files go with one try. Send this one, and then write the next.`, true)
     const name = P.cleanName(file.name), raster = /^image\/(png|jpeg|webp|gif)$/.test(file.type); let f = null
-    const large = () => say(formSays, `${name} is ${kb(file.size)}, and the most is ${kb(F.MOST.file)}. It was not added. Bring it to cl-1.rm.conductor, as until now.`, true)
+    const large = () => say(formSays, `${name} is ${kb(file.size)}, and the most is ${kb(F.MOST.file)}. It was not added. Give it to ${F.READER.name} in its session.`, true)
     if (raster) {
         const inside = file.size <= 40e6 && hasZip(new Uint8Array(await file.arrayBuffer()))
         if (inside && whole === null) return askInside(file, name)

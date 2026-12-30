@@ -31,7 +31,7 @@ He never types or sees a key, a token or an address.
 | The debrief, and text | Goes as a file. The page looks through it before |
 | A picture | Drawn again, and made smaller when it is larger than 1.8 MB |
 | A ZIP, or any other file, up to 1.8 MB | Goes as it is, marked *not opened*, and stays closed. The tick is a wish, and opens nothing |
-| Larger than 1.8 MB | Not taken. The page says so, and where to bring it: *Save it with Keep a copy, and give it to cl-1.rm.conductor, as until now* |
+| Larger than 1.8 MB | Not taken. The page says so, and where to bring it: *Give it to cl-1.rm.evidence in its session* (cl-1.security.semgrep, 15:28 UTC) |
 
 **Why 1.8 MB, and not 3:** measured with the code at 6d145411. In the envelope a file is written as text three times, so it grows by 2.4. At 1,850,000 bytes it fits, and at 1,860,000 it does not. For a debrief it is more than anybody reads.
 
