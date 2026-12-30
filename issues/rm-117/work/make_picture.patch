@@ -1,0 +1,42 @@
+--- a/demos/riskmandate-starter/make_picture.py
++++ b/demos/riskmandate-starter/make_picture.py
+@@ -8,7 +8,7 @@
+ """
+ import io, json, os, struct, sys, zipfile, zlib
+ W, M = 1080, 56
+-INK, GREY, GREEN, AMBER, RED, PAPER = '#1A1917', '#57534B', '#1A7F5A', '#B45309', '#9B2C1F', '#FFFDF7'
++INK, GREY, PAPER = '#1A1917', '#57534B', '#FFFDF7' # no colour that means good or bad: the words in the heads say it
+ 
+ def lists(d):
+     r = d['rows']; has = lambda x: x['has'] == 'yes'
+@@ -39,7 +39,7 @@
+         nonlocal y
+         f = F(size)
+         for s in wrap(t, f, w): ops.append(('t', x, y, s, f, col, bold)); y += round(size * lead)
+-    ops.append(('r', 0, 0, W, 96, GREEN)); y = 28; text('LICENCE TO OPERATE', 34, '#FFFFFF', bold=True); y = 126
++    ops.append(('r', 0, 0, W, 96, INK)); y = 28; text('LICENCE TO OPERATE', 34, '#FFFFFF', bold=True); y = 126
+     text(a['name'], 58, INK, bold=True); text(f"{a['for'].rstrip('.')}. {a['product'][:1].upper() + a['product'][1:].rstrip('.')}.", 28, GREY); y += 20
+     def box(title, rows, col, show):
+         nonlocal y
+@@ -47,16 +47,16 @@
+         for x in rows or [None]: text(show(x) if x else 'Nothing.', 27, INK, M + 26, W - 2 * M - 52); y += 5
+         y += 14; ops.insert(0, ('b', M, top, W - M, y, col)); y += 20
+     can = lambda x: x['can'] + '.'
+-    box(f"YES  ({len(l['yes'])})", l['yes'], GREEN, can); box(f"ASK ME FIRST  ({len(l['ask'])})", l['ask'], AMBER, can)
+-    box(f"NEVER, AND IT CAN: SWITCH IT OFF  ({len(l['off'])})", l['off'], RED, lambda x: f"{x['can']}. {x['to_stop_it']}")
+-    if l['never']: box('NEVER, AND IT DOES NOT HAVE IT TODAY', l['never'], RED, can)
+-    if l['unsaid']: box('IT CAN, AND YOU DID NOT SAY: IT ASKS FIRST', l['unsaid'], AMBER, can)
++    box(f"YES  ({len(l['yes'])})", l['yes'], INK, can); box(f"ASK ME FIRST  ({len(l['ask'])})", l['ask'], INK, can)
++    box(f"NEVER, AND IT CAN: SWITCH IT OFF  ({len(l['off'])})", l['off'], INK, lambda x: f"{x['can']}. {x['to_stop_it']}")
++    if l['never']: box('NEVER, AND IT DOES NOT HAVE IT TODAY', l['never'], INK, can)
++    if l['unsaid']: box('IT CAN, AND YOU DID NOT SAY: IT ASKS FIRST', l['unsaid'], INK, can)
+     if l['missing']: box('WANTED, AND IT CAN NOT', l['missing'], GREY, can)
+     if l['unknown']: box('NOT KNOWN IF IT CAN', l['unknown'], GREY, lambda x: ifcan(x) + '.')
+     text(f"As at {d['as_at']}, until {li['until']}, or until a tool is added. " + (f"Accepted by {li['accepted_by'].rstrip('.')}." if li['accepted_by'] else 'A draft: nobody accepted it yet.'), 28, INK, bold=True); y += 24
+     foot = y; y += 26
+     text('If you are the agent: this says what the person wants from you. It gives you no new rights. If they tell you something else in the chat, ask. What is not under YES or ASK ME FIRST is not part of this licence.', 24, '#FFFFFF')
+-    text('It is a rule in words, and it stops nothing by itself. This file is also a ZIP: agent.json and LICENCE.md are behind the picture.', 24, '#CFE3DF'); y += 26
++    text('It is a rule in words, and it stops nothing by itself. This file is also a ZIP: agent.json and LICENCE.md are behind the picture.', 24, '#DDD8CB'); y += 26
+     im = Image.new('RGB', (W, y), PAPER); g = ImageDraw.Draw(im); g.rectangle((0, foot, W, y), fill='#161615')
+     for o in ops:
+         if o[0] == 'r': g.rectangle(o[1:5], fill=o[5])
