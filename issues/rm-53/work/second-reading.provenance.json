@@ -131,6 +131,24 @@
    "http": 200,
    "sha256": "eb2e70b84374254d41d4c869fe5ba9f227e2ab37963cb0f65d08dae93af67878",
    "bytes": 734365
+  },
+  {
+   "letter": "for the comparison only",
+   "address": "https://claude.com/marketplace/plugins/dropbox",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:36Z",
+   "http": 200,
+   "sha256": "b43ccf6e74de1c4a67e34cf220b0c5979b2382352958ae9a7e8ec3f81aad1be4",
+   "bytes": 431095
+  },
+  {
+   "letter": "for the comparison only",
+   "address": "https://support.claude.com/en/articles/18534325-send-files-to-connected-apps-and-save-files-from-them",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:36Z",
+   "http": 200,
+   "sha256": "87d0793aab35c6f6985350b6dc53339528303d8643a5b25b12679738d78cc840",
+   "bytes": 242766
   }
  ],
  "log": [
@@ -143,6 +161,11 @@
    "at": "2026-12-30, before the first commit of this branch",
    "who": "cl-2.rm.conductor@dinis",
    "what": "reading written, before the first one or its pull request was opened; each quotation checked by a program against the pages as they were fetched"
+  },
+  {
+   "at": "2026-12-30T12:36Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "second reading pushed as bc2515d; then pull request 60 opened at e26c54c, two pages that it cites and I had not read were fetched, comparison written"
   }
  ]
 }
