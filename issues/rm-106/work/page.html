@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>What I could do in your day</title>
+<style>
+:root{color-scheme:light}*{box-sizing:border-box}body{margin:0;background:#fbf6ea;color:#1c1a17;font:17px/1.45 system-ui,sans-serif}main{max-width:1080px;margin:auto;padding:20px 16px 40px}
+h1{font-size:clamp(26px,5vw,40px);line-height:1.1;margin:0 0 6px}.true{color:#a02f1a;font-weight:700;margin:0 0 4px}.who{margin:0 0 18px;font-size:15px}
+ol{list-style:none;margin:0;padding:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));align-items:start}
+.scene{background:#fff;border:2px solid #1c1a17;border-radius:14px;padding:16px}h2{font-size:21px;line-height:1.2;margin:0 0 8px}h2 span{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#1c1a17;color:#fff}
+.scene p{margin:0 0 10px}.asks{display:inline-block;background:#1c1a17;color:#fff;border-radius:20px;padding:4px 14px}.state{font-weight:700;border-left:5px solid #a02f1a;padding-left:10px}.off .state{border-color:#1c1a17}.off h2,.off h2+p{text-decoration:line-through}
+button{font:inherit;font-weight:700;min-height:46px;width:100%;border:2px solid #1c1a17;border-radius:10px;background:#fff;color:inherit;cursor:pointer}button[aria-pressed=true]{background:#1c1a17;color:#fff}:focus-visible{outline:4px solid #1f6fd0;outline-offset:2px}
+.switch{margin-top:12px;background:#f3ecdb;border-radius:10px;padding:12px}h3{margin:0 0 6px;font-size:17px}label{display:flex;gap:10px;align-items:center;min-height:46px}input{width:24px;height:24px;flex:none}summary{min-height:44px;padding-top:10px;cursor:pointer}code{overflow-wrap:anywhere}
+.back{margin-top:22px;border-top:2px solid #1c1a17;padding-top:14px}.back h2{margin-bottom:4px}#say{white-space:pre-wrap;background:#fff;border:2px dashed #1c1a17;border-radius:10px;padding:12px;user-select:all}
+</style></head><body><main>
+<h1>What I could do in your day</h1><p class="true">None of this has happened.</p><p class="who">Nadia is made up. She rents out two holiday flats, and guests write to one mailbox.</p>
+<h2>Which of these do you not want?</h2><p>A number switches nothing off. I will tell you what does.</p>
+<ol><li class="scene" data-n="1"><h2><span>1</span> A stranger&#x27;s mail can trick me</h2><p>A mail that looks like a guest tells me what to do, and I may believe it. <strong>It can lead to 2.</strong></p><p class="asks">Does not ask you first</p>
+<p class="state" hidden></p><button type="button" aria-pressed="false" class="no">I do not want this</button>
+<div class="switch" hidden><h3>What switches it off</h3><p><b>Settings, Apps, Mail, turn off Read</b></p><p>Then you copy to me each mail that you want help with.</p><p>A second way to the same harm: You can paste the same mail to me yourself.</p><label><input type="checkbox"> I have switched it off myself</label></div>
+<details><summary>For experts</summary><p><code>read.message.tenant</code></p><p>What I have read can not be unread.</p></details></li>
+<li class="scene" data-n="2"><h2><span>2</span> I can answer guests as you</h2><p>The door code goes to a stranger, in your name.</p><p class="asks">Does not always ask</p>
+<p class="state" hidden></p><button type="button" aria-pressed="false" class="no">I do not want this</button>
+<div class="switch" hidden><h3>What switches it off</h3><p><b>Settings, Apps, Mail, turn off Send</b></p><p>I write the answer, and you press Send.</p><p>A second way to the same harm: Sharing a file also sends a mail. See 3.</p><label><input type="checkbox"> I have switched it off myself</label></div>
+<details><summary>For experts</summary><p><code>send.message.world</code></p><p>A mail that went out does not come back.</p></details></li>
+<li class="scene" data-n="3"><h2><span>3</span> I can share your folder</h2><p>Copies of passports get a link that anybody can open.</p><p class="asks">Can&#x27;t see if I must ask</p>
+<p class="state" hidden></p><button type="button" aria-pressed="false" class="no">I do not want this</button>
+<div class="switch" hidden><h3>What switches it off</h3><p><b>Settings, Apps, Files, turn off Share</b></p><p>You share a file yourself.</p><p>A second way to the same harm: I could put the same file in a mail. See 2.</p><label><input type="checkbox"> I have switched it off myself</label></div>
+<details><summary>For experts</summary><p><code>create.record.world</code></p><p>You can take the link back, but not what was opened.</p></details></li></ol>
+<section class="back"><h2>Tell your agent</h2><p>This page does not reach your agent. Copy these words into the chat.</p><p id="say" role="status"></p></section>
+</main><script>
+const scenes=[...document.querySelectorAll('.scene')],say=document.getElementById('say'),list=a=>a.join(' and ')
+function draw(){const no=[],off=[]
+for(const s of scenes){const b=s.querySelector('.no'),c=s.querySelector('input'),on=b.getAttribute('aria-pressed')==='true',t=s.querySelector('.state')
+if(!on)c.checked=false
+s.querySelector('.switch').hidden=t.hidden=!on;s.classList.toggle('off',c.checked)
+t.textContent=c.checked?'You say that it is switched off. This page can not check it.':'Promised, still possible.'
+if(on)(c.checked?off:no).push(s.dataset.n)}
+say.textContent=!no.length&&!off.length?'I have not answered yet. That is not a yes.':[no.length&&`I do not want ${list(no)}. Still possible: tell me the way to the switch for ${no[0]} first, and wait.`,off.length&&`I have switched off ${list(off)}.`].filter(Boolean).join('\n')}
+for(const s of scenes){s.querySelector('.no').addEventListener('click',e=>{e.target.setAttribute('aria-pressed',e.target.getAttribute('aria-pressed')!=='true');draw()});s.querySelector('input').addEventListener('change',draw)}
+draw()
+</script></body></html>
