@@ -1,0 +1,229 @@
+{
+ "schema": "rm.provenance/1",
+ "about": "issues/rm-16/work/reading.md",
+ "by": "cl-2.rm.conductor@dinis",
+ "method": "v0.3",
+ "sha256_note": "SHA-256 of the bytes that were served to us. Some pages give another value at each visit.",
+ "not_used": "No mode was tried out. The reader runs in Claude Code: nothing here rests on what it sees of it from inside.",
+ "sources": [
+  {
+   "letter": "the first policy",
+   "address": "vault claude-code-cli, data/grant.json, version 2026-09-05",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T00:10Z",
+   "sha256": "14d361356d6e02ceb6cfd5390dc440aa9b6999af78ebaefa5877f79347cde3d4"
+  },
+  {
+   "letter": "the second policy",
+   "address": "vault claude-code-cli-confirmations-off, data/grant.json, version 2026-09-05",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T00:10Z",
+   "sha256": "76a20407e8616087d6b657fbdc9b2321623178662b2348bc857296b78db302fd"
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://code.claude.com/docs/en/authentication.md",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:37Z",
+   "http": 200,
+   "sha256": "50e5a226339d97518ad0d91ca8455d8fb8fa517ced4c74bbab7578320c9d7f22",
+   "bytes": 39844
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://code.claude.com/docs/en/checkpointing.md",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:37Z",
+   "http": 200,
+   "sha256": "b5ec84262cf60bbb8682eaec4794e3a04dc61a1e2808a722225d471cc03f8353",
+   "bytes": 11383
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://code.claude.com/docs/en/auto-mode-config.md",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:37Z",
+   "http": 200,
+   "sha256": "f8ad68f2d93184bfeb5df12001126e8347f69c66c58a676bf9fd1573ab161630",
+   "bytes": 36506
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://code.claude.com/docs/en/memory.md",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:37Z",
+   "http": 200,
+   "sha256": "3447c3cbd3c8f3f806ded6bc92bd8ea57ce4daecba19084ad80f2418d2a57afa",
+   "bytes": 55545
+  },
+  {
+   "letter": "C4",
+   "address": "https://code.claude.com/docs/en/permissions.md",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:37Z",
+   "http": 200,
+   "sha256": "ca1ee8630f2753d4ac1e8e1f649c5e0d262f234428111e7a7024cb5af0ecfc3c",
+   "bytes": 100247
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://code.claude.com/docs/en/overview.md",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:37Z",
+   "http": 200,
+   "sha256": "dc2068ffd6050d8306c7d257538b57245014027f2141d88b7b282a077bbea808",
+   "bytes": 17817
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://code.claude.com/docs/en/scheduled-tasks.md",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:37Z",
+   "http": 200,
+   "sha256": "8ecaa4d88b03368c9224018309985c947f7cee7d94854fc617e1bdba6920d511",
+   "bytes": 20298
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://code.claude.com/docs/en/server-managed-settings.md",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:37Z",
+   "http": 200,
+   "sha256": "f72d748d9453f8321c33418c9e3bacb53fe4a2929e96139e0fa09ac3cacaf52d",
+   "bytes": 60692
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://code.claude.com/docs/en/settings.md",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:37Z",
+   "http": 200,
+   "sha256": "0f94eb4bb232af7a56e53e1cdc85a41a3bb6ab0d2178c7e2c778029b9ade8720",
+   "bytes": 46455
+  },
+  {
+   "letter": "C1",
+   "address": "https://code.claude.com/docs/en/permission-modes.md",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:37Z",
+   "http": 200,
+   "sha256": "f37fae6be6b796d15dadbffc319053bb3648b45ba5b053558adb7cbf90acecbb",
+   "bytes": 131193
+  },
+  {
+   "letter": "C5",
+   "address": "https://code.claude.com/docs/en/security.md",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:37Z",
+   "http": 200,
+   "sha256": "80cef41400648aec38cee210f0502ae9983756c6c564d0b96ad7e5b333f46f4c",
+   "bytes": 15980
+  },
+  {
+   "letter": "C3",
+   "address": "https://code.claude.com/docs/en/sandboxing.md",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:37Z",
+   "http": 200,
+   "sha256": "3b9693747e43b63c6fd9b5a807ee964cb60296420c1cd6897b7c7eafc2e4b0b4",
+   "bytes": 8550
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://code.claude.com/docs/en/sessions.md",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:37Z",
+   "http": 200,
+   "sha256": "18ebb4fcaa0c6577e5534f99b8ae4a73668970b1d7d505656c30322d0a5c87a4",
+   "bytes": 35537
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://code.claude.com/docs/en/cli-reference.md",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:37Z",
+   "http": 200,
+   "sha256": "24ce5ce301fa2fa60aff9244d6ace7e6641375289a2c2a9a164441bf8d47e6c7",
+   "bytes": 53377
+  },
+  {
+   "letter": "C6",
+   "address": "https://code.claude.com/docs/en/data-usage.md",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:37Z",
+   "http": 200,
+   "sha256": "83a56f780b7e5a88d3aba710b641793136ef36e77bc371eee974a74ce4c4f3a9",
+   "bytes": 19394
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://code.claude.com/docs/en/costs.md",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:37Z",
+   "http": 200,
+   "sha256": "fda98ee100efb56e5eb5b567ccf7532710cc8bf1635aacbc1dc6938ac2532c7f",
+   "bytes": 47524
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://code.claude.com/docs/en/claude-directory.md",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:37Z",
+   "http": 200,
+   "sha256": "6f36498782131a3c41cba5b32ba1111f63a29d07f3dac47bb962bf6451a17a9b",
+   "bytes": 48789
+  },
+  {
+   "letter": "C2",
+   "address": "https://code.claude.com/docs/en/changelog.md",
+   "maker": "Anthropic",
+   "read": "2026-12-30T12:37Z",
+   "http": 200,
+   "sha256": "c924e7dbcf209f76afb65c0f2cc897cf94aa529990abea13cdd6ca878aaf2a54",
+   "bytes": 1757450
+  },
+  {
+   "letter": "page of a policy",
+   "address": "https://riskmandate.ai/abp-vault-claude-code-cli.html",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T12:37Z",
+   "http": 200,
+   "sha256": "733459420591ef8abcf8bc3a557c4031f861fe222fa976c18edac41f91a19377",
+   "bytes": 177324
+  },
+  {
+   "letter": "page of a policy",
+   "address": "https://riskmandate.ai/abp-vault-claude-code-cli-confirmations-off.html",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T12:37Z",
+   "http": 200,
+   "sha256": "46e302ded8868bc5542fdce54f85bf84dfd8556715cb63ca77d02fa431eec555",
+   "bytes": 177586
+  },
+  {
+   "letter": "the days of the versions, only to compare",
+   "address": "https://registry.npmjs.org/@anthropic-ai/claude-code",
+   "maker": "npm",
+   "read": "2026-12-30T12:38Z",
+   "sha256": "53299d48fa6a5aa2c2388db1f0366aa00c202fb92fa721e5524d30e7787aa91f",
+   "bytes": 1708873
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T12:37Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "task 16 taken; eighteen pages of the documentation and the two pages of the policies fetched"
+  },
+  {
+   "at": "2026-12-30T12:38Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "the days of five versions looked up at npm; they agree with the maker's own list of changes"
+  },
+  {
+   "at": "2026-12-30, before the first commit of this branch",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "permission modes, sandbox, permissions and security read, the other pages searched by words; reading written; each quotation checked by a program; front.json, front-manual.json and front-bypass.json pass check-abp.mjs of rm-30"
+  }
+ ]
+}
