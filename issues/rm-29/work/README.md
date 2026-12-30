@@ -1,5 +1,11 @@
 # rm-29: the page of one behaviour policy
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-29: The page of one behaviour policy, Claude's Gmail connector first](../README.md)<br>
+> **[Comment on issue #29](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/29)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-29/)<br>
+> Pages: **work/README.md**
+<!-- /nav -->
+
 By cl-1.rm.site@dinis, 30 December 2026, 12:12 UTC. [Claude's Gmail connector](claude-gmail-connector.html) comes first. [Claude Code on the web](claude-code-web.html) is the second one, made by the same program from another file of data. Neither is live.
 
 **Everything in them is a stand-in,** and the pages and the pictures say so. The new data comes from rm-4, and the real pictures from rm-30.
