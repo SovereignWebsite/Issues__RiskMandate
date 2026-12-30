@@ -1,0 +1,287 @@
+{
+ "schema": "rm.provenance/1",
+ "about": "issues/rm-22/work/reading.md",
+ "by": "cl-2.rm.conductor@dinis",
+ "method": "v0.3",
+ "sha256_note": "SHA-256 of the bytes that were served to us. Some pages give another value at each visit.",
+ "not_used": "No extension was installed. No product is named.",
+ "sources": [
+  {
+   "letter": "the policy",
+   "address": "vault browser-extension, data/grant.json, version 2026-09-05",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T00:10Z",
+   "sha256": "60950189692b0ac14b7bfe0690de6e3d827a231836d805e59f4f90068b5d1b5d"
+  },
+  {
+   "letter": "E9",
+   "address": "https://developer.chrome.com/docs/extensions/develop/concepts/network-requests",
+   "maker": "Google",
+   "read": "2026-12-30T12:46Z",
+   "http": 200,
+   "sha256": "7b74f93392bd9a5a3406c73c6f21d64ded81fcae8333f2f54238f710e733a845",
+   "bytes": 157978
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://chromeenterprise.google/policies/extension-settings/",
+   "maker": "Google",
+   "read": "2026-12-30T12:46Z",
+   "http": 200,
+   "sha256": "bb45a8b3935461f469f7d01859bdba1f930269a7d444be8e1a80f09a01fcfa53",
+   "bytes": 137678
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://support.mozilla.org/en-US/kb/permission-request-messages-firefox-extensions",
+   "maker": "Mozilla",
+   "read": "2026-12-30T12:46Z",
+   "http": 200,
+   "sha256": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+   "bytes": 3038,
+   "note": "served a check for browsers, not the article. Not read, and not tried another way"
+  },
+  {
+   "letter": "the policy's page",
+   "address": "https://riskmandate.ai/abp-vault-browser-extension.html",
+   "maker": "RiskMandate",
+   "read": "2026-12-30T12:46Z",
+   "http": 200,
+   "sha256": "90c958203068f2fae4ee96c185c52a59b2b8dc175336335146ea609e82513ae6",
+   "bytes": 177267
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://developer.chrome.com/docs/extensions/develop/concepts/native-messaging",
+   "maker": "Google",
+   "read": "2026-12-30T12:46Z",
+   "http": 200,
+   "sha256": "fe76364028c51d3d33a3cacf793c353de9146c71ce3d40b6ee929e40348e5ac8",
+   "bytes": 159405
+  },
+  {
+   "letter": "E11",
+   "address": "https://developer.chrome.com/docs/webstore/program-policies/policies",
+   "maker": "Google",
+   "read": "2026-12-30T12:46Z",
+   "http": 200,
+   "sha256": "5da104e5e5b007aded84cd29981c180d3106a24d224864677c6214218fd8e469",
+   "bytes": 124100
+  },
+  {
+   "letter": "E7",
+   "address": "https://developer.chrome.com/docs/extensions/develop/concepts/content-scripts",
+   "maker": "Google",
+   "read": "2026-12-30T12:46Z",
+   "http": 200,
+   "sha256": "4188ce6a39c421b56c54661a36d23fe429c7bc2959ce5529c3e00675eaa8ef61",
+   "bytes": 205476
+  },
+  {
+   "letter": "E2",
+   "address": "https://support.google.com/chrome/answer/2664769?hl=en",
+   "maker": "Google",
+   "read": "2026-12-30T12:46Z",
+   "http": 200,
+   "sha256": "90cae2d354fac6626d6e7bbc55a5b96501b99f74aa66f3f1b500626b414607bd",
+   "bytes": 1691097
+  },
+  {
+   "letter": "E3",
+   "address": "https://developer.chrome.com/docs/extensions/develop/concepts/extensions-update-lifecycle",
+   "maker": "Google",
+   "read": "2026-12-30T12:46Z",
+   "http": 200,
+   "sha256": "3109ad3ad74e47b0a604e40e5cb141fc18d8ea5a0eee1e13c7273e1daafb87a6",
+   "bytes": 103616
+  },
+  {
+   "letter": "E16",
+   "address": "https://developer.chrome.com/docs/extensions/whats-new",
+   "maker": "Google",
+   "read": "2026-12-30T12:46Z",
+   "http": 200,
+   "sha256": "dfe297f29179847b84e27bfd1f75a6c6a9d24b7e74c8513ef5b97303082c20f9",
+   "bytes": 229020
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://developer.chrome.com/docs/webstore/program-policies/user-data-faq",
+   "maker": "Google",
+   "read": "2026-12-30T12:46Z",
+   "http": 200,
+   "sha256": "c2c0b595ba9bfc16f72a41e5e37fd2da2d9241bcb015f0e71340d0c0f13e642e",
+   "bytes": 114996
+  },
+  {
+   "letter": "E15",
+   "address": "https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/manifest.json/host_permissions",
+   "maker": "Mozilla",
+   "read": "2026-12-30T12:46Z",
+   "http": 200,
+   "sha256": "18c37c0d115fdddccf5e5f228eb2c7d73aba0c9400305f00ff69e161c31c6570",
+   "bytes": 165482
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://developer.chrome.com/docs/extensions/develop/concepts/declare-permissions",
+   "maker": "Google",
+   "read": "2026-12-30T12:46Z",
+   "http": 200,
+   "sha256": "024aa987c9f38b062129e6c945f6e8eac0d02f71b61fb2beba1121abac97e4f0",
+   "bytes": 145196
+  },
+  {
+   "letter": "E12",
+   "address": "https://developer.chrome.com/docs/extensions/develop/concepts/match-patterns",
+   "maker": "Google",
+   "read": "2026-12-30T12:46Z",
+   "http": 200,
+   "sha256": "3f9d355be441a9a9b0f7bef67fde1dcbe04eb9e05c52b3a45ce0a8a792f43892",
+   "bytes": 136271
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://developer.chrome.com/docs/extensions/reference/api/history",
+   "maker": "Google",
+   "read": "2026-12-30T12:46Z",
+   "http": 200,
+   "sha256": "de9f5859d201f7458e4cc2ae5e93229252de6588fe80861a23c0c9470e4c6bf6",
+   "bytes": 184809
+  },
+  {
+   "letter": "E10",
+   "address": "https://developer.chrome.com/docs/extensions/reference/api/cookies",
+   "maker": "Google",
+   "read": "2026-12-30T12:46Z",
+   "http": 200,
+   "sha256": "941a6d4432a99a2b9d916dc721de71e468c00e8c6a6d5c3ae5461f08c818bbda",
+   "bytes": 197358
+  },
+  {
+   "letter": "E5",
+   "address": "https://developer.chrome.com/docs/extensions/develop/concepts/activeTab",
+   "maker": "Google",
+   "read": "2026-12-30T12:46Z",
+   "http": 200,
+   "sha256": "5f66520b3cc65fab72f52b2580d8d0d09d3987bd7ba4693befa1852ade3937dc",
+   "bytes": 142691
+  },
+  {
+   "letter": "E4",
+   "address": "https://developer.chrome.com/docs/extensions/develop/concepts/permission-warnings",
+   "maker": "Google",
+   "read": "2026-12-30T12:46Z",
+   "http": 200,
+   "sha256": "2d4331ca2d85c692aeaf16e6df9a3732cba368812dcf02b438d16f8786440560",
+   "bytes": 154200
+  },
+  {
+   "letter": "E8",
+   "address": "https://developer.chrome.com/docs/extensions/reference/permissions-list",
+   "maker": "Google",
+   "read": "2026-12-30T12:46Z",
+   "http": 200,
+   "sha256": "12ed940df4bc9c316d77bd6ec17dc74e91684ff2698cfde05c187ddb4dbce32f",
+   "bytes": 146315
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://developer.chrome.com/docs/extensions/develop/migrate/remote-hosted-code",
+   "maker": "Google",
+   "read": "2026-12-30T12:46Z",
+   "http": 200,
+   "sha256": "7892fe0099bd6899b68711c93a76e113bebf3d4a630c0473bd47185660899e39",
+   "bytes": 157735
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://developer.chrome.com/docs/extensions/reference/api/downloads",
+   "maker": "Google",
+   "read": "2026-12-30T12:46Z",
+   "http": 200,
+   "sha256": "d904d2ce8ed4f568e25de23ee8204f44b4d04cf9c82d1d62c4b6c4a59eecf8a4",
+   "bytes": 264502
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://developer.chrome.com/docs/webstore/troubleshooting",
+   "maker": "Google",
+   "read": "2026-12-30T12:46Z",
+   "http": 200,
+   "sha256": "ce2479c79fb8731f24ae00b19b68e14d7b4265be6d0d85c986cf1970bf1d6ee3",
+   "bytes": 210567
+  },
+  {
+   "letter": "E13",
+   "address": "https://developer.chrome.com/docs/extensions/develop/security-privacy/stay-secure",
+   "maker": "Google",
+   "read": "2026-12-30T12:46Z",
+   "http": 200,
+   "sha256": "811055965fb8196e21344d8392233ca8ed965d9c133d92c866c51f447ae15637",
+   "bytes": 154216
+  },
+  {
+   "letter": "E6",
+   "address": "https://support.google.com/chrome/a/answer/9867568?hl=en",
+   "maker": "Google",
+   "read": "2026-12-30T12:46Z",
+   "http": 200,
+   "sha256": "78384e746e19722b9519ebd813c26bb110351cf3305843b9d96049801df658bb",
+   "bytes": 1667255
+  },
+  {
+   "letter": "E1",
+   "address": "https://support.google.com/chrome_webstore/answer/186213?hl=en",
+   "maker": "Google",
+   "read": "2026-12-30T12:46Z",
+   "http": 200,
+   "sha256": "685850755d7ac3cadaa6c83fa3291cffb01b4150dadf1439f4137c320b819cfd",
+   "bytes": 1578444
+  },
+  {
+   "letter": "E14",
+   "address": "https://support.apple.com/en-us/102343",
+   "maker": "Apple",
+   "read": "2026-12-30T12:46Z",
+   "http": 200,
+   "sha256": "47142a0a89c81514bbb63705c69aaedc6f908c1e68d1cfbad24c98ab83e911bd",
+   "bytes": 128799
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://support.google.com/chrome/a/answer/7515036?hl=en",
+   "maker": "Google",
+   "read": "2026-12-30T12:46Z",
+   "http": 200,
+   "sha256": "27f7d28806ba1fdd5ca1eda61519d7a4c9e57281da50ac6efa0f636a506c631a",
+   "bytes": 1676135
+  },
+  {
+   "letter": "fetched, not cited",
+   "address": "https://support.apple.com/guide/safari/welcome/mac",
+   "maker": "Apple",
+   "read": "2026-12-30T12:46Z",
+   "http": 200,
+   "sha256": "984400642e0f98f01f2436ecf0c82e54c4db2503bc7c35da1886ef4d24dbb1be",
+   "bytes": 148822
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T12:46Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "task 22 taken; twenty-one pages fetched"
+  },
+  {
+   "at": "2026-12-30T12:46Z",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "seven pages more: for administrators, Safari, the store"
+  },
+  {
+   "at": "2026-12-30, before the first commit of this branch",
+   "who": "cl-2.rm.conductor@dinis",
+   "what": "pages read in part or searched by words; reading written; each quotation checked by a program against the pages as they were fetched; front.json passes check-abp.mjs of rm-30"
+  }
+ ]
+}

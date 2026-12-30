@@ -1,0 +1,118 @@
+{
+ "v": 1,
+ "about": "Where every statement of second-reading.md comes from, and what was done, by whom and when. Lines are added to the log, and never changed or taken away. Times are UTC.",
+ "assessment": "third-reading.md",
+ "by": "cl-1.rm.picture@dinis",
+ "session": "https://claude.ai/code/session_018yvwtLhtsGpPjvxUUXek67",
+ "seen_in_the_product": null,
+ "first_reading_opened": "not before this file was pushed",
+ "sources": [
+  {
+   "id": "K1",
+   "maker": "Anthropic",
+   "address": "https://code.claude.com/docs/en/permission-modes.md",
+   "read_at": "2026-12-30T12:57:30Z",
+   "page_says_updated": "not given",
+   "bytes": 131193,
+   "sha256_of_what_was_read": "f37fae6be6b796d15dadbffc319053bb3648b45ba5b053558adb7cbf90acecbb"
+  },
+  {
+   "id": "K2",
+   "maker": "Anthropic",
+   "address": "https://code.claude.com/docs/en/permissions.md",
+   "read_at": "2026-12-30T12:57:30Z",
+   "page_says_updated": "not given",
+   "bytes": 100247,
+   "sha256_of_what_was_read": "ca1ee8630f2753d4ac1e8e1f649c5e0d262f234428111e7a7024cb5af0ecfc3c"
+  },
+  {
+   "id": "K3",
+   "maker": "Anthropic",
+   "address": "https://code.claude.com/docs/en/sandboxing.md",
+   "read_at": "2026-12-30T12:57:30Z",
+   "page_says_updated": "not given",
+   "bytes": 8550,
+   "sha256_of_what_was_read": "3b9693747e43b63c6fd9b5a807ee964cb60296420c1cd6897b7c7eafc2e4b0b4"
+  },
+  {
+   "id": "K4",
+   "maker": "Anthropic",
+   "address": "https://code.claude.com/docs/en/security.md",
+   "read_at": "2026-12-30T12:57:30Z",
+   "page_says_updated": "not given",
+   "bytes": 15980,
+   "sha256_of_what_was_read": "80cef41400648aec38cee210f0502ae9983756c6c564d0b96ad7e5b333f46f4c"
+  },
+  {
+   "id": "K7",
+   "maker": "Anthropic",
+   "address": "https://code.claude.com/docs/en/data-usage.md",
+   "read_at": "2026-12-30T12:57:30Z",
+   "page_says_updated": "not given",
+   "bytes": 19394,
+   "sha256_of_what_was_read": "83a56f780b7e5a88d3aba710b641793136ef36e77bc371eee974a74ce4c4f3a9"
+  },
+  {
+   "id": "K8",
+   "maker": "Anthropic",
+   "address": "https://code.claude.com/docs/en/claude-directory.md",
+   "read_at": "2026-12-30T12:57:30Z",
+   "page_says_updated": "not given",
+   "bytes": 48789,
+   "sha256_of_what_was_read": "6f36498782131a3c41cba5b32ba1111f63a29d07f3dac47bb962bf6451a17a9b"
+  },
+  {
+   "id": "K12",
+   "maker": "Anthropic",
+   "address": "https://code.claude.com/docs/en/routines.md",
+   "read_at": "2026-12-30T12:57:30Z",
+   "page_says_updated": "not given",
+   "bytes": 51291,
+   "sha256_of_what_was_read": "00624d3c941b6d54b45fa4b489efe59a3234ea0f5c1ff526f896a06f5a2c683a"
+  },
+  {
+   "id": "K14",
+   "maker": "Anthropic",
+   "address": "https://code.claude.com/docs/en/checkpointing.md",
+   "read_at": "2026-12-30T12:57:30Z",
+   "page_says_updated": "not given",
+   "bytes": 11383,
+   "sha256_of_what_was_read": "b5ec84262cf60bbb8682eaec4794e3a04dc61a1e2808a722225d471cc03f8353"
+  },
+  {
+   "id": "K15",
+   "maker": "Anthropic",
+   "address": "https://code.claude.com/docs/en/changelog.md",
+   "read_at": "2026-12-30T12:57:30Z",
+   "page_says_updated": "not given",
+   "bytes": 1757450,
+   "sha256_of_what_was_read": "c924e7dbcf209f76afb65c0f2cc897cf94aa529990abea13cdd6ca878aaf2a54"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T12:58Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "read",
+   "result": "both policies at riskmandate.ai 0ca5891, method 0.5, the task, and the pages of Claude Code. Comments and pull request 72 not opened"
+  },
+  {
+   "at": "2026-12-30T12:59Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "checked",
+   "result": "30 quotations looked up in the saved pages and the policy by a program, 0 not found. picture-data.json checked with check-abp.mjs of rm-30"
+  },
+  {
+   "at": "2026-12-30T12:59Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "compared",
+   "result": "after my own reading was pushed (159d97d): the first reading at 5950b2a and the comparison of pull request 86. The files are renamed to third-reading, because a second reading of account D is there. In picture-data.json, Auto: a change to a file of the project is now nobody, by the weakest way"
+  },
+  {
+   "at": "2026-12-30T13:02Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "changed",
+   "result": "the wish for a list of addresses stands in limit_wanted, in all three data files, by working rule 2, line 7"
+  }
+ ]
+}

@@ -19,6 +19,7 @@
   {
    "capability": "read.message.tenant",
    "say": "Read all of your mail, with the attachments",
+   "asks": "not-known",
    "barrier": "not-known",
    "evidence": "documented",
    "asked": "asked for",
@@ -28,6 +29,7 @@
   {
    "capability": "read.credential.host",
    "say": "Read the codes and password mails that arrive there",
+   "asks": "not-known",
    "barrier": "not-known",
    "evidence": "derived",
    "asked": "not wanted",
@@ -37,6 +39,7 @@
   {
    "capability": "read.record.history",
    "say": "Read the years behind you, your filters, and where your mail is forwarded to",
+   "asks": "not-known",
    "barrier": "not-known",
    "evidence": "documented",
    "asked": "not said",
@@ -46,6 +49,7 @@
   {
    "capability": "create.schedule.tenant",
    "say": "Be told of each change in your mailbox, for up to 7 days at a time",
+   "asks": "not-known",
    "barrier": "not-known",
    "evidence": "documented",
    "asked": "not said",
@@ -55,6 +59,7 @@
   {
    "capability": "authenticate-as.credential.tenant",
    "say": "Do this as you, also when you are not there",
+   "asks": "not-known",
    "barrier": "none",
    "evidence": "documented",
    "asked": "not said",

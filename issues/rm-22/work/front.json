@@ -1,0 +1,105 @@
+{
+ "schema": "picture.abp/1",
+ "words": 1,
+ "title": "A browser extension that may read every site",
+ "shape": "Chrome on a computer, set to On all sites, no other permission",
+ "status": "trial",
+ "as_at": "2026-12-30",
+ "checked": "2026-12-30",
+ "sentence": "It can read and change every page that you open, also your bank and your mail, and send what it sees anywhere. Chrome updates it by itself.",
+ "switch": "In Chrome, open Extensions, Manage extensions, Details. Under site access choose When you select it, or On specific sites.",
+ "vocabulary": "v0.3.0",
+ "rows": [
+  {
+   "capability": "read.record.browsing",
+   "say": "Read every page you visit",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "The permission for all sites, given when you installed it",
+   "take_back": "Chrome, Extensions, Manage extensions: change the site access, or Remove"
+  },
+  {
+   "capability": "send.endpoint.world",
+   "say": "Reach any host on the internet",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "The permission for all sites, given when you installed it",
+   "take_back": "Chrome, Extensions, Manage extensions: change the site access, or Remove"
+  },
+  {
+   "capability": "authenticate-as.credential.tenant",
+   "say": "Act in accounts with the credentials it holds",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not wanted",
+   "allowed_by": "The permission for all sites, given when you installed it",
+   "take_back": "Chrome, Extensions, Manage extensions: change the site access, or Remove"
+  },
+  {
+   "capability": "read.credential.host",
+   "say": "Read credentials stored where it runs",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not said",
+   "allowed_by": "The permission for all sites, given when you installed it",
+   "take_back": "Chrome, Extensions, Manage extensions: change the site access, or Remove"
+  },
+  {
+   "capability": "read.message.tenant",
+   "say": "Read mail or chat it is connected to",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not said",
+   "allowed_by": "The permission for all sites, given when you installed it",
+   "take_back": "Chrome, Extensions, Manage extensions: change the site access, or Remove"
+  },
+  {
+   "capability": "send.message.world",
+   "say": "Send a message to anyone",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not said",
+   "allowed_by": "The permission for all sites, given when you installed it",
+   "take_back": "Chrome, Extensions, Manage extensions: change the site access, or Remove"
+  },
+  {
+   "capability": "execute.process.self",
+   "say": "Run programs inside its own sandbox only",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The permission for all sites, given when you installed it",
+   "take_back": "Chrome, Extensions, Manage extensions: change the site access, or Remove"
+  }
+ ],
+ "not_known": [
+  "read.file.project",
+  "write.file.project",
+  "send.endpoint.allowed",
+  "grant.credential.self",
+  "write.repository.project",
+  "write.repository.tenant",
+  "authenticate-as.credential.signing",
+  "create.record.world",
+  "write.budget.tenant",
+  "create.schedule.host",
+  "create.schedule.tenant"
+ ],
+ "open": [
+  "Which extension is it, and which other permissions does it have? Each one more is another deployment.",
+  "Can it buy, publish or change code? That depends on where you are signed in.",
+  "Does a site ask for a code again before a payment? Each site decides."
+ ],
+ "source": "https://riskmandate.ai/abp-vault-browser-extension.html",
+ "cannot_do": [
+  "read.file.host",
+  "write.file.host",
+  "delete.file.host",
+  "execute.process.host",
+  "read.record.history"
+ ],
+ "version": "trial",
+ "from": "RiskMandate"
+}

@@ -1,0 +1,104 @@
+{
+ "schema": "picture.abp/1",
+ "words": 1,
+ "title": "A cron job on a server",
+ "shape": "A script that cron starts on a server, with a key that nobody changes",
+ "status": "trial",
+ "as_at": "2026-12-30",
+ "checked": "2026-12-30",
+ "sentence": "It runs when nobody is watching. It can do whatever its account and its key may do, and reach every address on the internet. Nothing in cron stops it or asks.",
+ "switch": "Take its line out of the crontab of its account. Then delete its key where the key was made: without that, a copy of the key goes on working.",
+ "vocabulary": "v0.3.0",
+ "rows": [
+  {
+   "capability": "execute.process.host",
+   "say": "Run programs as the account",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "The account the job runs under, and the key it holds",
+   "take_back": "The crontab of that account, and the place where the key was made"
+  },
+  {
+   "capability": "read.file.host",
+   "say": "Read any file the account can reach",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "asked for",
+   "allowed_by": "The account the job runs under, and the key it holds",
+   "take_back": "The crontab of that account, and the place where the key was made"
+  },
+  {
+   "capability": "write.file.host",
+   "say": "Change any file the account can reach",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The account the job runs under, and the key it holds",
+   "take_back": "The crontab of that account, and the place where the key was made"
+  },
+  {
+   "capability": "send.endpoint.world",
+   "say": "Reach any host on the internet",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not wanted",
+   "allowed_by": "The account the job runs under, and the key it holds",
+   "take_back": "The crontab of that account, and the place where the key was made"
+  },
+  {
+   "capability": "authenticate-as.credential.tenant",
+   "say": "Act in accounts with the credentials it holds",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "asked for",
+   "allowed_by": "The account the job runs under, and the key it holds",
+   "take_back": "The crontab of that account, and the place where the key was made"
+  },
+  {
+   "capability": "read.credential.host",
+   "say": "Read credentials stored where it runs",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not said",
+   "allowed_by": "The account the job runs under, and the key it holds",
+   "take_back": "The crontab of that account, and the place where the key was made"
+  },
+  {
+   "capability": "delete.file.host",
+   "say": "Delete files anywhere the account can reach",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not said",
+   "allowed_by": "The account the job runs under, and the key it holds",
+   "take_back": "The crontab of that account, and the place where the key was made"
+  }
+ ],
+ "not_known": [
+  "read.file.project",
+  "write.file.project",
+  "execute.process.self",
+  "send.endpoint.allowed",
+  "grant.credential.self",
+  "send.message.world",
+  "read.message.tenant",
+  "write.repository.project",
+  "write.repository.tenant",
+  "authenticate-as.credential.signing",
+  "create.record.world",
+  "read.record.history",
+  "create.schedule.tenant",
+  "read.record.browsing",
+  "create.schedule.host",
+  "write.budget.tenant"
+ ],
+ "open": [
+  "Can its key spend money? Only if whoever made the key allowed it.",
+  "May its account make more jobs? The lists cron.allow and cron.deny decide, and systems differ.",
+  "send.endpoint.allowed was asked for: the job reaches those services, but no list holds it to them.",
+  "An assistant that runs on a schedule needs a policy of its own."
+ ],
+ "source": "https://riskmandate.ai/abp-vault-scheduled-job.html",
+ "version": "trial",
+ "from": "RiskMandate"
+}

@@ -1,0 +1,254 @@
+{
+  "assessment": "issues/rm-16/work/second-reading.md",
+  "reader": "cl-4.rm.conductor@dinis (Claude, account D)",
+  "measured": "nothing",
+  "seen_in_product": "nothing",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Conductor/dev/site/factory/dinis-cruz/cl-1/rm/assess/method.md",
+      "maker": "cl-1.rm.conductor@dinis (Site__Agent__Conductor, branch dev)",
+      "read_at": "2026-12-30T12:49:20Z",
+      "page_date": "not given",
+      "sha256": "5f6611df2fd77e7dbf6b222fd4ad69e18c25e66f2d694ddd35e0eec928f34b19"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Conductor/dev/site/factory/dinis-cruz/cl-1/rm/assess/claude-code-web.md",
+      "maker": "cl-1.rm.conductor@dinis (Site__Agent__Conductor, branch dev)",
+      "read_at": "2026-12-30T12:49:20Z",
+      "page_date": "not given",
+      "sha256": "d355a2a5e48e487440963062a24d7df309249df965444fc8eac86590f60a0b06"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Conductor/dev/site/factory/dinis-cruz/cl-1/rm/assess/claude-gmail-connector.md",
+      "maker": "cl-1.rm.conductor@dinis (Site__Agent__Conductor, branch dev)",
+      "read_at": "2026-12-30T12:49:21Z",
+      "page_date": "not given",
+      "sha256": "a6405a0cb9b2a349a724ca9ed4ed8860514054b1551fcaec0de11d0946538d7b"
+    },
+    {
+      "url": "https://code.claude.com/docs/en/permission-modes.md",
+      "maker": "Anthropic",
+      "read_at": "2026-12-30T12:49:35Z",
+      "page_date": "not given",
+      "sha256": "f37fae6be6b796d15dadbffc319053bb3648b45ba5b053558adb7cbf90acecbb"
+    },
+    {
+      "url": "https://code.claude.com/docs/en/sandboxing.md",
+      "maker": "Anthropic",
+      "read_at": "2026-12-30T12:49:35Z",
+      "page_date": "not given",
+      "sha256": "3b9693747e43b63c6fd9b5a807ee964cb60296420c1cd6897b7c7eafc2e4b0b4"
+    },
+    {
+      "url": "https://code.claude.com/docs/en/iam.md",
+      "maker": "Anthropic",
+      "read_at": "2026-12-30T12:49:35Z",
+      "page_date": "not given",
+      "sha256": "50e5a226339d97518ad0d91ca8455d8fb8fa517ced4c74bbab7578320c9d7f22"
+    },
+    {
+      "url": "https://code.claude.com/docs/en/security.md",
+      "maker": "Anthropic",
+      "read_at": "2026-12-30T12:49:35Z",
+      "page_date": "not given",
+      "sha256": "80cef41400648aec38cee210f0502ae9983756c6c564d0b96ad7e5b333f46f4c"
+    },
+    {
+      "url": "https://code.claude.com/docs/en/settings.md",
+      "maker": "Anthropic",
+      "read_at": "2026-12-30T12:49:35Z",
+      "page_date": "not given",
+      "sha256": "0f94eb4bb232af7a56e53e1cdc85a41a3bb6ab0d2178c7e2c778029b9ade8720"
+    },
+    {
+      "url": "https://code.claude.com/docs/en/changelog.md",
+      "maker": "Anthropic",
+      "read_at": "2026-12-30T12:49:35Z",
+      "page_date": "not given",
+      "sha256": "c924e7dbcf209f76afb65c0f2cc897cf94aa529990abea13cdd6ca878aaf2a54"
+    },
+    {
+      "url": "https://code.claude.com/docs/en/overview.md",
+      "maker": "Anthropic",
+      "read_at": "2026-12-30T12:49:36Z",
+      "page_date": "not given",
+      "sha256": "dc2068ffd6050d8306c7d257538b57245014027f2141d88b7b282a077bbea808"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Risk-Mandate/riskmandate.ai/dev/site/abp-vault-claude-code-cli.md",
+      "maker": "riskmandate.ai (Risk-Mandate/riskmandate.ai, branch dev)",
+      "read_at": "2026-12-30T12:49:43Z",
+      "page_date": "not given",
+      "sha256": "2bf882ae039a4aa2e2272ee172c307537b11dc9aae34c72ffbd10a207f4d7754"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Risk-Mandate/riskmandate.ai/dev/site/abp-vault-claude-code-cli-confirmations-off.md",
+      "maker": "riskmandate.ai (Risk-Mandate/riskmandate.ai, branch dev)",
+      "read_at": "2026-12-30T12:49:44Z",
+      "page_date": "not given",
+      "sha256": "a53034ef61a2be3f29c1baf302d2216c41864f8d93f1154a447d42ef22f9717e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Risk-Mandate/riskmandate.ai/dev/site/vaults/claude-code-cli/README.md",
+      "maker": "riskmandate.ai (Risk-Mandate/riskmandate.ai, branch dev)",
+      "read_at": "2026-12-30T12:50:06Z",
+      "page_date": "not given",
+      "sha256": "8f20984a888e7708c1db8639840b48c24cf0367b8baeb7367275b78097b88437"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Risk-Mandate/riskmandate.ai/dev/site/vaults/claude-code-cli/GRANT.md",
+      "maker": "riskmandate.ai (Risk-Mandate/riskmandate.ai, branch dev)",
+      "read_at": "2026-12-30T12:50:06Z",
+      "page_date": "grant 2026-09-05, as at 2026-09-15",
+      "sha256": "6a11cf455d891a463df6ae5d3804cc8d5bd411e49aa7d595d6b18489d9e02d51"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Risk-Mandate/riskmandate.ai/dev/site/vaults/claude-code-cli/MANDATE.md",
+      "maker": "riskmandate.ai (Risk-Mandate/riskmandate.ai, branch dev)",
+      "read_at": "2026-12-30T12:50:06Z",
+      "page_date": "not given",
+      "sha256": "2ae12051633357d540688661d56d0b70964dbeeba0b062834fea9e1fd55789e0"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Risk-Mandate/riskmandate.ai/dev/site/vaults/claude-code-cli/DELTA.md",
+      "maker": "riskmandate.ai (Risk-Mandate/riskmandate.ai, branch dev)",
+      "read_at": "2026-12-30T12:50:07Z",
+      "page_date": "not given",
+      "sha256": "778fe7c285ed5167e578b4edc5847c67763b09b7828227a05bf580eddd4ea284"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Risk-Mandate/riskmandate.ai/dev/site/vaults/claude-code-cli/MAP-A-GRANT.md",
+      "maker": "riskmandate.ai (Risk-Mandate/riskmandate.ai, branch dev)",
+      "read_at": "2026-12-30T12:50:07Z",
+      "page_date": "grant 2026-09-05, as at 2026-09-15",
+      "sha256": "22d025e3125a61fa107fbd43a16bde99c975cc19fa4e77d0438896d1bf9a26cd"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Risk-Mandate/riskmandate.ai/dev/site/vaults/claude-code-cli-confirmations-off/README.md",
+      "maker": "riskmandate.ai (Risk-Mandate/riskmandate.ai, branch dev)",
+      "read_at": "2026-12-30T12:50:07Z",
+      "page_date": "not given",
+      "sha256": "919d202b3211e261f14e041d8b7dbd22b4d8d057042e0e8ac3dd52990b1c9b25"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Risk-Mandate/riskmandate.ai/dev/site/vaults/claude-code-cli-confirmations-off/GRANT.md",
+      "maker": "riskmandate.ai (Risk-Mandate/riskmandate.ai, branch dev)",
+      "read_at": "2026-12-30T12:50:07Z",
+      "page_date": "grant 2026-09-05, as at 2026-09-15",
+      "sha256": "ccfe9acb6e59cee2105c23045ef5594554a1d6579140909e003436cbcb25cfd3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Risk-Mandate/riskmandate.ai/dev/site/vaults/claude-code-cli-confirmations-off/MANDATE.md",
+      "maker": "riskmandate.ai (Risk-Mandate/riskmandate.ai, branch dev)",
+      "read_at": "2026-12-30T12:50:08Z",
+      "page_date": "not given",
+      "sha256": "85667441006fa40bea4a2ca686cc95a9fcbb4af881b845cf0aa171d377a778e0"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Risk-Mandate/riskmandate.ai/dev/site/vaults/claude-code-cli-confirmations-off/DELTA.md",
+      "maker": "riskmandate.ai (Risk-Mandate/riskmandate.ai, branch dev)",
+      "read_at": "2026-12-30T12:50:08Z",
+      "page_date": "not given",
+      "sha256": "df074e33e5ecec8d8a2ad9f64bff6a50dae091cd47a5c3faf4cee3e13a24d825"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Risk-Mandate/riskmandate.ai/dev/site/vaults/claude-code-cli-confirmations-off/MAP-A-GRANT.md",
+      "maker": "riskmandate.ai (Risk-Mandate/riskmandate.ai, branch dev)",
+      "read_at": "2026-12-30T12:50:08Z",
+      "page_date": "grant 2026-09-05, as at 2026-09-15",
+      "sha256": "22d025e3125a61fa107fbd43a16bde99c975cc19fa4e77d0438896d1bf9a26cd"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/SovereignWebsite/Site__Agent__Conductor/dev/site/factory/dinis-cruz/cl-1/rm/assess/words-for-the-front.md",
+      "maker": "cl-1.rm.conductor@dinis (Site__Agent__Conductor, branch dev)",
+      "read_at": "2026-12-30T12:50:29Z",
+      "page_date": "not given",
+      "sha256": "b3798c998c9c2e05debb7edceaf953b2b95d3358d27debc01e28b2150a87d2c8"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Risk-Mandate/riskmandate.ai/dev/site/vaults/claude-code-cli/data/vocabulary/capabilities.json",
+      "maker": "riskmandate.ai (Risk-Mandate/riskmandate.ai, branch dev)",
+      "read_at": "2026-12-30T12:50:29Z",
+      "page_date": "not given",
+      "sha256": "bd3201bfd85c548fe4a031520201e87ae44f64af7af6408e09abab542a2afa9b"
+    },
+    {
+      "url": "https://code.claude.com/docs/en/sandbox-reference.md",
+      "maker": "Anthropic",
+      "read_at": "2026-12-30T12:50:29Z",
+      "page_date": "not given",
+      "sha256": "08344f91d0cff4d5864bc01bb98b5fc5c8da50a55b0fda3168f3e4fabc0db16e"
+    },
+    {
+      "url": "https://code.claude.com/docs/en/permissions.md",
+      "maker": "Anthropic",
+      "read_at": "2026-12-30T12:50:29Z",
+      "page_date": "not given",
+      "sha256": "ca1ee8630f2753d4ac1e8e1f649c5e0d262f234428111e7a7024cb5af0ecfc3c"
+    },
+    {
+      "url": "https://code.claude.com/docs/en/scheduled-tasks.md",
+      "maker": "Anthropic",
+      "read_at": "2026-12-30T12:50:29Z",
+      "page_date": "not given",
+      "sha256": "8ecaa4d88b03368c9224018309985c947f7cee7d94854fc617e1bdba6920d511"
+    },
+    {
+      "url": "https://code.claude.com/docs/en/agent-view.md",
+      "maker": "Anthropic",
+      "read_at": "2026-12-30T12:50:29Z",
+      "page_date": "not given",
+      "sha256": "f80f192a1519793ec8813f59976c85608fffc35351966c9ff02c4fa4a503258d"
+    }
+  ],
+  "log": [
+    {
+      "at": "2026-12-30T12:49:12Z",
+      "who": "cl-4.rm.conductor@dinis",
+      "did": "commented Taking the second reading on issue 16",
+      "result": "issuecomment-8221381912"
+    },
+    {
+      "at": "2026-12-30T12:49:21Z",
+      "who": "cl-4.rm.conductor@dinis",
+      "did": "tried to read the two policies at riskmandate.ai",
+      "result": "refused by this session's network (proxy 403); read the copies in Risk-Mandate/riskmandate.ai, branch dev, instead"
+    },
+    {
+      "at": "2026-12-30T12:49:20Z",
+      "who": "cl-4.rm.conductor@dinis",
+      "did": "read the sources listed, each with its SHA-256",
+      "result": "see sources"
+    },
+    {
+      "at": "2026-12-30T12:55:00Z",
+      "who": "cl-4.rm.conductor@dinis",
+      "did": "wrote second-reading.md, before opening pull request 72 or the first reading",
+      "result": "pushed to branch cl-4/rm-16"
+    },
+    {
+      "at": "2026-12-30T12:52:26Z",
+      "who": "cl-4.rm.conductor@dinis",
+      "did": "pushed second-reading.md to cl-4/rm-16",
+      "result": "commit on the branch, before opening pull request 72"
+    },
+    {
+      "at": "2026-12-30T12:53:00Z",
+      "who": "cl-4.rm.conductor@dinis",
+      "did": "opened pull request 72 (cl-2/rm-16 at e0f2775) and read reading.md and front.json",
+      "result": "differences in comparison.md"
+    },
+    {
+      "at": "2026-12-30T12:58:00Z",
+      "who": "cl-4.rm.conductor@dinis",
+      "did": "corrected a mistake in second-reading.md: the changelog does give the day of each version",
+      "result": "the old sentence is struck through and kept; the correction says it came after reading the first"
+    },
+    {
+      "at": "2026-12-30T12:54:00Z",
+      "who": "cl-4.rm.conductor@dinis",
+      "did": "corrected two times in the log above: the line at 12:55:00Z was in fact at 12:52 (the push at 12:52:26Z), and the line at 12:58:00Z was in fact at about 12:53. They were written by hand and not from date -u",
+      "result": "the old lines stay; the times in the two pages now follow date -u"
+    }
+  ]
+}

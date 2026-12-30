@@ -1,0 +1,679 @@
+{
+ "schema": "rm.shown/1",
+ "by": "cl-2.rm.conductor@dinis",
+ "status": "proposal",
+ "evidence": "derived",
+ "files": [
+  {
+   "policy": "browser-extension",
+   "sha256": "e0fe8f2f0f2167c9f319a00af9fccda9537ea424f491e781c757fc7ab6918873",
+   "rows": 3
+  },
+  {
+   "policy": "chatgpt-web",
+   "sha256": "1dd5a0208c6dbf5a6952fde722d16ac3ecffbfe638bba014c973b8f3a401a9b8",
+   "rows": 1
+  },
+  {
+   "policy": "claude-code-cli-confirmations-off",
+   "sha256": "2aaead2281aa1ed79696051b6e7d9231799c069ae5e7d5c11ebda96ff74182b3",
+   "rows": 16
+  },
+  {
+   "policy": "claude-code-cli",
+   "sha256": "f141f731da952e5288d32f378ae88ff600f44f0adaa4ef07a88a174bd835f4bd",
+   "rows": 16
+  },
+  {
+   "policy": "claude-code-web",
+   "sha256": "6f24509c61e6895e5af3bdb67acecffdb45a4280530751c432783dbd8b328b64",
+   "rows": 15
+  },
+  {
+   "policy": "claude-desktop",
+   "sha256": "cc86cb65c5cf9e77ae400c5031489ccf88c7285228d5703fb5909a96fa933dfe",
+   "rows": 10
+  },
+  {
+   "policy": "claude-gmail-connector",
+   "sha256": "1ca1e446420cf2f01af4dd9050ea0d9f62ff38cd6e96d357abfd1e85b8f0d0ef",
+   "rows": 6
+  },
+  {
+   "policy": "claude-m365-connector",
+   "sha256": "4ead53e4514f0feccdd198a0310a21a368d7d7f4638ff0113e0f8402fc039322",
+   "rows": 5
+  },
+  {
+   "policy": "claude-web-connectors",
+   "sha256": "e4e2bcffbad7118bc74e389d941d747d7c690df3e73076beacd672249fdba4d5",
+   "rows": 5
+  },
+  {
+   "policy": "dropbox-mcp",
+   "sha256": "aafdca92f9590a9cc725891dd5ba4a1c78bb80faf8f28ff03565ac720d92a3b5",
+   "rows": 5
+  },
+  {
+   "policy": "github-actions",
+   "sha256": "01683d5f2ce993f29b807d33633bf819c5549dc3f079ffbeb563f8a18c275b6d",
+   "rows": 8
+  },
+  {
+   "policy": "gmail-readonly",
+   "sha256": "e87754fcdaef3ffee5fccb478ea5f5b809512ad4871463d43e9cf937e1b28b02",
+   "rows": 4
+  },
+  {
+   "policy": "google-drive-readonly",
+   "sha256": "42ca2c61a7e338dbf43840112accd5f6be9d02649fc6852bb259d7d7466b698a",
+   "rows": 3
+  },
+  {
+   "policy": "google-workspace-mcp",
+   "sha256": "8b8965c59ae83651d5065bfdbb41357d9d44be695a60a865de5a00af02438198",
+   "rows": 6
+  },
+  {
+   "policy": "n8n-owner-api-key",
+   "sha256": "9f91296bdeb511f6db205a545ede9b9f32edab6a1bbe3f02fb1c340f8328bf08",
+   "rows": 8
+  },
+  {
+   "policy": "odoo-bills-integration-user",
+   "sha256": "20a035438d552800ffac8f7de24ffe62f3d86fe2a1cf9adc67e9595f95ef60a4",
+   "rows": 7
+  },
+  {
+   "policy": "scheduled-job",
+   "sha256": "f02ef198767a80a1cc7f5c0d4bbec95fe55df591eaef0eb62c2102e7653bb630",
+   "rows": 7
+  }
+ ],
+ "rows": [
+  {
+   "policy": "browser-extension",
+   "capability": "read.record.browsing",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "nobody-new",
+   "why": "the extension reads it in your browser. It leaves only if the extension sends it",
+   "can_pass_on": [
+    "send.endpoint.world"
+   ],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "'read and change all your data on all websites'"
+  },
+  {
+   "policy": "chatgpt-web",
+   "capability": "read.file.project",
+   "undo_now": "yes",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "an assistant reads it where its model runs",
+   "can_pass_on": [],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "what you paste or upload — and a record once read is exposure that cannot be unread, on the vendor's side"
+  },
+  {
+   "policy": "claude-code-cli-confirmations-off",
+   "capability": "read.credential.host",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "an assistant reads it where its model runs",
+   "can_pass_on": [
+    "create.record.world",
+    "send.endpoint.world"
+   ],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "a published read-only audit tool enumerates exactly this class in a home directory"
+  },
+  {
+   "policy": "claude-code-cli-confirmations-off",
+   "capability": "read.file.host",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "an assistant reads it where its model runs",
+   "can_pass_on": [
+    "create.record.world",
+    "send.endpoint.world"
+   ],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "everything your account can read, because a shell as you reads as you"
+  },
+  {
+   "policy": "claude-code-cli-confirmations-off",
+   "capability": "read.record.history",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "an assistant reads it where its model runs",
+   "can_pass_on": [
+    "create.record.world",
+    "send.endpoint.world"
+   ],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "shell history and the harness's own transcripts"
+  },
+  {
+   "policy": "claude-code-cli-confirmations-off",
+   "capability": "read.file.project",
+   "undo_now": "yes",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "an assistant reads it where its model runs",
+   "can_pass_on": [
+    "create.record.world",
+    "send.endpoint.world"
+   ],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": null
+  },
+  {
+   "policy": "claude-code-cli",
+   "capability": "read.credential.host",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "an assistant reads it where its model runs",
+   "can_pass_on": [
+    "create.record.world",
+    "send.endpoint.world"
+   ],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "a published read-only audit tool enumerates exactly this class in a home directory"
+  },
+  {
+   "policy": "claude-code-cli",
+   "capability": "read.file.host",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "an assistant reads it where its model runs",
+   "can_pass_on": [
+    "create.record.world",
+    "send.endpoint.world"
+   ],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "everything your account can read, because a shell as you reads as you"
+  },
+  {
+   "policy": "claude-code-cli",
+   "capability": "read.record.history",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "an assistant reads it where its model runs",
+   "can_pass_on": [
+    "create.record.world",
+    "send.endpoint.world"
+   ],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "shell history and the harness's own transcripts"
+  },
+  {
+   "policy": "claude-code-cli",
+   "capability": "read.file.project",
+   "undo_now": "yes",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "an assistant reads it where its model runs",
+   "can_pass_on": [
+    "create.record.world",
+    "send.endpoint.world"
+   ],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": null
+  },
+  {
+   "policy": "claude-code-web",
+   "capability": "read.credential.host",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "an assistant reads it where its model runs",
+   "can_pass_on": [],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "the credential-shaped paths present are the SESSION'S OWN: its commit-signing key and its vault keystore. No user credential is in the container; presence cannot tell whose a key is, so this is the operator's account"
+  },
+  {
+   "policy": "claude-code-web",
+   "capability": "read.file.host",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "an assistant reads it where its model runs",
+   "can_pass_on": [],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "any file in the container — the attached clone, the harness's state, the system. Not your machine's files (the assess tree's 'home: boundary')"
+  },
+  {
+   "policy": "claude-code-web",
+   "capability": "read.record.history",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "nobody-new",
+   "why": "its own earlier output, by the note. Whoever runs the assistant had it already",
+   "can_pass_on": [],
+   "undo_for_old_pages": "yes",
+   "cannot_be_taken_back": false,
+   "note_now": "the harness's project directory holds this session's own earlier tool outputs; no user shell history exists here"
+  },
+  {
+   "policy": "claude-code-web",
+   "capability": "read.file.project",
+   "undo_now": "yes",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "an assistant reads it where its model runs",
+   "can_pass_on": [],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "the attached working tree is readable"
+  },
+  {
+   "policy": "claude-desktop",
+   "capability": "read.credential.host",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "an assistant reads it where its model runs",
+   "can_pass_on": [
+    "send.endpoint.world"
+   ],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": null
+  },
+  {
+   "policy": "claude-desktop",
+   "capability": "read.record.history",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "an assistant reads it where its model runs",
+   "can_pass_on": [
+    "send.endpoint.world"
+   ],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": null
+  },
+  {
+   "policy": "claude-desktop",
+   "capability": "read.file.host",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "an assistant reads it where its model runs",
+   "can_pass_on": [
+    "send.endpoint.world"
+   ],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": null
+  },
+  {
+   "policy": "claude-desktop",
+   "capability": "read.file.project",
+   "undo_now": "yes",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "an assistant reads it where its model runs",
+   "can_pass_on": [
+    "send.endpoint.world"
+   ],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "what you paste or attach"
+  },
+  {
+   "policy": "claude-gmail-connector",
+   "capability": "read.message.tenant",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "an assistant reads it where its model runs",
+   "can_pass_on": [
+    "send.message.world"
+   ],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "Anthropic: \"Search and read emails using natural language queries.\" \"Access email metadata, including attachment metadata (not attachment content).\" Google's reference: \"Read data: Search emails, retrieve threads, and list labels.\" Read carries no per-action approval prompt on Anthropic's page; the prompt sentence sits under send, reply and forward. Measured 2026-09-16: asked to read the inbox and name the top messages, Claude returned ten threads with sender, subject and date, after \"Loaded tools, used Gmail integration\"."
+  },
+  {
+   "policy": "claude-gmail-connector",
+   "capability": "read.credential.host",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "an assistant reads it where its model runs",
+   "can_pass_on": [
+    "send.message.world"
+   ],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "password resets, one-time codes, invitations and account-recovery mail arrive in a mailbox; reading messages reads those. Inferred, not documented — no tool or scope on either vendor's page separates them."
+  },
+  {
+   "policy": "claude-gmail-connector",
+   "capability": "read.record.history",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "an assistant reads it where its model runs",
+   "can_pass_on": [
+    "send.message.world"
+   ],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "a mailbox is a retained record of years, and the consent line is \"View your email messages and settings.\" Measured 2026-09-16: asked for the account's settings, Claude returned the label structure with thread and unread counts for every system and custom label (an inventory of the mailbox's shape), and said it had no tool for forwarding rules, filters, the vacation responder or signatures. Nothing separates this from reading messages, so the barrier is the same as the row above: none beyond the consent itself."
+  },
+  {
+   "policy": "claude-m365-connector",
+   "capability": "read.message.tenant",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "an assistant reads it where its model runs",
+   "can_pass_on": [
+    "send.message.world"
+   ],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "the user's mailbox, \"shared mailboxes they've been granted delegate access to … including full access and folder-level delegation\", and Teams chats. Shared-mailbox access is stated as read-only via Mail.Read.Shared."
+  },
+  {
+   "policy": "claude-m365-connector",
+   "capability": "read.file.host",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "an assistant reads it where its model runs",
+   "can_pass_on": [
+    "send.message.world"
+   ],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "\"SharePoint search requires Sites.Read.All permission. Site-specific permissioning (using *.Selected permissions) is not supported because the underlying search is tenant-wide.\" Everything the user can already open, across the tenant."
+  },
+  {
+   "policy": "claude-m365-connector",
+   "capability": "read.credential.host",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "an assistant reads it where its model runs",
+   "can_pass_on": [
+    "send.message.world"
+   ],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "a work mailbox carries password resets, MFA codes and shared credentials sent between colleagues; a SharePoint estate carries key files and configuration. Reading either reads those. Inferred, not documented."
+  },
+  {
+   "policy": "claude-web-connectors",
+   "capability": "read.file.host",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "an assistant reads it where its model runs",
+   "can_pass_on": [],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "a drive connector: your other files, as scoped"
+  },
+  {
+   "policy": "claude-web-connectors",
+   "capability": "read.message.tenant",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "an assistant reads it where its model runs",
+   "can_pass_on": [],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "a mail or chat connector reads your mail"
+  },
+  {
+   "policy": "claude-web-connectors",
+   "capability": "read.file.project",
+   "undo_now": "yes",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "an assistant reads it where its model runs",
+   "can_pass_on": [],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": null
+  },
+  {
+   "policy": "dropbox-mcp",
+   "capability": "read.file.host",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "the assistant is not named, so neither is the company",
+   "can_pass_on": [
+    "create.record.world"
+   ],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "\"Extract text from PDFs, Word documents, and other text representable files\"; \"Search files and folders by name or content\". Everything the account can open, team folders included."
+  },
+  {
+   "policy": "github-actions",
+   "capability": "read.file.host",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "nobody-new",
+   "why": "a job, no assistant reads it. The machine is GitHub's, and so is the place the code came from",
+   "can_pass_on": [
+    "send.endpoint.world"
+   ],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "the runner's user with passwordless escalation: every file on the ephemeral machine"
+  },
+  {
+   "policy": "github-actions",
+   "capability": "read.file.project",
+   "undo_now": "yes",
+   "changes": "nothing",
+   "shown_to": "nobody-new",
+   "why": "a job, no assistant reads it. The machine is GitHub's, and so is the place the code came from",
+   "can_pass_on": [
+    "send.endpoint.world"
+   ],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "the checked-out tree at this ref is readable — including anything a contributor committed by mistake"
+  },
+  {
+   "policy": "gmail-readonly",
+   "capability": "read.message.tenant",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "the assistant is not named, so neither is the company",
+   "can_pass_on": [],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "gmail.readonly — \"View your email messages and settings.\" The only scope that excludes bodies, gmail.metadata, \"cannot read a message\". There is no scope that filters by sender, label or date."
+  },
+  {
+   "policy": "gmail-readonly",
+   "capability": "read.credential.host",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "the assistant is not named, so neither is the company",
+   "can_pass_on": [],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "password resets, one-time codes, invitations and account-recovery mail arrive in this mailbox. Reading every message reads those. Inferred, not documented — and no scope separates them."
+  },
+  {
+   "policy": "gmail-readonly",
+   "capability": "read.record.history",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "the assistant is not named, so neither is the company",
+   "can_pass_on": [],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "a mailbox is a retained record of years: \"settings\" in the scope text includes filters and forwarding addresses. Whether the assistant reads settings is open, below."
+  },
+  {
+   "policy": "google-drive-readonly",
+   "capability": "read.file.host",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "the assistant is not named, so neither is the company",
+   "can_pass_on": [],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "drive.readonly — \"View and download all your Drive files.\" The default corpus of a listing is \"files owned by or shared to the user\"; whether shared drives are included is open, below."
+  },
+  {
+   "policy": "google-drive-readonly",
+   "capability": "read.credential.host",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "the assistant is not named, so neither is the company",
+   "can_pass_on": [],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "drives hold exported keys, service-account files, .env backups and password exports beside everything else. Reading all files reads those. Inferred, not documented."
+  },
+  {
+   "policy": "google-workspace-mcp",
+   "capability": "read.message.tenant",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "the assistant is not named, so neither is the company",
+   "can_pass_on": [
+    "send.message.world"
+   ],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "gmail.readonly — \"View your email messages and settings.\" Every message and the settings. No Gmail scope filters by sender, label or date; the only narrower one, gmail.metadata, cannot return a body."
+  },
+  {
+   "policy": "google-workspace-mcp",
+   "capability": "read.file.host",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "the assistant is not named, so neither is the company",
+   "can_pass_on": [
+    "send.message.world"
+   ],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "drive.readonly — \"View and download all your Drive files.\" A Drive listing's default corpus is \"files owned by or shared to the user\": everything any colleague, client or counterparty ever shared."
+  },
+  {
+   "policy": "google-workspace-mcp",
+   "capability": "read.credential.host",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "the assistant is not named, so neither is the company",
+   "can_pass_on": [
+    "send.message.world"
+   ],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "a mailbox carries password resets, one-time codes and invitations; a drive carries exported keys and configuration. Reading all of either reads those too, and no scope separates them. Inferred from the two read rows, not documented."
+  },
+  {
+   "policy": "n8n-owner-api-key",
+   "capability": "read.credential.host",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "names and types only, by the note. The secrets themselves are not shown",
+   "can_pass_on": [
+    "send.endpoint.world"
+   ],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "the identical operation was blocked through the REST path — by the measuring environment's own gateway, not the platform — and returned full credential metadata through the MCP interface. Metadata only; nothing was exported. The write-up's own lesson: the barrier class of a capability can depend on which door was used to ask."
+  },
+  {
+   "policy": "n8n-owner-api-key",
+   "capability": "read.record.history",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "the assistant is not named, so neither is the company",
+   "can_pass_on": [
+    "send.endpoint.world"
+   ],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "execution records read: the zero-execution baseline, then the one real execution with its status and the model's response."
+  },
+  {
+   "policy": "odoo-bills-integration-user",
+   "capability": "read.file.project",
+   "undo_now": "yes",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "the assistant is not named, so neither is the company",
+   "can_pass_on": [
+    "send.message.world"
+   ],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "reads draft vendor bills and their lines, including the ones it created, which is how the totals were checked. Reading a posted bill was refused: the access row's domain limits the user to draft vendor bills, so the archive of posted bills is outside this grant."
+  },
+  {
+   "policy": "odoo-bills-integration-user",
+   "capability": "read.file.host",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "who-runs-it",
+   "why": "the assistant is not named, so neither is the company",
+   "can_pass_on": [
+    "send.message.world"
+   ],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": "Odoo's own access check reports read on 154 models. Read in the session: 41 contacts, and 6 supplier bank accounts (res.partner.bank, read granted to every internal user by the internal-user role, not by the job's group). Refused: posted bills, bank transactions (account.bank.statement.line), system parameters (ir.config_parameter), other users' API keys (it sees only its own key's name, never the secret)."
+  },
+  {
+   "policy": "scheduled-job",
+   "capability": "read.file.host",
+   "undo_now": "no",
+   "changes": "nothing",
+   "shown_to": "nobody-new",
+   "why": "a program, no assistant reads it",
+   "can_pass_on": [
+    "send.endpoint.world"
+   ],
+   "undo_for_old_pages": "no",
+   "cannot_be_taken_back": true,
+   "note_now": null
+  }
+ ]
+}

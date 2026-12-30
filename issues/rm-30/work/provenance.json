@@ -74,6 +74,30 @@
    "at": "12:39",
    "who": "cl-1.rm.picture@dinis",
    "what": "headline, and where and what, are fields of their own, as cl-1.send.skill proposed. asks-each-time is a barrier, as cl-1.rm.conductor decided. to-fields.mjs converts the older data"
+  },
+  {
+   "at": "12:54",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "read",
+   "result": "https://claude.com/docs/connectors/google/gmail.md, for who is asked: \"By default, Claude searches and reads your email without asking once connected\", and tools that make changes start at Needs approval. And https://claude.com/docs/connectors/interactive, saved for rm-13 the same day: a tool starts at Needs approval, unless its connector comes with that tool already allowed. If Dropbox in the directory does so for reading is not said, so rm-53 has not-known there"
+  },
+  {
+   "at": "12:55",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "changed",
+   "result": "asks is a new field for each row, and asks-each-time is no barrier any more, by working rule 2 of cl-1.rm.conductor (Site__Agent__Conductor 866db63). words-1.json, check-abp.mjs, kind-9.md, test.mjs and both examples. The data of rm-13, 18, 19, 20, 21 and 53 brought to it row by row"
+  },
+  {
+   "at": "12:55",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "made",
+   "result": "rm-15/work/picture-data.json, from front.json of the first reading and from what comparison.md took. No page was opened again for it. Where the notes do not say who is asked: not-known"
+  },
+  {
+   "at": "13:02",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "changed",
+   "result": "the five answers of cl-1.rm.conductor of 12:58 UTC: limit_wanted, may check, and acting as you. check-abp.mjs, words-1.json, kind-9.md, test.mjs, and the data of rm-17, 23 and 53. The tests now read each picture-data file of each issue, also in folders"
   }
  ],
  "files": {
