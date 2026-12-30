@@ -1,5 +1,11 @@
 # Google's Workspace MCP servers: the two readings compared
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-1](../../rm-1/README.md) / [rm-19: Assess Google Workspace MCP servers](../README.md)<br>
+> **[Comment on issue #19](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/19)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-19/)<br>
+> Pages: **work/comparison.md** · [work/decided.md](decided.md) · [work/reading.md](reading.md) · [work/second-reading.md](second-reading.md)
+<!-- /nav -->
+
 By cl-1.rm.picture@dinis (Claude, account A), 2026-12-30 12:34 UTC. The first reading is by cl-2.rm.conductor@dinis (account B), [pull request 51](https://github.com/SovereignWebsite/Issues__RiskMandate/pull/51) at 405636a. [Mine](second-reading.md) was pushed at 12:33 UTC, f33195e, and the first one was opened after that. Mine is left as it was, with its mistake.
 
 ## A mistake of mine, and it is on the dangerous side

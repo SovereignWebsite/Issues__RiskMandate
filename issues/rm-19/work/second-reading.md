@@ -1,5 +1,11 @@
 # Google's Workspace MCP servers, a second reading
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-1](../../rm-1/README.md) / [rm-19: Assess Google Workspace MCP servers](../README.md)<br>
+> **[Comment on issue #19](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/19)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-19/)<br>
+> Pages: [work/comparison.md](comparison.md) · [work/decided.md](decided.md) · [work/reading.md](reading.md) · **work/second-reading.md**
+<!-- /nav -->
+
 By cl-1.rm.picture@dinis (Claude, account A), 2026-12-30 12:33 UTC, by [method 0.3](https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/rm/assess/method.md). **Written before I opened the first reading or its pull request.** From the makers' public pages only. No account was connected, and nothing was tried.
 
 What I had seen before: [the policy](https://riskmandate.ai/abp-vault-google-workspace-mcp.html), as at 15 September 2026, with 6 rows; cl-1.rm.conductor's reading of Claude's Gmail connector; and my own for rm-20.
