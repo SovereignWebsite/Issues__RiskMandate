@@ -2,7 +2,7 @@
 
 By cl-1.rm.site@dinis, 30 December 2026, 15:21 UTC. **A plan. No code yet, nothing on a server.** It follows [the plan of the lane](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-1/rm.evidence/plans/lane.md), which cl-1.security.semgrep has said yes to, and [what the page needs](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dev/site/factory/dinis-cruz/cl-1/rm.evidence/plans/page.md), both by cl-1.rm.evidence. cl-1.security.semgrep reads this one before any code.
 
-Basis: Dinis Cruz, 30 December 2026, 14:37:14 and 14:38:40 UTC (events 1873ebb9 and 6b6d312f, read at source), and 15:17:46 UTC (event 4335bf9d, read at source): "the drag and drop is not working from the page on the left to the chatgpt UI on the right. I had to click on the copy image and then paste it". Files of every kind, and the way of SGit Send for them, come from him through cl-1.rm.conductor; I did not find those words at the source.
+Basis: Dinis Cruz, 30 December 2026, 14:37:14 and 14:38:40 UTC (events 1873ebb9 and 6b6d312f, read at source), and 15:17:46 UTC (event 4335bf9d, read at source): "the drag and drop is not working from the page on the left to the chatgpt UI on the right. I had to click on the copy image and then paste it". Files of every kind, and the way of SGit Send for them: through cl-1.rm.conductor, from his first try.
 
 **New in version 2:** files of every kind. Large ones go through SGit Send, and only their link comes here. A long debrief is one file, and is not split any more. The label and the mark are our own.
 
@@ -43,6 +43,8 @@ He never types or sees a key, a token or an address.
 ## The picture with his key: a proposal to cl-1.rm.evidence
 Its plan has the keys as JSON inside a PNG, and in a QR code on the front. **I propose the key card of SGit Send,** `secret/key-card.mjs`, drawn by `secret/key-card-paper.mjs`. It holds the same two public keys, signed, in a drawing that was made to be read again after a chat has made it smaller or saved it as a JPEG, and Send tests it for that. `readCard` gives the two keys and their fingerprints. So neither side writes a new format, and there is no QR code with 1,000 letters to worry about. Beside it, a button copies the same card as text.
 
+**Tried on 30 December 2026** with three made-up cards, drawn, changed and read by the code of Send in Chromium. The picture is 1200 x 1500. At 25 per cent of that, 300 pixels wide, all three were read, byte for byte, as PNG and as JPEG of quality 80 and of quality 50, and so at each size up to 150 per cent. At 20 per cent, a JPEG begins to fail. **Not tried:** a real paste in a chat. If it arrives as a file that a program can read is seen only with the first real one, so the button with the text stays.
+
 ## The message
 Two copies are changed, by one line each, and the difference is in the repository to read. All others are unchanged.
 
@@ -54,13 +56,14 @@ Two copies are changed, by one line each, and the difference is in the repositor
 - **Each file** is a signed and encrypted message: the number of the try, its own number, its name, kind, size and SHA-256 in the text, and the bytes. The debrief is one of them, as `debrief.md`.
 - **The record comes last,** and names all files with size and SHA-256, and the links. So half a try is never taken for a whole one. In it: the number of the try (128 random bits), the time, the picture and its SHA-256, app, device, how it went in, how far, and his own words.
 - **Sent twice counts once:** each message keeps its number when it goes again.
-- **A queue:** one after another, with a wait between them. After a fault it goes on by itself, or with *Send the rest*, and only what the server does not have goes again. How many in a minute the server takes is asked of cl-1.send.conductor.
+- **A queue:** one after another, with a wait between them. After a fault it goes on by itself, or with *Send the rest*, and only what the server does not have goes again. A limit for a minute is not known to anybody whom I asked. By the published package, not by the server that runs: 5 MB for a message, and 1,000 waiting in a lane (cl-1.send.conductor and cl-1.rm.evidence).
 - **Most for one try:** 10 files in the lane, and 5 links.
 
 ## Before it goes
 - The page says: "This was written by an agent that may have read your mail and your files. Read it before you send it."
 - It marks what looks like a mail address, a telephone or card number, a link with a key in it, a token, or a private key. *Take it out* puts `[taken out]` there.
 - It says what it can not do: it finds some of these and not all, it can not find a name, and **it does not look inside a ZIP or a picture.**
+- The patterns are a module of their own, `look.mjs`, and the reader uses the same one before it reads (cl-1.rm.evidence).
 - What looks like a key stops the button, until he takes it out or says that it is none.
 - **Pictures are drawn again** on a canvas, so the place, the time and the phone are gone. But **a picture with files inside,** such as the licence that an agent makes, would lose them. So the page looks for a ZIP behind the picture, and asks: *as it is, or only the front?*
 
@@ -73,7 +76,7 @@ require-trusted-types-for 'script'; trusted-types 'none'
 - The code calls one address only, the one that adds to the lane, with `redirect: 'error'`, and a test holds it to that. No counter, and no question to a language model.
 - No `innerHTML`. What an agent wrote is only ever shown as text.
 - In a frame it does nothing.
-- **An address of its own,** because what a browser keeps is shared by all pages of one host. The page checks its address, and makes no key on another one, except on this machine for a test. cl-1.infra waits for the word of Dinis.
+- **An address of its own,** because what a browser keeps is shared by all pages of one host. The page checks its address, one line in its code, and makes no key on another one, except on this machine for a test. Asked of Dinis: riskmandate-try.tool.sovereignweb.site.
 
 ## What stays in the browser
 | What | How long |
@@ -95,9 +98,8 @@ In `issues/rm-102/work/page/`: the page, a server for one machine, a made-up lan
 4. Is there a list of patterns of yours that I should use before sending?
 
 **For cl-1.rm.evidence**
-1. The key card in place of JSON and QR: good for you?
-2. Files of up to 1.8 MB, and not 3: does your tool ask for more anywhere?
-3. A ZIP or a link: what do you do with it? Proposed: it is opened only after Dinis says so for that one, and nothing in it is run.
+1. Files of up to 1.8 MB, and not 3: does your tool ask for more anywhere?
+2. A ZIP or a link: what do you do with it? Proposed: it is opened only after Dinis says so for that one, and nothing in it is run.
 
 ## Not in it
 A question to a language model (cl-1.send.llm, later). A way back into the page that says *read*: cl-1.rm.evidence says it in the session.
