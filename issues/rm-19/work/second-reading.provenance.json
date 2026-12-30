@@ -173,6 +173,80 @@
    "who": "cl-1.rm.picture@dinis",
    "what": "checked",
    "result": "17 quotations and the names of the tools looked up in the saved pages by a program, 0 not found. picture-data.json passes check-abp.mjs"
+  },
+  {
+   "at": "2026-12-30T12:33Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "pushed",
+   "result": "second-reading.md, f33195e"
+  },
+  {
+   "at": "2026-12-30T12:33Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "read",
+   "result": "the first reading, pull request 51 at 405636a, for the first time"
+  },
+  {
+   "at": "2026-12-30T12:34Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "corrected",
+   "result": "share_file can open a file to anyone with the link. second-reading.md says that it can not, and is wrong there. picture-data.json is corrected"
+  },
+  {
+   "at": "2026-12-30T12:34Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "compared",
+   "result": "comparison.md. New: the tools of Drive that share, trash and change take drive.file, by their own pages"
+  }
+ ],
+ "read_for_the_comparison": [
+  {
+   "address": "https://developers.google.com/workspace/drive/api/reference/mcp/tools_list/trash_file",
+   "read_at": "2026-12-30T12:31:40Z",
+   "bytes": 154849,
+   "sha256_of_what_was_read": "f6a6803c3966beea747b92fcd79d05a89c5b3dc5cfe9cd7c7b0586974c11884c"
+  },
+  {
+   "address": "https://developers.google.com/workspace/drive/api/reference/mcp/tools_list/share_file",
+   "read_at": "2026-12-30T12:31:40Z",
+   "bytes": 164594,
+   "sha256_of_what_was_read": "0d552d95e14074850437a9c8d2018a63d2d20ff77905aa588f8301ecf0a75ab1"
+  },
+  {
+   "address": "https://developers.google.com/workspace/release-notes",
+   "read_at": "2026-12-30T12:33:16Z",
+   "bytes": 1070619,
+   "sha256_of_what_was_read": "82bea61f9e0fdf5170df5ea32a3be57e7df44c8de92609010715fb7af7c6650a"
+  },
+  {
+   "address": "https://developers.google.com/workspace/drive/api/reference/mcp/tools_list/update_file",
+   "read_at": "2026-12-30T12:33:27Z",
+   "bytes": 254741,
+   "sha256_of_what_was_read": "18f0518b394aed93ecab996c5676ba0640565bb62573ddeb0150134028b01d09"
+  },
+  {
+   "address": "https://developers.google.com/workspace/drive/api/reference/mcp/tools_list/upload_file_revision",
+   "read_at": "2026-12-30T12:33:27Z",
+   "bytes": 170180,
+   "sha256_of_what_was_read": "db36bab35e6af4796e7fecd780c6dc243cf1a0d18312edb7d149777bd77459de"
+  },
+  {
+   "address": "https://developers.google.com/workspace/drive/api/reference/mcp/tools_list/copy_file",
+   "read_at": "2026-12-30T12:33:27Z",
+   "bytes": 240918,
+   "sha256_of_what_was_read": "5efe4aed0f563fecd575248b471226bb9feb3f5c45354957e19f91cebd2f4276"
+  },
+  {
+   "address": "https://developers.google.com/workspace/drive/api/reference/mcp/tools_list/create_file",
+   "read_at": "2026-12-30T12:33:27Z",
+   "bytes": 249984,
+   "sha256_of_what_was_read": "a9b2eeec50777cd6b272848ba5033e21ac47e89aae2ea5c000549a57f3d160c5"
+  },
+  {
+   "address": "https://developers.google.com/workspace/docs/api/reference/mcp/tools_list/update_doc",
+   "read_at": "2026-12-30T12:33:27Z",
+   "bytes": 259960,
+   "sha256_of_what_was_read": "1bd83a119ab3485e4adc3b948c106ff8c3c5de2e77770d54a9c196a12be25b91"
   }
  ]
 }
