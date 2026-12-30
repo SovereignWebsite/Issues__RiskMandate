@@ -1,7 +1,7 @@
 # The page where one person hands back a try (rm-102), draft 2
 
 <!-- nav: made by nav.py, do not edit by hand -->
-> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../../rm-26/README.md) / [rm-102: The feedback loops: do people understand the picture?](../../README.md)<br>
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../../rm-26/README.md) / [rm-102: Did you try a picture? Tell us here. The feedback loops: do people understand it?](../../README.md)<br>
 > **[Comment on issue #102](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/102)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-102/)<br>
 > Pages: [work/README.md](../README.md) · [work/decided.md](../decided.md) · [work/film-brief.md](../film-brief.md) · [work/page/PLAN.md](PLAN.md) · **work/page/README.md** · [work/runs/2026-12-30__marta__show-first/README.md](../runs/2026-12-30__marta__show-first/README.md) · [work/runs/2026-12-30__marta__show-first/kit.md](../runs/2026-12-30__marta__show-first/kit.md) · [work/runs/2026-12-30__marta__show-first/message.md](../runs/2026-12-30__marta__show-first/message.md) · [work/runs/2026-12-30__marta__show-first/notes-of-the-agent.md](../runs/2026-12-30__marta__show-first/notes-of-the-agent.md) · [work/runs/2026-12-30__marta__show-first/sheet.md](../runs/2026-12-30__marta__show-first/sheet.md) · [work/runs/2026-12-30__marta__show-first/the-made-up-agent.md](../runs/2026-12-30__marta__show-first/the-made-up-agent.md) · [work/runs/2026-12-30__marta__show-first/what-marta-thought.md](../runs/2026-12-30__marta__show-first/what-marta-thought.md) · and 30 more
 <!-- /nav -->
