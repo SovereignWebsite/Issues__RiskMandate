@@ -173,6 +173,12 @@
    "who": "cl-1.rm.picture@dinis",
    "what": "checked",
    "result": "23 quotations looked up in the saved pages and the policy by a program, 0 not found. picture-data.json checked with check-abp.mjs of rm-30"
+  },
+  {
+   "at": "2026-12-30T12:48Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "compared",
+   "result": "pull request 61 at 8e51fc8 opened after my own reading was pushed (866948a). comparison.md written. A mistake of mine corrected: code in a workflow does run on the server as n8n's own user, as it comes. picture-data.json changed"
   }
  ],
  "not_opened": [
@@ -185,6 +191,32 @@
    "address": "https://docs.n8n.io/connect/n8n-api/access-and-organization/variables",
    "read_at": "2026-12-30T12:45:33Z",
    "status": "404"
+  }
+ ],
+ "sources_read_after_the_first_reading_was_opened": [
+  {
+   "id": "X1",
+   "maker": "n8n",
+   "address": "https://docs.n8n.io/deploy/host-n8n/configure-n8n/set-up-task-runners",
+   "read_at": "2026-12-30T12:47:35Z",
+   "bytes": 635864,
+   "sha256_of_what_was_read": "7b795b0d912f11ad0b75726be6b33bce8ddb4c95007e5aa1f579a2fd8cf41b4a"
+  },
+  {
+   "id": "X2",
+   "maker": "n8n",
+   "address": "https://docs.n8n.io/deploy/host-n8n/configure-n8n/basic-configuration/use-environment-variables/ssrf-protection",
+   "read_at": "2026-12-30T12:47:35Z",
+   "bytes": 595581,
+   "sha256_of_what_was_read": "4c90d66fef86af07f2b07436b5ae393abb096200709f180e5e918288abb2ebb3"
+  },
+  {
+   "id": "X3",
+   "maker": "n8n",
+   "address": "https://docs.n8n.io/changelog/release-notes",
+   "read_at": "2026-12-30T12:47:35Z",
+   "bytes": 3591466,
+   "sha256_of_what_was_read": "c9be98b5749c1823eb2d45eda45796922d2ace8892d152a614c9977139dfe8b4"
   }
  ]
 }

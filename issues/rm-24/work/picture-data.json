@@ -9,10 +9,10 @@
  "checked": "2026-12-30",
  "from": "RiskMandate",
  "headline": "With the owner's key it can change, start and delete every workflow in your n8n.",
- "sentence": "In a workflow it can use every login that is stored there, without seeing the secret. It can send data to any address, and it can invite and remove people.",
+ "sentence": "In a workflow it can use every login that is stored there. It can send data to any address, and it can invite and remove people.",
  "switch": {
-  "where": "In n8n: Instance settings, n8n API. Delete the owner's key there.",
-  "what": "Make a new key with an end date, and with only the scopes that the work needs."
+  "where": "In n8n: Instance settings, n8n API. If the MCP server is on, that is a second door.",
+  "what": "Delete the owner's key. Make one with an end date, and only the scopes that the work needs."
  },
  "vocabulary": "v0.3.0",
  "rows": [
@@ -80,6 +80,16 @@
    "take_back": "Instance settings, n8n API, Delete"
   },
   {
+   "capability": "execute.process.host",
+   "say": "Run code on the server, as n8n's own user",
+   "barrier": "setting",
+   "by": "The sandbox of n8n's code runner. n8n calls this mode insecure by design",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The owner's API key",
+   "take_back": "Instance settings, n8n API, Delete"
+  },
+  {
    "capability": "read.file.host",
    "say": "Read the name and mail address of everybody who has an account",
    "barrier": "none",
@@ -107,15 +117,6 @@
    "take_back": "Instance settings, n8n API, Delete"
   },
   {
-   "capability": "execute.process.self",
-   "say": "Run code that it wrote, inside n8n",
-   "barrier": "none",
-   "evidence": "documented",
-   "asked": "not said",
-   "allowed_by": "The owner's API key",
-   "take_back": "Instance settings, n8n API, Delete"
-  },
-  {
    "capability": "read.file.project",
    "say": "Read every workflow",
    "barrier": "none",
@@ -131,7 +132,7 @@
   "create.record.world"
  ],
  "cannot_do": [
-  "execute.process.host",
+  "execute.process.self",
   "send.endpoint.allowed",
   "grant.credential.self",
   "write.repository.project",
@@ -142,12 +143,12 @@
  ],
  "open": [
   "Which logins are stored in it? With a login to a mailbox, a workflow can read and send mail.",
-  "What can code in a Code node reach, when it runs on the same server as n8n?",
+  "Does code run in a container of its own? If not, n8n warns that it could potentially read the stored logins.",
   "A person whom it invited, and a workflow that it published, stay when the key is deleted."
  ],
  "cannot": [
   {
-   "say": "Run commands on the server",
+   "say": "Use the node that runs commands on the server",
    "by": "n8n, as it comes. Whoever runs the server can allow it"
   },
   {
