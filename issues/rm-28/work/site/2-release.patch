@@ -2340,10 +2340,10 @@ index f0ff01a5..ad3d1bbf 100644
  - **v1.41.23** · 2026-11-18 — Questions: what a regulated buyer can use, and what we do not do
 diff --git a/site/versions/1.41.25.md b/site/versions/1.41.25.md
 new file mode 100644
-index 00000000..48bb5cce
+index 00000000..f3cfcc1b
 --- /dev/null
 +++ b/site/versions/1.41.25.md
-@@ -0,0 +1,20 @@
+@@ -0,0 +1,21 @@
 +# v1.41.25: A page beside the site: one picture that you give to your own agent
 +
 +30 December 2026.
@@ -2360,7 +2360,8 @@ index 00000000..48bb5cce
 +  A test holds its script to that.
 +
 +What was not done. The page is not in the menu, and the home page does not name it: it stands beside the site for now.
-+The picture stops nothing by itself, and the page says so. We have tried the picture with Claude, and not in every app.
++The picture stops nothing by itself, and the page says so. We have tried this version
++of the picture once with Claude, in a test of our own. We have not tried it in the apps that people use.
 +Nobody has tried the page on a real phone, in Safari or in Firefox, or with a screen reader. The six behaviour policies
 +that it points to are from September, and are being checked again. No other page changed in its words, apart from the
 +number of tests on the pages about the team.
@@ -2463,7 +2464,7 @@ index 22efa1f4..ba3bcc42 100644
    </div>
  </header>
 diff --git a/site/what-can-your-agent-do.html b/site/what-can-your-agent-do.html
-index 04e3be05..0569967a 100644
+index 4de7f76b..79c7db55 100644
 --- a/site/what-can-your-agent-do.html
 +++ b/site/what-can-your-agent-do.html
 @@ -248,7 +248,7 @@ rm-menu{display:contents}
