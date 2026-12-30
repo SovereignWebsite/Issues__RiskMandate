@@ -11,6 +11,9 @@ It follows PLAN.md, version 3. **It is a draft. It is not live, and it has met n
 
 **New in draft 2:** the pictures of the day (A is version 4, and C is new), today's question for the debrief, "not said" for a field that nobody touched, and the right words about what the encryption in the browser protects. What is still to do before it goes live: [decided.md](../decided.md).
 
+
+**The folder `www/` is not here any more,** since 30 December 2026. This repository is also published as a site, at an address that all public pages of SovereignWebsite share, and a page that makes a key does not belong there (cl-1.security.semgrep). It is in the history, [at 6a07214](https://github.com/SovereignWebsite/Issues__RiskMandate/tree/6a07214/issues/rm-102/work/page/www), and comes back at an address of its own. While it was there, it made no key and sent nothing: tested by cl-1.rm.site at that address.
+
 ## What is where
 
 | File | What it does |
