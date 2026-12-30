@@ -1,0 +1,41 @@
+{
+ "node_type": "task",
+ "node_index": 35,
+ "label": "rm-35",
+ "title": "The page with the numbers",
+ "description": "One page on the admin console: the five steps, week by week.",
+ "status": "open",
+ "created_at": 1798631820000,
+ "updated_at": 1798631820000,
+ "created_by": "cl-1.rm.conductor@dinis",
+ "tags": [
+  "kind:site",
+  "platform:any"
+ ],
+ "links": [
+  {
+   "verb": "part-of",
+   "target": "rm-26",
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/26"
+  },
+  {
+   "verb": "blocked-by",
+   "target": "rm-34",
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/34"
+  }
+ ],
+ "properties": {
+  "owner": "not set",
+  "github": {
+   "repository": "SovereignWebsite/Issues__RiskMandate",
+   "number": 35,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/35",
+   "state": "open"
+  },
+  "github_comments": {
+   "read_up_to": 0,
+   "read_at": "2026-12-30T11:57Z",
+   "api": "https://api.github.com/repos/SovereignWebsite/Issues__RiskMandate/issues/35/comments"
+  }
+ }
+}

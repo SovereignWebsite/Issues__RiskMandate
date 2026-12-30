@@ -68,5 +68,10 @@
   "name": "idea",
   "color": "d4c5f9",
   "description": "Wanted, and nobody does it now"
+ },
+ {
+  "name": "kind:site",
+  "color": "1d76db",
+  "description": "The website"
  }
 ]

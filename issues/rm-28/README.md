@@ -1,0 +1,25 @@
+# 28: The home page, in three designs
+
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../rm-26/README.md) / **rm-28**<br>
+> **[Comment on issue #28](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/28)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-28/)
+<!-- /nav -->
+
+**In one line:** One question, one large picture to take, and one thing to press.
+
+## Why
+
+The home page of today has about 1,170 words, and its first button is about talking to us.
+
+## What
+
+Draw three different ones, each as one page that opens by itself. The door is the starter picture: https://newsroom.sgit.ai/demos/riskmandate-starter/index.html . Below it, the agents that people use, each as its own picture. Write what a person does with the picture, and the sentence to write beside it. Only what is true today: a picture stops nothing by itself.
+
+Work from the source, https://github.com/Risk-Mandate/riskmandate.ai (branch dev), and read its CLAUDE.md first. **Hand in here,** in the folder `work/` of this issue: a page that opens by itself, or a patch. Nothing goes on the live site from a task.
+
+## Done when
+
+- [ ] Three pages, at 390 and at 1280 pixels
+- [ ] The first screen of a phone shows the question, the picture and the button
+- [ ] No score, and never the words safe, secure or compliant
+- [ ] Each says in two lines why it is different from the others

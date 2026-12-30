@@ -46,3 +46,4 @@ The plan is one page: https://github.com/SovereignWebsite/Site__Agent__Conductor
 - [rm-23](../rm-23/): Assess A scheduled job
 - [rm-24](../rm-24/): Assess n8n, with the owner's API key
 - [rm-25](../rm-25/): The 27 rows of the starter picture: a second reading
+- [rm-26](../rm-26/): riskmandate.ai, rebuilt around the picture

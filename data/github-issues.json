@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-30T11:39Z",
+ "read_at": "2026-12-30T11:58Z",
  "issues": [
   {
    "number": 1,
@@ -12,7 +12,7 @@
     "kind:programme",
     "platform:any"
    ],
-   "updated_at": "2026-12-30T11:36:28Z",
+   "updated_at": "2026-12-30T11:57:58Z",
    "comments": 0,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/1"
   },
@@ -147,9 +147,10 @@
    "state_reason": null,
    "labels": [
     "kind:picture",
-    "platform:any"
+    "platform:any",
+    "ready"
    ],
-   "updated_at": "2026-12-30T11:36:43Z",
+   "updated_at": "2026-12-30T11:57:57Z",
    "comments": 0,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/11"
   },
@@ -348,6 +349,211 @@
    "updated_at": "2026-12-30T11:38:58Z",
    "comments": 0,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/25"
+  },
+  {
+   "number": 26,
+   "title": "riskmandate.ai, rebuilt around the picture",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:programme",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T11:57:46Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/26"
+  },
+  {
+   "number": 27,
+   "title": "A list of every page: keep, join or move down",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "platform:any",
+    "ready"
+   ],
+   "updated_at": "2026-12-30T11:57:47Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/27"
+  },
+  {
+   "number": 28,
+   "title": "The home page, in three designs",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "platform:any",
+    "ready"
+   ],
+   "updated_at": "2026-12-30T11:57:48Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/28"
+  },
+  {
+   "number": 29,
+   "title": "The page of one behaviour policy, Claude's Gmail connector first",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "platform:any",
+    "ready"
+   ],
+   "updated_at": "2026-12-30T11:57:48Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/29"
+  },
+  {
+   "number": 30,
+   "title": "Pictures of the behaviour policies, made in the build of the site",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:picture",
+    "platform:any",
+    "ready"
+   ],
+   "updated_at": "2026-12-30T11:57:49Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/30"
+  },
+  {
+   "number": 31,
+   "title": "The interview, on a page",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "platform:any",
+    "ready"
+   ],
+   "updated_at": "2026-12-30T11:57:50Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/31"
+  },
+  {
+   "number": 32,
+   "title": "Make it yours: change it, and leave with your licence",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:picture",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T11:57:50Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/32"
+  },
+  {
+   "number": 33,
+   "title": "One question at the end",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "platform:any",
+    "ready"
+   ],
+   "updated_at": "2026-12-30T11:57:51Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/33"
+  },
+  {
+   "number": 34,
+   "title": "Count the five steps, and follow nobody",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "plan-first",
+    "platform:any",
+    "ready"
+   ],
+   "updated_at": "2026-12-30T11:57:52Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/34"
+  },
+  {
+   "number": 35,
+   "title": "The page with the numbers",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T11:57:52Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/35"
+  },
+  {
+   "number": 36,
+   "title": "The words of the privacy page",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T11:57:53Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/36"
+  },
+  {
+   "number": 37,
+   "title": "A small menu, and the old pages one level down",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T11:57:54Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/37"
+  },
+  {
+   "number": 38,
+   "title": "Somebody walks the whole path, on a phone",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T11:57:54Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/38"
+  },
+  {
+   "number": 39,
+   "title": "How the first people hear of it",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "platform:any",
+    "ready"
+   ],
+   "updated_at": "2026-12-30T11:57:55Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/39"
+  },
+  {
+   "number": 40,
+   "title": "How it works, and what it does not do",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "platform:any",
+    "ready"
+   ],
+   "updated_at": "2026-12-30T11:57:56Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/40"
   }
  ]
 }

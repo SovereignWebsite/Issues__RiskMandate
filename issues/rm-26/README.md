@@ -1,0 +1,40 @@
+# 26: riskmandate.ai, rebuilt around the picture
+
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-1](../rm-1/README.md) / **rm-26**<br>
+> **[Comment on issue #26](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/26)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-26/)
+<!-- /nav -->
+
+**In one line:** The programme for the site. Its parts are the tasks below.
+
+## Why
+
+The measure is the number of people who try a behaviour policy, go to more pages, make it theirs and tell us. Today the site offers no picture to take, and counts nothing.
+
+## What
+
+The plan: https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/dev/site/factory/dinis-cruz/cl-1/rm/site-plan.md . The smallest whole path comes first: the home page with the starter picture, one checked behaviour policy behind it, the question at the end, and the counting.
+
+Each release of the public pages waits for the yes of Dinis.
+
+## Done when
+
+- [ ] A stranger gets from the home page to a behaviour policy that they changed, on a phone, with nobody beside them
+- [ ] The five steps of the measure can be read on a page
+
+## Tasks
+
+- [rm-27](../rm-27/): A list of every page: keep, join or move down
+- [rm-28](../rm-28/): The home page, in three designs
+- [rm-29](../rm-29/): The page of one behaviour policy, Claude's Gmail connector first
+- [rm-30](../rm-30/): Pictures of the behaviour policies, made in the build of the site
+- [rm-31](../rm-31/): The interview, on a page
+- [rm-32](../rm-32/): Make it yours: change it, and leave with your licence
+- [rm-33](../rm-33/): One question at the end
+- [rm-34](../rm-34/): Count the five steps, and follow nobody
+- [rm-35](../rm-35/): The page with the numbers
+- [rm-36](../rm-36/): The words of the privacy page
+- [rm-37](../rm-37/): A small menu, and the old pages one level down
+- [rm-38](../rm-38/): Somebody walks the whole path, on a phone
+- [rm-39](../rm-39/): How the first people hear of it
+- [rm-40](../rm-40/): How it works, and what it does not do

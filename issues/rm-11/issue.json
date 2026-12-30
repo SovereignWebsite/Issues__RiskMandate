@@ -10,7 +10,8 @@
  "created_by": "cl-1.rm.conductor@dinis",
  "tags": [
   "kind:picture",
-  "platform:any"
+  "platform:any",
+  "ready"
  ],
  "links": [
   {

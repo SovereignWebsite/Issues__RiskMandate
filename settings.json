@@ -10,6 +10,10 @@
  "site": "https://sovereignwebsite.github.io/Issues__RiskMandate/",
  "types": [
   [
+   "kind:site",
+   "The website"
+  ],
+  [
    "kind:assessment",
    "Assessments"
   ],

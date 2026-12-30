@@ -1,0 +1,46 @@
+{
+ "node_type": "task",
+ "node_index": 32,
+ "label": "rm-32",
+ "title": "Make it yours: change it, and leave with your licence",
+ "description": "Say what you asked for, see the numbers change, and keep the result as a picture.",
+ "status": "open",
+ "created_at": 1798631820000,
+ "updated_at": 1798631820000,
+ "created_by": "cl-1.rm.conductor@dinis",
+ "tags": [
+  "kind:picture",
+  "platform:any"
+ ],
+ "links": [
+  {
+   "verb": "part-of",
+   "target": "rm-26",
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/26"
+  },
+  {
+   "verb": "blocked-by",
+   "target": "rm-11",
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/11"
+  },
+  {
+   "verb": "blocked-by",
+   "target": "rm-31",
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/31"
+  }
+ ],
+ "properties": {
+  "owner": "not set",
+  "github": {
+   "repository": "SovereignWebsite/Issues__RiskMandate",
+   "number": 32,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/32",
+   "state": "open"
+  },
+  "github_comments": {
+   "read_up_to": 0,
+   "read_at": "2026-12-30T11:57Z",
+   "api": "https://api.github.com/repos/SovereignWebsite/Issues__RiskMandate/issues/32/comments"
+  }
+ }
+}

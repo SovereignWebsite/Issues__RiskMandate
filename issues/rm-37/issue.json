@@ -1,0 +1,46 @@
+{
+ "node_type": "task",
+ "node_index": 37,
+ "label": "rm-37",
+ "title": "A small menu, and the old pages one level down",
+ "description": "Five pages in front. Everything else is still there.",
+ "status": "open",
+ "created_at": 1798631820000,
+ "updated_at": 1798631820000,
+ "created_by": "cl-1.rm.conductor@dinis",
+ "tags": [
+  "kind:site",
+  "platform:any"
+ ],
+ "links": [
+  {
+   "verb": "part-of",
+   "target": "rm-26",
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/26"
+  },
+  {
+   "verb": "blocked-by",
+   "target": "rm-27",
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/27"
+  },
+  {
+   "verb": "blocked-by",
+   "target": "rm-28",
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/28"
+  }
+ ],
+ "properties": {
+  "owner": "not set",
+  "github": {
+   "repository": "SovereignWebsite/Issues__RiskMandate",
+   "number": 37,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/37",
+   "state": "open"
+  },
+  "github_comments": {
+   "read_up_to": 0,
+   "read_at": "2026-12-30T11:57Z",
+   "api": "https://api.github.com/repos/SovereignWebsite/Issues__RiskMandate/issues/37/comments"
+  }
+ }
+}
