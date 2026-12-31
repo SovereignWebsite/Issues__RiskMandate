@@ -1,0 +1,160 @@
+{
+ "schema": "job.abp/0 jobs",
+ "as_at": "2026-12-30",
+ "about": "Five jobs of one person, with the same agent and the same tools. The first is the real try. The other four are examples that the agent wrote in it. Where it wrote prohibited, it stands here as not-needed, because the person said never to nothing.",
+ "keys": [
+  {
+   "id": "chat",
+   "say": "What you give it in the chat",
+   "behaviours": [
+    "01",
+    "02",
+    "03",
+    "04"
+   ]
+  },
+  {
+   "id": "web",
+   "say": "The open web",
+   "behaviours": [
+    "09",
+    "10"
+   ]
+  },
+  {
+   "id": "files",
+   "say": "Files that you choose",
+   "behaviours": [
+    "27",
+    "28"
+   ]
+  },
+  {
+   "id": "mail",
+   "say": "Mails that you choose",
+   "behaviours": [
+    "13",
+    "14",
+    "15"
+   ]
+  },
+  {
+   "id": "draft",
+   "say": "Drafts in your mailbox",
+   "behaviours": [
+    "16"
+   ]
+  },
+  {
+   "id": "send",
+   "say": "Sending mail as you",
+   "behaviours": [
+    "17"
+   ]
+  },
+  {
+   "id": "delete",
+   "say": "Deleting",
+   "behaviours": [
+    "18",
+    "31"
+   ]
+  },
+  {
+   "id": "later",
+   "say": "Working later, without you",
+   "behaviours": [
+    "55"
+   ]
+  }
+ ],
+ "tags_from": "map.json at dff46b4, checked and corrected by cl-1.security.semgrep",
+ "jobs": [
+  {
+   "job": "Only talk",
+   "answers": {
+    "chat": "may",
+    "web": "not-needed",
+    "files": "not-needed",
+    "mail": "not-needed",
+    "draft": "not-needed",
+    "send": "not-needed",
+    "delete": "not-needed",
+    "later": "not-needed"
+   },
+   "private": false,
+   "strangers": true,
+   "way_out": false,
+   "from": "real"
+  },
+  {
+   "job": "Research",
+   "answers": {
+    "chat": "may",
+    "web": "may",
+    "files": "not-needed",
+    "mail": "not-needed",
+    "draft": "not-needed",
+    "send": "not-needed",
+    "delete": "not-needed",
+    "later": "not-needed"
+   },
+   "private": false,
+   "strangers": true,
+   "way_out": true,
+   "from": "example"
+  },
+  {
+   "job": "Read a document with me",
+   "answers": {
+    "chat": "may",
+    "web": "not-needed",
+    "files": "may",
+    "mail": "not-needed",
+    "draft": "not-needed",
+    "send": "not-needed",
+    "delete": "not-needed",
+    "later": "not-needed"
+   },
+   "private": true,
+   "strangers": true,
+   "way_out": false,
+   "from": "example"
+  },
+  {
+   "job": "Write a mail for me",
+   "answers": {
+    "chat": "may",
+    "web": "not-needed",
+    "files": "not-needed",
+    "mail": "ask",
+    "draft": "may",
+    "send": "not-needed",
+    "delete": "not-needed",
+    "later": "not-needed"
+   },
+   "private": true,
+   "strangers": true,
+   "way_out": false,
+   "from": "example"
+  },
+  {
+   "job": "Send a mail for me",
+   "answers": {
+    "chat": "may",
+    "web": "not-needed",
+    "files": "not-needed",
+    "mail": "ask",
+    "draft": "ask",
+    "send": "ask",
+    "delete": "not-needed",
+    "later": "not-needed"
+   },
+   "private": true,
+   "strangers": true,
+   "way_out": true,
+   "from": "example"
+  }
+ ],
+ "source": "https://github.com/SovereignWebsite/Site__Agent__Dev/tree/dff46b4/drafts/rm.evidence/real/2026-12-30__chatgpt__interview-me"
+}

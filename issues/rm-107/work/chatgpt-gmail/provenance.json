@@ -1,0 +1,232 @@
+{
+ "schema": "provenance/1",
+ "task": "rm-107, Gmail in ChatGPT",
+ "by": "cl-2.rm.conductor@dinis, Claude, account B",
+ "method": "0.5",
+ "sources": [
+  {
+   "id": "O1",
+   "url": "https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt",
+   "read_at": "2026-12-30T16:10Z",
+   "sha256": "857ed2227cee38352bec94f73d01fe179fed3214476eaea34d98ae84451a307f",
+   "page_says": "Updated: 27 days ago"
+  },
+  {
+   "id": "O2",
+   "url": "https://help.openai.com/en/articles/10408842-google-app-data-controls-faq",
+   "read_at": "2026-12-30T16:10Z",
+   "sha256": "472ffc4ee37de7ddc807a14ce0aaed2ac9761ff4335e4252788a643afd8f19f0",
+   "page_says": "Updated: yesterday"
+  },
+  {
+   "id": "O3",
+   "url": "https://help.openai.com/en/articles/11487775-connected-apps-in-chatgpt",
+   "read_at": "2026-12-30T16:10Z",
+   "sha256": "5d8dc54ebd6a75d584000bca566621568eea2b5699658c1938e37a0c7c467f5e",
+   "page_says": "Updated: 23 hours ago"
+  },
+  {
+   "id": "O4",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "read_at": "2026-12-30T16:10Z",
+   "sha256": "d6100e6baaf945f2363fcfd674545f1088facb25d959d55e3d9b59cc632fe518",
+   "page_says": "Updated: 6 days ago"
+  },
+  {
+   "id": "O5",
+   "url": "https://help.openai.com/en/articles/11509118-admin-controls-security-and-compliance-for-plugins-and-apps",
+   "read_at": "2026-12-30T16:10Z",
+   "sha256": "b2d1982fd111929f794cec4a055c0219733ce5ff72df2e627825bd13bd5a575e",
+   "page_says": "Updated: 23 hours ago"
+  },
+  {
+   "id": "S1",
+   "url": "https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt",
+   "read_at": "2026-12-30T16:11Z",
+   "sha256": "3179369f08e4791ef198269c4be8158bbbf52d371ab413a996303a099f67ce05",
+   "page_says": "Updated: 23 hours ago"
+  },
+  {
+   "id": "S2",
+   "url": "https://learn.chatgpt.com/use-cases/manage-your-inbox",
+   "read_at": "2026-12-30T16:11Z",
+   "sha256": "a0f1e31b63405c4604d3b121b31397a71e6bf4297f0aa8aea6518453fe030e1c",
+   "page_says": "no day read"
+  },
+  {
+   "id": "S3",
+   "url": "https://openai.com/index/designing-agents-to-resist-prompt-injection/",
+   "read_at": "2026-12-30T16:11Z",
+   "sha256": "f20d32b07ce3979e42ecdd4ec7880dc5765e21cea399a2400cea9ffec17a595b",
+   "page_says": "no day read"
+  },
+  {
+   "id": "S4",
+   "url": "https://openai.com/index/hardening-atlas-against-prompt-injection/",
+   "read_at": "2026-12-30T16:11Z",
+   "sha256": "a44063322ec2e8a3391f05a668019910b9327c078005c776b8a92950b427daa6",
+   "page_says": "no day read"
+  },
+  {
+   "id": "G1",
+   "url": "https://developers.google.com/workspace/gmail/api/auth/scopes",
+   "read_at": "2026-12-30T16:11Z",
+   "sha256": "1a431c5a4d0fb38e80f52d599751c022755ac286b6c5821dcce379f58497ebe2",
+   "page_says": "Last updated 2026-09-10 UTC"
+  },
+  {
+   "id": "G2",
+   "url": "https://developers.google.com/workspace/gmail/api/reference/rest/v1/users.settings.filters/create",
+   "read_at": "2026-12-30T16:11Z",
+   "sha256": "1441b15988f902b0220caa241c79f175dab24b6782a768aba5b3bb9c6dd9a462",
+   "page_says": "Last updated 2026-04-15 UTC"
+  },
+  {
+   "id": "S5",
+   "url": "https://help.openai.com/en/articles/20001061-lockdown-mode",
+   "read_at": "2026-12-30T16:11Z",
+   "sha256": "9ef4cf513b5d6d72acc56d45888897e3fcf70563ebe9102f3ed80a326a9848eb",
+   "page_says": "Updated: 20 hours ago"
+  }
+ ],
+ "quotations_checked_by_program": [
+  {
+   "quote": "Allow low-risk actions",
+   "on": [
+    "O1",
+    "O3",
+    "O4",
+    "O5"
+   ]
+  },
+  {
+   "quote": "Allow read-only tools: ChatGPT can read without asking",
+   "on": [
+    "O1"
+   ]
+  },
+  {
+   "quote": "you can now ask ChatGPT to draft and send emails directly from the same conversation",
+   "on": [
+    "O4"
+   ]
+  },
+  {
+   "quote": "ChatGPT automatically approves low-risk actions. Higher-risk actions may require confirmation or be denied.",
+   "on": [
+    "O1",
+    "O5"
+   ]
+  },
+  {
+   "quote": "ChatGPT can also use relevant information accessed from apps to inform web search queries",
+   "on": [
+    "O3"
+   ]
+  },
+  {
+   "quote": "Gmail tasks can respond to a new message or filter by sender or subject.",
+   "on": [
+    "S1"
+   ]
+  },
+  {
+   "quote": "does not allow immediate, permanent deletion of threads and messages, bypassing the trash",
+   "on": [
+    "G1"
+   ]
+  },
+  {
+   "quote": "when you explicitly ask",
+   "on": [
+    "S2"
+   ]
+  },
+  {
+   "quote": "up to 30 times per hour and 720 times per day across all of your event-triggered tasks",
+   "on": [
+    "S1"
+   ]
+  },
+  {
+   "quote": "the task pauses until you review it",
+   "on": [
+    "O3",
+    "S1"
+   ]
+  },
+  {
+   "quote": "prompt injection remains an open challenge for agent security",
+   "on": [
+    "S4"
+   ]
+  },
+  {
+   "quote": "do not eliminate third-party or prompt-injection risk",
+   "on": [
+    "O5"
+   ]
+  },
+  {
+   "quote": "disconnecting an app does not automatically delete existing chats or saved memories",
+   "on": [
+    "O2"
+   ]
+  },
+  {
+   "quote": "Even if this setting is enabled, we do not train our generalized models on data accessed directly from connected Google apps.",
+   "on": [
+    "O2"
+   ]
+  },
+  {
+   "quote": "OpenAI may use information accessed from apps to train our models",
+   "on": [
+    "O3"
+   ]
+  },
+  {
+   "quote": "Improve the model for everyone",
+   "on": [
+    "O2",
+    "O3"
+   ]
+  },
+  {
+   "quote": "included in ChatGPT's response",
+   "on": [
+    "O2"
+   ]
+  },
+  {
+   "quote": "ChatGPT will create a draft and you can choose to send it",
+   "on": [
+    "O4"
+   ]
+  },
+  {
+   "quote": "may require confirmation",
+   "on": [
+    "O1",
+    "O5"
+   ]
+  },
+  {
+   "quote": "may be available for an individual app or connected account",
+   "on": [
+    "O1"
+   ]
+  },
+  {
+   "quote": "when those actions conflict with its security protections",
+   "on": [
+    "S5"
+   ]
+  }
+ ],
+ "not_done": [
+  "no account connected",
+  "nothing tried in ChatGPT",
+  "no second reader"
+ ]
+}

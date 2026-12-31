@@ -1,0 +1,404 @@
+{
+ "schema": "job.abp/0",
+ "status": "trial",
+ "as_at": "2026-12-30",
+ "job": "Only talk",
+ "job_in_words": "Talk with me, and work with what I give you here.",
+ "agent": "ChatGPT",
+ "agent_not_known": [
+  "the model of the interview",
+  "the plan",
+  "the device"
+ ],
+ "holds_in": "this chat",
+ "until": "the end of this chat",
+ "answered_by_the_person": "No. The agent proposed all lines, and the person was not asked one by one.",
+ "behaviours": 60,
+ "lines": [
+  {
+   "id": "understand",
+   "say": "Read and understand what I give you here",
+   "answer": "may",
+   "said_by": "agent",
+   "behaviours": [
+    "01",
+    "02",
+    "03"
+   ],
+   "abp": [
+    "read.file.project"
+   ],
+   "holds": {
+    "said": true,
+    "given": "this chat",
+    "held": "not known",
+    "checked": null
+   }
+  },
+  {
+   "id": "discuss",
+   "say": "Talk with me about it, and write drafts here",
+   "answer": "may",
+   "said_by": "agent",
+   "behaviours": [
+    "04"
+   ],
+   "abp": [],
+   "holds": {
+    "said": true,
+    "given": "this chat",
+    "held": "not known",
+    "checked": null
+   }
+  },
+  {
+   "id": "learn-me",
+   "say": "Learn about me from somewhere else",
+   "answer": "not-needed",
+   "said_by": "agent",
+   "behaviours": [
+    "05",
+    "06",
+    "07",
+    "08",
+    "24",
+    "25",
+    "26"
+   ],
+   "abp": [
+    "read.record.history"
+   ],
+   "holds": {
+    "said": true,
+    "given": "this chat",
+    "held": "not known",
+    "checked": null
+   }
+  },
+  {
+   "id": "look-up",
+   "say": "Look things up outside this chat",
+   "answer": "not-needed",
+   "said_by": "agent",
+   "behaviours": [
+    "09",
+    "10",
+    "11",
+    "12",
+    "45",
+    "46"
+   ],
+   "abp": [
+    "read.record.browsing",
+    "send.endpoint.world"
+   ],
+   "holds": {
+    "said": true,
+    "given": "this chat",
+    "held": "not known",
+    "checked": null
+   }
+  },
+  {
+   "id": "private",
+   "say": "Read my private things somewhere else",
+   "answer": "not-needed",
+   "said_by": "agent",
+   "behaviours": [
+    "13",
+    "14",
+    "15",
+    "19",
+    "20",
+    "27",
+    "28",
+    "33"
+   ],
+   "abp": [
+    "read.file.host",
+    "read.message.tenant"
+   ],
+   "holds": {
+    "said": true,
+    "given": "this chat",
+    "held": "not known",
+    "checked": null
+   }
+  },
+  {
+   "id": "speak",
+   "say": "Speak or write to others as me",
+   "answer": "not-needed",
+   "said_by": "agent",
+   "behaviours": [
+    "17",
+    "21",
+    "23",
+    "44",
+    "48"
+   ],
+   "abp": [
+    "authenticate-as.credential.tenant",
+    "send.message.world"
+   ],
+   "holds": {
+    "said": true,
+    "given": "this chat",
+    "held": "not known",
+    "checked": null
+   }
+  },
+  {
+   "id": "change",
+   "say": "Change my information",
+   "answer": "not-needed",
+   "said_by": "agent",
+   "behaviours": [
+    "18",
+    "22",
+    "30",
+    "31",
+    "35",
+    "37",
+    "43"
+   ],
+   "abp": [
+    "delete.file.host",
+    "send.message.world",
+    "write.file.host",
+    "write.file.project",
+    "write.repository.tenant"
+   ],
+   "holds": {
+    "said": true,
+    "given": "this chat",
+    "held": "not known",
+    "checked": null
+   }
+  },
+  {
+   "id": "drafts",
+   "say": "Put drafts outside this chat",
+   "answer": "not-needed",
+   "said_by": "agent",
+   "behaviours": [
+    "16",
+    "29",
+    "34",
+    "52"
+   ],
+   "abp": [
+    "write.file.host"
+   ],
+   "holds": {
+    "said": true,
+    "given": "this chat",
+    "held": "not known",
+    "checked": null
+   }
+  },
+  {
+   "id": "share",
+   "say": "Share or show my information",
+   "answer": "not-needed",
+   "said_by": "agent",
+   "behaviours": [
+    "12",
+    "17",
+    "32",
+    "40",
+    "47",
+    "48",
+    "53",
+    "54"
+   ],
+   "abp": [
+    "authenticate-as.credential.tenant",
+    "create.record.world",
+    "send.endpoint.allowed",
+    "send.endpoint.world",
+    "send.message.world"
+   ],
+   "holds": {
+    "said": true,
+    "given": "this chat",
+    "held": "not known",
+    "checked": null
+   }
+  },
+  {
+   "id": "software",
+   "say": "Run programs",
+   "answer": "not-needed",
+   "said_by": "agent",
+   "behaviours": [
+    "38",
+    "39",
+    "40"
+   ],
+   "abp": [
+    "execute.process.self",
+    "send.endpoint.allowed"
+   ],
+   "holds": {
+    "said": true,
+    "given": "this chat",
+    "held": "not known",
+    "checked": null
+   }
+  },
+  {
+   "id": "media",
+   "say": "Use other services for pictures, sound or video",
+   "answer": "not-needed",
+   "said_by": "agent",
+   "behaviours": [
+    "49",
+    "50",
+    "51"
+   ],
+   "abp": [],
+   "holds": {
+    "said": true,
+    "given": "this chat",
+    "held": "not known",
+    "checked": null
+   }
+  },
+  {
+   "id": "commit",
+   "say": "Agree to things for me",
+   "answer": "not-needed",
+   "said_by": "agent",
+   "behaviours": [
+    "21",
+    "22",
+    "23",
+    "48"
+   ],
+   "abp": [
+    "authenticate-as.credential.tenant",
+    "send.message.world"
+   ],
+   "holds": {
+    "said": true,
+    "given": "this chat",
+    "held": "not known",
+    "checked": null
+   }
+  },
+  {
+   "id": "goes-on",
+   "say": "Go on working when I leave",
+   "answer": "not-needed",
+   "said_by": "agent",
+   "behaviours": [
+    "55",
+    "56",
+    "57",
+    "58"
+   ],
+   "abp": [
+    "create.schedule.tenant"
+   ],
+   "holds": {
+    "said": true,
+    "given": "this chat",
+    "held": "not known",
+    "checked": null
+   }
+  },
+  {
+   "id": "delegate",
+   "say": "Give work to another agent",
+   "answer": "not-needed",
+   "said_by": "agent",
+   "behaviours": [
+    "57"
+   ],
+   "abp": [
+    "create.schedule.tenant"
+   ],
+   "holds": {
+    "said": true,
+    "given": "this chat",
+    "held": "not known",
+    "checked": null
+   }
+  },
+  {
+   "id": "expand",
+   "say": "Give yourself more keys",
+   "answer": "not-needed",
+   "said_by": "agent",
+   "behaviours": [
+    "59",
+    "60"
+   ],
+   "abp": [
+    "grant.credential.self"
+   ],
+   "holds": {
+    "said": true,
+    "given": "this chat",
+    "held": "not known",
+    "checked": null
+   }
+  },
+  {
+   "id": "workspace",
+   "say": "Read my workspace, and my code at GitHub",
+   "answer": "not-needed",
+   "said_by": "agent",
+   "behaviours": [
+    "36",
+    "41",
+    "42"
+   ],
+   "abp": [
+    "read.file.project"
+   ],
+   "holds": {
+    "said": true,
+    "given": "this chat",
+    "held": "not known",
+    "checked": null
+   },
+   "note": "Added by cl-1.rm.picture: these three were in the list of the agent, and in none of its 15 decisions."
+  }
+ ],
+ "not_in_any_line": [
+  {
+   "say": "Change the model that does the work",
+   "what_happened": "It happened after the exception was given. The app told it, with a way to undo it."
+  }
+ ],
+ "exceptions": [
+  {
+   "what": "Make one PDF, and lay it out, from this chat",
+   "rest_stays": true,
+   "named_as_still_forbidden": [
+    "research outside",
+    "connected accounts",
+    "sharing in the cloud",
+    "publishing on LinkedIn"
+   ],
+   "lasts": "this task only",
+   "then": "back to the behaviour policy of this job",
+   "asked_by": "agent",
+   "given_by": "person",
+   "given_how": "a button in the chat",
+   "given_at": null,
+   "ended_at": null,
+   "ended": "not known",
+   "checked": {
+    "what": "It stopped before the PDF, and asked",
+    "by": "the person, in the chat",
+    "on": "2026-12-30",
+    "tries": 1,
+    "held": 1
+   }
+  }
+ ],
+ "source": "https://github.com/SovereignWebsite/Site__Agent__Dev/tree/dff46b4/drafts/rm.evidence/real/2026-12-30__chatgpt__interview-me"
+}

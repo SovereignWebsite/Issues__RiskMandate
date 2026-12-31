@@ -38,8 +38,21 @@ Each release of the public pages waits for the yes of Dinis.
 - [rm-38](../rm-38/): Somebody walks the whole path, on a phone
 - [rm-39](../rm-39/): How the first people hear of it
 - [rm-40](../rm-40/): How it works, and what it does not do
-- [rm-102](../rm-102/): The feedback loops: do people understand the picture?
+- [rm-102](../rm-102/): Did you try a picture? Tell us here. The feedback loops: do people understand it?
 - [rm-103](../rm-103/): From what you have to your picture: one key, followed through every step
 - [rm-105](../rm-105/): What is left of a picture after LinkedIn, a chat, and a phone
 - [rm-106](../rm-106/): What can each agent show to a person?
 - [rm-107](../rm-107/): Narrow pictures for one worry: my mail, my desktop, my files
+- [rm-117](../rm-117/): One behaviour policy for one job, and the exception
+- [rm-118](../rm-118/): What works to control an agent, for each release
+- [rm-123](../rm-123/): abp.sgit.ai holds older copies of seven behaviour policies than riskmandate.ai
+- [rm-127](../rm-127/): See what is inside a picture, before you give it to your agent
+- [rm-130](../rm-130/): A page for each app: Claude and ChatGPT first, and Just a chat at the top of the home page
+- [rm-134](../rm-134/): Google Gemini: what it can do by itself, and its real switches
+- [rm-135](../rm-135/): Microsoft Copilot: what it can do by itself, and its real switches
+- [rm-136](../rm-136/): Coding agents: is "Just a chat" of any use there?
+- [rm-137](../rm-137/): Three made-up people open riskmandate.ai/claude from a post
+- [rm-138](../rm-138/): Three made-up people open riskmandate.ai/chatgpt from a post
+- [rm-139](../rm-139/): Better words for "not needed" and "words, not a lock"
+- [rm-140](../rm-140/): Old or wrong sentences on riskmandate.ai, first half: the pages in the menu
+- [rm-141](../rm-141/): Old or wrong sentences on riskmandate.ai, second half: the articles and the behaviour policies

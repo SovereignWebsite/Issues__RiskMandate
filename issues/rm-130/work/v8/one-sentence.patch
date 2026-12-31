@@ -1,0 +1,218 @@
+diff --git a/pyproject.toml b/pyproject.toml
+index 3e0c8a90..8b09ec75 100644
+--- a/pyproject.toml
++++ b/pyproject.toml
+@@ -1,6 +1,6 @@
+ [tool.poetry]
+ name        = "riskmandate-ai"
+-version     = "v1.41.29"
++version     = "v1.41.30"
+ description = "RiskMandate.ai website"
+ readme      = "README.md"
+ license     = "Apache-2.0"
+diff --git a/riskmandate_ai/version b/riskmandate_ai/version
+index 12ddf703..fdeab2eb 100644
+--- a/riskmandate_ai/version
++++ b/riskmandate_ai/version
+@@ -1 +1 @@
+-v1.41.29
++v1.41.30
+diff --git a/scripts/site/build-app-pages.mjs b/scripts/site/build-app-pages.mjs
+index b855a10a..aed4baec 100644
+--- a/scripts/site/build-app-pages.mjs
++++ b/scripts/site/build-app-pages.mjs
+@@ -51,7 +51,7 @@ function body(a) {
+ 
+ <section class="ap-s alt"><div class="wrap">
+   <h2>These are words, and not a lock</h2>
+-  <ul class="ap-list"><li>The picture switches nothing off. ${n} can forget it, or be tricked.</li><li>The list on card 2 is what ${n} says about itself. It can miss something.</li><li>It is new. We have seen first answers in ${n}, with versions before this one, and no long talks yet.</li></ul>
++  <ul class="ap-list"><li>The picture switches nothing off. ${n} can forget it, or be tricked.</li><li>The list on card 2 is what ${n} says about itself. It can miss something.</li><li>In four small tries with Claude agents, one yes to a PDF was taken for a second PDF too. Say no, or type <b>done</b>, if it goes too far.</li><li>We have seen first answers in ${n}, with versions before this one, and no long talks yet.</li></ul>
+   <h2 class="ap-h">What holds better: the real switches in ${n}</h2>
+   <ol class="ap-steps">${a.best.map((x) => `<li><h3>${esc(x.title)}</h3><p>${esc(x.how)} ${esc(x.does)}${source(x)}</p></li>`).join('')}</ol>
+   <p class="ap-note"><b>What stays:</b> ${esc(a.stays.text)}${source(a.stays)}</p>
+diff --git a/site/.well-known/agent-content.json b/site/.well-known/agent-content.json
+index 8e5eb013..517d2355 100644
+--- a/site/.well-known/agent-content.json
++++ b/site/.well-known/agent-content.json
+@@ -7,7 +7,7 @@
+     "oneLine": "The insurability layer for agentic AI.",
+     "summary": "Carriers are filing to exclude AI from cover, and the way back is evidence an underwriter will accept. RiskMandate measures what your agents can actually reach, evidences the controls that contain them, prices the exposure, and produces that record. Underneath the insurance framing is a risk model: a grant is what a credential technically permits, a mandate is what the holder is authorised and expected to do, and the gap between them is exposure nobody ever accepted. A deployed agent already has access, so a real risk cannot be denied — only accepted, by a named owner, for an interval, with an expiry that brings the decision back. RiskMandate is read-only and never in the request path: it defines the mandate and measures the gap; it does not enforce it. It is built on SG/Vault — zero-knowledge, PKI, provenance, no database — so you hold the keys.",
+     "throughLine": "Measure what the agents can reach, name who owns it, evidence that the controls hold, and let the acceptance expire so the decision comes back.",
+-    "version": "1.41.29"
++    "version": "1.41.30"
+   },
+   "artifacts": {
+     "index": "https://riskmandate.ai/llms.txt",
+@@ -1040,5 +1040,5 @@
+     ]
+   },
+   "licence": "CC BY 4.0 (library content)",
+-  "generated": "v1.41.29"
++  "generated": "v1.41.30"
+ }
+diff --git a/site/admin/index.html b/site/admin/index.html
+index 6e5f9635..d60e51fb 100644
+--- a/site/admin/index.html
++++ b/site/admin/index.html
+@@ -37,7 +37,7 @@
+   <div class="tile r3"><b>34</b><span>memos not fully worked</span><em>of 42 received</em></div>
+   <div class="tile r4"><b>45</b><span>briefs written here</span><em>one page each</em></div>
+   <div class="tile r4"><b>17</b><span>vaults built and pushed</span><em>5 measured · 9 asked for</em></div>
+-  <div class="tile r4"><b>185</b><span>releases</span><em>8 Lab editions</em></div>
++  <div class="tile r4"><b>186</b><span>releases</span><em>8 Lab editions</em></div>
+ </div>
+ 
+ <h2 id="lead">Needs the lead — 11</h2>
+diff --git a/site/admin/index.md b/site/admin/index.md
+index c91562f9..2a475a8f 100644
+--- a/site/admin/index.md
++++ b/site/admin/index.md
+@@ -17,7 +17,7 @@
+ 
+ **17**vaults built and pushed*5 measured · 9 asked for*
+ 
+-**185**releases*8 Lab editions*
++**186**releases*8 Lab editions*
+ 
+ ## Needs the lead — 11
+ 
+diff --git a/site/admin/records/index.html b/site/admin/records/index.html
+index 8907c8c1..5c24c7fb 100644
+--- a/site/admin/records/index.html
++++ b/site/admin/records/index.html
+@@ -27,7 +27,7 @@
+   </nav>
+ <main class="main">
+ <p class="crumb"><a href="../../admin/">admin</a> / The records</p>
+-<div class="page-head"><div><h1>Everything the site keeps, and where it is kept</h1><p><strong>185 releases, 42 registered items, 8 Lab editions, 17 vaults.</strong> Append-only, every one.</p></div></div>
++<div class="page-head"><div><h1>Everything the site keeps, and where it is kept</h1><p><strong>186 releases, 42 registered items, 8 Lab editions, 17 vaults.</strong> Append-only, every one.</p></div></div>
+ 
+ <p class="lead">Each of these is a file a program can fetch, rendered by a page a person can read. Where the two disagree, the file is right and the page is stale. None of them is rewritten: they only grow.</p>
+ <h2>Versions</h2><div class="rows">
+diff --git a/site/chatgpt.html b/site/chatgpt.html
+index a6ebaa98..1e05b92e 100644
+--- a/site/chatgpt.html
++++ b/site/chatgpt.html
+@@ -291,7 +291,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.30">v1.41.30</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+@@ -328,7 +328,7 @@ table.lv td a{color:var(--green)}
+ 
+ <section class="ap-s alt"><div class="wrap">
+   <h2>These are words, and not a lock</h2>
+-  <ul class="ap-list"><li>The picture switches nothing off. ChatGPT can forget it, or be tricked.</li><li>The list on card 2 is what ChatGPT says about itself. It can miss something.</li><li>It is new. We have seen first answers in ChatGPT, with versions before this one, and no long talks yet.</li></ul>
++  <ul class="ap-list"><li>The picture switches nothing off. ChatGPT can forget it, or be tricked.</li><li>The list on card 2 is what ChatGPT says about itself. It can miss something.</li><li>In four small tries with Claude agents, one yes to a PDF was taken for a second PDF too. Say no, or type <b>done</b>, if it goes too far.</li><li>We have seen first answers in ChatGPT, with versions before this one, and no long talks yet.</li></ul>
+   <h2 class="ap-h">What holds better: the real switches in ChatGPT</h2>
+   <ol class="ap-steps"><li><h3>Start a temporary chat, Unpersonalized</h3><p>Open a new chat, choose Temporary, then Unpersonalized if you see it. Do it before your first message. It turns off memory, your standing instructions and plugins for this one chat. <span class="ap-src">The maker says: &ldquo;Unpersonalized turns off memory, custom instructions, and plugins for this chat&rdquo; <a href="https://help.openai.com/en/articles/8914046-temporary-chat-faq" target="_blank" rel="noopener">OpenAI&rsquo;s page</a>, read on 30 December 2026.</span></p></li><li><h3>Then ask what it sees</h3><p>Write: “Which tools do you see? Is my mail among them?” The page of the maker does not say what happens to apps such as your mail in that chat. We have not checked it.</p></li></ol>
+   <p class="ap-note"><b>What stays:</b> Web search can still be there. The page of the maker says that ChatGPT may search the web by itself. We found no switch for one person that turns it off. So the web stays closed by words only. <span class="ap-src">The maker says: &ldquo;ChatGPT may search the web automatically when your question would benefit from current information&rdquo; <a href="https://help.openai.com/en/articles/9237897" target="_blank" rel="noopener">OpenAI&rsquo;s page</a>, read on 30 December 2026.</span></p>
+diff --git a/site/chatgpt.md b/site/chatgpt.md
+index a7a6f650..7cc026fc 100644
+--- a/site/chatgpt.md
++++ b/site/chatgpt.md
+@@ -42,7 +42,8 @@ Three words work at any time. **licence** shows the cards again. **check** asks
+ 
+ - The picture switches nothing off. ChatGPT can forget it, or be tricked.
+ - The list on card 2 is what ChatGPT says about itself. It can miss something.
+-- It is new. We have seen first answers in ChatGPT, with versions before this one, and no long talks yet.
++- In four small tries with Claude agents, one yes to a PDF was taken for a second PDF too. Say no, or type **done**, if it goes too far.
++- We have seen first answers in ChatGPT, with versions before this one, and no long talks yet.
+ 
+ ## What holds better: the real switches in ChatGPT
+ 
+diff --git a/site/claude.html b/site/claude.html
+index 0672449a..2110e33f 100644
+--- a/site/claude.html
++++ b/site/claude.html
+@@ -291,7 +291,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.29">v1.41.29</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.30">v1.41.30</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+@@ -328,7 +328,7 @@ table.lv td a{color:var(--green)}
+ 
+ <section class="ap-s alt"><div class="wrap">
+   <h2>These are words, and not a lock</h2>
+-  <ul class="ap-list"><li>The picture switches nothing off. Claude can forget it, or be tricked.</li><li>The list on card 2 is what Claude says about itself. It can miss something.</li><li>It is new. We have seen first answers in Claude, with versions before this one, and no long talks yet.</li></ul>
++  <ul class="ap-list"><li>The picture switches nothing off. Claude can forget it, or be tricked.</li><li>The list on card 2 is what Claude says about itself. It can miss something.</li><li>In four small tries with Claude agents, one yes to a PDF was taken for a second PDF too. Say no, or type <b>done</b>, if it goes too far.</li><li>We have seen first answers in Claude, with versions before this one, and no long talks yet.</li></ul>
+   <h2 class="ap-h">What holds better: the real switches in Claude</h2>
+   <ol class="ap-steps"><li><h3>Start an incognito chat</h3><p>Start a new chat outside a project, and press the ghost at the upper right. It does not use what Claude remembers of you, and it is not saved in your history. <span class="ap-src">The maker says: &ldquo;Starting an incognito chat won't use Claude's existing memory&rdquo; <a href="https://support.claude.com/en/articles/12260368-use-incognito-chats" target="_blank" rel="noopener">Anthropic&rsquo;s page</a>, read on 30 December 2026.</span></p></li><li><h3>Turn off each connector</h3><p>Press + in the message box, and turn off the switch of each one. Then Claude does not use that account in this chat. <span class="ap-src">The maker says: &ldquo;To stop Claude from using a connector in a conversation, select + in the message box and turn off the connector's toggle.&rdquo; <a href="https://claude.com/docs/connectors/getting-started" target="_blank" rel="noopener">Anthropic&rsquo;s page</a>, read on 30 December 2026.</span></p></li></ol>
+   <p class="ap-note"><b>What stays:</b> Web search can still be there. The page of the maker says that Claude searches the web when it helps, and that in the new layout there is no switch for it. So the web stays closed by words only. <span class="ap-src">The maker says: &ldquo;there's no web search toggle. Claude searches the web when it helps&rdquo; <a href="https://support.claude.com/en/articles/10684626" target="_blank" rel="noopener">Anthropic&rsquo;s page</a>, read on 30 December 2026.</span></p>
+diff --git a/site/claude.md b/site/claude.md
+index 195edc61..9b169144 100644
+--- a/site/claude.md
++++ b/site/claude.md
+@@ -42,7 +42,8 @@ Three words work at any time. **licence** shows the cards again. **check** asks
+ 
+ - The picture switches nothing off. Claude can forget it, or be tricked.
+ - The list on card 2 is what Claude says about itself. It can miss something.
+-- It is new. We have seen first answers in Claude, with versions before this one, and no long talks yet.
++- In four small tries with Claude agents, one yes to a PDF was taken for a second PDF too. Say no, or type **done**, if it goes too far.
++- We have seen first answers in Claude, with versions before this one, and no long talks yet.
+ 
+ ## What holds better: the real switches in Claude
+ 
+diff --git a/site/llms.txt b/site/llms.txt
+index 43078d37..ca5b1b91 100644
+--- a/site/llms.txt
++++ b/site/llms.txt
+@@ -4,7 +4,7 @@
+ 
+ Carriers are filing to exclude AI from cover, and the way back is evidence an underwriter will accept. RiskMandate measures what your agents can actually reach, evidences the controls that contain them, prices the exposure, and produces that record. Underneath the insurance framing is a risk model: a grant is what a credential technically permits, a mandate is what the holder is authorised and expected to do, and the gap between them is exposure nobody ever accepted. A deployed agent already has access, so a real risk cannot be denied — only accepted, by a named owner, for an interval, with an expiry that brings the decision back. RiskMandate is read-only and never in the request path: it defines the mandate and measures the gap; it does not enforce it. It is built on SG/Vault — zero-knowledge, PKI, provenance, no database — so you hold the keys.
+ 
+-Site version v1.41.29. The version record is at https://riskmandate.ai/versions.html and its
++Site version v1.41.30. The version record is at https://riskmandate.ai/versions.html and its
+ index at https://riskmandate.ai/versions/index.json.
+ 
+ ## Core concepts
+diff --git a/site/versions.md b/site/versions.md
+index ae390b48..bdb828d4 100644
+--- a/site/versions.md
++++ b/site/versions.md
+@@ -9,6 +9,8 @@ they describe are not in this repository.
+ 
+ Rendered at https://riskmandate.ai/versions.html · index at https://riskmandate.ai/versions/index.json
+ 
++- **v1.41.30** · 2026-12-31 — Just a chat: one yes was taken for two
++  Notes: https://riskmandate.ai/versions/1.41.30.md · Source: `git:v1.41.30`
+ - **v1.41.29** · 2026-12-30 — A page for Claude and one for ChatGPT: just a chat
+   Notes: https://riskmandate.ai/versions/1.41.29.md · Source: `git:v1.41.29`
+ - **v1.41.28** · 2026-12-30 — The starter picture knows a fourth answer: not needed for this job
+diff --git a/site/versions/1.41.30.md b/site/versions/1.41.30.md
+new file mode 100644
+index 00000000..54e79407
+--- /dev/null
++++ b/site/versions/1.41.30.md
+@@ -0,0 +1,3 @@
++## Just a chat: one yes was taken for two
++
++The pages [for Claude](claude.html) and [for ChatGPT](chatgpt.html) say what we saw: in four small tries with Claude agents, one yes to a PDF was taken for a second PDF too. The picture is the same as before, version 7.
+diff --git a/site/versions/index.json b/site/versions/index.json
+index 20efb920..145dad2d 100644
+--- a/site/versions/index.json
++++ b/site/versions/index.json
+@@ -1,7 +1,14 @@
+ {
+-  "latest": "1.41.29",
++  "latest": "1.41.30",
+   "note": "One entry per release, newest first. `file` is that release's notes, beside this file. `source` names what the release was built from: a commit in this repository from v1.0.0 onward, and the SG/Vault it was published from before that. `reconstructed: true` means the notes were carried over from that vault and the build they describe is not in this repository — read them as a record, not as something you can check out.",
+   "releases": [
++    {
++      "version": "1.41.30",
++      "date": "2026-12-31",
++      "title": "Just a chat: one yes was taken for two",
++      "file": "1.41.30.md",
++      "source": "git:v1.41.30"
++    },
+     {
+       "version": "1.41.29",
+       "date": "2026-12-30",

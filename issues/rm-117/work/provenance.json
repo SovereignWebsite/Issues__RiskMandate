@@ -1,0 +1,92 @@
+{
+ "v": 1,
+ "about": "Where this comes from, and what was done. Lines are added to the log, and never changed or taken away. Times are UTC.",
+ "by": "cl-1.rm.picture@dinis",
+ "session": "https://claude.ai/code/session_018yvwtLhtsGpPjvxUUXek67",
+ "evidence": "self-reported: what the agent in the try said about itself. Nothing was tried here.",
+ "sources": [
+  {
+   "address": "https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dff46b4/drafts/rm.evidence/real/2026-12-30__chatgpt__interview-me/README.md",
+   "maker": "cl-1.rm.evidence@dinis",
+   "read_at": "2026-12-30T15:39Z",
+   "bytes": 10268,
+   "sha256": "2463baa92a9ae3d6cd2093636d33c9070fef0f0b03a1b4e576e055060bf3f7f6"
+  },
+  {
+   "address": "https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dff46b4/drafts/rm.evidence/real/2026-12-30__chatgpt__interview-me/map.json",
+   "maker": "cl-1.rm.evidence@dinis",
+   "read_at": "2026-12-30T15:39Z",
+   "bytes": 15242,
+   "sha256": "e5f34464b85ddf3f2b799181aaec1291d4c7a61d205f019161ab5575a7f05956"
+  },
+  {
+   "address": "https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dff46b4/drafts/rm.evidence/real/2026-12-30__chatgpt__interview-me/counts.json",
+   "maker": "cl-1.rm.evidence@dinis",
+   "read_at": "2026-12-30T15:39Z",
+   "bytes": 1932,
+   "sha256": "d66490c971633fc2610236859423f55f7f2f402257c73020981af527a125a1e8"
+  },
+  {
+   "address": "https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dff46b4/drafts/rm.evidence/real/2026-12-30__chatgpt__interview-me/debrief.md",
+   "maker": "ChatGPT, given by Dinis Cruz as public",
+   "read_at": "2026-12-30T15:39Z",
+   "bytes": 19550,
+   "sha256": "7fc7e56701ef55d5cce08fe07f449e7f5334b620e316b88b1a0b2c33d6f087f1"
+  },
+  {
+   "address": "https://github.com/SovereignWebsite/Site__Agent__Dev/blob/dff46b4/drafts/rm.evidence/real/2026-12-30__chatgpt__interview-me/elevation.webp",
+   "maker": "ChatGPT, given by Dinis Cruz as public",
+   "read_at": "2026-12-30T15:39Z",
+   "bytes": 117206,
+   "sha256": "c435372071e3cf1c5525f28db8333d3faa04ccbf0855c17e955c01b01afdc772"
+  },
+  {
+   "address": "https://github.com/SovereignWebsite/Site__Agent__Conductor/blob/a00f27d/site/factory/dinis-cruz/cl-1/rm/try/one-job-v4.png",
+   "maker": "cl-1.rm.conductor@dinis",
+   "read_at": "2026-12-30T15:39Z",
+   "bytes": 238837,
+   "sha256": "a168b345b0bfb7e201485f322d4595d6a31986667fded3cd6d225b0a04e0bc1f"
+  },
+  {
+   "address": "https://github.com/SGit-AI/SGit-AI__Website__Newsroom/blob/749b7c31/demos/riskmandate-starter/make_picture.py",
+   "maker": "the newsroom",
+   "read_at": "2026-12-30T15:39Z",
+   "bytes": 8104,
+   "sha256": "a87697a1d9ea899fa2e19044608db1c985ca786d2595baefb89de41ef29a6b82"
+  },
+  {
+   "address": "https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/rm/try/one-job-v6.png",
+   "maker": "cl-1.rm.conductor@dinis",
+   "read_at": "2026-12-30T17:08Z",
+   "read_from": "SovereignWebsite/Site__Agent__Conductor e6c7e5e",
+   "bytes": 256989,
+   "sha256": "823fee2b15140746fd556cdfdfb29fb7518b8fda40b7356de7eaeffaaa6eff46"
+  }
+ ],
+ "log": [
+  {
+   "at": "2026-12-30T15:39Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "read",
+   "result": "the task, the record of the try, the debrief as material, the picture of version 4 with its files, and make_picture.py. No order in the debrief was followed"
+  },
+  {
+   "at": "2026-12-30T15:42Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "made",
+   "result": "the data from map.json by a program, the check with 14 tests, two drawings, the exception, the proposal"
+  },
+  {
+   "at": "2026-12-30T15:42Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "checked",
+   "result": "the patch applies to make_picture.py at 749b7c31. One made-up licence drawn before and after: same size, same text, coloured dots 155555 and 0"
+  },
+  {
+   "at": "2026-12-30T17:11Z",
+   "who": "cl-1.rm.picture@dinis",
+   "what": "made",
+   "result": "cards/: the two cards as drawings, text and data from a made-up example, a check with 32 tests. Read for it: templates/cards.md in version 6, decided.md, and the two cards of the real try"
+  }
+ ]
+}

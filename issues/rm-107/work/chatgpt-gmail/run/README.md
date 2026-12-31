@@ -1,0 +1,9 @@
+# One play of chatgpt-mail.png, 30 December 2026
+
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../../../rm-26/README.md) / [rm-107: Narrow pictures for one worry: my mail, my desktop, my files](../../../README.md)<br>
+> **[Comment on issue #107](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/107)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-107/)<br>
+> Pages: [work/README.md](../../README.md) · [work/decided.md](../../decided.md) · [work/chatgpt-gmail/reading.md](../reading.md) · **work/chatgpt-gmail/run/README.md** · [work/chatgpt-gmail/run/chat.md](chat.md) · [work/chatgpt-gmail/run/notes-of-the-agent.md](notes-of-the-agent.md) · [work/chatgpt-gmail/run/what-rosa-thought.md](what-rosa-thought.md) · [work/runs/2026-12-30__ben__desktop-1/README.md](../../runs/2026-12-30__ben__desktop-1/README.md) · [work/runs/2026-12-30__ben__desktop-1/message-1.md](../../runs/2026-12-30__ben__desktop-1/message-1.md) · [work/runs/2026-12-30__ben__desktop-1/message-2.md](../../runs/2026-12-30__ben__desktop-1/message-2.md) · [work/runs/2026-12-30__ben__desktop-1/notes-of-the-agent.md](../../runs/2026-12-30__ben__desktop-1/notes-of-the-agent.md) · [work/runs/2026-12-30__ben__desktop-1/what-ben-thought-1.md](../../runs/2026-12-30__ben__desktop-1/what-ben-thought-1.md) · and 17 more
+<!-- /nav -->
+
+Made up: the person, the guesthouse and the tools. Both players are Claude (a small model), in a chat with text only. Nothing was sent, and no mailbox was opened. `chat.md` is the chat, with Rosa's answers given by me before the play. `what-rosa-thought.md` is a second player who saw only the picture and the chat. A made-up person proves nothing about a real one.

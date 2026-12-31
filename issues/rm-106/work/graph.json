@@ -1,0 +1,424 @@
+{
+ "schema": "rm-106.graph/1",
+ "nodes": [
+  {
+   "id": "form:page",
+   "kind": "form",
+   "name": "A page to click"
+  },
+  {
+   "id": "form:drawing",
+   "kind": "form",
+   "name": "A drawing"
+  },
+  {
+   "id": "form:lines",
+   "kind": "form",
+   "name": "Numbered lines of text"
+  },
+  {
+   "id": "product:openai/chatgpt-chat",
+   "kind": "product",
+   "name": "ChatGPT, Chat",
+   "version": "GPT-6, not the Pro option"
+  },
+  {
+   "id": "product:openai/chatgpt-work",
+   "kind": "product",
+   "name": "ChatGPT, Work",
+   "version": "not given"
+  },
+  {
+   "id": "product:anthropic/claude-web",
+   "kind": "product",
+   "name": "Claude in the browser",
+   "version": "not given"
+  },
+  {
+   "id": "product:anthropic/claude-desktop",
+   "kind": "product",
+   "name": "Claude on the desktop",
+   "version": "not given"
+  },
+  {
+   "id": "product:anthropic/claude-code-terminal",
+   "kind": "product",
+   "name": "Claude Code in a terminal",
+   "version": "the pages of 30 December 2026"
+  },
+  {
+   "id": "can:draws",
+   "kind": "question",
+   "name": "Can it draw?"
+  },
+  {
+   "id": "can:clicks",
+   "kind": "question",
+   "name": "Can it show something that one clicks?"
+  },
+  {
+   "id": "can:opens",
+   "kind": "question",
+   "name": "Can it open the files inside our picture?"
+  },
+  {
+   "id": "page:oa-imgs",
+   "kind": "page",
+   "url": "https://help.openai.com/en/articles/11084440-images-in-chatgpt",
+   "read_at": "2026-12-30T15:11Z"
+  },
+  {
+   "id": "page:oa-ui",
+   "kind": "page",
+   "url": "https://help.openai.com/en/articles/20001598-intelligent-ui-in-chatgpt",
+   "read_at": "2026-12-30T15:12Z"
+  },
+  {
+   "id": "page:oa-img",
+   "kind": "page",
+   "url": "https://help.openai.com/en/articles/8400551-chatgpt-image-inputs-faq",
+   "read_at": "2026-12-30T15:10Z"
+  },
+  {
+   "id": "page:oa-data",
+   "kind": "page",
+   "url": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt",
+   "read_at": "2026-12-30T15:10Z"
+  },
+  {
+   "id": "page:oa-sites",
+   "kind": "page",
+   "url": "https://help.openai.com/en/articles/20001339-creating-and-using-chatgpt-sites",
+   "read_at": "2026-12-30T15:11Z"
+  },
+  {
+   "id": "page:cl-images",
+   "kind": "page",
+   "url": "https://support.claude.com/en/articles/9002504-can-claude-produce-images",
+   "read_at": "2026-12-30T15:10Z"
+  },
+  {
+   "id": "page:cl-visual",
+   "kind": "page",
+   "url": "https://support.claude.com/en/articles/13979539-custom-visuals-in-chat-and-cowork",
+   "read_at": "2026-12-30T15:10Z"
+  },
+  {
+   "id": "page:cl-create",
+   "kind": "page",
+   "url": "https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude",
+   "read_at": "2026-12-30T15:10Z"
+  },
+  {
+   "id": "page:cl-up",
+   "kind": "page",
+   "url": "https://support.claude.com/en/articles/8241126-upload-files-to-claude",
+   "read_at": "2026-12-30T15:10Z"
+  },
+  {
+   "id": "page:cl-art",
+   "kind": "page",
+   "url": "https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them",
+   "read_at": "2026-12-30T15:10Z"
+  },
+  {
+   "id": "page:cl-cowork",
+   "kind": "page",
+   "url": "https://claude.com/docs/cowork/overview.md",
+   "read_at": "2026-12-30T15:10Z"
+  },
+  {
+   "id": "page:cc-gallery",
+   "kind": "page",
+   "url": "https://code.claude.com/docs/en/plugins/mods/gallery.md",
+   "read_at": "2026-12-30T15:10Z"
+  },
+  {
+   "id": "page:cc-tools",
+   "kind": "page",
+   "url": "https://code.claude.com/docs/en/tools-reference.md",
+   "read_at": "2026-12-30T15:10Z"
+  },
+  {
+   "id": "page:cc-artifacts",
+   "kind": "page",
+   "url": "https://code.claude.com/docs/en/artifacts.md",
+   "read_at": "2026-12-30T15:10Z"
+  },
+  {
+   "id": "page:cc-common",
+   "kind": "page",
+   "url": "https://code.claude.com/docs/en/common-workflows.md",
+   "read_at": "2026-12-30T15:10Z"
+  },
+  {
+   "id": "page:devin-over",
+   "kind": "page",
+   "url": "https://docs.devin.ai/get-started/devin-intro.md",
+   "read_at": "2026-12-30T15:11Z"
+  },
+  {
+   "id": "page:devin-rel",
+   "kind": "page",
+   "url": "https://docs.devin.ai/release-notes/overview.md",
+   "read_at": "2026-12-30T15:11Z"
+  },
+  {
+   "id": "page:meta-ai",
+   "kind": "page",
+   "url": "https://ai.meta.com/muse/",
+   "read_at": "2026-12-30T15:10Z"
+  },
+  {
+   "id": "page:meta-start",
+   "kind": "page",
+   "url": "https://www.meta.com/help/superintelligence/1331373868832401/",
+   "read_at": "2026-12-30T15:12Z"
+  },
+  {
+   "id": "page:oa-dots",
+   "kind": "page",
+   "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+   "read_at": "2026-12-30T15:11Z"
+  },
+  {
+   "id": "product:cognition/devin",
+   "kind": "product",
+   "name": "Devin",
+   "clear": "yes"
+  },
+  {
+   "id": "product:meta/muse",
+   "kind": "product",
+   "name": "Muse",
+   "clear": "not quite"
+  },
+  {
+   "id": "product:openai/chatgpt-dot",
+   "kind": "product",
+   "name": "Dot",
+   "clear": "not quite"
+  }
+ ],
+ "edges": [
+  {
+   "from": "product:openai/chatgpt-chat",
+   "to": "form:page",
+   "rel": "best_form"
+  },
+  {
+   "from": "product:openai/chatgpt-chat",
+   "to": "form:drawing",
+   "rel": "next_form"
+  },
+  {
+   "from": "product:openai/chatgpt-chat",
+   "to": "can:draws",
+   "rel": "answer",
+   "answer": "yes",
+   "sources": [
+    "page:oa-imgs"
+   ]
+  },
+  {
+   "from": "product:openai/chatgpt-chat",
+   "to": "can:clicks",
+   "rel": "answer",
+   "answer": "yes",
+   "sources": [
+    "page:oa-ui"
+   ]
+  },
+  {
+   "from": "product:openai/chatgpt-chat",
+   "to": "can:opens",
+   "rel": "answer",
+   "answer": "not known",
+   "sources": [
+    "page:oa-img",
+    "page:oa-data"
+   ]
+  },
+  {
+   "from": "product:openai/chatgpt-work",
+   "to": "form:page",
+   "rel": "best_form"
+  },
+  {
+   "from": "product:openai/chatgpt-work",
+   "to": "form:lines",
+   "rel": "next_form"
+  },
+  {
+   "from": "product:openai/chatgpt-work",
+   "to": "can:draws",
+   "rel": "answer",
+   "answer": "yes",
+   "sources": [
+    "page:oa-imgs"
+   ]
+  },
+  {
+   "from": "product:openai/chatgpt-work",
+   "to": "can:clicks",
+   "rel": "answer",
+   "answer": "yes",
+   "sources": [
+    "page:oa-sites"
+   ]
+  },
+  {
+   "from": "product:openai/chatgpt-work",
+   "to": "can:opens",
+   "rel": "answer",
+   "answer": "not known",
+   "sources": []
+  },
+  {
+   "from": "product:anthropic/claude-web",
+   "to": "form:page",
+   "rel": "best_form"
+  },
+  {
+   "from": "product:anthropic/claude-web",
+   "to": "form:drawing",
+   "rel": "next_form"
+  },
+  {
+   "from": "product:anthropic/claude-web",
+   "to": "can:draws",
+   "rel": "answer",
+   "answer": "in part",
+   "sources": [
+    "page:cl-images",
+    "page:cl-visual"
+   ]
+  },
+  {
+   "from": "product:anthropic/claude-web",
+   "to": "can:clicks",
+   "rel": "answer",
+   "answer": "yes",
+   "sources": [
+    "page:cl-visual",
+    "page:cl-visual"
+   ]
+  },
+  {
+   "from": "product:anthropic/claude-web",
+   "to": "can:opens",
+   "rel": "answer",
+   "answer": "not known",
+   "sources": [
+    "page:cl-create",
+    "page:cl-up"
+   ]
+  },
+  {
+   "from": "product:anthropic/claude-desktop",
+   "to": "form:page",
+   "rel": "best_form"
+  },
+  {
+   "from": "product:anthropic/claude-desktop",
+   "to": "form:drawing",
+   "rel": "next_form"
+  },
+  {
+   "from": "product:anthropic/claude-desktop",
+   "to": "can:draws",
+   "rel": "answer",
+   "answer": "in part",
+   "sources": [
+    "page:cl-visual",
+    "page:cl-images"
+   ]
+  },
+  {
+   "from": "product:anthropic/claude-desktop",
+   "to": "can:clicks",
+   "rel": "answer",
+   "answer": "yes",
+   "sources": [
+    "page:cl-visual",
+    "page:cl-art"
+   ]
+  },
+  {
+   "from": "product:anthropic/claude-desktop",
+   "to": "can:opens",
+   "rel": "answer",
+   "answer": "not known",
+   "sources": [
+    "page:cl-cowork"
+   ]
+  },
+  {
+   "from": "product:anthropic/claude-code-terminal",
+   "to": "form:lines",
+   "rel": "best_form"
+  },
+  {
+   "from": "product:anthropic/claude-code-terminal",
+   "to": "form:page",
+   "rel": "next_form"
+  },
+  {
+   "from": "product:anthropic/claude-code-terminal",
+   "to": "can:draws",
+   "rel": "answer",
+   "answer": "in part",
+   "sources": [
+    "page:cc-gallery",
+    "page:cl-art"
+   ]
+  },
+  {
+   "from": "product:anthropic/claude-code-terminal",
+   "to": "can:clicks",
+   "rel": "answer",
+   "answer": "in part",
+   "sources": [
+    "page:cc-tools",
+    "page:cc-artifacts"
+   ]
+  },
+  {
+   "from": "product:anthropic/claude-code-terminal",
+   "to": "can:opens",
+   "rel": "answer",
+   "answer": "likely",
+   "sources": [
+    "page:cc-tools",
+    "page:cc-common"
+   ]
+  },
+  {
+   "from": "product:cognition/devin",
+   "to": "form:page",
+   "rel": "best_form",
+   "sources": [
+    "page:devin-over",
+    "page:devin-rel"
+   ]
+  },
+  {
+   "from": "product:meta/muse",
+   "to": "form:drawing",
+   "rel": "best_form",
+   "sources": [
+    "page:meta-ai",
+    "page:meta-start"
+   ]
+  },
+  {
+   "from": "product:openai/chatgpt-dot",
+   "to": "form:lines",
+   "rel": "best_form",
+   "sources": [
+    "page:oa-dots",
+    "page:oa-dots"
+   ]
+  }
+ ]
+}

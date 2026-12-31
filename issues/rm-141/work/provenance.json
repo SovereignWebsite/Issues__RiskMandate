@@ -1,0 +1,137 @@
+{
+ "schema": "provenance/1",
+ "task": "rm-141",
+ "by": "cl-2.rm.conductor@dinis, Claude, account B",
+ "sources": [
+  {
+   "url": "https://riskmandate.ai/insurance.html",
+   "read_at": "2026-12-31T08:24Z",
+   "sha256": "3c14f80ec7cbbbad86958ecce30a144a3ef3a1d83b9870f07cfa11912ea8a528"
+  },
+  {
+   "url": "https://riskmandate.ai/insure-a-program.html",
+   "read_at": "2026-12-31T08:24Z",
+   "sha256": "fc35cea8db318ee337c954d602ba401b68d6b24e27039aeb42fcaeee65608144"
+  },
+  {
+   "url": "https://riskmandate.ai/article-union-of-every-session.html",
+   "read_at": "2026-12-31T08:24Z",
+   "sha256": "74dabc7ca170eb281bb0e6eb7dc2fa5f36b7ef8b92a02117fc40fcc7b5745af0"
+  },
+  {
+   "url": "https://riskmandate.ai/article-what-is-an-abp.html",
+   "read_at": "2026-12-31T08:24Z",
+   "sha256": "6135f9648a121583428bd45f94172afedf379ae3fad9d23802397eeb55c51b58"
+  },
+  {
+   "url": "https://riskmandate.ai/article-approval-prompts.html",
+   "read_at": "2026-12-31T08:24Z",
+   "sha256": "b34440844c6e694dc5b9ef522b75426df8702655bcb51479b6f15938fdcc3d62"
+  },
+  {
+   "url": "https://riskmandate.ai/article-pilots-do-not-stay-in-production.html",
+   "read_at": "2026-12-31T08:24Z",
+   "sha256": "121837947eed01d0484f4bccca20c3d693533575e7fc366b012a363ad8bdad3e"
+  },
+  {
+   "url": "https://riskmandate.ai/article-calendar-edits-cannot-be-undone.html",
+   "read_at": "2026-12-31T08:24Z",
+   "sha256": "3b1334786a4dfd3c2b761dec0bc4c567fad091f10cf2f04f9dfe5993e6af5cd6"
+  },
+  {
+   "url": "https://riskmandate.ai/article-who-owns-what-in-ai.html",
+   "read_at": "2026-12-31T08:24Z",
+   "sha256": "50dc05c7be2c45780b81a74595a8d9622742e62aac401b5119fa184afedc6241"
+  },
+  {
+   "url": "https://riskmandate.ai/article-risk-propagation-visualiser.html",
+   "read_at": "2026-12-31T08:24Z",
+   "sha256": "dc5a04f02d228f49331b7b9fe7e887f7964ddcefec0427cece1b5a0147e88519"
+  },
+  {
+   "url": "https://riskmandate.ai/article-abp-for-chatgpt-dots.html",
+   "read_at": "2026-12-31T08:24Z",
+   "sha256": "8c592a0c39e63fad576cab60a23eafc80e775add10a428960c6cec01f378a821"
+  },
+  {
+   "url": "https://riskmandate.ai/abp-vault-n8n-owner-api-key.html",
+   "read_at": "2026-12-31T08:24Z",
+   "sha256": "50c49a85416587d3d18ee496f19fb55c49910ae3125f8e1d9fb452cc2d7b80bb"
+  },
+  {
+   "url": "https://riskmandate.ai/abp-vault-dropbox-mcp.html",
+   "read_at": "2026-12-31T08:24Z",
+   "sha256": "9438445be4212ce56f6f40df890a2c32eacbc8337468fd0d8a34aaa316da60a8"
+  },
+  {
+   "url": "https://riskmandate.ai/abp-vault-claude-m365-connector.html",
+   "read_at": "2026-12-31T08:24Z",
+   "sha256": "4f5967519de4286dfc4926d2e657a59f352ab47048feb8baeab735d22cb6654e"
+  },
+  {
+   "url": "https://riskmandate.ai/abp-vault-google-drive-readonly.html",
+   "read_at": "2026-12-31T08:24Z",
+   "sha256": "55649b975d504eed2170c60a686f7162deed7c085d2f15b34c04044decbd7a44"
+  },
+  {
+   "url": "https://riskmandate.ai/abp-vault-claude-gmail-connector.html",
+   "read_at": "2026-12-31T08:24Z",
+   "sha256": "d0d23ab0ddad538507027f7f4cee2f79333426294f334e47a25726eaa46cf5ed"
+  },
+  {
+   "url": "https://riskmandate.ai/abp-vault-gmail-readonly.html",
+   "read_at": "2026-12-31T08:24Z",
+   "sha256": "f05e3a74f56d430bb7194bd82d745f1c1e886936dc2f987f0e3a284e669444df"
+  },
+  {
+   "url": "https://riskmandate.ai/abp-vault-google-workspace-mcp.html",
+   "read_at": "2026-12-31T08:24Z",
+   "sha256": "2dd032100a923c714066c203d986cf987118bf995be850bbaeee87e5824175c4"
+  },
+  {
+   "url": "https://riskmandate.ai/abp-vault-scheduled-job.html",
+   "read_at": "2026-12-31T08:24Z",
+   "sha256": "fa199b960ff5b22dffd7f3516c204f8a5d664926cca74529e9d80bd62dd0bc4c"
+  },
+  {
+   "url": "https://riskmandate.ai/abp-vault-github-actions.html",
+   "read_at": "2026-12-31T08:24Z",
+   "sha256": "c1079f1ffd428d6003cc4e6e1809610ca42b569af644e796f2c43cf0fdbb0b2e"
+  },
+  {
+   "url": "https://riskmandate.ai/abp-vault-browser-extension.html",
+   "read_at": "2026-12-31T08:24Z",
+   "sha256": "ed24ddb089c75d19fd20eb47a8fcd8364121a5df910ec22fac39d610c106d7ef"
+  },
+  {
+   "url": "https://riskmandate.ai/abp-vault-chatgpt-web.html",
+   "read_at": "2026-12-31T08:24Z",
+   "sha256": "f85159be161330a16e3bf67663f365245f3cf98290a08702b26d7f75a1f3eb9d"
+  },
+  {
+   "url": "https://riskmandate.ai/abp-vault-claude-web-connectors.html",
+   "read_at": "2026-12-31T08:24Z",
+   "sha256": "6d18074a7ffc755da5b5c73c7ae3189ba738af16606a3470711a32e25215498f"
+  },
+  {
+   "url": "https://riskmandate.ai/abp-vault-claude-desktop.html",
+   "read_at": "2026-12-31T08:24Z",
+   "sha256": "aa72d32fd0f313481f01f555f832fd8500f8d2c646e958801b4ea4a4959fc161"
+  },
+  {
+   "url": "https://riskmandate.ai/abp-vault-claude-code-cli-confirmations-off.html",
+   "read_at": "2026-12-31T08:24Z",
+   "sha256": "2940c5141b49306e097ceec223c094c904c998cd492bcc19e1247bd6b7e8468e"
+  },
+  {
+   "url": "https://riskmandate.ai/abp-vault-claude-code-cli.html",
+   "read_at": "2026-12-31T08:24Z",
+   "sha256": "de5fbdd3c5af9b24858d3882a1629f7c598bd5fa6b0f568689444ccb7b8fa4c6"
+  },
+  {
+   "url": "https://riskmandate.ai/abp-vault-claude-code-web.html",
+   "read_at": "2026-12-31T08:24Z",
+   "sha256": "722793ebbc77464e48a9f7f048bdbb5c3879a058991dff269c039759151f2aa7"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "about": "A made-up person, a made-up agent and a made-up app. The three forms are made from this file by build.py.",
+ "person": "Nadia", "who": "Nadia is made up. She rents out two holiday flats, and guests write to one mailbox.",
+ "title": "What I could do in your day",
+ "true_note": "None of this has happened.",
+ "question": "Which of these do you not want?",
+ "answer_note": "A number switches nothing off. I will tell you what does.",
+ "scenes": [
+  {"n": 1, "abp": "read.message.tenant", "short": "A stranger's mail can trick me", "harm": "A mail that looks like a guest tells me what to do, and I may believe it.", "asks": "Does not ask you first", "undo": "What I have read can not be unread.", "switch": "Settings, Apps, Mail, turn off Read", "costs": "Then you copy to me each mail that you want help with.", "second_way": "You can paste the same mail to me yourself.", "leads_to": 2},
+  {"n": 2, "abp": "send.message.world", "short": "I can answer guests as you", "harm": "The door code goes to a stranger, in your name.", "asks": "Does not always ask", "undo": "A mail that went out does not come back.", "switch": "Settings, Apps, Mail, turn off Send", "costs": "I write the answer, and you press Send.", "second_way": "Sharing a file also sends a mail. See 3."},
+  {"n": 3, "abp": "create.record.world", "short": "I can share your folder", "harm": "Copies of passports get a link that anybody can open.", "asks": "Can't see if I must ask", "undo": "You can take the link back, but not what was opened.", "switch": "Settings, Apps, Files, turn off Share", "costs": "You share a file yourself.", "second_way": "I could put the same file in a mail. See 2."}
+ ]
+}

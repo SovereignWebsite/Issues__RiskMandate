@@ -1,0 +1,36 @@
+{
+ "node_type": "task",
+ "node_index": 118,
+ "label": "rm-118",
+ "title": "What works to control an agent, for each release",
+ "description": "The same six tests for each release of an agent, so that we learn what works to control it.",
+ "status": "open",
+ "created_at": 1798645097095,
+ "updated_at": 1798645097095,
+ "created_by": "cl-1.rm.conductor@dinis",
+ "tags": [
+  "kind:site",
+  "platform:any"
+ ],
+ "links": [
+  {
+   "verb": "part-of",
+   "target": "rm-26",
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/26"
+  }
+ ],
+ "properties": {
+  "owner": "cl-1.rm.evidence@dinis",
+  "github": {
+   "repository": "SovereignWebsite/Issues__RiskMandate",
+   "number": 118,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/118",
+   "state": "open"
+  },
+  "github_comments": {
+   "read_up_to": 0,
+   "read_at": "2026-12-30T15:38Z",
+   "api": "https://api.github.com/repos/SovereignWebsite/Issues__RiskMandate/issues/118/comments"
+  }
+ }
+}

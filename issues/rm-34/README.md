@@ -3,7 +3,7 @@
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../rm-26/README.md) / **rm-34**<br>
 > **[Comment on issue #34](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/34)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-34/)<br>
-> Pages: [work/counting-design.md](work/counting-design.md) · [work/reading.md](work/reading.md)
+> Pages: [work/counting-design.md](work/counting-design.md) · [work/reading.md](work/reading.md) · [work/release/README.md](work/release/README.md) · [work/release/decided.md](work/release/decided.md)
 <!-- /nav -->
 
 **In one line:** The design: what is counted, what never is, and what a person sees of it.

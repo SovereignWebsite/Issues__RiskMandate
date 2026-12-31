@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-30T14:48Z",
+ "read_at": "2026-12-31T10:42Z",
  "issues": [
   {
    "number": 1,
@@ -542,15 +542,15 @@
   },
   {
    "number": 102,
-   "title": "The feedback loops: do people understand the picture?",
+   "title": "Did you try a picture? Tell us here. The feedback loops: do people understand it?",
    "state": "open",
    "state_reason": null,
    "labels": [
     "kind:site",
     "platform:any"
    ],
-   "updated_at": "2026-12-30T14:28:32Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T18:26:35Z",
+   "comments": 1,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/102"
   },
   {
@@ -576,8 +576,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T14:43:05Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T15:19:03Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/105"
   },
   {
@@ -590,8 +590,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T14:43:29Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T17:25:18Z",
+   "comments": 4,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/106"
   },
   {
@@ -604,9 +604,186 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-30T14:43:29Z",
-   "comments": 0,
+   "updated_at": "2026-12-30T16:15:52Z",
+   "comments": 4,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/107"
+  },
+  {
+   "number": 117,
+   "title": "One behaviour policy for one job, and the exception",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T17:11:17Z",
+   "comments": 3,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/117"
+  },
+  {
+   "number": 118,
+   "title": "What works to control an agent, for each release",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T15:38:16Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/118"
+  },
+  {
+   "number": 123,
+   "title": "abp.sgit.ai holds older copies of seven behaviour policies than riskmandate.ai",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T16:56:15Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/123"
+  },
+  {
+   "number": 127,
+   "title": "See what is inside a picture, before you give it to your agent",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T18:11:15Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/127"
+  },
+  {
+   "number": 130,
+   "title": "A page for each app: Claude and ChatGPT first, and Just a chat at the top of the home page",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-30T18:32:01Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/130"
+  },
+  {
+   "number": 134,
+   "title": "Google Gemini: what it can do by itself, and its real switches",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:assessment",
+    "platform:any",
+    "ready"
+   ],
+   "updated_at": "2026-12-31T08:12:15Z",
+   "comments": 2,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/134"
+  },
+  {
+   "number": 135,
+   "title": "Microsoft Copilot: what it can do by itself, and its real switches",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:assessment",
+    "platform:any",
+    "ready"
+   ],
+   "updated_at": "2026-12-31T08:14:21Z",
+   "comments": 2,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/135"
+  },
+  {
+   "number": 136,
+   "title": "Coding agents: is \"Just a chat\" of any use there?",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:assessment",
+    "platform:any",
+    "ready"
+   ],
+   "updated_at": "2026-12-31T08:18:51Z",
+   "comments": 2,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/136"
+  },
+  {
+   "number": 137,
+   "title": "Three made-up people open riskmandate.ai/claude from a post",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "platform:claude",
+    "ready"
+   ],
+   "updated_at": "2026-12-31T08:29:49Z",
+   "comments": 2,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/137"
+  },
+  {
+   "number": 138,
+   "title": "Three made-up people open riskmandate.ai/chatgpt from a post",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "platform:chatgpt",
+    "ready"
+   ],
+   "updated_at": "2026-12-31T08:50:41Z",
+   "comments": 2,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/138"
+  },
+  {
+   "number": 139,
+   "title": "Better words for \"not needed\" and \"words, not a lock\"",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "platform:any",
+    "ready"
+   ],
+   "updated_at": "2026-12-31T08:17:31Z",
+   "comments": 2,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/139"
+  },
+  {
+   "number": 140,
+   "title": "Old or wrong sentences on riskmandate.ai, first half: the pages in the menu",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "platform:any",
+    "ready"
+   ],
+   "updated_at": "2026-12-31T08:24:35Z",
+   "comments": 2,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/140"
+  },
+  {
+   "number": 141,
+   "title": "Old or wrong sentences on riskmandate.ai, second half: the articles and the behaviour policies",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "platform:any",
+    "ready"
+   ],
+   "updated_at": "2026-12-31T08:27:30Z",
+   "comments": 2,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/141"
   }
  ]
 }

@@ -1,0 +1,36 @@
+{
+ "node_type": "task",
+ "node_index": 127,
+ "label": "rm-127",
+ "title": "See what is inside a picture, before you give it to your agent",
+ "description": "A page on riskmandate.ai where anybody can see what a picture carries, before they give it to an agent.",
+ "status": "open",
+ "created_at": 1798654276141,
+ "updated_at": 1798654276141,
+ "created_by": "cl-1.rm.conductor@dinis",
+ "tags": [
+  "kind:site",
+  "platform:any"
+ ],
+ "links": [
+  {
+   "verb": "part-of",
+   "target": "rm-26",
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/26"
+  }
+ ],
+ "properties": {
+  "owner": "cl-1.rm.site@dinis",
+  "github": {
+   "repository": "SovereignWebsite/Issues__RiskMandate",
+   "number": 127,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/127",
+   "state": "open"
+  },
+  "github_comments": {
+   "read_up_to": 0,
+   "read_at": "2026-12-30T18:11Z",
+   "api": "https://api.github.com/repos/SovereignWebsite/Issues__RiskMandate/issues/127/comments"
+  }
+ }
+}

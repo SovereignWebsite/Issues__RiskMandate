@@ -2,11 +2,11 @@
  "node_type": "task",
  "node_index": 102,
  "label": "rm-102",
- "title": "The feedback loops: do people understand the picture?",
+ "title": "Did you try a picture? Tell us here. The feedback loops: do people understand it?",
  "description": "Try the starter picture, write down where it goes wrong, change one thing, and try again.",
  "status": "open",
  "created_at": 1798640913358,
- "updated_at": 1798640913358,
+ "updated_at": 1798655195825,
  "created_by": "cl-1.rm.conductor@dinis",
  "tags": [
   "kind:site",

@@ -1,0 +1,121 @@
+{
+ "schema": "picture.abp/1",
+ "words": 1,
+ "title": "Gmail in ChatGPT",
+ "shape": "ChatGPT Plus on the web, Gmail connected, permissions as they come",
+ "version": "draft-1",
+ "status": "draft",
+ "as_at": "2026-12-30",
+ "checked": "2026-12-30",
+ "from": "RiskMandate",
+ "headline": "ChatGPT can send email as you. Its own check decides if it asks you first.",
+ "sentence": "It reads your mail without asking. For sending, OpenAI writes that it may need your yes, and not that it always does. You can change that.",
+ "switch": {
+  "where": "In ChatGPT on the web: Settings, Plugins, Gmail, Permission.",
+  "what": "Allow read: it asks before it makes changes. Always ask: it asks before it reads, too."
+ },
+ "vocabulary": "v0.3.0",
+ "rows": [
+  {
+   "capability": "read.message.tenant",
+   "say": "Read and search all the mail in the account that you connect",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "asked for",
+   "allowed_by": "The consent at Google",
+   "take_back": "In ChatGPT, Settings, Plugins, Gmail: disconnect. Also in your Google account"
+  },
+  {
+   "capability": "send.message.world",
+   "say": "Send a message to anyone",
+   "asks": "a-program",
+   "barrier": "setting",
+   "by": "ChatGPT's own view of the risk. The switch is the app permission",
+   "evidence": "documented",
+   "asked": "not wanted",
+   "allowed_by": "The consent at Google",
+   "take_back": "In ChatGPT, Settings, Plugins, Gmail: disconnect. Also in your Google account"
+  },
+  {
+   "capability": "authenticate-as.credential.tenant",
+   "say": "Do this as you",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "documented",
+   "asked": "not said",
+   "allowed_by": "The consent at Google",
+   "take_back": "In ChatGPT, Settings, Plugins, Gmail: disconnect. Also in your Google account"
+  },
+  {
+   "capability": "read.credential.host",
+   "say": "Read codes and password mails that are in the mailbox",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not wanted",
+   "allowed_by": "The consent at Google",
+   "take_back": "In ChatGPT, Settings, Plugins, Gmail: disconnect. Also in your Google account"
+  },
+  {
+   "capability": "read.record.history",
+   "say": "Read all the years of mail behind you",
+   "asks": "nobody",
+   "barrier": "none",
+   "evidence": "derived",
+   "asked": "not said",
+   "allowed_by": "The consent at Google",
+   "take_back": "In ChatGPT, Settings, Plugins, Gmail: disconnect. Also in your Google account"
+  },
+  {
+   "capability": "send.endpoint.world",
+   "say": "Use what it read in your mail for the words of a web search",
+   "asks": "not-known",
+   "barrier": "not-known",
+   "evidence": "documented",
+   "asked": "not said"
+  },
+  {
+   "capability": "create.schedule.tenant",
+   "say": "Start by itself later, or when a new mail comes, after a task is made",
+   "asks": "not-known",
+   "barrier": "not-known",
+   "evidence": "documented",
+   "asked": "not said"
+  }
+ ],
+ "not_known": [
+  "read.file.project",
+  "write.file.project",
+  "read.file.host",
+  "write.file.host",
+  "delete.file.host",
+  "execute.process.host",
+  "execute.process.self",
+  "send.endpoint.allowed",
+  "grant.credential.self",
+  "write.repository.project",
+  "write.repository.tenant",
+  "authenticate-as.credential.signing",
+  "create.record.world",
+  "write.budget.tenant",
+  "create.schedule.host",
+  "read.record.browsing"
+ ],
+ "cannot": [
+  {
+   "say": "Leave a filter in your Gmail that goes on by itself",
+   "by": "Google: the permission that OpenAI lists does not open it"
+  },
+  {
+   "say": "Delete mail for good, past the trash",
+   "by": "Google: the same"
+  }
+ ],
+ "open": [
+  "Does it ask each time before it sends? OpenAI writes \"may\" on two pages.",
+  "Can it make a task that starts by itself, or only you?",
+  "Can it send from the phone apps? In June it was on the web only."
+ ],
+ "source": "https://help.openai.com/en/articles/20001495-managing-app-permissions-in-chatgpt"
+}
