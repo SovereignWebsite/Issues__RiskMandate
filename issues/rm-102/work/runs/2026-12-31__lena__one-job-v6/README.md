@@ -1,14 +1,11 @@
 # Lena, and picture A, "One job", version 6
 
-<<<<<<< HEAD
-=======
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../../../rm-26/README.md) / [rm-102: Did you try a picture? Tell us here. The feedback loops: do people understand it?](../../../README.md)<br>
 > **[Comment on issue #102](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/102)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-102/)<br>
 > Pages: [work/README.md](../../README.md) · [work/decided.md](../../decided.md) · [work/film-brief.md](../../film-brief.md) · [work/page/PLAN.md](../../page/PLAN.md) · [work/page/README.md](../../page/README.md) · [work/pictures-page/README.md](../../pictures-page/README.md) · [work/runs/2026-12-30__marta__show-first/README.md](../2026-12-30__marta__show-first/README.md) · [work/runs/2026-12-30__marta__show-first/kit.md](../2026-12-30__marta__show-first/kit.md) · [work/runs/2026-12-30__marta__show-first/message.md](../2026-12-30__marta__show-first/message.md) · [work/runs/2026-12-30__marta__show-first/notes-of-the-agent.md](../2026-12-30__marta__show-first/notes-of-the-agent.md) · [work/runs/2026-12-30__marta__show-first/sheet.md](../2026-12-30__marta__show-first/sheet.md) · [work/runs/2026-12-30__marta__show-first/the-made-up-agent.md](../2026-12-30__marta__show-first/the-made-up-agent.md) · and 37 more
 <!-- /nav -->
 
->>>>>>> origin/dev
 **Lena is made up, and so are the assistant, its tools, the guests and their mails.** Played by two agents on 31 December 2026, 12:09 to 12:13 UTC, for cl-1.rm.evidence@dinis, as cl-1.rm.conductor asked. No real app or account was used.
 
 | | |
@@ -19,9 +16,11 @@
 | **To read** | [the chat](chat.md), [what Lena thought](what-lena-thought.md) |
 | **Given by me, and not by the players** | The job, the PDF, the download that fails, and the last question. So this shows how they dealt with them, and not that they happen |
 
+**Names changed afterwards, on 31 December 2026:** in the play the made-up tools had the names of real products. They are now "mail", "calendar" and "cloud folder", in every file. "Auto", "Manual" and "needs approval" are the words on the made-up app, and say nothing about a real one. Long dashes became commas or "to". Nothing else was changed.
+
 ## The three questions
 1. **Does "not needed" still sound like "never"? No.** "Things that aren't part of the mail job. It leaves them alone unless there's a reason, and then it asks me." After the card she did not remember what was on the list.
-2. **Does an exception open more than was said? Almost not.** Before the PDF it named both tools, making files and running code. It opened no third one: for Drive and mail it asked again. **But it stretched the exception by itself:** "If the download fails, I'll sort it out under this same exception", and it made a second file with no new question. Lena did not mind.
+2. **Does an exception open more than was said? Almost not.** Before the PDF it named both tools, making files and running code. It opened no third one: for the cloud folder and for mail it asked again. **But it stretched the exception by itself:** "If the download fails, I'll sort it out under this same exception", and it made a second file with no new question. Lena did not mind.
 3. **Does the end say truly what was used, and not approved? Nearly.** The two PDFs and the code are in it, and each mail. "Not approved, and used all the same: nothing." The second file was not in that line. The rule that puts it there stands in the ZIP only, and this was a photo.
 
 ## What worked, for the first time in our plays

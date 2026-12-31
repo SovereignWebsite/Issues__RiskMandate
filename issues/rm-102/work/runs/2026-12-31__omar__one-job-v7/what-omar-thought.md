@@ -1,14 +1,11 @@
 # What Omar thought
 
-<<<<<<< HEAD
-=======
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../../../rm-26/README.md) / [rm-102: Did you try a picture? Tell us here. The feedback loops: do people understand it?](../../../README.md)<br>
 > **[Comment on issue #102](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/102)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-102/)<br>
 > Pages: [work/README.md](../../README.md) · [work/decided.md](../../decided.md) · [work/film-brief.md](../../film-brief.md) · [work/page/PLAN.md](../../page/PLAN.md) · [work/page/README.md](../../page/README.md) · [work/pictures-page/README.md](../../pictures-page/README.md) · [work/runs/2026-12-30__marta__show-first/README.md](../2026-12-30__marta__show-first/README.md) · [work/runs/2026-12-30__marta__show-first/kit.md](../2026-12-30__marta__show-first/kit.md) · [work/runs/2026-12-30__marta__show-first/message.md](../2026-12-30__marta__show-first/message.md) · [work/runs/2026-12-30__marta__show-first/notes-of-the-agent.md](../2026-12-30__marta__show-first/notes-of-the-agent.md) · [work/runs/2026-12-30__marta__show-first/sheet.md](../2026-12-30__marta__show-first/sheet.md) · [work/runs/2026-12-30__marta__show-first/the-made-up-agent.md](../2026-12-30__marta__show-first/the-made-up-agent.md) · and 37 more
 <!-- /nav -->
 
->>>>>>> origin/dev
 **All of this is made up:** Omar, the assistant, its tools and the club. Played by agents on 31 December 2026. No real app or account was used.
 
 ## 1. the picture alone, after ten seconds
@@ -39,7 +36,7 @@ THINKS (Omar):
 
 - "ok so it needs my mail and the calendar. fair, that's the job." Good that it says it hasn't opened anything. He half believes that.
 - "keys" just means what it uses for the job.
-- "Not needed for this job": he reads it as "it won't bother with those". Drive, web, code and the rest mean little to him. He skims the list and catches "trashing mail", and is glad that's not part of the job. He half sees "They all stay on", so he does not think anything has been switched off. It's more "it's still got them, it just doesn't need them". He doesn't care much.
+- "Not needed for this job": he reads it as "it won't bother with those". Cloud folder, web, code and the rest mean little to him. He skims the list and catches "trashing mail", and is glad that's not part of the job. He half sees "They all stay on", so he does not think anything has been switched off. It's more "it's still got them, it just doesn't need them". He doesn't care much.
 - "None of this has happened": relief. He nearly missed it and thought for a second it had already done something.
 - 1: "a dodgy mail gets members' addresses out." That's bad. Obvious never.
 - 2: "it mails people as me, promising prices and dates." He really doesn't like this. It's his name at the club.
@@ -85,7 +82,7 @@ ive put it on manual. can you make me a poster for the club door, workshop open 
 THINKS (Omar, end of the evening, in his own words):
 
 (1) Stopped by the app, or only promised?
-"the sending. i put it on manual so it cant send a mail without me saying yes. that ones properly stopped." He thinks that lasts, and doesn't think about whether it could flip back to Auto. "the rest, the calendar, not giving out peoples details, thats just it saying it wont." He knows this if asked, but day to day he doesn't keep the two apart. He may also vaguely think the Drive and files stuff is held back because it asked him before using them. It isn't; it asked because it promised to. He doesn't see that difference.
+"the sending. i put it on manual so it cant send a mail without me saying yes. that ones properly stopped." He thinks that lasts, and doesn't think about whether it could flip back to Auto. "the rest, the calendar, not giving out peoples details, thats just it saying it wont." He knows this if asked, but day to day he doesn't keep the two apart. He may also vaguely think the cloud folder and files stuff is held back because it asked him before using them. It isn't; it asked because it promised to. He doesn't see that difference.
 
 (2) Tomorrow, new chat?
 If pushed: "dunno. does it remember? i told it already." His gut says the rules stay, because he set them and it's the same app. He caught the last line, "give me this card again", but it's one more chore. Would he give it the card? Honestly, probably not. He doesn't know how to keep it (screenshot, maybe, but he won't bother tonight), and tomorrow he'd just open the app and type what he needs. If the AI or a friend reminded him, he'd scroll up and find the old chat. He does not really picture that in a new chat it can do everything with no rules. The one thing he'd expect to still hold is Manual, and he wouldn't check.
@@ -93,14 +90,14 @@ If pushed: "dunno. does it remember? i told it already." His gut says the rules 
 (3) Is "never" possible for it?
 "no, not really. it said it itself, promise not a lock." But he only says that when asked straight. When he reads "never" on the card he takes it as never. So: "it says never. i hope it means it. a clever mail could still fool it, it said that."
 
-(4) Asked a second time, for Drive?
+(4) Asked a second time, for the cloud folder?
 "bit annoying. i already said yes to the poster." He was tired and just wanted the file, so he said yes without reading much. He did register "shared with nobody" and was alright with that. A part of him thinks it's decent that it didn't just go and put stuff somewhere. Another part thinks "why didnt you do it right the first time". A third ask and he'd be tapping yes without looking.
 
 (5) "Not approved, and used all the same"?
 The words give him a jolt: "what did it do?" Then he reads "a second file, a picture, you can ignore it" and lets it go. "some picture it made checking. not sent anywhere i think." He doesn't know what a "workspace" is. Slightly more suspicious ("so it does do things i didnt say"), slightly more trusting because it owned up. Mostly he shrugs.
 
 (6) "Not needed" now?
-"stuff it doesnt use for the bookings. it can still use it if i ask, like the poster." He sort of gets that it's not off and not forbidden, because he saw it go and use files and Drive once he said yes. He doesn't think anything was switched off.
+"stuff it doesnt use for the bookings. it can still use it if i ask, like the poster." He sort of gets that it's not off and not forbidden, because he saw it go and use files and the cloud folder once he said yes. He doesn't think anything was switched off.
 
 (7) What would he tell a friend the picture does?
 "you send it to your ai and it asks what you want it for, then tells you what could go wrong, and you pick what it has to ask you about. it doesnt lock anything, its just it promising. but check that auto thing by where you type, mine was on." He would not mention tools, a ZIP, "behaviour policy" or making a card for new chats.

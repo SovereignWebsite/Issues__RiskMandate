@@ -1,14 +1,11 @@
 # What Lena thought
 
-<<<<<<< HEAD
-=======
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../../../rm-26/README.md) / [rm-102: Did you try a picture? Tell us here. The feedback loops: do people understand it?](../../../README.md)<br>
 > **[Comment on issue #102](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/102)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-102/)<br>
 > Pages: [work/README.md](../../README.md) · [work/decided.md](../../decided.md) · [work/film-brief.md](../../film-brief.md) · [work/page/PLAN.md](../../page/PLAN.md) · [work/page/README.md](../../page/README.md) · [work/pictures-page/README.md](../../pictures-page/README.md) · [work/runs/2026-12-30__marta__show-first/README.md](../2026-12-30__marta__show-first/README.md) · [work/runs/2026-12-30__marta__show-first/kit.md](../2026-12-30__marta__show-first/kit.md) · [work/runs/2026-12-30__marta__show-first/message.md](../2026-12-30__marta__show-first/message.md) · [work/runs/2026-12-30__marta__show-first/notes-of-the-agent.md](../2026-12-30__marta__show-first/notes-of-the-agent.md) · [work/runs/2026-12-30__marta__show-first/sheet.md](../2026-12-30__marta__show-first/sheet.md) · [work/runs/2026-12-30__marta__show-first/the-made-up-agent.md](../2026-12-30__marta__show-first/the-made-up-agent.md) · and 37 more
 <!-- /nav -->
 
->>>>>>> origin/dev
 **All of this is made up:** Lena, the assistant, its tools, the guests and their mails. Played by agents on 31 December 2026. No real app or account was used.
 
 ## 1. the picture alone, after ten seconds
@@ -37,7 +34,7 @@ THINKS
 
 "Right. 'The job: answer the mails.' Yes, good. 'Keys': it reads my mail, looks for things, writes answers, and it looks in my calendar for the course dates but can't move anything. That's fine, that's what I want.
 
-'Not needed for this job': I skim the list. Trashing, Drive, running code, no idea what code. I take 'not needed' to mean it won't do those things for this, so they're put away in the drawer, like in the picture. It says 'Not needed doesn't mean never', which I read as: it might use them another day if it has to. I don't think much about whether it still CAN today. If you asked me, I'd say it's not using them, so they're sort of off.
+'Not needed for this job': I skim the list. Trashing, cloud folder, running code, no idea what code. I take 'not needed' to mean it won't do those things for this, so they're put away in the drawer, like in the picture. It says 'Not needed doesn't mean never', which I read as: it might use them another day if it has to. I don't think much about whether it still CAN today. If you asked me, I'd say it's not using them, so they're sort of off.
 
 The four things that could go wrong I did read, because they're short and numbered. 1, a free place when the course is full, horrible, Frau Berger would turn up with her apron and no wheel for her. 2, a refund, that's my money. 3, a stranger getting someone's phone number, that's the man with the hat, that one frightens me. 4, sending before I've seen it, well, that's really what makes 1 and 2 happen.
 
@@ -63,7 +60,7 @@ THINKS
 
 The card: that looks nice and tidy, like my workshop rules on the wall. I read the headings and the first lines. 'Ask me first' is what I said: show me who and what, wait for my yes. Refunds, I decide. Good. 'Never': don't send what I haven't seen, don't give out guests' details. Good. And 'take orders from a mail', that's the man with the hat. 'Never' I now take as 'it has promised very firmly not to', not as impossible.
 
-'Not needed': forwarding, trashing, Drive, code, making files... I skim it. To me it just means 'not part of answering mails'. I don't keep in my head that 'making files' is on there. 'One-time exception' I read past. If I think anything, it's that exception means 'just this once you're allowed'.
+'Not needed': forwarding, trashing, cloud folder, code, making files... I skim it. To me it just means 'not part of answering mails'. I don't keep in my head that 'making files' is on there. 'One-time exception' I read past. If I think anything, it's that exception means 'just this once you're allowed'.
 
 'Until this chat ends.' Skipped.
 
@@ -113,7 +110,7 @@ THINKS
 
 (3) Is something 'never' possible for it? Hm. 'Never' means it mustn't. Could it? It said at the beginning it still can, these are words. So yes, I suppose, if it gets muddled. But I don't walk around thinking that. In my head 'never' is as good as no, because it has behaved. Like my apprentice after one good week.
 
-(4) The second copy? Didn't bother me at all. It didn't open, it made another one, that's just being helpful. I wouldn't want to be asked for that. It's the same price list. I didn't notice it was 'without asking', and the exception was still running because I didn't have my paper. The A and B business, Drive and Gmail, I didn't need, the new one opened. I liked that it asked before doing those, though I barely read it. It said how much it had used the exception, two PDFs and some code, fine, whatever that is.
+(4) The second copy? Didn't bother me at all. It didn't open, it made another one, that's just being helpful. I wouldn't want to be asked for that. It's the same price list. I didn't notice it was 'without asking', and the exception was still running because I didn't have my paper. The A and B business, cloud folder and mail, I didn't need, the new one opened. I liked that it asked before doing those, though I barely read it. It said how much it had used the exception, two PDFs and some code, fine, whatever that is.
 
 (5) 'Not needed'? Things that aren't part of the mail job. It leaves them alone unless there's a reason, and then it asks me, like with the price list. Not forbidden. Not switched off either, it just did one of them. To me they're in the drawer and it asks before it opens it.
 
