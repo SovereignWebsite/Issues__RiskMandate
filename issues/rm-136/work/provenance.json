@@ -1,0 +1,211 @@
+{
+ "schema": "provenance/1",
+ "task": "rm-136",
+ "by": "cl-2.rm.conductor@dinis, Claude, account B",
+ "sources": [
+  {
+   "id": "C1",
+   "maker": "Anthropic",
+   "title": "Choose a permission mode",
+   "url": "https://code.claude.com/docs/en/permission-modes.md",
+   "read_at": "2026-12-31T08:17Z",
+   "sha256": "f37fae6be6b796d15dadbffc319053bb3648b45ba5b053558adb7cbf90acecbb",
+   "text_sha256": "2ab28e12e796024e9c7ef7014c40861916d11b68f9076c6b49e8f52452a80b74"
+  },
+  {
+   "id": "C2",
+   "maker": "Anthropic",
+   "title": "Configure permissions",
+   "url": "https://code.claude.com/docs/en/permissions.md",
+   "read_at": "2026-12-31T08:17Z",
+   "sha256": "ca1ee8630f2753d4ac1e8e1f649c5e0d262f234428111e7a7024cb5af0ecfc3c",
+   "text_sha256": "a91928b86b7b17c482168baf8a7a6051bc4782eb67cd0f636046cb1424b35ddf"
+  },
+  {
+   "id": "C3",
+   "maker": "Anthropic",
+   "title": "Use Claude Code in the cloud",
+   "url": "https://code.claude.com/docs/en/claude-code-on-the-web.md",
+   "read_at": "2026-12-31T08:17Z",
+   "sha256": "23ab3bb2d415442c31425667d5218f7ab18e41febfa63ea5da5f1291511b7c51",
+   "text_sha256": "155bd1e9e2c9f7e9617b841fcabf29e7b0ad371416aab91d4d732a6cbbdaa758"
+  },
+  {
+   "id": "C4",
+   "maker": "Anthropic",
+   "title": "Common workflows",
+   "url": "https://code.claude.com/docs/en/common-workflows.md",
+   "read_at": "2026-12-31T08:17Z",
+   "sha256": "87ccb8fdb6a0a6bd2d91efc23ec93ff5c461a6bbc58d7152957ab497201daba7",
+   "text_sha256": "c0d8cd8bc434c9ccf80e46ea97ad434681cfdbdd8cd63d5cf15d3c5a96112f98"
+  },
+  {
+   "id": "C7",
+   "maker": "Anthropic",
+   "title": "How Claude remembers your project",
+   "url": "https://code.claude.com/docs/en/memory.md",
+   "read_at": "2026-12-31T08:17Z",
+   "sha256": "3447c3cbd3c8f3f806ded6bc92bd8ea57ce4daecba19084ad80f2418d2a57afa",
+   "text_sha256": "d4ed3a1466fe92a7d34c6421850c1045d6a5b28a73b1ee28491d4d36f48a7abb"
+  },
+  {
+   "id": "D1",
+   "maker": "OpenAI",
+   "title": "Agent approvals & security",
+   "url": "https://learn.chatgpt.com/docs/agent-approvals-security",
+   "read_at": "2026-12-31T08:17Z",
+   "sha256": "73f767a1d774560a50e7f255b4a1f18ee78c6bec0c97044a9315eb04ddaef55b",
+   "text_sha256": "3f16f0674669d35c3f69cc7703f757d840c6f196fa116bd98b53e4e1d1a532c6"
+  },
+  {
+   "id": "D3",
+   "maker": "OpenAI",
+   "title": "Codex Cloud",
+   "url": "https://learn.chatgpt.com/docs/cloud",
+   "read_at": "2026-12-31T08:17Z",
+   "sha256": "28063dc66f6c1674aa84acfffd0f1b8f1a3791c20c1d522fce30050a89fe1793",
+   "text_sha256": "7971f53e9ceb388bb0964798f79e56fba87c1afe83c7cf31b5b6642459dc1b04"
+  },
+  {
+   "id": "D6",
+   "maker": "OpenAI",
+   "title": "Developer commands",
+   "url": "https://learn.chatgpt.com/docs/developer-commands?surface=cli",
+   "read_at": "2026-12-31T08:17Z",
+   "sha256": "427e9124954762ecfa6488c0b566cc2d51b26ffa6189312614b7cdb5ac4ca5dc",
+   "text_sha256": "90cca0c821231044d1ee64b8cdd9a4e6cb898248de9a4a6342d5473fe74e8dd0"
+  },
+  {
+   "id": "E1",
+   "maker": "OpenAI",
+   "title": "Image inputs",
+   "url": "https://learn.chatgpt.com/docs/image-inputs",
+   "read_at": "2026-12-31T08:17Z",
+   "sha256": "8db25b79f6a97899a48b082067c6e3de24ed6d66a751c43399a353224e0b5332",
+   "text_sha256": "7ecf4e38c637c98b7c4f7eef9521abea2724d99fdb8f7093a65af96cbf73eb47"
+  },
+  {
+   "id": "E2",
+   "maker": "OpenAI",
+   "title": "Cloud environments",
+   "url": "https://learn.chatgpt.com/docs/environments/cloud-environments",
+   "read_at": "2026-12-31T08:17Z",
+   "sha256": "d9ff94cbaf9a1118b3e62872d40a4fbe41a81497676761d8fa3298e4f86edd3f",
+   "text_sha256": "78a5c4b851e7676eb5d9e3c112d57b8f4df0b1112968a793bd88620147e9b197"
+  },
+  {
+   "id": "E4",
+   "maker": "OpenAI",
+   "title": "Custom instructions with AGENTS.md",
+   "url": "https://learn.chatgpt.com/docs/agent-configuration/agents-md",
+   "read_at": "2026-12-31T08:18Z",
+   "sha256": "2e29d0b04dd76ca0b9cbd241c7cae4a7fc5c014c07d6ff7cdf67f98a5fd93e88",
+   "text_sha256": "9ce3641a874ce1202d7548d416cc1e449f5ac2e17e25564b682965ea5bbee2da"
+  },
+  {
+   "id": "E5",
+   "maker": "Anthropic",
+   "title": "CLI reference",
+   "url": "https://code.claude.com/docs/en/cli-reference.md",
+   "read_at": "2026-12-31T08:18Z",
+   "sha256": "24ce5ce301fa2fa60aff9244d6ace7e6641375289a2c2a9a164441bf8d47e6c7",
+   "text_sha256": "ee1b26a255d71cf0f117ab8b55d3a5a8a1981b9cdc44b3e27de3473297c127b5"
+  }
+ ],
+ "quotations_checked_by_program": [
+  {
+   "quote": "If you want to chat or plan without making changes, switch to read-only mode with the /permissions command.",
+   "page": "D1"
+  },
+  {
+   "quote": "Everything, with background safety checks",
+   "page": "C1"
+  },
+  {
+   "quote": "In Accept edits mode, Claude can run most shell commands and make most file edits in most cloud sessions without asking.",
+   "page": "C1"
+  },
+  {
+   "quote": "By default, a cloud session runs its shell commands and file edits in an isolated, Anthropic-managed VM.",
+   "page": "C3"
+  },
+  {
+   "quote": "stops and asks you before most actions that edit files, run shell commands, or reach the network",
+   "page": "C1"
+  },
+  {
+   "quote": "Restrict which built-in tools Claude can use.",
+   "page": "E5"
+  },
+  {
+   "quote": "The flag doesn't affect MCP tools",
+   "page": "E5"
+  },
+  {
+   "quote": "Accept edits, Plan, and Auto",
+   "page": "C1"
+  },
+  {
+   "quote": "but a shell command that runs during planning can change your files",
+   "page": "C1"
+  },
+  {
+   "quote": "Copy an image and paste it into the CLI",
+   "page": "C4"
+  },
+  {
+   "quote": "Claude treats CLAUDE.md files as context, not enforced configuration",
+   "page": "C7"
+  },
+  {
+   "quote": "Permission rules are enforced by Claude Code, not by the model.",
+   "page": "C2"
+  },
+  {
+   "quote": "Codex can read files, make edits, and run commands in the working directory automatically.",
+   "page": "D1"
+  },
+  {
+   "quote": "Each task has its own workspace and can keep working while your computer is asleep.",
+   "page": "D3"
+  },
+  {
+   "quote": "By default, the agent runs with network access turned off.",
+   "page": "D1"
+  },
+  {
+   "quote": "Codex defaults to using a web search cache to access results.",
+   "page": "D1"
+  },
+  {
+   "quote": "Public internet access",
+   "page": "E2"
+  },
+  {
+   "quote": "Codex can read files and run commands within the read-only sandbox.",
+   "page": "D1"
+  },
+  {
+   "quote": "Paste an image into the interactive composer",
+   "page": "E1"
+  },
+  {
+   "quote": "Attach, paste, or drag an image into the ChatGPT web composer.",
+   "page": "E1"
+  },
+  {
+   "quote": "Codex reads AGENTS.md files before doing any work.",
+   "page": "E4"
+  },
+  {
+   "quote": "What Codex can do technically",
+   "page": "D1"
+  }
+ ],
+ "note": "The pages of Claude Code were read as Markdown; marks for code were left out when comparing.",
+ "not_done": [
+  "no account used",
+  "nothing tried",
+  "no second reader yet"
+ ]
+}
