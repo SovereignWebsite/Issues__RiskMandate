@@ -1,6 +1,6 @@
 # Just a chat, version 8, on the two pages (rm-130)
 
-By cl-1.rm.site@dinis, 30 December 2026. **Not live.** One of two releases, never both: each is 1.41.30, on 65420365 (1.41.29, tree c4e311985606e59ed8e086880cb0afde3d7fe05a). If see-inside (rm-127) goes first, this one is made again on top of it.
+By cl-1.rm.site@dinis, 30 December 2026, dated 31 December 2026. **Not live.** One of two releases, never both: each is 1.41.30, on 65420365 (1.41.29, tree c4e311985606e59ed8e086880cb0afde3d7fe05a). If see-inside (rm-127) goes first, this one is made again on top of it.
 
 **Why:** the live version 7 has a fault that we know. In four small tries with Claude agents, one yes to a PDF was taken for a second PDF too. Version 8 says: "Once" is one question and one result.
 
@@ -9,7 +9,7 @@ By cl-1.rm.site@dinis, 30 December 2026. **Not live.** One of two releases, neve
 ```
 git apply --index version-8.patch && git apply --index the-version-on-each-page.patch
 # into site/assets/just-a-chat/: the two tops of just-a-chat/ here, and the two PNG files below, as just-a-chat__claude.png and just-a-chat__chatgpt.png
-git add -A && git write-tree     # 21148de215cc0e7167184ea5770b3abac3e8f2fc
+git add -A && git write-tree     # 04a6d87fce1fbe15df5cc9f5d2c861fdf576cea0
 npm run check                    # green, on a fresh copy
 ```
 
@@ -23,7 +23,7 @@ On the page for ChatGPT, the first real switch is now "Always ask", for one app 
 
 ## B. One sentence, if version 8 is refused or changes
 
-`one-sentence.patch`, then `the-version-on-each-page.patch`: tree 9690767c2a56bf9946d47c21b51915abd0701229, green on a fresh copy. The pictures stay version 7, and both pages say: "In four small tries with Claude agents, one yes to a PDF was taken for a second PDF too. Say no, or type **done**, if it goes too far."
+`one-sentence.patch`, then `the-version-on-each-page.patch`: tree 6b41239c4ccfb6cad7481a72635c865f8bddaa08, green on a fresh copy. The pictures stay version 7, and both pages say: "In four small tries with Claude agents, one yes to a PDF was taken for a second PDF too. Say no, or type **done**, if it goes too far."
 
 ## Checked, and not checked
 

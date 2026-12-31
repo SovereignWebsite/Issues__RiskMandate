@@ -175,14 +175,14 @@ index 43078d37..ca5b1b91 100644
  
  ## Core concepts
 diff --git a/site/versions.md b/site/versions.md
-index ae390b48..f5f63fce 100644
+index ae390b48..bdb828d4 100644
 --- a/site/versions.md
 +++ b/site/versions.md
 @@ -9,6 +9,8 @@ they describe are not in this repository.
  
  Rendered at https://riskmandate.ai/versions.html · index at https://riskmandate.ai/versions/index.json
  
-+- **v1.41.30** · 2026-12-30 — Just a chat: one yes was taken for two
++- **v1.41.30** · 2026-12-31 — Just a chat: one yes was taken for two
 +  Notes: https://riskmandate.ai/versions/1.41.30.md · Source: `git:v1.41.30`
  - **v1.41.29** · 2026-12-30 — A page for Claude and one for ChatGPT: just a chat
    Notes: https://riskmandate.ai/versions/1.41.29.md · Source: `git:v1.41.29`
@@ -197,7 +197,7 @@ index 00000000..54e79407
 +
 +The pages [for Claude](claude.html) and [for ChatGPT](chatgpt.html) say what we saw: in four small tries with Claude agents, one yes to a PDF was taken for a second PDF too. The picture is the same as before, version 7.
 diff --git a/site/versions/index.json b/site/versions/index.json
-index 20efb920..0dc54191 100644
+index 20efb920..145dad2d 100644
 --- a/site/versions/index.json
 +++ b/site/versions/index.json
 @@ -1,7 +1,14 @@
@@ -208,7 +208,7 @@ index 20efb920..0dc54191 100644
    "releases": [
 +    {
 +      "version": "1.41.30",
-+      "date": "2026-12-30",
++      "date": "2026-12-31",
 +      "title": "Just a chat: one yes was taken for two",
 +      "file": "1.41.30.md",
 +      "source": "git:v1.41.30"
