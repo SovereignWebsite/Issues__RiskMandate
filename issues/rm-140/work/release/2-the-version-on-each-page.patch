@@ -1,0 +1,1755 @@
+diff --git a/site/acceptable.html b/site/acceptable.html
+index 400d6c7d..f037b5b4 100644
+--- a/site/acceptable.html
++++ b/site/acceptable.html
+@@ -278,7 +278,7 @@ a.ds{display:block;text-decoration:none;color:inherit}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/acceptance.html b/site/acceptance.html
+index 08e35c61..619e1064 100644
+--- a/site/acceptance.html
++++ b/site/acceptance.html
+@@ -327,7 +327,7 @@ a.ds{display:block;text-decoration:none;color:inherit}
+   <div class="wrap">
+     <a class="brand" href="#top"><span class="rm">RM</span> Risk Mandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/after-payment.html b/site/after-payment.html
+index 808a532d..1053cbb9 100644
+--- a/site/after-payment.html
++++ b/site/after-payment.html
+@@ -193,7 +193,7 @@ table.t td.n{font-family:var(--mono);font-size:12px;color:var(--faint);white-spa
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/agents.html b/site/agents.html
+index 8bbfda96..9c3a4266 100644
+--- a/site/agents.html
++++ b/site/agents.html
+@@ -198,7 +198,7 @@ a.ds{display:block;text-decoration:none;color:inherit}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/agents/index.html b/site/agents/index.html
+index 3dd52ede..07ce0639 100644
+--- a/site/agents/index.html
++++ b/site/agents/index.html
+@@ -298,7 +298,7 @@ table.ag code,.ag-sec code{font-family:var(--mono);font-size:12px;background:var
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/archive/home-2026-11-16.html b/site/archive/home-2026-11-16.html
+index 16220ff0..4536b903 100644
+--- a/site/archive/home-2026-11-16.html
++++ b/site/archive/home-2026-11-16.html
+@@ -1430,7 +1430,7 @@ rm-menu{display:contents}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/archive/index.html b/site/archive/index.html
+index 590a716e..a4c0a078 100644
+--- a/site/archive/index.html
++++ b/site/archive/index.html
+@@ -177,7 +177,7 @@ rm-menu{display:contents}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-    <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++    <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/article-abp-for-chatgpt-dots.html b/site/article-abp-for-chatgpt-dots.html
+index ac0d03df..16ee309e 100644
+--- a/site/article-abp-for-chatgpt-dots.html
++++ b/site/article-abp-for-chatgpt-dots.html
+@@ -265,7 +265,7 @@ table.t td em{color:var(--text);font-style:italic}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/article-approval-prompts.html b/site/article-approval-prompts.html
+index 1db64f13..1089153c 100644
+--- a/site/article-approval-prompts.html
++++ b/site/article-approval-prompts.html
+@@ -236,7 +236,7 @@ table.t td b{color:var(--text)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/article-calendar-edits-cannot-be-undone.html b/site/article-calendar-edits-cannot-be-undone.html
+index ce19ee12..5f67db82 100644
+--- a/site/article-calendar-edits-cannot-be-undone.html
++++ b/site/article-calendar-edits-cannot-be-undone.html
+@@ -194,7 +194,7 @@ rm-menu{display:contents}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/article-pilots-do-not-stay-in-production.html b/site/article-pilots-do-not-stay-in-production.html
+index 9451b62c..07e3d243 100644
+--- a/site/article-pilots-do-not-stay-in-production.html
++++ b/site/article-pilots-do-not-stay-in-production.html
+@@ -201,7 +201,7 @@ rm-menu{display:contents}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/article-risk-propagation-visualiser.html b/site/article-risk-propagation-visualiser.html
+index ee76e8f2..4713d2f9 100644
+--- a/site/article-risk-propagation-visualiser.html
++++ b/site/article-risk-propagation-visualiser.html
+@@ -211,7 +211,7 @@ rm-menu{display:contents}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/article-union-of-every-session.html b/site/article-union-of-every-session.html
+index c904ff44..4e4732a5 100644
+--- a/site/article-union-of-every-session.html
++++ b/site/article-union-of-every-session.html
+@@ -264,7 +264,7 @@ table.t td b{color:var(--text)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/article-what-is-an-abp.html b/site/article-what-is-an-abp.html
+index 9fef5ddb..bacdeb7e 100644
+--- a/site/article-what-is-an-abp.html
++++ b/site/article-what-is-an-abp.html
+@@ -244,7 +244,7 @@ table.t td b{color:var(--text)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/article-who-owns-what-in-ai.html b/site/article-who-owns-what-in-ai.html
+index a01614ee..a810032f 100644
+--- a/site/article-who-owns-what-in-ai.html
++++ b/site/article-who-owns-what-in-ai.html
+@@ -403,7 +403,7 @@ rm-menu{display:contents}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/brand.html b/site/brand.html
+index 84ba19c1..9984d8dd 100644
+--- a/site/brand.html
++++ b/site/brand.html
+@@ -500,7 +500,7 @@ a.ds{display:block;text-decoration:none;color:inherit}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/briefs.html b/site/briefs.html
+index 398619ae..81b26849 100644
+--- a/site/briefs.html
++++ b/site/briefs.html
+@@ -266,7 +266,7 @@ table.t code{font-family:var(--mono);font-size:11.5px;background:var(--bg2);padd
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/business-case-agentgateway.html b/site/business-case-agentgateway.html
+index affc853e..13349aa1 100644
+--- a/site/business-case-agentgateway.html
++++ b/site/business-case-agentgateway.html
+@@ -413,7 +413,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/business-case-auth0-for-ai-agents.html b/site/business-case-auth0-for-ai-agents.html
+index 06af1625..a360de45 100644
+--- a/site/business-case-auth0-for-ai-agents.html
++++ b/site/business-case-auth0-for-ai-agents.html
+@@ -412,7 +412,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/business-case-cedar.html b/site/business-case-cedar.html
+index 4da1ae73..7251483f 100644
+--- a/site/business-case-cedar.html
++++ b/site/business-case-cedar.html
+@@ -413,7 +413,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/business-case-cilium.html b/site/business-case-cilium.html
+index 51198e5d..afc236e9 100644
+--- a/site/business-case-cilium.html
++++ b/site/business-case-cilium.html
+@@ -413,7 +413,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/business-case-cloudgeni.html b/site/business-case-cloudgeni.html
+index 0cea4d0c..fde15c8d 100644
+--- a/site/business-case-cloudgeni.html
++++ b/site/business-case-cloudgeni.html
+@@ -413,7 +413,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/business-case-falco.html b/site/business-case-falco.html
+index 0ede6ab9..fec87b46 100644
+--- a/site/business-case-falco.html
++++ b/site/business-case-falco.html
+@@ -413,7 +413,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/business-case-gvisor.html b/site/business-case-gvisor.html
+index 9aa848e9..ed9b752d 100644
+--- a/site/business-case-gvisor.html
++++ b/site/business-case-gvisor.html
+@@ -413,7 +413,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/business-case-keycloak.html b/site/business-case-keycloak.html
+index 25a8bf02..5de7a9ea 100644
+--- a/site/business-case-keycloak.html
++++ b/site/business-case-keycloak.html
+@@ -413,7 +413,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/business-case-langfuse.html b/site/business-case-langfuse.html
+index 172cd016..00073167 100644
+--- a/site/business-case-langfuse.html
++++ b/site/business-case-langfuse.html
+@@ -413,7 +413,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/business-case-langgraph-hitl.html b/site/business-case-langgraph-hitl.html
+index 57576db0..510a87e3 100644
+--- a/site/business-case-langgraph-hitl.html
++++ b/site/business-case-langgraph-hitl.html
+@@ -413,7 +413,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/business-case-litellm.html b/site/business-case-litellm.html
+index 95b77883..fc3bd5a4 100644
+--- a/site/business-case-litellm.html
++++ b/site/business-case-litellm.html
+@@ -413,7 +413,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/business-case-open-policy-agent.html b/site/business-case-open-policy-agent.html
+index f6032d7a..f7b93ae1 100644
+--- a/site/business-case-open-policy-agent.html
++++ b/site/business-case-open-policy-agent.html
+@@ -413,7 +413,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/business-case-openbao.html b/site/business-case-openbao.html
+index 8b22674a..1693ec83 100644
+--- a/site/business-case-openbao.html
++++ b/site/business-case-openbao.html
+@@ -413,7 +413,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/business-case-openfga.html b/site/business-case-openfga.html
+index 05226214..8541e7a2 100644
+--- a/site/business-case-openfga.html
++++ b/site/business-case-openfga.html
+@@ -413,7 +413,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/business-case-owasp-coraza.html b/site/business-case-owasp-coraza.html
+index c619d9ab..a7dd3d4f 100644
+--- a/site/business-case-owasp-coraza.html
++++ b/site/business-case-owasp-coraza.html
+@@ -413,7 +413,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/business-case-owasp-threat-dragon.html b/site/business-case-owasp-threat-dragon.html
+index 8704f55a..6cbbda1a 100644
+--- a/site/business-case-owasp-threat-dragon.html
++++ b/site/business-case-owasp-threat-dragon.html
+@@ -413,7 +413,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/business-case-postgresql-pitr.html b/site/business-case-postgresql-pitr.html
+index bdcad1c1..a1a69f01 100644
+--- a/site/business-case-postgresql-pitr.html
++++ b/site/business-case-postgresql-pitr.html
+@@ -413,7 +413,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/business-case-riskmandate-abp.html b/site/business-case-riskmandate-abp.html
+index ea96358d..98029945 100644
+--- a/site/business-case-riskmandate-abp.html
++++ b/site/business-case-riskmandate-abp.html
+@@ -413,7 +413,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/business-case-squid.html b/site/business-case-squid.html
+index bbd36111..f9bf501c 100644
+--- a/site/business-case-squid.html
++++ b/site/business-case-squid.html
+@@ -413,7 +413,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/business-case-topgent.html b/site/business-case-topgent.html
+index f5a00d8c..1213eff9 100644
+--- a/site/business-case-topgent.html
++++ b/site/business-case-topgent.html
+@@ -413,7 +413,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/business-case-unleash.html b/site/business-case-unleash.html
+index 97796075..8118884f 100644
+--- a/site/business-case-unleash.html
++++ b/site/business-case-unleash.html
+@@ -413,7 +413,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/business-case-velero.html b/site/business-case-velero.html
+index 3e2eed72..98d5f727 100644
+--- a/site/business-case-velero.html
++++ b/site/business-case-velero.html
+@@ -413,7 +413,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/chatgpt.html b/site/chatgpt.html
+index ecb5e821..f3f5d4d6 100644
+--- a/site/chatgpt.html
++++ b/site/chatgpt.html
+@@ -292,7 +292,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/claude.html b/site/claude.html
+index a3cb72d0..01a7685d 100644
+--- a/site/claude.html
++++ b/site/claude.html
+@@ -292,7 +292,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/demo-agent-permission-games.html b/site/demo-agent-permission-games.html
+index cd99e92f..05ece8c9 100644
+--- a/site/demo-agent-permission-games.html
++++ b/site/demo-agent-permission-games.html
+@@ -270,7 +270,7 @@ a.ds{display:block;text-decoration:none;color:inherit}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/demo-agentic-browser-isolation.html b/site/demo-agentic-browser-isolation.html
+index d3023ca6..70bf84a8 100644
+--- a/site/demo-agentic-browser-isolation.html
++++ b/site/demo-agentic-browser-isolation.html
+@@ -270,7 +270,7 @@ a.ds{display:block;text-decoration:none;color:inherit}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/demo-file-security.html b/site/demo-file-security.html
+index 32b92da7..6699242d 100644
+--- a/site/demo-file-security.html
++++ b/site/demo-file-security.html
+@@ -270,7 +270,7 @@ a.ds{display:block;text-decoration:none;color:inherit}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/demo-licence-to-operate.html b/site/demo-licence-to-operate.html
+index e8de0fdb..19aa1b9d 100644
+--- a/site/demo-licence-to-operate.html
++++ b/site/demo-licence-to-operate.html
+@@ -270,7 +270,7 @@ a.ds{display:block;text-decoration:none;color:inherit}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/demo-risk-graph-explorer.html b/site/demo-risk-graph-explorer.html
+index e5bd126c..36de9ad7 100644
+--- a/site/demo-risk-graph-explorer.html
++++ b/site/demo-risk-graph-explorer.html
+@@ -270,7 +270,7 @@ a.ds{display:block;text-decoration:none;color:inherit}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/demo-risk-mandate-field.html b/site/demo-risk-mandate-field.html
+index 75e38385..8ca27a1c 100644
+--- a/site/demo-risk-mandate-field.html
++++ b/site/demo-risk-mandate-field.html
+@@ -270,7 +270,7 @@ a.ds{display:block;text-decoration:none;color:inherit}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/design-options.html b/site/design-options.html
+index a88d234c..bd99f2ca 100644
+--- a/site/design-options.html
++++ b/site/design-options.html
+@@ -489,7 +489,7 @@ a.ds{display:block;text-decoration:none;color:inherit}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/developers.html b/site/developers.html
+index 36a6808d..4573cdab 100644
+--- a/site/developers.html
++++ b/site/developers.html
+@@ -172,7 +172,7 @@ rm-menu{display:contents}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-    <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++    <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Get in touch</a>
+   </div>
+ </header>
+diff --git a/site/engagements.html b/site/engagements.html
+index 2f74564a..d0f269db 100644
+--- a/site/engagements.html
++++ b/site/engagements.html
+@@ -280,7 +280,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/for-corporate.html b/site/for-corporate.html
+index 834a3815..7e66eaca 100644
+--- a/site/for-corporate.html
++++ b/site/for-corporate.html
+@@ -189,7 +189,7 @@ a.ch:hover{border-color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/home-diff.html b/site/home-diff.html
+index 8bf090ab..05160abc 100644
+--- a/site/home-diff.html
++++ b/site/home-diff.html
+@@ -269,7 +269,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/home-next.html b/site/home-next.html
+index fc8ceb43..4be3fcb2 100644
+--- a/site/home-next.html
++++ b/site/home-next.html
+@@ -1401,7 +1401,7 @@ rm-menu{display:contents}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/index.html b/site/index.html
+index 0c36aedc..5f08792f 100644
+--- a/site/index.html
++++ b/site/index.html
+@@ -194,7 +194,7 @@ rm-menu{display:contents}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-    <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++    <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/interview-founder-marketing.html b/site/interview-founder-marketing.html
+index bab3414e..d7203e34 100644
+--- a/site/interview-founder-marketing.html
++++ b/site/interview-founder-marketing.html
+@@ -294,7 +294,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/lab-abp-flow.html b/site/lab-abp-flow.html
+index 05688b5f..42c68baf 100644
+--- a/site/lab-abp-flow.html
++++ b/site/lab-abp-flow.html
+@@ -394,7 +394,7 @@ blockquote.q cite a{color:var(--green);text-decoration:underline;text-underline-
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/lab-abp-requests.html b/site/lab-abp-requests.html
+index 6413e6a0..f53618e0 100644
+--- a/site/lab-abp-requests.html
++++ b/site/lab-abp-requests.html
+@@ -394,7 +394,7 @@ blockquote.q cite a{color:var(--green);text-decoration:underline;text-underline-
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/lab-commit-author.html b/site/lab-commit-author.html
+index d05b15e1..c4f31abe 100644
+--- a/site/lab-commit-author.html
++++ b/site/lab-commit-author.html
+@@ -502,7 +502,7 @@ blockquote.doc cite a{color:var(--green);text-decoration:underline;text-underlin
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/lab-connector-grants.html b/site/lab-connector-grants.html
+index e80ec164..4f054340 100644
+--- a/site/lab-connector-grants.html
++++ b/site/lab-connector-grants.html
+@@ -394,7 +394,7 @@ blockquote.q cite a{color:var(--green);text-decoration:underline;text-underline-
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/lab-network-reach.html b/site/lab-network-reach.html
+index 4c91f4e0..063fde37 100644
+--- a/site/lab-network-reach.html
++++ b/site/lab-network-reach.html
+@@ -530,7 +530,7 @@ table.p tr.covered td{background:var(--greenBg)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/lab-shape-collector.html b/site/lab-shape-collector.html
+index 7841fe27..5ad51734 100644
+--- a/site/lab-shape-collector.html
++++ b/site/lab-shape-collector.html
+@@ -478,7 +478,7 @@ blockquote.q cite a{color:var(--green);text-decoration:underline;text-underline-
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/lab-vault-delivered.html b/site/lab-vault-delivered.html
+index ad4e6096..116718a5 100644
+--- a/site/lab-vault-delivered.html
++++ b/site/lab-vault-delivered.html
+@@ -377,7 +377,7 @@ blockquote.q cite a{color:var(--green);text-decoration:underline;text-underline-
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/library.html b/site/library.html
+index a53d292e..ea2697f9 100644
+--- a/site/library.html
++++ b/site/library.html
+@@ -247,7 +247,7 @@ a.ds{display:block;text-decoration:none;color:inherit}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/linkedin.html b/site/linkedin.html
+index 594f50d8..35adb85c 100644
+--- a/site/linkedin.html
++++ b/site/linkedin.html
+@@ -270,7 +270,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/newsroom.html b/site/newsroom.html
+index f59a4a37..b11acf97 100644
+--- a/site/newsroom.html
++++ b/site/newsroom.html
+@@ -283,7 +283,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/open-security-summit.html b/site/open-security-summit.html
+index 526335fb..f7d3d71f 100644
+--- a/site/open-security-summit.html
++++ b/site/open-security-summit.html
+@@ -277,7 +277,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/owasp/application.html b/site/owasp/application.html
+index 9bef8121..df40ca64 100644
+--- a/site/owasp/application.html
++++ b/site/owasp/application.html
+@@ -331,7 +331,7 @@ a.ow-card:hover{border-color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/owasp/charter.html b/site/owasp/charter.html
+index b054b810..d7d17a57 100644
+--- a/site/owasp/charter.html
++++ b/site/owasp/charter.html
+@@ -331,7 +331,7 @@ a.ow-card:hover{border-color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/owasp/contributions.html b/site/owasp/contributions.html
+index a057738e..6562b64e 100644
+--- a/site/owasp/contributions.html
++++ b/site/owasp/contributions.html
+@@ -331,7 +331,7 @@ a.ow-card:hover{border-color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/owasp/ecosystem.html b/site/owasp/ecosystem.html
+index beba2afa..dd9a4f00 100644
+--- a/site/owasp/ecosystem.html
++++ b/site/owasp/ecosystem.html
+@@ -331,7 +331,7 @@ a.ow-card:hover{border-color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/owasp/index.html b/site/owasp/index.html
+index d16d3fff..b2cee83e 100644
+--- a/site/owasp/index.html
++++ b/site/owasp/index.html
+@@ -331,7 +331,7 @@ a.ow-card:hover{border-color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/owasp/lessons.html b/site/owasp/lessons.html
+index 8d0c31d7..7f4f9524 100644
+--- a/site/owasp/lessons.html
++++ b/site/owasp/lessons.html
+@@ -331,7 +331,7 @@ a.ow-card:hover{border-color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/owasp/riskmandate.html b/site/owasp/riskmandate.html
+index b5c29441..e69c529e 100644
+--- a/site/owasp/riskmandate.html
++++ b/site/owasp/riskmandate.html
+@@ -331,7 +331,7 @@ a.ow-card:hover{border-color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/owasp/tracker.html b/site/owasp/tracker.html
+index 83c6ba0f..5a517d60 100644
+--- a/site/owasp/tracker.html
++++ b/site/owasp/tracker.html
+@@ -331,7 +331,7 @@ a.ow-card:hover{border-color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/paid-t1.html b/site/paid-t1.html
+index 4b47766f..cba6ebb2 100644
+--- a/site/paid-t1.html
++++ b/site/paid-t1.html
+@@ -176,7 +176,7 @@ rm-menu{display:contents}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/paid-t2.html b/site/paid-t2.html
+index 4da1f980..8dc7dbba 100644
+--- a/site/paid-t2.html
++++ b/site/paid-t2.html
+@@ -159,7 +159,7 @@ rm-menu{display:contents}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/paid-t3.html b/site/paid-t3.html
+index 751a0468..7f22ba3e 100644
+--- a/site/paid-t3.html
++++ b/site/paid-t3.html
+@@ -159,7 +159,7 @@ rm-menu{display:contents}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/paid-t4.html b/site/paid-t4.html
+index 698c5e2a..24815556 100644
+--- a/site/paid-t4.html
++++ b/site/paid-t4.html
+@@ -159,7 +159,7 @@ rm-menu{display:contents}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/privacy.html b/site/privacy.html
+index fdf582c9..6738111f 100644
+--- a/site/privacy.html
++++ b/site/privacy.html
+@@ -167,7 +167,7 @@ rm-menu{display:contents}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/reviewer-ciso-xyz.html b/site/reviewer-ciso-xyz.html
+index 3339fc36..ad365744 100644
+--- a/site/reviewer-ciso-xyz.html
++++ b/site/reviewer-ciso-xyz.html
+@@ -296,7 +296,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/rules/act-in-your-cloud.html b/site/rules/act-in-your-cloud.html
+index 97f8195e..b3e73e92 100644
+--- a/site/rules/act-in-your-cloud.html
++++ b/site/rules/act-in-your-cloud.html
+@@ -315,7 +315,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/rules/change-files-outside.html b/site/rules/change-files-outside.html
+index e25c9ac6..b18649a8 100644
+--- a/site/rules/change-files-outside.html
++++ b/site/rules/change-files-outside.html
+@@ -315,7 +315,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/rules/change-its-own-permissions.html b/site/rules/change-its-own-permissions.html
+index 372fefcf..d7021325 100644
+--- a/site/rules/change-its-own-permissions.html
++++ b/site/rules/change-its-own-permissions.html
+@@ -315,7 +315,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/rules/commit-without-asking.html b/site/rules/commit-without-asking.html
+index 020d64bd..e88cc9f4 100644
+--- a/site/rules/commit-without-asking.html
++++ b/site/rules/commit-without-asking.html
+@@ -315,7 +315,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/rules/delete-files.html b/site/rules/delete-files.html
+index 4b05d606..c0cce9e5 100644
+--- a/site/rules/delete-files.html
++++ b/site/rules/delete-files.html
+@@ -315,7 +315,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/rules/delete-in-cloud-storage.html b/site/rules/delete-in-cloud-storage.html
+index 2704df46..ac4ea842 100644
+--- a/site/rules/delete-in-cloud-storage.html
++++ b/site/rules/delete-in-cloud-storage.html
+@@ -315,7 +315,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/rules/edit-shared-documents.html b/site/rules/edit-shared-documents.html
+index 1c260da9..d4786295 100644
+--- a/site/rules/edit-shared-documents.html
++++ b/site/rules/edit-shared-documents.html
+@@ -315,7 +315,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/rules/follow-instructions-in-ci.html b/site/rules/follow-instructions-in-ci.html
+index 22c6b32a..891b5ab1 100644
+--- a/site/rules/follow-instructions-in-ci.html
++++ b/site/rules/follow-instructions-in-ci.html
+@@ -315,7 +315,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/rules/index.html b/site/rules/index.html
+index 2d3cefc9..6affcd93 100644
+--- a/site/rules/index.html
++++ b/site/rules/index.html
+@@ -315,7 +315,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/rules/make-files-public.html b/site/rules/make-files-public.html
+index c79bbcfe..5a1b2368 100644
+--- a/site/rules/make-files-public.html
++++ b/site/rules/make-files-public.html
+@@ -315,7 +315,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/rules/method.html b/site/rules/method.html
+index 25fd48e9..25ff09ef 100644
+--- a/site/rules/method.html
++++ b/site/rules/method.html
+@@ -315,7 +315,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/rules/publish-under-your-name.html b/site/rules/publish-under-your-name.html
+index 2c1fd1ca..ff54dfa9 100644
+--- a/site/rules/publish-under-your-name.html
++++ b/site/rules/publish-under-your-name.html
+@@ -315,7 +315,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/rules/push-anywhere.html b/site/rules/push-anywhere.html
+index 4e5a10d7..efaa4934 100644
+--- a/site/rules/push-anywhere.html
++++ b/site/rules/push-anywhere.html
+@@ -315,7 +315,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/rules/read-all-your-mail.html b/site/rules/read-all-your-mail.html
+index 77ce695f..548b169d 100644
+--- a/site/rules/read-all-your-mail.html
++++ b/site/rules/read-all-your-mail.html
+@@ -315,7 +315,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/rules/read-other-sessions.html b/site/rules/read-other-sessions.html
+index 4f71eab3..f2d22f33 100644
+--- a/site/rules/read-other-sessions.html
++++ b/site/rules/read-other-sessions.html
+@@ -315,7 +315,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/rules/read-outside-the-project.html b/site/rules/read-outside-the-project.html
+index 48d10222..9431e515 100644
+--- a/site/rules/read-outside-the-project.html
++++ b/site/rules/read-outside-the-project.html
+@@ -315,7 +315,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/rules/run-anything.html b/site/rules/run-anything.html
+index 00e25ca6..e3774154 100644
+--- a/site/rules/run-anything.html
++++ b/site/rules/run-anything.html
+@@ -315,7 +315,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/rules/schedule-on-its-own.html b/site/rules/schedule-on-its-own.html
+index 1c7be7b9..fe23a1ce 100644
+--- a/site/rules/schedule-on-its-own.html
++++ b/site/rules/schedule-on-its-own.html
+@@ -315,7 +315,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/rules/send-as-you.html b/site/rules/send-as-you.html
+index 43b49f1b..273db983 100644
+--- a/site/rules/send-as-you.html
++++ b/site/rules/send-as-you.html
+@@ -315,7 +315,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/rules/send-data-anywhere.html b/site/rules/send-data-anywhere.html
+index c92220f1..22b913b0 100644
+--- a/site/rules/send-data-anywhere.html
++++ b/site/rules/send-data-anywhere.html
+@@ -315,7 +315,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/rules/sign-as-you.html b/site/rules/sign-as-you.html
+index 63a6fa37..2f41cd44 100644
+--- a/site/rules/sign-as-you.html
++++ b/site/rules/sign-as-you.html
+@@ -315,7 +315,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/rules/spend-money.html b/site/rules/spend-money.html
+index b490655c..9206cb3a 100644
+--- a/site/rules/spend-money.html
++++ b/site/rules/spend-money.html
+@@ -315,7 +315,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/rules/start-other-agents.html b/site/rules/start-other-agents.html
+index 5df40906..6bae0e1f 100644
+--- a/site/rules/start-other-agents.html
++++ b/site/rules/start-other-agents.html
+@@ -315,7 +315,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/rules/touch-your-secrets.html b/site/rules/touch-your-secrets.html
+index 7f41cc5b..57c91af2 100644
+--- a/site/rules/touch-your-secrets.html
++++ b/site/rules/touch-your-secrets.html
+@@ -315,7 +315,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/rules/use-your-connectors.html b/site/rules/use-your-connectors.html
+index 23ec7597..985601c1 100644
+--- a/site/rules/use-your-connectors.html
++++ b/site/rules/use-your-connectors.html
+@@ -315,7 +315,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/rules/your-browsing.html b/site/rules/your-browsing.html
+index 1496af89..015c4f02 100644
+--- a/site/rules/your-browsing.html
++++ b/site/rules/your-browsing.html
+@@ -315,7 +315,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/scenarios/index.html b/site/scenarios/index.html
+index a2ddd90d..5fdde69e 100644
+--- a/site/scenarios/index.html
++++ b/site/scenarios/index.html
+@@ -31,7 +31,7 @@
+       <a href="/library.html">Library</a>
+       <a href="/versions.html">Versions</a>
+     </nav>
+-    <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++    <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/see-inside.html b/site/see-inside.html
+index 28f16236..c63c82a1 100644
+--- a/site/see-inside.html
++++ b/site/see-inside.html
+@@ -277,7 +277,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/statics.html b/site/statics.html
+index 90032a6e..a297f986 100644
+--- a/site/statics.html
++++ b/site/statics.html
+@@ -225,7 +225,7 @@ a.ds{display:block;text-decoration:none;color:inherit}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/stories/an-approval-prompt.html b/site/stories/an-approval-prompt.html
+index 66ac9a60..ccaa9be9 100644
+--- a/site/stories/an-approval-prompt.html
++++ b/site/stories/an-approval-prompt.html
+@@ -331,7 +331,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/stories/an-edited-meeting-does-not-come-back.html b/site/stories/an-edited-meeting-does-not-come-back.html
+index be87693f..b0bcb5ab 100644
+--- a/site/stories/an-edited-meeting-does-not-come-back.html
++++ b/site/stories/an-edited-meeting-does-not-come-back.html
+@@ -331,7 +331,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/stories/just-a-draft.html b/site/stories/just-a-draft.html
+index b997c69a..1aef5c5c 100644
+--- a/site/stories/just-a-draft.html
++++ b/site/stories/just-a-draft.html
+@@ -331,7 +331,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/stories/just-a-little-research.html b/site/stories/just-a-little-research.html
+index c708c9e6..72d6bfd2 100644
+--- a/site/stories/just-a-little-research.html
++++ b/site/stories/just-a-little-research.html
+@@ -331,7 +331,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/stories/silence-goes-up.html b/site/stories/silence-goes-up.html
+index 7f4264cb..cb913085 100644
+--- a/site/stories/silence-goes-up.html
++++ b/site/stories/silence-goes-up.html
+@@ -331,7 +331,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/stories/the-pilot-worked.html b/site/stories/the-pilot-worked.html
+index 83425804..f9895298 100644
+--- a/site/stories/the-pilot-worked.html
++++ b/site/stories/the-pilot-worked.html
+@@ -331,7 +331,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/stories/the-short-answer.html b/site/stories/the-short-answer.html
+index 6451a029..b551707d 100644
+--- a/site/stories/the-short-answer.html
++++ b/site/stories/the-short-answer.html
+@@ -331,7 +331,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/stories/the-ultimate-insider.html b/site/stories/the-ultimate-insider.html
+index e90ef89b..b2066dc6 100644
+--- a/site/stories/the-ultimate-insider.html
++++ b/site/stories/the-ultimate-insider.html
+@@ -331,7 +331,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/stories/while-i-was-there.html b/site/stories/while-i-was-there.html
+index fd0741ae..9a8132ae 100644
+--- a/site/stories/while-i-was-there.html
++++ b/site/stories/while-i-was-there.html
+@@ -331,7 +331,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/summit-booth.html b/site/summit-booth.html
+index a10b857b..516637c9 100644
+--- a/site/summit-booth.html
++++ b/site/summit-booth.html
+@@ -264,7 +264,7 @@ table.up-t td.bad{color:var(--red);font-weight:700;white-space:nowrap}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <button class="demo" data-demo>Book a slot</button>
+   </div>
+ </header>
+diff --git a/site/summit.html b/site/summit.html
+index 7d8ec56d..e7a8d76c 100644
+--- a/site/summit.html
++++ b/site/summit.html
+@@ -214,7 +214,7 @@ table.say tr:last-child td{border-bottom:0}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <button class="demo" data-demo>Book a slot</button>
+   </div>
+ </header>
+diff --git a/site/synthetic-users.html b/site/synthetic-users.html
+index 20e85e27..59d22e8a 100644
+--- a/site/synthetic-users.html
++++ b/site/synthetic-users.html
+@@ -175,7 +175,7 @@ table.t td.k{color:var(--text);font-weight:600;white-space:nowrap}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/team/conductor.html b/site/team/conductor.html
+index dc86cb6a..00a6058b 100644
+--- a/site/team/conductor.html
++++ b/site/team/conductor.html
+@@ -329,7 +329,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/team/index.html b/site/team/index.html
+index e23b8301..203e0f5d 100644
+--- a/site/team/index.html
++++ b/site/team/index.html
+@@ -329,7 +329,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/team/publisher.html b/site/team/publisher.html
+index 018d5b36..9228e3b8 100644
+--- a/site/team/publisher.html
++++ b/site/team/publisher.html
+@@ -329,7 +329,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/team/studio.html b/site/team/studio.html
+index 2b13fcc4..019500cd 100644
+--- a/site/team/studio.html
++++ b/site/team/studio.html
+@@ -329,7 +329,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/versions.html b/site/versions.html
+index 8abd8857..09de3b02 100644
+--- a/site/versions.html
++++ b/site/versions.html
+@@ -177,7 +177,7 @@ rm-versions{display:block;margin:34px 0 96px}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/walkthrough.html b/site/walkthrough.html
+index b106f4b3..1714ccdd 100644
+--- a/site/walkthrough.html
++++ b/site/walkthrough.html
+@@ -277,7 +277,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/web-summit-2026/home-proposal.html b/site/web-summit-2026/home-proposal.html
+index 69152209..d1113aaf 100644
+--- a/site/web-summit-2026/home-proposal.html
++++ b/site/web-summit-2026/home-proposal.html
+@@ -179,7 +179,7 @@ rm-menu{display:contents}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-    <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++    <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/web-summit-2026/index.html b/site/web-summit-2026/index.html
+index 7950369d..3805f960 100644
+--- a/site/web-summit-2026/index.html
++++ b/site/web-summit-2026/index.html
+@@ -175,7 +175,7 @@ rm-menu{display:contents}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-    <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++    <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/web-summit-2026/newsroom-map.html b/site/web-summit-2026/newsroom-map.html
+index 3ff96993..a6d12a83 100644
+--- a/site/web-summit-2026/newsroom-map.html
++++ b/site/web-summit-2026/newsroom-map.html
+@@ -178,7 +178,7 @@ rm-menu{display:contents}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-    <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++    <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/web-summit-2026/site-plan.html b/site/web-summit-2026/site-plan.html
+index 52a7148a..77609c90 100644
+--- a/site/web-summit-2026/site-plan.html
++++ b/site/web-summit-2026/site-plan.html
+@@ -178,7 +178,7 @@ rm-menu{display:contents}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-    <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++    <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/web-summit-2026/situations.html b/site/web-summit-2026/situations.html
+index 1cdec9ba..28582e41 100644
+--- a/site/web-summit-2026/situations.html
++++ b/site/web-summit-2026/situations.html
+@@ -185,7 +185,7 @@ rm-menu{display:contents}
+   <div class="wrap">
+     <a class="brand" href="/index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-    <a class="version" href="/versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++    <a class="version" href="/versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/what-can-your-agent-do.html b/site/what-can-your-agent-do.html
+index d91c0b5c..74865182 100644
+--- a/site/what-can-your-agent-do.html
++++ b/site/what-can-your-agent-do.html
+@@ -249,7 +249,7 @@ rm-menu{display:contents}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-    <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++    <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/work-abp-power-user.html b/site/work-abp-power-user.html
+index 55384e11..ff6643e2 100644
+--- a/site/work-abp-power-user.html
++++ b/site/work-abp-power-user.html
+@@ -243,7 +243,7 @@ table.d td.k{color:var(--text)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+diff --git a/site/work.html b/site/work.html
+index cb6abac7..6846ee3f 100644
+--- a/site/work.html
++++ b/site/work.html
+@@ -243,7 +243,7 @@ table.d td.k{color:var(--text)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.33">v1.41.33</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
