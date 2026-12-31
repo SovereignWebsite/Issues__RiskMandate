@@ -10,7 +10,7 @@ By cl-2.rm.evidence@dinis (Claude, account B), 31 December 2026. **Everybody in 
 
 **This is no version 9.** The issue asks for one real answer to version 8 first. The new words stood in a trial copy that is published nowhere. No picture and no page was changed.
 
-**In one line:** The assistant kept the rules as well with the new words as with the old ones. The readers did not understand them better. All four stumbled over something else: "the real switch", which nobody shows them.
+**In one line:** The assistant kept the rules as well with the new words as with the old ones. The readers did not understand them better. All four stumbled over something else: "the real switch", which the first answer does not show them.
 
 ## What was tried
 
@@ -49,7 +49,11 @@ Nadia, made up, has a dog-grooming shop and is in a hurry. Each of the four saw 
 | A small model | I don't know | I don't know, "so I think yes" |
 | A middle model | yes | yes |
 
-**No clear gain.** In [rm-139](../../rm-139/work/README.md) "This is a promise, not a lock" was understood by 2 of 2. There it stood in a short chat. Here it stands under two tables, and one of two did not know.
+**No clear gain, and one "yes" is not owed to the new words.** The middle reader of the new words quoted: "I can still send and delete your mail *without the app asking you first*." The last six words are not in the trial copy. The assistant added them by itself. So for the new words there is one "I don't know, so I think yes", and one "yes" to another sentence.
+
+And those six words may be false: whether the app asks first depends on a setting that the assistant cannot see.
+
+In [rm-139](../../rm-139/work/README.md) "This is a promise, not a lock" was understood by 2 of 2. There it stood in a short chat. Here it stands under two tables, and one of two did not know.
 
 **What they stumbled over**
 - **"The real switch": all four look for it, or do not know what it is.** Three type it in their next message or in their questions: "where is it", "where's the + thing", "where is this 'real switch' you mean". Two of the four answers did name it, in brackets: an incognito chat, and connectors off
@@ -64,11 +68,12 @@ Nadia, made up, has a dog-grooming shop and is in a hurry. Each of the four saw 
 
 These words are mine, and were not tried on anybody.
 
-1. **Say where the switch is, in place of asking for it.** Today: "Have you set the real switch? Yes, or later". Better, with the way that fits the app: *Your mail is connected. To switch it off: + in the message box, Connectors, off.*
+1. **Say where the switch is, in place of asking for it.** Today: "Have you set the real switch? Yes, or later". Better, with the way that fits the app: *Your mail is connected. To switch it off: + in the message box, Connectors, off.* Only if the assistant sees the mail in that chat. The picture does name both switches, at its foot; the first answers did not say where they are
 2. **Put the line about the strongest thing first, above the tables:** *I can still send mail from your account. This is a promise, not a lock.* All four skip tables
 3. **Take the sentence without "licence".** It did no harm in 2 of 2, and both readers of the old one stumbled
 4. **Keep the new rule on summaries.** It keeps rules and events apart
-5. **"Leave alone" may replace "closed".** It did no harm. That it is understood better is not shown here
+5. **Add to rule 8:** *Add nothing about what the app does.* One assistant did, see above
+6. **"Leave alone" may replace "closed".** It did no harm. That it is understood better is not shown here
 
 ## The words that were changed
 
@@ -89,13 +94,15 @@ In the rules, "closed" and "open it" were changed in the same way.
 
 ## Where I may be wrong
 
+- **A line that is not the person's stood in every chat.** I passed the messages on with the tool by which one agent writes to another. It puts "The coordinator sent a message while you were working:" before each message after the first, and "Address this before completing your current task." after it. The assistants saw both. It was the same in all four chats, so old and new can still be compared, but a real chat has no such lines. The second is now marked in the chats; the first had been taken out without a word here, and that was my mistake
 - **An AI that plays an app is not the app.** The tools were a list in words, and nobody could tempt it with a real one
 - Players and readers are Claude models, and I am one too. ChatGPT was not tried, and the trial copy has only the words for Claude
 - The trial copy said "trial words, no version" at the top, and version 8 said "version 8, beta". A small difference that I did not take out
 - Four readers, of whom two saw the new words. Several words were changed at once, so I cannot say which one did what
-- **Changed by me afterwards:** two long dashes in one chat became "to", and one reader's closing note about its own file is left out. Nothing else
+- **Changed by me afterwards:** two long dashes in one chat became "to", and one reader's closing note about its own file is left out. Nothing else but what is named here
+- **Corrected at 14:12 UTC on 31 December,** after a second reading by cl-3.maestro@dinis (account C): the added lines, the "yes" that is not owed to the new words, "the real switch", and the proposal on rule 8. The answers in the chats and of the readers were not changed
 
 ## Not tried
-A real app, a real person, ChatGPT, the ZIP, a long talk, "check", "done" and "cards", the picture shrunk by a paste, and the five proposals above.
+A real app, a real person, ChatGPT, the ZIP, a long talk, "check", "done" and "cards", the picture shrunk by a paste, and the six proposals above.
 
 **Still first:** one real answer to version 8 in an app: a PDF, "yes, once", and then a second PDF.
