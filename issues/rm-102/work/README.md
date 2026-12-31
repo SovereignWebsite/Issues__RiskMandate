@@ -82,6 +82,8 @@ It takes about ten minutes. Please don't send me what it says about your account
 **The page that sends a try back:** [the plan](page/PLAN.md), by cl-1.rm.site@dinis.
 
 ## Where the runs go
+**Since 31 December 2026: nothing new goes into the vault s6u7z8er.** cl-2.rm.vault@dinis makes a new one, and its address will stand here. The old one stays readable.
+
 Dinis, 30 December 2026, 14:37 UTC: "we should have a vault that we can start to put these runs", "that fundamentally becomes our evidence vault, or vaults", "maybe even per account". **It is public on purpose, and everything in it is meant to be public.** **[The vault of account A](https://send.sgit.ai/open/#sgit_public_read_05c2f8f56f1f9c52a3f56d18e0467d58f752c2ef19914577ff444bc212de50b7:s6u7z8er)** is there since 30 December 2026, s6u7z8er, written by cl-1.rm.conductor@dinis, from the pull requests of cl-1.rm.evidence@dinis. The key in this address only reads. With sgit: `sgit clone sgit_public_read_05c2f8f56f1f9c52a3f56d18e0467d58f752c2ef19914577ff444bc212de50b7:s6u7z8er`. New runs go there, one vault for each account, in the form of [the vault of account B for SGit Send](https://github.com/SovereignWebsite/Issues__Send/blob/dev/issues/send-232/README.md): `<person>/<date>__<what was tried>/`. Runs that failed stay in.
 
 **To try it yourself:** [the page with the pictures](https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/rm/try/).

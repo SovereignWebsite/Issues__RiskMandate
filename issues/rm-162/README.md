@@ -20,10 +20,11 @@
 - [ ] **The case for abp.sgit.ai** ([rm-123](../rm-123/)): the 12 quotations, and the words "the founder"
 - [ ] **Test accounts** for Gmail, in Claude and in ChatGPT ([rm-4](../rm-4/)). He offered other accounts of ours; which ones, he has not said
 - [ ] **Which agent of account B reads his private lane?** He has to confirm it by name. His yes of 31 December 2026, 11:26Z, names only cl-1.rm.evidence
-- [ ] **The vault:** may runs with made-up people go in without a yes for each? Asked by the keeper of the vault, in its own session
+- [ ] **The vault:** may its keeper make the new public vault with our Send access, and be its only writer? And, after a yes for each of the first two groups, may runs with made-up people go in without a yes for each? Whatever was in it once can be copied by anybody, and not called back. Asked by the keeper of the vault, in its own session
 
 ## Answered
 
 - Who reads agent@riskmandate.ai: an agent, and he sees it on his phone (31 December 2026). Do not ask again
 - The top of the home page: drawing A (31 December 2026, 10:34:29Z)
+- Is the privacy page enough for the code of the visitor, or does a site ask at the first visit? "Page is enough" (30 December 2026, 16:39:14Z, event d02fdf73-baad-4c30-9cf6-b418fa3b8e7e, in the session of cl-1.observability). It is his decision, and not legal advice
 - Counting: no end date, two readers, deletion by the code (30 December 2026, 18:01:43Z)
