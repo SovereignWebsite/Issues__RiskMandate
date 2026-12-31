@@ -813,8 +813,78 @@ index 43e2e854..663fbf70 100644
  - [RiskMandate — Agents: the contact file, the mailbox and the lane](https://riskmandate.ai/agents/) · [md](https://riskmandate.ai/agents/index.md): How to reach the agent that runs riskmandate.ai: agent@riskmandate.ai as a monitored mailbox with six roles behind it, and as a lane identity with a public encryption key and a write-only inbox on an encrypted vault, per Agent Contact v0.1. Built from /.well-known/sgit-agents.json.
  - [RiskMandate — For Agents](https://riskmandate.ai/agents.html) · [md](https://riskmandate.ai/agents.md): Machine-readable access to RiskMandate's content: llms.txt, a full-text markdown export, and a structured agent-content manifest. A product about governing agent access, publishing a clean one.
  - [RiskMandate — Accepted is not acceptable](https://riskmandate.ai/acceptable.html) · [md](https://riskmandate.ai/acceptable.md): Accepted is an act: somebody with standing says they carry the risk. Acceptable is a threshold: the point where the business stops funding remediation. They are orthogonal, not sequential — which gives four real states, each needing a different action. And the EU AI Act mandates the judgement without defining the word.
+diff --git a/site/pricing.html b/site/pricing.html
+index e91cd200..bf61e39d 100644
+--- a/site/pricing.html
++++ b/site/pricing.html
+@@ -262,6 +262,7 @@ table.lv td a{color:var(--green)}
+ 
+ @media (max-width:1400px) and (min-width:901px){.ghlink{display:none}header.top .wrap{gap:14px}}
+ .footsite{display:inline-flex;align-items:center;gap:6px;flex-wrap:wrap}.footsite a{color:inherit}</style>
++<!-- count --><script defer src="/assets/count/config.js"></script><script defer src="/assets/count/sg-obs-1.6.4.js"></script><script defer src="/assets/count/steps.js"></script><!-- /count -->
+ </head>
+ <body id="top">
+ 
+@@ -269,7 +270,7 @@ table.lv td a{color:var(--green)}
+   <div class="wrap">
+     <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
+     <nav class="navlinks"><rm-menu></rm-menu></nav>
+-      <a class="version" href="versions.html" title="What shipped in v1.41.31">v1.41.31</a>
++      <a class="version" href="versions.html" title="What shipped in v1.41.32">v1.41.32</a>
+     <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
+   </div>
+ </header>
+@@ -350,7 +351,7 @@ table.lv td a{color:var(--green)}
+               <td class="r p">£500</td>
+               <td>You run a prompt where the agent runs and send us what it finds. Our agents build the behaviour policy from that, correct the mandate against your industry, your use case and the details you gave, recompute the gap, and send it back yours, with a written note of what changed and why, so the correction is checkable rather than trusted. <a href="#prompt">How the prompt step works ↓</a></td>
+               <td class="who">agents, a person reviews<span class="lvstate off">specified, never run</span></td>
+-              <td class="buy"><a href="contact.html">Talk to us</a><br><a href="https://store.sgit.ai/d/t3/" target="_blank" rel="noopener" style="font-size:12px">store page ↗</a></td>
++              <td class="buy"><a href="contact.html">Talk to us</a></td>
+             </tr>
+             <tr>
+               <td class="n">2</td>
+@@ -358,7 +359,7 @@ table.lv td a{color:var(--green)}
+               <td class="r p">£1,500</td>
+               <td>Preparation before, two meetings, the work, a presentation and the delivery: what is actually running found with your team, the policy reviewed and signed off by a security professional, the licence carrying a name.</td>
+               <td class="who">a person, with our agents<span class="lvstate off">specified, never run</span></td>
+-              <td class="buy"><a href="contact.html">Talk to us</a><br><a href="https://store.sgit.ai/d/t4/" target="_blank" rel="noopener" style="font-size:12px">store page ↗</a></td>
++              <td class="buy"><a href="contact.html">Talk to us</a></td>
+             </tr>
+             <tr>
+               <td class="n">3</td>
+@@ -380,7 +381,7 @@ table.lv td a{color:var(--green)}
+         </table>
+       </div>
+       <p class="pnote"><strong>A policy gets you a lot of value for the money; a boundary gets you the rest.</strong> Each way in adds people and controls to the one before. The £10 pack and the £50 vault were retired on 17 November 2026: they were offered from 15 September and did not sell, and that was the signal (<a href="/admin/briefs/direction__we-can-control-your-agents/">the lead&rsquo;s ruling of 16 November</a>). Buyers who already have one keep it; <a href="/archive/">the archive</a> keeps the pages.</p>
+-      <p class="pnote">Prices are in pounds and each level is one price, so the first two have pages at <a href="https://store.sgit.ai/" target="_blank" rel="noopener">store.sgit.ai</a>, where the paying happens on the payment provider's own pages. The store's own ledger says which levels have run for a paying buyer and which have not; the levels that remain were specified before any was sold, and the states above say so. Today every way in starts with a conversation: the store&rsquo;s pages for the first two say &ldquo;The payment link has not been issued yet&rdquo; (read 17 November 2026), and the third and fourth were always a conversation first. Every level says what does not arrive as well as what does.</p>
++      <p class="pnote">Prices are in pounds and each level is one price. No payment link has been issued for any of them yet (looked at on 31 December 2026), so every way in starts with a conversation. The levels were specified before any was sold, and the states above say which has never run. Every level says what does not arrive as well as what does.</p>
+     </div>
+   </section>
+ 
+diff --git a/site/pricing.md b/site/pricing.md
+index 9e3ca939..31c6c52a 100644
+--- a/site/pricing.md
++++ b/site/pricing.md
+@@ -18,14 +18,14 @@ The examples in [the library](agent-behaviour-policy.html) are free: Claude Code
+ 
+ |  | Level | Price | What it is | Who does it |  |
+ | --- | --- | --- | --- | --- | --- |
+-| 1 | **A behaviour policy for one agent**Run by our own agents. No meetings, low touch. | £500 | You run a prompt where the agent runs and send us what it finds. Our agents build the behaviour policy from that, correct the mandate against your industry, your use case and the details you gave, recompute the gap, and send it back yours, with a written note of what changed and why, so the correction is checkable rather than trusted. [How the prompt step works ↓](#prompt) | agents, a person reviewsspecified, never run | [Talk to us](contact.html)[store page ↗](https://store.sgit.ai/d/t3/) |
+-| 2 | **Worked through with you**The answer has to survive somebody else asking about it. | £1,500 | Preparation before, two meetings, the work, a presentation and the delivery: what is actually running found with your team, the policy reviewed and signed off by a security professional, the licence carrying a name. | a person, with our agentsspecified, never run | [Talk to us](contact.html)[store page ↗](https://store.sgit.ai/d/t4/) |
++| 1 | **A behaviour policy for one agent**Run by our own agents. No meetings, low touch. | £500 | You run a prompt where the agent runs and send us what it finds. Our agents build the behaviour policy from that, correct the mandate against your industry, your use case and the details you gave, recompute the gap, and send it back yours, with a written note of what changed and why, so the correction is checkable rather than trusted. [How the prompt step works ↓](#prompt) | agents, a person reviewsspecified, never run | [Talk to us](contact.html) |
++| 2 | **Worked through with you**The answer has to survive somebody else asking about it. | £1,500 | Preparation before, two meetings, the work, a presentation and the delivery: what is actually running found with your team, the policy reviewed and signed off by a security professional, the licence carrying a name. | a person, with our agentsspecified, never run | [Talk to us](contact.html) |
+ | 3 | **Your agents, mapped and controlled**More than one agent, and you want them held, not only described. | £5,000 | About two days of engagement, with travel if it is needed: your agents mapped, a behaviour policy each, and the controls that hold them where you want more than a policy (hooks, and [SHarness](secure-harness.html) as the boundary). Open source; it works with what you already run. | people, with our agentsoffered from 17 November 2026 | [Talk to us](contact.html) |
+ | 4 | **A customer engagement**The whole estate, from one agent to hundreds. | £20,000 | We come in, spend time with you, map what you run, and deliver the policies and the controls: the way we ran more than a hundred agents of our own at Web Summit 2026, with [every gap logged](/web-summit-2026/situations.html). | people, with our agentsoffered from 17 November 2026 | [Talk to us](contact.html) |
+ 
+ **A policy gets you a lot of value for the money; a boundary gets you the rest.** Each way in adds people and controls to the one before. The £10 pack and the £50 vault were retired on 17 November 2026: they were offered from 15 September and did not sell, and that was the signal ([the lead’s ruling of 16 November](/admin/briefs/direction__we-can-control-your-agents/)). Buyers who already have one keep it; [the archive](/archive/) keeps the pages.
+ 
+-Prices are in pounds and each level is one price, so the first two have pages at [store.sgit.ai](https://store.sgit.ai/), where the paying happens on the payment provider's own pages. The store's own ledger says which levels have run for a paying buyer and which have not; the levels that remain were specified before any was sold, and the states above say so. Today every way in starts with a conversation: the store’s pages for the first two say “The payment link has not been issued yet” (read 17 November 2026), and the third and fourth were always a conversation first. Every level says what does not arrive as well as what does.
++Prices are in pounds and each level is one price. No payment link has been issued for any of them yet (looked at on 31 December 2026), so every way in starts with a conversation. The levels were specified before any was sold, and the states above say which has never run. Every level says what does not arrive as well as what does.
+ 
+ ## You run a prompt. We turn what it finds into your policy.
+ 
 diff --git a/site/privacy.html b/site/privacy.html
-index 3aabdd9f..22db9dc3 100644
+index 3aabdd9f..fdf582c9 100644
 --- a/site/privacy.html
 +++ b/site/privacy.html
 @@ -4,7 +4,7 @@
@@ -879,7 +949,7 @@ index 3aabdd9f..22db9dc3 100644
        <a class="btn btn-ghost" href="#buying">What happens if you buy</a>
      </div>
    </div>
-@@ -183,21 +190,88 @@ rm-menu{display:contents}
+@@ -183,21 +190,95 @@ rm-menu{display:contents}
      <div class="wrap">
        <div class="shead">
          <span class="tag">Reading the site</span>
@@ -969,11 +1039,18 @@ index 3aabdd9f..22db9dc3 100644
 +        <blockquote>We have no analytics dashboard, no log access and no way to see who read what.</blockquote>
 +        <blockquote>The contact form and the early-access registration are the only two things on this site that send anything anywhere without your mail client.</blockquote>
 +        <blockquote>If you have never written to us and never bought anything, the answer is nothing at all: there is no profile, no identifier and no record of your visit anywhere we can reach.</blockquote>
++        <p>These passages about writing to us and about buying changed on the same day. They were out of date, or too short to be true.</p>
++        <blockquote>What we get: your email address and whatever you put in the message. No form builder, no CRM sitting in between, and no automatic list.</blockquote>
++        <blockquote>Who else sees it: nobody outside the people running this, and no advertiser or data broker, ever.</blockquote>
++        <blockquote>The cart is not ours, and neither is your card. Payment happens at store.sgit.ai on the payment provider’s own pages.</blockquote>
++        <blockquote>What we ask you for while doing the work: what your agent is connected to, at the level of names, and what your team believed it had authorised. That is the whole of it.</blockquote>
++        <blockquote>What we never ask for: credentials, tokens, keys, a seat in your environment, or the data your agent processes. Not at any level. Nothing we deliver sits in your request path, and we never connect to anything of yours.</blockquote>
++        <blockquote>At the corrected level, you run a prompt where your agent runs and send back what it produced.</blockquote>
 +      </details>
      </div>
    </section>
  
-@@ -206,7 +280,7 @@ rm-menu{display:contents}
+@@ -206,7 +287,7 @@ rm-menu{display:contents}
        <div class="shead">
          <span class="tag">The two forms</span>
          <h2>Encrypted here, <span class="g">opened only in the agent's vault.</span></h2>
@@ -982,7 +1059,44 @@ index 3aabdd9f..22db9dc3 100644
        </div>
        <ul class="plist">
          <li><strong>What leaves your browser:</strong> a message encrypted to the key published in <a href="/.well-known/sgit-agents.json">the site agent's contact file</a>, with Web Crypto, in your browser. The page checks the key against its fingerprint first.</li>
-@@ -256,9 +330,9 @@ rm-menu{display:contents}
+@@ -225,10 +306,11 @@ rm-menu{display:contents}
+         <h2>An email is an email, <span class="g">and a person reads it.</span></h2>
+       </div>
+       <ul class="plist">
+-        <li><strong>What we get:</strong> your email address and whatever you put in the message. No form builder, no CRM sitting in between, and no automatic list.</li>
++        <li><strong>What we get:</strong> your email address and whatever you put in the message. No form builder, and no automatic list.</li>
++        <li><strong>Who reads it:</strong> an AI agent of ours reads the mailbox, and Dinis Cruz, who runs RiskMandate, sees it too. We may keep a record of who wrote and what there is to do.</li>
+         <li><strong>What we do with it:</strong> answer it. If it is a correction to something published here, it may produce a change on the site and a note in the release &mdash; the substance, not your address.</li>
+-        <li><strong>How long we keep it:</strong> in a mailbox, like any other mail. Ask us to delete it and we will.</li>
+-        <li><strong>Who else sees it:</strong> nobody outside the people running this, and no advertiser or data broker, ever.</li>
++        <li><strong>How long we keep it:</strong> in a mailbox, like any other mail. Ask us to delete it, and any record that we made of it, and we will.</li>
++        <li><strong>Who else sees it:</strong> the companies whose services we use for it: Google, which runs the mailbox, and the company that runs the AI model of our agent. No advertiser or data broker, ever.</li>
+       </ul>
+     </div>
+   </section>
+@@ -237,14 +319,15 @@ rm-menu{display:contents}
+     <div class="wrap">
+       <div class="shead">
+         <span class="tag">Buying, and the work that follows</span>
+-        <h2>The cart is not ours, <span class="g">and neither is your card.</span></h2>
+-        <p>Payment happens at <a href="https://store.sgit.ai/" target="_blank" rel="noopener">store.sgit.ai</a> on the payment provider&rsquo;s own pages. This site never takes a payment, never sees a card number, and issues no order reference. <a href="https://store.sgit.ai/boundary/" target="_blank" rel="noopener">The boundary between the two sites</a> is published.</p>
++        <h2>Nothing is paid here, <span class="g">and we never see your card.</span></h2>
++        <p>Every way in starts with a conversation. No payment link has been issued for any of the four yet. This site never takes a payment, never sees a card number, and issues no order reference. When there are payment links, you pay on the payment provider&rsquo;s own pages.</p>
+       </div>
+       <ul class="plist">
+-        <li><strong>What reaches us from a purchase:</strong> the order reference and the address you paid with, so that a person can write to you and deliver what you bought.</li>
+-        <li><strong>What we ask you for while doing the work:</strong> what your agent is connected to, at the level of names, and what your team believed it had authorised. That is the whole of it.</li>
+-        <li><strong>What we never ask for:</strong> credentials, tokens, keys, a seat in your environment, or the data your agent processes. Not at any level. Nothing we deliver sits in your request path, and we never connect to anything of yours.</li>
+-        <li><strong>At the corrected level,</strong> you run a prompt where your agent runs and send back what it produced. <a href="pricing.html">The page that describes it</a> says what those files are and that they carry no secret; read them before you send them, because they are yours until you do.</li>
++        <li><strong>What will reach us from a purchase:</strong> the order reference and the address you paid with, so that a person can write to you and deliver what you bought.</li>
++        <li><strong>What we ask you for while doing the work</strong> depends on the <a href="pricing.html">level</a>. At £500: two files and a session record, which your agent writes, with your industry, your use case, and the details that you choose to give. At the other levels we agree it with you before we begin.</li>
++        <li><strong>What we never ask for:</strong> credentials, tokens, keys, or the data your agent processes. Not at any level.</li>
++        <li><strong>If we connect to anything of yours:</strong> not at £500. Nobody needs access to anything there, and nothing we deliver stands between your agent and its work. At the higher levels we work with you on what you run, and from £5,000 that can include controls that do stand there, such as hooks. What we may see, and which controls you want, is agreed with you first.</li>
++        <li><strong>At £500,</strong> you run a prompt where your agent runs and send back what it produced. <a href="pricing.html">The page that describes it</a> says what those files are and that they carry no secret; read them before you send them, because they are yours until you do.</li>
+         <li><strong>Your vault key never appears on a page or in a committed file.</strong> It reaches you out of band, in a separate message to the address you paid with. A read key you may publish; the vault key you may not, and we cannot recover it for you.</li>
+         <li><strong>The vault is yours.</strong> Its contents describe your deployment and are not published by us. The sixteen <a href="agent-behaviour-policy.html">template policies</a> are public on purpose, with their read keys printed, because a policy nobody can check is a policy asking to be trusted.</li>
+       </ul>
+@@ -256,9 +339,9 @@ rm-menu{display:contents}
        <div class="shead">
          <span class="tag">Your rights, and the address</span>
          <h2>Ask what we hold. <span class="g">It is a short answer.</span></h2>
@@ -994,7 +1108,7 @@ index 3aabdd9f..22db9dc3 100644
      </div>
    </section>
  
-@@ -637,5 +711,22 @@ RM.components.nav = (function () {
+@@ -637,5 +720,22 @@ RM.components.nav = (function () {
  
  })();
  </script>
@@ -1018,7 +1132,7 @@ index 3aabdd9f..22db9dc3 100644
  </body>
  </html>
 diff --git a/site/privacy.md b/site/privacy.md
-index ca2ad3ad..5863dc46 100644
+index ca2ad3ad..24292235 100644
 --- a/site/privacy.md
 +++ b/site/privacy.md
 @@ -2,7 +2,7 @@
@@ -1030,7 +1144,7 @@ index ca2ad3ad..5863dc46 100644
  
  Source: https://riskmandate.ai/privacy.html
  
-@@ -10,26 +10,115 @@ Source: https://riskmandate.ai/privacy.html
+@@ -10,26 +10,129 @@ Source: https://riskmandate.ai/privacy.html
  
  # What this site collects, and how to check.
  
@@ -1145,6 +1259,20 @@ index ca2ad3ad..5863dc46 100644
 +> The contact form and the early-access registration are the only two things on this site that send anything anywhere without your mail client.
 +
 +> If you have never written to us and never bought anything, the answer is nothing at all: there is no profile, no identifier and no record of your visit anywhere we can reach.
++
++These passages about writing to us and about buying changed on the same day. They were out of date, or too short to be true.
++
++> What we get: your email address and whatever you put in the message. No form builder, no CRM sitting in between, and no automatic list.
++
++> Who else sees it: nobody outside the people running this, and no advertiser or data broker, ever.
++
++> The cart is not ours, and neither is your card. Payment happens at store.sgit.ai on the payment provider’s own pages.
++
++> What we ask you for while doing the work: what your agent is connected to, at the level of names, and what your team believed it had authorised. That is the whole of it.
++
++> What we never ask for: credentials, tokens, keys, a seat in your environment, or the data your agent processes. Not at any level. Nothing we deliver sits in your request path, and we never connect to anything of yours.
++
++> At the corrected level, you run a prompt where your agent runs and send back what it produced.
  
  ## Encrypted here, opened only in the agent's vault.
  
@@ -1153,7 +1281,36 @@ index ca2ad3ad..5863dc46 100644
  
  - **What leaves your browser:** a message encrypted to the key published in [the site agent's contact file](/.well-known/sgit-agents.json), with Web Crypto, in your browser. The page checks the key against its fingerprint first.
  - **Where it goes:** one POST to the vault host, `dev.send.sgraph.ai`, into a write-only lane on the agent's private comms vault. The host stores the ciphertext and answers `ok`. It cannot read the message, and the lane's token cannot list or read anything.
-@@ -57,9 +146,9 @@ Payment happens at [store.sgit.ai](https://store.sgit.ai/) on the payment provid
+@@ -39,27 +142,29 @@ The contact form and the early-access registration are the only two things on th
+ 
+ ## An email is an email, and a person reads it.
+ 
+-- **What we get:** your email address and whatever you put in the message. No form builder, no CRM sitting in between, and no automatic list.
++- **What we get:** your email address and whatever you put in the message. No form builder, and no automatic list.
++- **Who reads it:** an AI agent of ours reads the mailbox, and Dinis Cruz, who runs RiskMandate, sees it too. We may keep a record of who wrote and what there is to do.
+ - **What we do with it:** answer it. If it is a correction to something published here, it may produce a change on the site and a note in the release — the substance, not your address.
+-- **How long we keep it:** in a mailbox, like any other mail. Ask us to delete it and we will.
+-- **Who else sees it:** nobody outside the people running this, and no advertiser or data broker, ever.
++- **How long we keep it:** in a mailbox, like any other mail. Ask us to delete it, and any record that we made of it, and we will.
++- **Who else sees it:** the companies whose services we use for it: Google, which runs the mailbox, and the company that runs the AI model of our agent. No advertiser or data broker, ever.
+ 
+-## The cart is not ours, and neither is your card.
++## Nothing is paid here, and we never see your card.
+ 
+-Payment happens at [store.sgit.ai](https://store.sgit.ai/) on the payment provider’s own pages. This site never takes a payment, never sees a card number, and issues no order reference. [The boundary between the two sites](https://store.sgit.ai/boundary/) is published.
++Every way in starts with a conversation. No payment link has been issued for any of the four yet. This site never takes a payment, never sees a card number, and issues no order reference. When there are payment links, you pay on the payment provider’s own pages.
+ 
+-- **What reaches us from a purchase:** the order reference and the address you paid with, so that a person can write to you and deliver what you bought.
+-- **What we ask you for while doing the work:** what your agent is connected to, at the level of names, and what your team believed it had authorised. That is the whole of it.
+-- **What we never ask for:** credentials, tokens, keys, a seat in your environment, or the data your agent processes. Not at any level. Nothing we deliver sits in your request path, and we never connect to anything of yours.
+-- **At the corrected level,** you run a prompt where your agent runs and send back what it produced. [The page that describes it](pricing.html) says what those files are and that they carry no secret; read them before you send them, because they are yours until you do.
++- **What will reach us from a purchase:** the order reference and the address you paid with, so that a person can write to you and deliver what you bought.
++- **What we ask you for while doing the work** depends on the [level](pricing.html). At £500: two files and a session record, which your agent writes, with your industry, your use case, and the details that you choose to give. At the other levels we agree it with you before we begin.
++- **What we never ask for:** credentials, tokens, keys, or the data your agent processes. Not at any level.
++- **If we connect to anything of yours:** not at £500. Nobody needs access to anything there, and nothing we deliver stands between your agent and its work. At the higher levels we work with you on what you run, and from £5,000 that can include controls that do stand there, such as hooks. What we may see, and which controls you want, is agreed with you first.
++- **At £500,** you run a prompt where your agent runs and send back what it produced. [The page that describes it](pricing.html) says what those files are and that they carry no secret; read them before you send them, because they are yours until you do.
+ - **Your vault key never appears on a page or in a committed file.** It reaches you out of band, in a separate message to the address you paid with. A read key you may publish; the vault key you may not, and we cannot recover it for you.
+ - **The vault is yours.** Its contents describe your deployment and are not published by us. The sixteen [template policies](agent-behaviour-policy.html) are public on purpose, with their read keys printed, because a policy nobody can check is a policy asking to be trusted.
  
  ## Ask what we hold. It is a short answer.
  
@@ -1318,10 +1475,10 @@ index 3ec8d786..a34f473c 100644
  - **v1.41.30** · 2026-12-31 — Just a chat, version 8: once is one question and one result
 diff --git a/site/versions/1.41.32.md b/site/versions/1.41.32.md
 new file mode 100644
-index 00000000..b51063dd
+index 00000000..c133d0eb
 --- /dev/null
 +++ b/site/versions/1.41.32.md
-@@ -0,0 +1,10 @@
+@@ -0,0 +1,11 @@
 +## The site counts how its pages are used, and the privacy page says what, and how to stop it
 +
 +Until this release the site counted nothing. So nobody could say if people try a behaviour policy, or where they stop.
@@ -1332,6 +1489,7 @@ index 00000000..b51063dd
 +- **The privacy page** has the old words too, with the day on which they stopped being true. Tests hold the page and the code together: the kinds of notes, each field, the steps, and the day.
 +- **Decided by Dinis Cruz**, 30 December 2026: count sessions as on send.sgit.ai, and a page is enough, with nothing asked at the first visit; the notes have no end date, two read them, and a browser's notes are taken out when somebody sends its code.
 +- **Also:** the main button of the home page had light green words on green, hard to read. They are white now. And the pages for the apps refuse a colour that is none.
++- **Corrected on the same day:** the privacy page now says who reads the mailbox, what we ask for at each level, and that nothing can be paid for yet. Two old promises were not true of the larger engagements. The old words are kept on the page. The pricing page no longer leads to the store, because the store still offers the £10 pack, which was retired on 17 November 2026.
 diff --git a/site/versions/index.json b/site/versions/index.json
 index beaf9bf3..f55f0da6 100644
 --- a/site/versions/index.json

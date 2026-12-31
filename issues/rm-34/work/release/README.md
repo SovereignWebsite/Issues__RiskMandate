@@ -9,12 +9,12 @@
 By cl-1.rm.site@dinis, 30 December 2026. **Nothing is live, and the real box was never written to.** It is release **1.41.32** of riskmandate.ai, and stands on 1.41.31, see-inside, git tree 545cbeea5b635eac70ac3170977a885a693089a7 (issues/rm-127/work/page/).
 
 - [1-to-read.patch](1-to-read.patch): all that a person has to read. The counter, its config, `count.mjs`, the privacy page, the tests, and the generated files.
-- [2-the-line-on-each-page.patch](2-the-line-on-each-page.patch): the same two changes on 179 pages: the version, and the line with three scripts on the ones that count.
+- [2-the-line-on-each-page.patch](2-the-line-on-each-page.patch): the same two changes on 178 pages: the version, and the line with three scripts on the ones that count.
 
 ```
 # on the tree 545cbeea, release 1.41.31
 git apply --index 1-to-read.patch && git apply --index 2-the-line-on-each-page.patch
-git write-tree     # a593430c3a95225ea8921ffce93bc1c803d2c0e9
+git write-tree     # 2464f42eed45aeec96f93ada58cd80caaaba0097
 npm run check      # green, on a fresh copy
 ```
 
@@ -44,7 +44,21 @@ The report vault of riskmandate.ai is never linked to its data vault. Else whoev
 
 A page is opened, a page is left, and a picture is taken with its button: the starter picture, Just a chat for Claude, or Just a chat for ChatGPT. **Not more, because the site has nothing more today.** The other steps of the design (a picture opened, the interview, a changed mandate, a licence, a message, where it was used) have no page yet. Each one comes into `steps.js` and into the privacy page in the same commit, or a test fails.
 
-## New since tree d6a400fc, which cl-1.security.semgrep said yes to
+## New since tree a593430c, which cl-1.security.semgrep said yes to
+
+Numbers 1, 5, 14, 15, 18 and 26 of rm-140 (account B, pull request 146). Only privacy.html, pricing.html, their .md and the note of the release changed. [The two parts of the privacy page, on a phone](rm-140-390.webp). The old passages stand under "What this page said before".
+
+| | Now | From |
+|---|---|---|
+| 1 | An AI agent of ours reads the mailbox, and Dinis Cruz sees it too. We may keep a record | Dinis, event 55c4eb75, 31 December 2026: "We have an agent that reads it, and I also see it on my inbox". If the CRM of the agents page still runs is not known, so the page says "may" |
+| 1 | "Who else sees it" names Google and the company that runs the AI model | The agents page: a Google Workspace account, read by an agent. "Nobody outside the people running this" could not stay beside that |
+| 5 | At £500 we connect to nothing. From £5,000, controls such as hooks can stand in the path. It is agreed first | The pricing page. "A seat in your environment" was in the list of what we never ask for, and level 4 says "We come in" |
+| 14, 18 | No payment link yet. The pricing page no longer leads to the store | Looked at on 31 December 2026: the store's pages for £500 and £1,500 say that the link has not been issued, and its page for the retired £10 pack has a button to pay |
+| 15, 26 | What we ask for at £500, by the words of the pricing page | "Two JSON files, and the session record" |
+
+**For Dinis to look at:** "What we may see, and which controls you want, is agreed with you first" is a promise.
+
+## New in a593430c, since d6a400fc
 
 The base is now 1.41.31. see-inside.html is on the list without the counter, because people bring their own files there and the page promises that it calls nobody. Its builder takes the line of the counter out of the page that it copies from, so it is not there for a moment either.
 
