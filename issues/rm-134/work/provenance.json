@@ -1,0 +1,241 @@
+{
+ "schema": "provenance/1",
+ "task": "rm-134",
+ "by": "cl-2.rm.conductor@dinis, Claude, account B",
+ "sources": [
+  {
+   "id": "A1",
+   "title": "Use Gemini Apps",
+   "url": "https://support.google.com/gemini/answer/13275745?hl=en&co=GENIE.Platform%3DDesktop",
+   "read_at": "2026-12-31T08:10Z",
+   "sha256": "29833374053124e25ebd98902e23cfb0b20930c0001a3cb3e4e8eff12770229e",
+   "text_sha256": "0e23aa9786a5ece8c74c2e9f63c721b574649f12b3d377049fa7798f7eb998b3"
+  },
+  {
+   "id": "A2",
+   "title": "Use & manage Connected Apps in Gemini",
+   "url": "https://support.google.com/gemini/answer/13695044?hl=en&co=GENIE.Platform%3DDesktop",
+   "read_at": "2026-12-31T08:10Z",
+   "sha256": "05b6dc44f2a411c1cb5cb64990c072ee852429b4e8a0d804748bee23fe5d0684",
+   "text_sha256": "204ed0e4caa6e50574643154b44ae4e8cd65792e4d0392cd1dace02b16b4f662"
+  },
+  {
+   "id": "A3",
+   "title": "Connect the Google Workspace app to Gemini Apps",
+   "url": "https://support.google.com/gemini/answer/15229592?hl=en",
+   "read_at": "2026-12-31T08:10Z",
+   "sha256": "ad483afcfe688de331d283bba22dec76fb966f6b5f54ef9a11acc814f5443219",
+   "text_sha256": "9f4e24314de101c03caeacfb879159161f3a6afc86f48fd2e74419ad5ac49f50"
+  },
+  {
+   "id": "A4",
+   "title": "Get personalization with memory of your past Gemini chats",
+   "url": "https://support.google.com/gemini/answer/16598469?hl=en",
+   "read_at": "2026-12-31T08:10Z",
+   "sha256": "6cc8c5f62c472bddb918f8a3cb30888423723292e671851f80bfea216562bb65",
+   "text_sha256": "98dd5b28a208080e48c154ac3500f2770e23f60e5a33964469846d436fe7e3e0"
+  },
+  {
+   "id": "A5",
+   "title": "Connect your Google apps to personalize your Gemini experience",
+   "url": "https://support.google.com/gemini/answer/16598406?hl=en&co=GENIE.Platform%3DDesktop",
+   "read_at": "2026-12-31T08:10Z",
+   "sha256": "2208f77f8d9171073ed6f39fd01b73638df023ba4a269eee147516eab2800c30",
+   "text_sha256": "e1ad32311219822fdc51441ab10a7f1bd2e826457f9819b6c6c807e95e86d921"
+  },
+  {
+   "id": "A6",
+   "title": "Schedules in Gemini Apps",
+   "url": "https://support.google.com/gemini/answer/16316416?hl=en&co=GENIE.Platform%3DDesktop",
+   "read_at": "2026-12-31T08:10Z",
+   "sha256": "341011357ebb7e8bc659e473d40b2943fe995876e2ec31533b715e31b7b75b02",
+   "text_sha256": "6c16e2b6ccb5c03ee7d4d6f8b094c1d39aa267ccb536b32dbb7e329dd3cc2182"
+  },
+  {
+   "id": "A7",
+   "title": "Manage your tasks & workflows in Gemini Apps",
+   "url": "https://support.google.com/gemini/answer/17094507?hl=en",
+   "read_at": "2026-12-31T08:10Z",
+   "sha256": "209980be55c7d4645e2ceadb3832bab230dcdb74fe08e782d3b397b6a0ae71e8",
+   "text_sha256": "b2d8007cb2352ee65fdf4612ad27560efd068fc6b2b5673f07dfdfcce52d3526"
+  },
+  {
+   "id": "A8",
+   "title": "Create & manage schedules for tasks in Gemini",
+   "url": "https://support.google.com/gemini/answer/17094710?hl=en",
+   "read_at": "2026-12-31T08:10Z",
+   "sha256": "3468849cb95f075c4a76f392846f404e83093aab6447f0ed369975e81c335926",
+   "text_sha256": "113fa30eaff49fefcaf0af87775b50fc22ec7e8b10d78737aaccad7cd7053dcc"
+  },
+  {
+   "id": "A9",
+   "title": "Use & manage your agent in Gemini Apps",
+   "url": "https://support.google.com/gemini/answer/19051148?hl=en&co=GENIE.Platform%3DDesktop",
+   "read_at": "2026-12-31T08:10Z",
+   "sha256": "667f5e178edf215894864218945491de40db1a585e447289b7424f1940e8c2ab",
+   "text_sha256": "b9931f50474ce2913ca456bcb075d496646f99fdfdd512edbe49dca0b0523836"
+  },
+  {
+   "id": "B1",
+   "title": "Attach & analyze files in Gemini Apps",
+   "url": "https://support.google.com/gemini/answer/14903178?hl=en&co=GENIE.Platform%3DDesktop",
+   "read_at": "2026-12-31T08:10Z",
+   "sha256": "9af6ce5b0080226ccb376d335165acef0403ff228fe8ca01ef65682ef6c110bf",
+   "text_sha256": "770cc69b4da4a631e2240737ed559e9cd87c26f1db664a74b0bbbf4b82b89c98"
+  },
+  {
+   "id": "B2",
+   "title": "Gemini Apps Privacy Hub",
+   "url": "https://support.google.com/gemini/answer/13594961?hl=en",
+   "read_at": "2026-12-31T08:10Z",
+   "sha256": "3e81e2de460bddb0a9def123812c0df0bb724e8e378132e0b1b19a5f307a8c70",
+   "text_sha256": "82793b581158d6f1570286fae68739f41cffb11fc4ec0244e373419c03b6dd23"
+  },
+  {
+   "id": "B3",
+   "title": "Manage & delete your history in Gemini Apps",
+   "url": "https://support.google.com/gemini/answer/13278892?hl=en&co=GENIE.Platform%3DDesktop",
+   "read_at": "2026-12-31T08:10Z",
+   "sha256": "314a5c6f13dddd3d1322c1b1df1989a4479a3fc9b788bf2a6ca3776bfd295f16",
+   "text_sha256": "af9822c1f8c2aa22d2d1fd66edb681c38ba403d6ccb4d50cf5da5c104471ce15"
+  },
+  {
+   "id": "C1",
+   "title": "Monitor & manage the remote computer for tasks in Gemini",
+   "url": "https://support.google.com/gemini/answer/18789153?hl=en&co=GENIE.Platform%3DDesktop",
+   "read_at": "2026-12-31T08:11Z",
+   "sha256": "0f0bcaa52658405d234cc07f65bf3cfed2cf1bbd8aed9c54dc8b466177a41f95",
+   "text_sha256": "0ddfd43be0a3b11323bf0e4865e7a476b324f08a4a4c721a80933454b7bc7ac3"
+  },
+  {
+   "id": "C2",
+   "title": "Manage browser & app permissions for tasks in Gemini",
+   "url": "https://support.google.com/gemini/answer/18766567?hl=en",
+   "read_at": "2026-12-31T08:11Z",
+   "sha256": "77324aee1251f184d3d7336cf3a02e4ae10092ac95fe8c52208f6bad34faf423",
+   "text_sha256": "349f8110e6bd0e1113e0d59b31e5746d6bf54a279e69a013a9d497aebb2b929e"
+  }
+ ],
+ "quotations_checked_by_program": [
+  {
+   "quote": "Gemini can always use public information from Google Search, even if History is off or you’re signed out.",
+   "page": "A2"
+  },
+  {
+   "quote": "Gemini can learn from your chats to understand more about you and your world.",
+   "page": "A4"
+  },
+  {
+   "quote": "Summarize, get quick answers, and find information from Google Workspace services like Gmail, Docs, and Drive",
+   "page": "A3"
+  },
+  {
+   "quote": "Compose email drafts, forward emails, or reply to existing email threads.",
+   "page": "A7"
+  },
+  {
+   "quote": "Search for files, read file contents, rename or delete files, check metadata, and view recent documents.",
+   "page": "A7"
+  },
+  {
+   "quote": "Gemini can use a remote computer to run code and handle complex tasks.",
+   "page": "C1"
+  },
+  {
+   "quote": "By default, the remote computer Gemini uses for your tasks is not connected to the internet.",
+   "page": "C1"
+  },
+  {
+   "quote": "Gemini Apps let you create and edit files directly in your chats.",
+   "page": "A1"
+  },
+  {
+   "quote": "Gemini has access to all the same sites that you do, including sites you’re signed into.",
+   "page": "A7"
+  },
+  {
+   "quote": "Gmail monitors: schedule tasks to run when you receive an email that satisfies a Gmail filter.",
+   "page": "A8"
+  },
+  {
+   "quote": "are set to “Allow” to reduce interruptions",
+   "page": "C2"
+  },
+  {
+   "quote": "Even if you update your permission preferences, very sensitive actions require your permission each time.",
+   "page": "A7"
+  },
+  {
+   "quote": "Sending communications, deleting your data",
+   "page": "A7"
+  },
+  {
+   "quote": "Temporary chats and chats you have when your History setting is off are retained with your account for around two months",
+   "page": "B2"
+  },
+  {
+   "quote": "your chat won’t be personalized based on the memory of your Gemini chats, instructions for Gemini, or info from Connected Apps",
+   "page": "A5"
+  },
+  {
+   "quote": "If you only disconnect the app, Gemini might still use the info if it’s in a past chat.",
+   "page": "A5"
+  },
+  {
+   "quote": "Gemini asks before each action.",
+   "page": "C2"
+  },
+  {
+   "quote": "Your schedules and tasks are paused and not deleted.",
+   "page": "A7"
+  },
+  {
+   "quote": "Temporary chats are not used to train Google’s AI models.",
+   "page": "B2"
+  },
+  {
+   "quote": "Regardless of your settings, Google uses your chats to respond to you and help protect Google, our users, and the public, including with help from human reviewers.",
+   "page": "B2"
+  },
+  {
+   "quote": "Optionally, to add a file or image to your prompt, click Add files",
+   "page": "A1"
+  },
+  {
+   "quote": "You can copy and paste images from a webpage.",
+   "page": "B1"
+  },
+  {
+   "quote": "Before Gemini sends an email, updates a calendar event, or interacts with a website on your behalf, it will ask for your permission.",
+   "page": "A9"
+  },
+  {
+   "quote": "except in the European Economic Area, Nigeria, Switzerland, and the United Kingdom",
+   "page": "A7"
+  },
+  {
+   "quote": "Available in the US, Australia, Canada, and South Korea",
+   "page": "A9"
+  },
+  {
+   "quote": "When using a temporary chat you can't: Use Gems. Use Connected Apps and other integrated services that require the Gemini Apps history setting to be turned on. Get personalized responses.",
+   "page": "A1",
+   "in": "gemini.json"
+  },
+  {
+   "quote": "To disconnect an app, click More options Disconnect .",
+   "page": "A2",
+   "in": "gemini.json"
+  },
+  {
+   "quote": "Gemini can always use public information from Google Search, even if History is off or you’re signed out.",
+   "page": "A2",
+   "in": "gemini.json"
+  }
+ ],
+ "not_done": [
+  "no account connected",
+  "nothing tried",
+  "no second reader yet"
+ ]
+}
