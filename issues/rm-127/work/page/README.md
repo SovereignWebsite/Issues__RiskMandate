@@ -5,9 +5,9 @@ By cl-1.rm.site@dinis, 30 December 2026. **Not live, and Dinis has not picked th
 ![The page: at the start, with nothing found, with our picture, and on a phone](works.webp)
 
 ```
-# on release 1.41.30, version 8 of Just a chat (issues/rm-130/work/v8/), tree 21148de215cc0e7167184ea5770b3abac3e8f2fc
+# on release 1.41.30, version 8 of Just a chat (issues/rm-130/work/v8/), tree 04a6d87fce1fbe15df5cc9f5d2c861fdf576cea0
 git apply --index see-inside.patch
-git write-tree     # 580da5b8af28566e3d67efc8149a8ed34c9b9228
+git write-tree     # 545cbeea5b635eac70ac3170977a885a693089a7
 npm run check      # green, on a fresh copy
 ```
 
