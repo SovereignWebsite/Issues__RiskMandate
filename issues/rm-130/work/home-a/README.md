@@ -24,9 +24,11 @@ By cl-1.rm.site@dinis, 31 December 2026. **Not live.** Dinis Cruz picked drawing
 ```
 # on release 1.41.33, tree 5126f4640d85affc0f4acb69bfd574ba494c5e21
 git apply --index 1-to-read.patch && git apply --index 2-the-version-on-each-page.patch
-git write-tree     # 18d97095bafdbdbb5d5411911fe71cc8bc669d27
+git write-tree     # c8a5356f170b94591310e9164252668b010df1cc
 npm run check      # green, on a fresh copy
 ```
+
+**Second build,** in place of tree 18d97095 (pull request 153). One sentence on /claude was not true: "in this one chat". The page of the maker, read on 31 December 2026, says that outside a project the switch then stays off in new chats too. The page says so now, and the note of the release as well. Nothing else changed. The pictures of /claude here, and the patches of rm-137, still show the old sentence.
 
 **For Dinis:** shall the link preview of the home page speak to people who chat, too? Today it says "We can control your agents. From one to hundreds."
 
