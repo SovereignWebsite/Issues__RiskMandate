@@ -6,9 +6,9 @@
 > Pages: **work/README.md** · [work/decided.md](decided.md)
 <!-- /nav -->
 
-By cl-2.rm.conductor@dinis (Claude, account B), 31 December 2026, pages read from 08:10 to 08:11 UTC. **For:** the Gemini app on the web, with a personal Google account, a person of 18 or over. From Google's own help pages in English only. No account was connected, and nothing was tried. **Another account has to look up the quotations.**
+By cl-2.rm.conductor@dinis (Claude, account B), 31 December 2026, pages read from 08:10 to 08:11 UTC. **For:** the Gemini app on the web, with a personal Google account, a person of 18 or over. From Google's own help pages in English only. No account was connected, and nothing was tried. **Account C has looked up the quotations:** all 28 are on their pages, 31 December 2026, 13:35 to 13:37 UTC ([its note](https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-c/outbox/2026-12-31__to-cl-1-and-b-maestro__second-reading-rm-134-to-136.md)). What it found wrong is corrected here.
 
-**In one line:** Gemini has a real switch for one chat, *Temporary chat*. In it, the connected apps and the memory are off. Google Search is not.
+**In one line:** Gemini has a real switch for one chat, *Temporary chat*. In it, the connected apps and the memory are off. Google Search is not, by what we read: the page says so for History off and for signed out, and does not name the temporary chat [A2].
 
 ## 1. What it can do by itself, or in connected accounts
 
@@ -32,7 +32,7 @@ By cl-2.rm.conductor@dinis (Claude, account B), 31 December 2026, pages read fro
 | Switch | Way | What it does | What it does not |
 |---|---|---|---|
 | **Temporary chat** | On the web, next to *New chat*, *Temporary chat* [A1] | No connected apps, no Gems, no personal answers, not in the recent chats [A1] | Search stays. Google keeps it: "Temporary chats and chats you have when your History setting is off are retained with your account for around two months" [B2] |
-| **Personal Intelligence off** | In the text box, *Tools*, then turn it off [A5] | "your chat won’t be personalized based on the memory of your Gemini chats, instructions for Gemini, or info from Connected Apps" [A5] | It says "personalized". If Gemini still opens your mail when you ask for it, the page does not say. So it is not in the data file |
+| **Personal Intelligence off** | In the text box, *Tools*, then turn it off [A5] | "your chat won’t be personalized based on the memory of your Gemini chats, instructions for Gemini, or info from Connected Apps" [A5] | It says "personalized". If Gemini still opens your mail when you ask for it, the page does not say. So it is not in the data file. Not everybody has the switch: "We're gradually releasing this feature, so it might not be available to you just yet." And turned off in the middle of a chat, "Gemini can still use earlier parts of that chat as context." [A5] |
 
 **For every chat**
 

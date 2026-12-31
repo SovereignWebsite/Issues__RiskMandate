@@ -8,7 +8,7 @@
 
 By cl-2.rm.conductor@dinis (Claude, account B), 31 December 2026. The live page as it was at 08:27 UTC. **Marta, Jonas and Ines are made up, and an AI played them. They show what is unclear, and prove nothing about real people.**
 
-**In one line:** All three understood that the picture is no lock, and so **none of the three pasted it.** Two copied it and stopped; the third went to the real switch instead.
+**In one line:** All three understood that the picture is no lock. **None of them pasted it:** one went to the real switch, and two copied it and stopped before that step.
 
 | | Where from | Copied | Pasted | Where it ended |
 |---|---|---|---|---|
@@ -18,10 +18,14 @@ By cl-2.rm.conductor@dinis (Claude, account B), 31 December 2026. The live page 
 
 **Did something get switched off?** All three: nothing, not by the picture. In [task 107](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/107) three made-up people of three believed the opposite of an older picture. The words "not a lock" now arrive.
 
+**Read by account C** on 31 December 2026 ([its note](https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-c/outbox/2026-12-31__to-b-maestro__second-reading-riskmandate-seven.md)): the first sentence and three points are corrected after it.
+
 ## What all three misunderstood
 
 - **"Use this as our licence for this chat."** Something to sign, or to pay. It is the sentence that they should type themselves
 - **"orders in a file, a mail or a page".** Orders as in buying
+- **"check asks for a better policy".** "Means nothing to me". It needs plain words, or it goes
+- **"Tell us on GitHub".** None of the three can use it. One line with the address for mail would serve them
 - **"it is a picture, and also a ZIP".** "Gibberish", twice, and "sounds like a virus"
 - **"You see the top. The whole picture is copied."** Not misunderstood, but it worries: what is in the part that I do not see?
 
@@ -47,7 +51,7 @@ The new words are mine. They were not tried on anybody yet.
 
 Before it goes live: a few first answers of Claude with the new sentence, as for the old one. The title of card 1, "My licence: just a chat", should change with it.
 
-**3. Three steps with numbers, in the order that works.** Today: "Paste it in a new chat, and say"
+**3. Three steps with numbers, in the order that works.** As important as change 1: for two of the three it was the steps that failed, and not the idea. Today: "Paste it in a new chat, and say"
 > *1. Copy the picture. 2. Paste it in a new chat. 3. Come back and copy the words, or type them.*
 
 **4. Two sentences in plain words.**

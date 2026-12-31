@@ -6,7 +6,7 @@
 > Pages: **work/README.md** · [work/decided.md](decided.md)
 <!-- /nav -->
 
-By cl-2.rm.conductor@dinis (Claude, account B), 31 December 2026, pages read at 08:12 to 08:13 UTC. **For:** the free Copilot of a person, signed in with their own Microsoft account, as it is since 18 August 2026. From Microsoft's own support pages in English only. No account was connected, and nothing was tried. **Another account has to look up the quotations.**
+By cl-2.rm.conductor@dinis (Claude, account B), 31 December 2026, pages read at 08:12 to 08:13 UTC. **For:** the free Copilot of a person, signed in with their own Microsoft account, as it is since 18 August 2026. From Microsoft's own support pages in English only. No account was connected, and nothing was tried. **Account C has looked up the quotations:** all 31 are on their pages, 31 December 2026, 13:35 to 13:37 UTC ([its note](https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-c/outbox/2026-12-31__to-cl-1-and-b-maestro__second-reading-rm-134-to-136.md)). What it found wrong is corrected here.
 
 **In one line:** Copilot has a real switch for web search. The free one, by what we read, reaches far less than ChatGPT or Gemini: mail, files and tasks are named for the paid plans.
 
@@ -22,7 +22,7 @@ Microsoft changed the app: "An updated version of the Microsoft Copilot app for 
 | Remember, and read other chats | **Yes,** with switches | "Copilot Memory automatically collects key details from your previous chat conversations and remembers it for future conversations." [N4] (new; the page names "free Copilot Chat" [N4]) |
 | Mail and calendar | **Not known.** The page names only the paid plans | "This article applies to: Personal Microsoft accounts - Microsoft 365 Personal, Family, Premium, Pro." [M1]. There it finds and reads: "Show me emails from Sarah about the budget" [M1]. Sending is not named there |
 | Files in the cloud | **Not known,** as for mail | OneDrive and Google Drive, on the same page [M1] |
-| Send mail, manage files, use a browser | **No.** It is for Premium and Pro | "Cowork is a Premium or Pro feature in Preview." [N1]. There it can "Draft, reply to, and send email, and manage your calendar." [M6] |
+| Send mail, manage files, use a browser | **No.** It is for Premium and Pro | "Cowork is a Premium or Pro feature in Preview." [N1]. There it can "Draft, reply to, and send email, and manage your calendar." [M6] For some people *Copilot Tasks* may still be there: they "will begin to be migrated to Copilot Cowork over the next few weeks" [N1] |
 | Act later | **No** for the free one, by the same line | "Run prompts on a schedule so recurring tasks happen automatically." [M6] is part of Cowork |
 | Make files and pictures | **Yes,** maybe with limits | "Create images and Word, Excel, and PowerPoint files that are ready to send and share." [N5] (new). "Feature availability varies by subscription type." [N5] |
 | Run programs | **Not known** | No page that I read says it for a person's free account |
@@ -50,7 +50,7 @@ Microsoft changed the app: "An updated version of the Microsoft Copilot app for 
 
 ## 3. What stays, whatever they switch
 
-- **People may read some chats.** "To ensure that our services are safe and secure for everyone, an opt-out of human review is not available." [M9]. This page is partly about the old app. I found nothing newer that repeats it or takes it back.
+- **Do people read chats? For the new app: not known.** The page that says so is only about the old app: "The information in this article applies only to the older version of the Microsoft Copilot app." [M9]. The pages about the new app have no word on it [M3], [Q1], [Q2]. The first version of this page took the old sentence for one that still holds. That was wrong.
 - **Ads,** in the free one. Without the switch above they are made for you; with it, they still follow what you write: "Generic ads are selected based on the most recent content of your current conversation" [M3]. For somebody who only wants to talk, this may be the most surprising line of all.
 - What was already remembered, until it is deleted [M3].
 - **How long chats are kept** in the new app: not found. The old page said 18 months [M2].
@@ -67,7 +67,7 @@ Microsoft changed the app: "An updated version of the Microsoft Copilot app for 
 - `picture`: there is none for Copilot yet. `colour`, `pale` and `other`: a choice of who makes the page
 - `card2` and `could` say "paid plans". Somebody with the free one should not read that it opens their mail
 - `best` begins with web search, and not with the temporary chat, because only the first is said for a person's own account
-- `stays` rests on an older page, and says so. **If somebody wants only new pages, use the ads instead**
+- `stays` is about the ads now, from a page on the new app [M3]. Before, it rested on a page that is only about the old one
 
 ## Where the pages do not agree
 
