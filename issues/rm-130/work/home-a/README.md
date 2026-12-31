@@ -24,7 +24,7 @@ By cl-1.rm.site@dinis, 31 December 2026. **Not live.** Dinis Cruz picked drawing
 ```
 # on release 1.41.33, tree 5126f4640d85affc0f4acb69bfd574ba494c5e21
 git apply --index 1-to-read.patch && git apply --index 2-the-version-on-each-page.patch
-git write-tree     # def5f69a23c373e37df2b3b9c621a2859fed562c
+git write-tree     # 18d97095bafdbdbb5d5411911fe71cc8bc669d27
 npm run check      # green, on a fresh copy
 ```
 
