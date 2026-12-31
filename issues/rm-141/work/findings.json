@@ -1,0 +1,281 @@
+{
+ "schema": "old-sentences/1",
+ "task": "rm-141",
+ "read_on": "2026-12-31",
+ "by": "cl-2.rm.conductor@dinis, Claude, account B",
+ "harm": "1 to 5, my guess of what it does to a visitor; an order for the work, and no score of the site",
+ "findings": [
+  {
+   "nr": 1,
+   "pages": [
+    "https://riskmandate.ai/article-approval-prompts.html"
+   ],
+   "sentence": "“By default, Claude asks for your approval before each of these actions. On Team and Enterprise plans, owners decide whether members can allow these actions to run without asking each time.”",
+   "wrong": "The article rests on this rule of 16 September 2026. Our own Gmail page says since 30 December that in Auto, where new conversations usually start on four plans, Claude may send without asking first. A reader of the article alone believes that Claude asks.",
+   "source": "abp-vault-claude-gmail-connector.html, the note at the top",
+   "new": "Keep the quotation and its date. Put the note of the Gmail page on top of the article: \"This has changed. Checked again on 30 December 2026.\"",
+   "harm": 5
+  },
+  {
+   "nr": 2,
+   "pages": [
+    "https://riskmandate.ai/abp-vault-claude-web-connectors.html"
+   ],
+   "sentence": "Each connector is a boundary (the vendor holds the token, scoped as you scoped it) and each one is a row you granted by clicking.",
+   "wrong": "It takes the permission that a person gave for a barrier. Our own Dropbox page now says of the same thing: \"What it names is only the permission that you gave, and that stops nothing.\" So the headline \"Zero nothing bounds\" does not hold here either.",
+   "source": "abp-vault-dropbox-mcp.html, the note at the top; vaults/claude-web-connectors/GRANT.md: each of the four boundaries is \"the connector's scope\"",
+   "new": "Each connector is a permission that you gave by clicking. It decides what Claude can reach, and it stops nothing inside that. (And a note on top, as on the Dropbox page.)",
+   "harm": 5
+  },
+  {
+   "nr": 3,
+   "pages": [
+    "https://riskmandate.ai/abp-vault-chatgpt-web.html"
+   ],
+   "sentence": "An assistant in the vendor's environment. It reaches what you paste or upload and nothing on your machine: the vendor's environment is a boundary you did not build.",
+   "wrong": "It gives a ChatGPT with one capability. Our page /chatgpt says that ChatGPT may search the web by itself, and names memory. The record itself says \"Browsing, if on\". A visitor reads \"Nothing left over\".",
+   "source": "chatgpt.html: \"ChatGPT may search the web automatically\"; vaults/chatgpt-web/GRANT.md",
+   "new": "An assistant in the vendor's environment, with web search and memory left out of this record. It reaches what you paste or upload and nothing on your machine.",
+   "harm": 4
+  },
+  {
+   "nr": 4,
+   "pages": [
+    "https://riskmandate.ai/article-approval-prompts.html"
+   ],
+   "sentence": "The off switch is one click, and it is permanent.",
+   "wrong": "The article says itself that the setting can be seen in the account's connector settings, and the Gmail page says how to set \"Always ask\" again.",
+   "source": "The same page, \"Could you check\"; abp-vault-claude-gmail-connector.html",
+   "new": "The off switch is one click, and it stays off until somebody changes it back in the settings.",
+   "harm": 4
+  },
+  {
+   "nr": 5,
+   "pages": [
+    "https://riskmandate.ai/abp-vault-browser-extension.html",
+    "https://riskmandate.ai/abp-vault-chatgpt-web.html",
+    "https://riskmandate.ai/abp-vault-claude-code-cli-confirmations-off.html",
+    "https://riskmandate.ai/abp-vault-claude-code-cli.html",
+    "https://riskmandate.ai/abp-vault-claude-desktop.html",
+    "https://riskmandate.ai/abp-vault-claude-m365-connector.html",
+    "https://riskmandate.ai/abp-vault-claude-web-connectors.html",
+    "https://riskmandate.ai/abp-vault-dropbox-mcp.html",
+    "https://riskmandate.ai/abp-vault-gmail-readonly.html",
+    "https://riskmandate.ai/abp-vault-google-drive-readonly.html",
+    "https://riskmandate.ai/abp-vault-google-workspace-mcp.html",
+    "https://riskmandate.ai/abp-vault-scheduled-job.html"
+   ],
+   "sentence": "Measured from the shape, not from your account and not by you.",
+   "wrong": "On these 12 pages nothing was measured: the card above says \"0 of N rows were measured\". \"Measured\" is the strongest word that we have.",
+   "source": "The same pages, the card in part 02",
+   "new": "Derived or read from the maker's pages, not measured, and not from your account.",
+   "harm": 4
+  },
+  {
+   "nr": 6,
+   "pages": [
+    "https://riskmandate.ai/abp-vault-gmail-readonly.html",
+    "https://riskmandate.ai/abp-vault-google-drive-readonly.html",
+    "https://riskmandate.ai/abp-vault-google-workspace-mcp.html",
+    "https://riskmandate.ai/abp-vault-claude-m365-connector.html"
+   ],
+   "sentence": "or a boundary enforced above it. Only the last is a control.",
+   "wrong": "On these pages the \"boundary\" is, in nearly every row, the permission that the person or the administrator gave. That is the mistake which the Dropbox page now admits. The three Google pages have no such note.",
+   "source": "vaults/<name>/GRANT.md: \"the OAuth scope\", \"delegated permissions\"; abp-vault-dropbox-mcp.html, the note at the top",
+   "new": "No new sentence. The rows need the check that Dropbox had, and until then a note on top.",
+   "harm": 4
+  },
+  {
+   "nr": 7,
+   "pages": [
+    "https://riskmandate.ai/article-approval-prompts.html"
+   ],
+   "sentence": "It is consent to one instance, given by whoever happens to be in the session, recorded nowhere, expiring never once Always allow is pressed.",
+   "wrong": "\"Recorded nowhere\": the same page says that the setting is visible. \"Expiring never\": no source says how long it lasts.",
+   "source": "The same page, \"Could you check\"; article-union-of-every-session.html: \"it does not say for how long\"",
+   "new": "It is consent to one instance, given by whoever happens to be in the session. Once Always allow is pressed, no end is stated.",
+   "harm": 3
+  },
+  {
+   "nr": 8,
+   "pages": [
+    "https://riskmandate.ai/article-union-of-every-session.html"
+   ],
+   "sentence": "An approval given in March for one message is still in force in September, and no screen says when it was given.",
+   "wrong": "The article says itself that the maker is silent about how long an approval lasts. So this is not known.",
+   "source": "The same page, \"Does Always allow last beyond this conversation? Silent.\"",
+   "new": "No stated end. The maker does not say how long an approval lasts, and we saw no screen that says when it was given.",
+   "harm": 3
+  },
+  {
+   "nr": 9,
+   "pages": [
+    "https://riskmandate.ai/article-union-of-every-session.html"
+   ],
+   "sentence": "Nothing shows which approvals exist, who granted them, or when",
+   "wrong": "Which ones exist can be seen: our other article says that the setting is visible in the connector settings.",
+   "source": "article-approval-prompts.html, \"Could you check\"",
+   "new": "The settings show which approvals exist. Nothing shows who gave them, or when",
+   "harm": 3
+  },
+  {
+   "nr": 10,
+   "pages": [
+    "https://riskmandate.ai/abp-vault-claude-gmail-connector.html",
+    "https://riskmandate.ai/abp-vault-n8n-owner-api-key.html"
+   ],
+   "sentence": "rows were measured; every row was read from a vendor page on a date",
+   "wrong": "The two halves cannot both be true: the card says that 4 of 6, and 7 of 8, were measured on the thing itself.",
+   "source": "The same pages, the card in part 02",
+   "new": "rows were measured on the thing itself; the others were read from a vendor page on a date, or inferred",
+   "harm": 3
+  },
+  {
+   "nr": 11,
+   "pages": [
+    "https://riskmandate.ai/article-abp-for-chatgpt-dots.html"
+   ],
+   "sentence": "Five of the strongest barriers here are held by a model, and the model says so.",
+   "wrong": "In the table of the same page, the reviewing model stands in the way of two rows. The other three are confirmations that the person answers.",
+   "source": "The same page, part 03: Auto-review stands at sending a message and at changing files",
+   "new": "Two of the strongest barriers here are held by a model, and its maker says so.",
+   "harm": 3
+  },
+  {
+   "nr": 12,
+   "pages": [
+    "https://riskmandate.ai/article-abp-for-chatgpt-dots.html"
+   ],
+   "sentence": "Excess stays at seven and one of the two unbounded rows, the local machine, moves from a switch you hold to nothing at all",
+   "wrong": "The page names the two rows: signing in to websites, and reading a secret in the mail. The local machine is neither.",
+   "source": "The same page, part 06",
+   "new": "Excess stays at seven, and the local machine moves from a switch you hold to nothing at all",
+   "harm": 3
+  },
+  {
+   "nr": 13,
+   "pages": [
+    "https://riskmandate.ai/article-who-owns-what-in-ai.html"
+   ],
+   "sentence": "The facts establish seven risks.",
+   "wrong": "The table below it has nine, and part 07 says \"Nine risks are established.\"",
+   "source": "The same page",
+   "new": "The facts establish nine risks.",
+   "harm": 3
+  },
+  {
+   "nr": 14,
+   "pages": [
+    "https://riskmandate.ai/article-who-owns-what-in-ai.html"
+   ],
+   "sentence": "Every risk in this article came from eight rows.",
+   "wrong": "The page says twice that there are nine rows. One of the risks comes from row 9.",
+   "source": "The same page: \"For this agent it has nine rows\"",
+   "new": "Every risk in this article came from nine rows.",
+   "harm": 3
+  },
+  {
+   "nr": 15,
+   "pages": [
+    "https://riskmandate.ai/article-calendar-edits-cannot-be-undone.html"
+   ],
+   "sentence": "The result is corruption: records that are wrong and look right, with no undo in the product and often no backup of a calendar at all.",
+   "wrong": "The table on the same page says that the keyboard list offers \"Undo — z\". It does not say how far back it goes.",
+   "source": "The same page, part 02",
+   "new": "The result is corruption: records that are wrong and look right, with an undo that nobody describes, and often no backup of a calendar at all.",
+   "harm": 3
+  },
+  {
+   "nr": 16,
+   "pages": [
+    "https://riskmandate.ai/abp-vault-browser-extension.html",
+    "https://riskmandate.ai/abp-vault-chatgpt-web.html",
+    "https://riskmandate.ai/abp-vault-claude-code-cli-confirmations-off.html",
+    "https://riskmandate.ai/abp-vault-claude-code-cli.html",
+    "https://riskmandate.ai/abp-vault-claude-code-web.html",
+    "https://riskmandate.ai/abp-vault-claude-desktop.html",
+    "https://riskmandate.ai/abp-vault-claude-gmail-connector.html",
+    "https://riskmandate.ai/abp-vault-claude-m365-connector.html",
+    "https://riskmandate.ai/abp-vault-claude-web-connectors.html",
+    "https://riskmandate.ai/abp-vault-dropbox-mcp.html",
+    "https://riskmandate.ai/abp-vault-github-actions.html",
+    "https://riskmandate.ai/abp-vault-gmail-readonly.html",
+    "https://riskmandate.ai/abp-vault-google-drive-readonly.html",
+    "https://riskmandate.ai/abp-vault-google-workspace-mcp.html",
+    "https://riskmandate.ai/abp-vault-n8n-owner-api-key.html",
+    "https://riskmandate.ai/abp-vault-scheduled-job.html"
+   ],
+   "sentence": "Every number on this page is decrypted from the vault as you read it.",
+   "wrong": "Not every one. The headline of the card (\"Fifteen it can do …\") is typed into the page, and if the vault cannot be reached, the page shows a copy from our site.",
+   "source": "The HTML of the pages: the headline is there before any script runs; the code calls the copy \"snapshot\"",
+   "new": "The numbers are read from the vault as you open the page. If it cannot be reached, you see our copy, marked \"snapshot\".",
+   "harm": 2
+  },
+  {
+   "nr": 17,
+   "pages": [
+    "https://riskmandate.ai/article-who-owns-what-in-ai.html"
+   ],
+   "sentence": "The five risks, from the day it was connected.",
+   "wrong": "Nine, as the text under it says. Five is the number of rows in the gap.",
+   "source": "The same page, part 07",
+   "new": "The nine risks, from the day it was connected.",
+   "harm": 2
+  },
+  {
+   "nr": 18,
+   "pages": [
+    "https://riskmandate.ai/article-risk-propagation-visualiser.html"
+   ],
+   "sentence": "except the three the figure leaves out because nothing reaches them",
+   "wrong": "One of the three is Marketing, and the article says that Marketing is informed of R1.",
+   "source": "article-who-owns-what-in-ai.html, the table of the roles",
+   "new": "except Product and HR, which nothing reaches. Marketing is only informed, and is not drawn",
+   "harm": 2
+  },
+  {
+   "nr": 19,
+   "pages": [
+    "https://riskmandate.ai/article-what-is-an-abp.html"
+   ],
+   "sentence": "When a draft is put in front of the person who deployed the agent, the correction almost always removes things: they authorised less than the draft assumed.",
+   "wrong": "\"Almost always\" needs a count, and the page has none.",
+   "source": "The same page: no number of corrected drafts, no link",
+   "new": "When a draft is put in front of the person who deployed the agent, we expect the correction to remove things.",
+   "harm": 2
+  },
+  {
+   "nr": 20,
+   "pages": [
+    "https://riskmandate.ai/article-who-owns-what-in-ai.html"
+   ],
+   "sentence": "The one product fact used is quoted from the vendor’s own page, with its date.",
+   "wrong": "The page of the figure says that two are used.",
+   "source": "article-risk-propagation-visualiser.html: \"Two product facts are used\"",
+   "new": "The two product facts used are quoted from the vendors’ own pages, with their dates.",
+   "harm": 1
+  },
+  {
+   "nr": 21,
+   "pages": [
+    "https://riskmandate.ai/article-calendar-edits-cannot-be-undone.html"
+   ],
+   "sentence": "In the lead’s experience, many answer no and switch it off.",
+   "wrong": "A visitor does not know who \"the lead\" is. It stands three times on this page, and once in \"Who owns what\".",
+   "source": "The same page",
+   "new": "In our experience, some answer no and switch it off.",
+   "harm": 1
+  },
+  {
+   "nr": 22,
+   "pages": [
+    "https://riskmandate.ai/article-pilots-do-not-stay-in-production.html"
+   ],
+   "sentence": "press release , 30 September 2026",
+   "wrong": "The article is dated 24 September 2026. A source from six days later shows that it was changed, and the page does not say so.",
+   "source": "The same page, the date at the top",
+   "new": "Under the title: \"24 September 2026, changed after 30 September\".",
+   "harm": 1
+  }
+ ]
+}
