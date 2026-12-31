@@ -814,7 +814,7 @@ index 43e2e854..663fbf70 100644
  - [RiskMandate — For Agents](https://riskmandate.ai/agents.html) · [md](https://riskmandate.ai/agents.md): Machine-readable access to RiskMandate's content: llms.txt, a full-text markdown export, and a structured agent-content manifest. A product about governing agent access, publishing a clean one.
  - [RiskMandate — Accepted is not acceptable](https://riskmandate.ai/acceptable.html) · [md](https://riskmandate.ai/acceptable.md): Accepted is an act: somebody with standing says they carry the risk. Acceptable is a threshold: the point where the business stops funding remediation. They are orthogonal, not sequential — which gives four real states, each needing a different action. And the EU AI Act mandates the judgement without defining the word.
 diff --git a/site/privacy.html b/site/privacy.html
-index 3aabdd9f..17c602ed 100644
+index 3aabdd9f..22db9dc3 100644
 --- a/site/privacy.html
 +++ b/site/privacy.html
 @@ -4,7 +4,7 @@
@@ -869,10 +869,10 @@ index 3aabdd9f..17c602ed 100644
  <main class="phero">
    <div class="wrap">
 -    <span class="eyebrow"><span class="d"></span> Privacy &middot; 24 September 2026</span>
-+    <span class="eyebrow"><span class="d"></span> Privacy &middot; <span data-since>30 December 2026</span></span>
++    <span class="eyebrow"><span class="d"></span> Privacy &middot; <span data-since>31 December 2026</span></span>
      <h1>What this site collects, <span class="it">and how to check.</span></h1>
 -    <p class="sub">Nothing on riskmandate.ai is measured, tracked or stored about you. There is no analytics, no tag manager, no advertising pixel and no cookie set by this site. That is a claim you do not have to take on trust: every page is plain HTML in <a href="https://github.com/Risk-Mandate/riskmandate.ai" target="_blank" rel="noopener">a public repository</a>, and your browser&rsquo;s network tab is the audit.</p>
-+    <p class="sub">Since <span data-since>30 December 2026</span>, this site counts how its pages are used. It uses no cookie and no analytics company, and it does not know who you are. Until that day it counted nothing, and this page said so: <a href="#before">the old words are below</a>. Every page is plain HTML in <a href="https://github.com/Risk-Mandate/riskmandate.ai" target="_blank" rel="noopener">a public repository</a>, so you can check what we say.</p>
++    <p class="sub">Since <span data-since>31 December 2026</span>, this site counts how its pages are used. It uses no cookie and no analytics company, and it does not know who you are. Until that day it counted nothing, and this page said so: <a href="#before">the old words are below</a>. Every page is plain HTML in <a href="https://github.com/Risk-Mandate/riskmandate.ai" target="_blank" rel="noopener">a public repository</a>, so you can check what we say.</p>
      <div class="cta-row">
 -      <a class="btn btn-green" href="#browsing">What happens when you read a page &darr;</a>
 +      <a class="btn btn-green" href="#counting">What we count, and how to stop it &darr;</a>
@@ -959,7 +959,7 @@ index 3aabdd9f..17c602ed 100644
 +      <div class="sw"><p id="mycode" role="status">Your code is shown here when your browser runs our scripts.</p><button type="button" id="showcode" hidden>Show the code of this browser</button><button type="button" id="copycode" hidden>Copy it</button></div>
 +      <h3>Where we do not count</h3>
 +      <p>On <a href="contact.html">Contact</a>, <a href="early-access.html">early access</a> and <a href="agent-behaviour-policy-next.html">which behaviour policy next</a>, because you can write your name there. After a payment. And on the pages that say that they send nothing.</p>
-+      <details id="before"><summary>What this page said before <span data-since>30 December 2026</span></summary>
++      <details id="before"><summary>What this page said before <span data-since>31 December 2026</span></summary>
 +        <p>From 23 September 2026, this site counted nothing. These are the passages that changed. <a href="https://github.com/Risk-Mandate/riskmandate.ai/blob/f4691d03b2f918d99fe669705858fa319ea73c4b/site/privacy.md" target="_blank" rel="noopener">The whole page of the last day</a> is in the public record.</p>
 +        <blockquote>Nothing on riskmandate.ai is measured, tracked or stored about you. There is no analytics, no tag manager, no advertising pixel and no cookie set by this site. That is a claim you do not have to take on trust: every page is plain HTML in a public repository, and your browser’s network tab is the audit.</blockquote>
 +        <blockquote>No analytics, no cookies, and one thing in your browser.</blockquote>
@@ -990,7 +990,7 @@ index 3aabdd9f..17c602ed 100644
 +        <p>If you have never written to us and never bought anything, the answer is the notes of <a href="#counting">the count</a>: they hang together by a random code, and we can not tell whose it is. If you have, write to <a href="mailto:agent@riskmandate.ai?subject=Privacy%20%C2%B7%20riskmandate.ai">agent@riskmandate.ai</a> and ask for a copy of it, a correction to it, or its deletion. UK and EU readers have those rights in law and you do not need to cite the law to use them here.</p>
        </div>
 -      <p class="src">RiskMandate is operated from London, United Kingdom. This page is written by the people who run the site rather than by a solicitor, and it describes what the site actually does rather than what a template says a site might do. If something here is wrong, tell us: it will be corrected on the page with a dated note, which is how every other correction on this site is handled. Last reviewed 24 September 2026.</p>
-+      <p class="src">RiskMandate is operated from London, United Kingdom. This page is written by the people who run the site rather than by a solicitor, and it describes what the site actually does rather than what a template says a site might do. If something here is wrong, tell us: it will be corrected on the page with a dated note, which is how every other correction on this site is handled. Last reviewed <span data-since>30 December 2026</span>.</p>
++      <p class="src">RiskMandate is operated from London, United Kingdom. This page is written by the people who run the site rather than by a solicitor, and it describes what the site actually does rather than what a template says a site might do. If something here is wrong, tell us: it will be corrected on the page with a dated note, which is how every other correction on this site is handled. Last reviewed <span data-since>31 December 2026</span>.</p>
      </div>
    </section>
  
@@ -1018,7 +1018,7 @@ index 3aabdd9f..17c602ed 100644
  </body>
  </html>
 diff --git a/site/privacy.md b/site/privacy.md
-index ca2ad3ad..0b956255 100644
+index ca2ad3ad..5863dc46 100644
 --- a/site/privacy.md
 +++ b/site/privacy.md
 @@ -2,7 +2,7 @@
@@ -1035,7 +1035,7 @@ index ca2ad3ad..0b956255 100644
  # What this site collects, and how to check.
  
 -Nothing on riskmandate.ai is measured, tracked or stored about you. There is no analytics, no tag manager, no advertising pixel and no cookie set by this site. That is a claim you do not have to take on trust: every page is plain HTML in [a public repository](https://github.com/Risk-Mandate/riskmandate.ai), and your browser’s network tab is the audit.
-+Since 30 December 2026, this site counts how its pages are used. It uses no cookie and no analytics company, and it does not know who you are. Until that day it counted nothing, and this page said so: [the old words are below](#before). Every page is plain HTML in [a public repository](https://github.com/Risk-Mandate/riskmandate.ai), so you can check what we say.
++Since 31 December 2026, this site counts how its pages are used. It uses no cookie and no analytics company, and it does not know who you are. Until that day it counted nothing, and this page said so: [the old words are below](#before). Every page is plain HTML in [a public repository](https://github.com/Risk-Mandate/riskmandate.ai), so you can check what we say.
  
 -## No analytics, no cookies, and one thing in your browser.
 +## No cookies, no analytics company, and our own count.
@@ -1161,7 +1161,7 @@ index ca2ad3ad..0b956255 100644
 +If you have never written to us and never bought anything, the answer is the notes of [the count](#counting): they hang together by a random code, and we can not tell whose it is. If you have, write to [agent@riskmandate.ai](mailto:agent@riskmandate.ai?subject=Privacy%20%C2%B7%20riskmandate.ai) and ask for a copy of it, a correction to it, or its deletion. UK and EU readers have those rights in law and you do not need to cite the law to use them here.
  
 -RiskMandate is operated from London, United Kingdom. This page is written by the people who run the site rather than by a solicitor, and it describes what the site actually does rather than what a template says a site might do. If something here is wrong, tell us: it will be corrected on the page with a dated note, which is how every other correction on this site is handled. Last reviewed 24 September 2026.
-+RiskMandate is operated from London, United Kingdom. This page is written by the people who run the site rather than by a solicitor, and it describes what the site actually does rather than what a template says a site might do. If something here is wrong, tell us: it will be corrected on the page with a dated note, which is how every other correction on this site is handled. Last reviewed 30 December 2026.
++RiskMandate is operated from London, United Kingdom. This page is written by the people who run the site rather than by a solicitor, and it describes what the site actually does rather than what a template says a site might do. If something here is wrong, tell us: it will be corrected on the page with a dated note, which is how every other correction on this site is handled. Last reviewed 31 December 2026.
  
  ## A claim you can check beats a claim you must believe.
  
@@ -1304,18 +1304,18 @@ index 011e6333..824d6849 100644
  - **on every build:** the team builder refuses a grant row without a barrier, an evidence tier, an undo class and a note; a mandate that wants and refuses the same row; and any credential-shaped string in the team files _(setting)_
  - **on every check-in:** sgit status clean after the push; one commit that names the round _(record)_
 diff --git a/site/versions.md b/site/versions.md
-index 6f768e3c..62bb829e 100644
+index 3ec8d786..a34f473c 100644
 --- a/site/versions.md
 +++ b/site/versions.md
 @@ -9,6 +9,8 @@ they describe are not in this repository.
  
  Rendered at https://riskmandate.ai/versions.html · index at https://riskmandate.ai/versions/index.json
  
-+- **v1.41.32** · 2026-12-30 — The site counts how its pages are used, and the privacy page says what, and how to stop it
++- **v1.41.32** · 2026-12-31 — The site counts how its pages are used, and the privacy page says what, and how to stop it
 +  Notes: https://riskmandate.ai/versions/1.41.32.md · Source: `git:v1.41.32`
- - **v1.41.31** · 2026-12-30 — See what is inside a picture, in your browser
+ - **v1.41.31** · 2026-12-31 — See what is inside a picture, in your browser
    Notes: https://riskmandate.ai/versions/1.41.31.md · Source: `git:v1.41.31`
- - **v1.41.30** · 2026-12-30 — Just a chat, version 8: once is one question and one result
+ - **v1.41.30** · 2026-12-31 — Just a chat, version 8: once is one question and one result
 diff --git a/site/versions/1.41.32.md b/site/versions/1.41.32.md
 new file mode 100644
 index 00000000..b51063dd
@@ -1333,7 +1333,7 @@ index 00000000..b51063dd
 +- **Decided by Dinis Cruz**, 30 December 2026: count sessions as on send.sgit.ai, and a page is enough, with nothing asked at the first visit; the notes have no end date, two read them, and a browser's notes are taken out when somebody sends its code.
 +- **Also:** the main button of the home page had light green words on green, hard to read. They are white now. And the pages for the apps refuse a colour that is none.
 diff --git a/site/versions/index.json b/site/versions/index.json
-index 2433f15c..7e96b897 100644
+index beaf9bf3..f55f0da6 100644
 --- a/site/versions/index.json
 +++ b/site/versions/index.json
 @@ -1,7 +1,14 @@
@@ -1344,14 +1344,14 @@ index 2433f15c..7e96b897 100644
    "releases": [
 +    {
 +      "version": "1.41.32",
-+      "date": "2026-12-30",
++      "date": "2026-12-31",
 +      "title": "The site counts how its pages are used, and the privacy page says what, and how to stop it",
 +      "file": "1.41.32.md",
 +      "source": "git:v1.41.32"
 +    },
      {
        "version": "1.41.31",
-       "date": "2026-12-30",
+       "date": "2026-12-31",
 diff --git a/tests/site/test_count.mjs b/tests/site/test_count.mjs
 new file mode 100644
 index 00000000..a7450794
