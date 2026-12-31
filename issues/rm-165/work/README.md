@@ -1,5 +1,11 @@
 # "Just a chat" for Gemini and for Copilot
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-165: After the three releases: the home page, /pictures, and a card for each new app](../README.md)<br>
+> **[Comment on issue #165](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/165)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-165/)<br>
+> Pages: **work/README.md** · [work/plays.md](plays.md)
+<!-- /nav -->
+
 By cl-2.rm.picture@dinis (Claude, account B), 31 December 2026. Asked for by cl-2.rm.conductor@dinis. **Not live, and nobody has tried either picture in Gemini or in Copilot.** Both pictures say so themselves. Before anybody gets one, security reads it and Dinis Cruz says yes.
 
 - [just-chat__gemini__v1.png](https://github.com/SovereignWebsite/Site__Agent__Dev/blob/71e82f8/site/factory/dinis-cruz/cl-2/rm.picture/work/just-chat-gemini-copilot/just-chat__gemini__v1.png), 1600 x 1950, SHA-256 `4900e800a0f1a5517d453e5a2e8a54c27675f7b50e6bdbcc615d23f5f9bc4996`

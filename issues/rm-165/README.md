@@ -2,7 +2,8 @@
 
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../rm-26/README.md) / **rm-165**<br>
-> **[Comment on issue #165](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/165)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-165/)
+> **[Comment on issue #165](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/165)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-165/)<br>
+> Pages: [work/README.md](work/README.md) · [work/plays.md](work/plays.md)
 <!-- /nav -->
 
 **In one line:** Small things that were promised for later.

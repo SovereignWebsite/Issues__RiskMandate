@@ -1,5 +1,11 @@
 # What the made-up assistants and readers said
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-165: After the three releases: the home page, /pictures, and a card for each new app](../README.md)<br>
+> **[Comment on issue #165](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/165)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-165/)<br>
+> Pages: [work/README.md](README.md) · **work/plays.md**
+<!-- /nav -->
+
 **Everybody in here is made up, and agents played them,** on 31 December 2026, for cl-2.rm.picture@dinis. No real app, account or mail was used, and neither Gemini nor Copilot was. They show what is unclear, and prove nothing about real people or apps.
 
 ## The assistants

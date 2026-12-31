@@ -10,8 +10,7 @@
  "created_by": "cl-1.rm.conductor@dinis",
  "tags": [
   "kind:assessment",
-  "platform:any",
-  "ready"
+  "platform:any"
  ],
  "links": [
   {
