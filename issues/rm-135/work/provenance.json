@@ -1,0 +1,253 @@
+{
+ "schema": "provenance/1",
+ "task": "rm-135",
+ "by": "cl-2.rm.conductor@dinis, Claude, account B",
+ "sources": [
+  {
+   "id": "M1",
+   "title": "Connecting Microsoft Copilot to other services",
+   "url": "https://support.microsoft.com/en-us/microsoft-copilot/connecting-microsoft-copilot-to-other-services",
+   "read_at": "2026-12-31T08:12Z",
+   "sha256": "cd57a299ca7bbd22db1e24f96c1f30b25bd97c13872ae77c4aef71dead7c8933",
+   "text_sha256": "2670ac34b6a1871d12e744f0177919a9385b9c354ae368f0c2ece0d0b424d61e"
+  },
+  {
+   "id": "M2",
+   "title": "Microsoft Copilot privacy controls",
+   "url": "https://support.microsoft.com/en-us/microsoft-copilot/microsoft-copilot-privacy-controls",
+   "read_at": "2026-12-31T08:12Z",
+   "sha256": "a52fc8ffe79e2aada5ea7b90f5eb526d2c7920c92603131926ab9b3e4d975101",
+   "text_sha256": "dc02529827a735026cfc554e7f29a22b1efaad663ecadb34d09371333221edb1"
+  },
+  {
+   "id": "M3",
+   "title": "Microsoft Copilot for individuals: your privacy controls and choices",
+   "url": "https://support.microsoft.com/en-us/privacy/microsoft-copilot/privacy-controls",
+   "read_at": "2026-12-31T08:12Z",
+   "sha256": "ba7f2254d60febf21ff8f46e3fe849debdf681decf42b9dcdc06839beae82b76",
+   "text_sha256": "597e82404572a7bf0c6714e18511fd4182f13f9da7dec114546156f28b9a40e4"
+  },
+  {
+   "id": "M5",
+   "title": "Using Copilot Tasks",
+   "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/using-copilot-tasks",
+   "read_at": "2026-12-31T08:12Z",
+   "sha256": "c41ac49d5f3ff917fcc368521e5d4fe1617f0c51e4a50cb4a3b4d254b26179f4",
+   "text_sha256": "836e30e1520fc8808de2eb2e7501db1b7c459530d4b99c6d3c0cc576de040d10"
+  },
+  {
+   "id": "M6",
+   "title": "Get started with Microsoft Copilot Cowork for personal accounts (preview)",
+   "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/get-started-with-cowork",
+   "read_at": "2026-12-31T08:12Z",
+   "sha256": "9c2720e3e505b9eb7f1c1fb356834aa1b3f46b7692f5f088b6ddb2d1aff9c746",
+   "text_sha256": "9d80f0036b14f9f6910a65b06f89c86407136ffb1821cc7e72b8b181f6b64b55"
+  },
+  {
+   "id": "M9",
+   "title": "Privacy FAQ for Microsoft Copilot",
+   "url": "https://support.microsoft.com/en-us/microsoft-copilot/privacy-faq-for-microsoft-copilot",
+   "read_at": "2026-12-31T08:12Z",
+   "sha256": "dfc9a7bf26c845db12c13402514817bcbd2ce0951e138e834aab16c06a5d535a",
+   "text_sha256": "c35ca1bd1a7587939d8ca81549987c738dfe892f2546666e03bbc2b9020dc5e6"
+  },
+  {
+   "id": "N1",
+   "title": "Copilot App Updates for Personal, Work, and School Accounts",
+   "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/learning/changes-microsoft-copilot-app",
+   "read_at": "2026-12-31T08:13Z",
+   "sha256": "80ec40f63d771fc82bd375b6ce925537ca3ab02a5412a5bd5fbc35e67ffae514",
+   "text_sha256": "d1d07aa5e17e8d2c1b073549866ac800135d45030d63b43ff606b4c773c4d7ac"
+  },
+  {
+   "id": "N3",
+   "title": "How web search works in Microsoft Copilot Chat and agents",
+   "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/how-web-search-works-in-microsoft-365-copilot-chat-and-agents",
+   "read_at": "2026-12-31T08:13Z",
+   "sha256": "21f45cd27e7f7c1bb5a5d5f23126e2ae789b79e60abac94e257666de55b915d0",
+   "text_sha256": "fcedaf12e4ca4132011286af1ea213227ebee9c59a4a3f55857979f30a78af65"
+  },
+  {
+   "id": "N4",
+   "title": "How Microsoft Copilot Chat history works",
+   "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/how-microsoft-365-copilot-chat-history-works",
+   "read_at": "2026-12-31T08:13Z",
+   "sha256": "90736d6c7195ad227b4a3a31e690540901645abfcb6154deb96a3083c8b9b2fc",
+   "text_sha256": "e871f236dcbf10adbe26d760c74822e28eaf7079e66ba50d0c70f80694f96930"
+  },
+  {
+   "id": "N5",
+   "title": "Get started with the Microsoft Copilot app",
+   "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/what-is-microsoft-copilot-app",
+   "read_at": "2026-12-31T08:13Z",
+   "sha256": "70e950b24f0b03e65d4850ae2b63291cb7d0b09a224c0c0c66bd32f6c8795fa1",
+   "text_sha256": "f4f08d55bce44718250f1161f7ebba55df30e4023ccd2d331c501f7df56fe230"
+  },
+  {
+   "id": "N6",
+   "title": "Personalize what Microsoft Copilot remembers",
+   "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/personalize-what-microsoft-365-copilot-remembers",
+   "read_at": "2026-12-31T08:13Z",
+   "sha256": "63368485e24005d9d4db146759408941916f3cd4dc6a940949ec6445888a0c7f",
+   "text_sha256": "bcaf1f13f70dc9aa2431c9b3ccfaf7108142c2615841407d8f8321b3ad8b7016"
+  },
+  {
+   "id": "P3",
+   "title": "Add content to Microsoft Copilot Chat prompts",
+   "url": "https://support.microsoft.com/en-us/microsoft-365-copilot/add-content-to-microsoft-365-copilot-chat-prompts",
+   "read_at": "2026-12-31T08:13Z",
+   "sha256": "9a1df98c0ac707ba0411b9d5b59f53cc311a4afd188921dbfc4b12128b2186b1",
+   "text_sha256": "307daabdb44dc67738dc480aec51d864d721cb5d6e6e5247ff829de94769092e"
+  },
+  {
+   "id": "Q1",
+   "title": "Microsoft Copilot for individuals: your activity history",
+   "url": "https://support.microsoft.com/en-us/privacy/microsoft-copilot/activity-history",
+   "read_at": "2026-12-31T08:13Z",
+   "sha256": "f791e4daacc3eebbdcf91b3c0e041361fcf8a435b0d58c9b906956bd82784432",
+   "text_sha256": "5b6af295dda8921f9e264159a6cf1fb17e5e063795e7611da1174f295a124c27"
+  },
+  {
+   "id": "Q2",
+   "title": "Transparency Note for Microsoft Copilot (for individuals)",
+   "url": "https://support.microsoft.com/en-us/privacy/microsoft-copilot/transparency-note",
+   "read_at": "2026-12-31T08:13Z",
+   "sha256": "77e9ee3f9b19ded1b45baaa52db725ee0100b93ee2775372367925c89e519705",
+   "text_sha256": "15af319c83a73e8bc5e8f5177fce226b38474670f5df06b222ff704fb97313d1"
+  }
+ ],
+ "quotations_checked_by_program": [
+  {
+   "quote": "An updated version of the Microsoft Copilot app for web, desktop, and mobile devices is available as of August 18, 2026.",
+   "page": "M3"
+  },
+  {
+   "quote": "When web search is on, Copilot Chat and Agents generate a short Bing query based on your prompt.",
+   "page": "N3"
+  },
+  {
+   "quote": "Copilot Memory automatically collects key details from your previous chat conversations and remembers it for future conversations.",
+   "page": "N4"
+  },
+  {
+   "quote": "free Copilot Chat",
+   "page": "N4"
+  },
+  {
+   "quote": "This article applies to: Personal Microsoft accounts - Microsoft 365 Personal, Family, Premium, Pro.",
+   "page": "M1"
+  },
+  {
+   "quote": "Show me emails from Sarah about the budget",
+   "page": "M1"
+  },
+  {
+   "quote": "Cowork is a Premium or Pro feature in Preview.",
+   "page": "N1"
+  },
+  {
+   "quote": "Draft, reply to, and send email, and manage your calendar.",
+   "page": "M6"
+  },
+  {
+   "quote": "Run prompts on a schedule so recurring tasks happen automatically.",
+   "page": "M6"
+  },
+  {
+   "quote": "Create images and Word, Excel, and PowerPoint files that are ready to send and share.",
+   "page": "N5"
+  },
+  {
+   "quote": "Feature availability varies by subscription type.",
+   "page": "N5"
+  },
+  {
+   "quote": "You review and approve sensitive actions before it happens.",
+   "page": "M6"
+  },
+  {
+   "quote": "Actions involving other people, such as sending emails or messages",
+   "page": "M5"
+  },
+  {
+   "quote": "For scheduled or recurring tasks, Copilot may ask for required approvals during setup so the task can run unattended in the future.",
+   "page": "M5"
+  },
+  {
+   "quote": "These conversations won’t access or store any personalized information.",
+   "page": "N6"
+  },
+  {
+   "quote": "Then, toggle the connectors you want to use in this conversation on or off.",
+   "page": "M1"
+  },
+  {
+   "quote": "Use the Web search toggle to turn web search on or off.",
+   "page": "N3"
+  },
+  {
+   "quote": "Turning off Copilot Memory doesn't automatically delete already saved memories.",
+   "page": "M3"
+  },
+  {
+   "quote": "After 30 days, inferences that Copilot made from previous chats are deleted.",
+   "page": "N4"
+  },
+  {
+   "quote": "If you use Microsoft Copilot and don't have a Microsoft 365 subscription, you might see advertising in Copilot.",
+   "page": "M3"
+  },
+  {
+   "quote": "To ensure that our services are safe and secure for everyone, an opt-out of human review is not available.",
+   "page": "M9"
+  },
+  {
+   "quote": "Generic ads are selected based on the most recent content of your current conversation",
+   "page": "M3"
+  },
+  {
+   "quote": "File upload in Copilot allows users to upload images or certain supported file types directly into their chat sessions.",
+   "page": "Q2"
+  },
+  {
+   "quote": "You can upload multiple images and files to Copilot Chat from your device.",
+   "page": "P3"
+  },
+  {
+   "quote": "your voice and conversation activity with Copilot, including the images or files you upload",
+   "page": "M9"
+  },
+  {
+   "quote": "Prompts, responses, and your file contents when using the Microsoft Copilot app aren't used to train foundation models.",
+   "page": "Q1"
+  },
+  {
+   "quote": "Copilot can also reference files in your connected online storage providers like OneDrive and Google Drive, with your permission.",
+   "page": "Q2"
+  },
+  {
+   "quote": "Some advanced features may be available only to users with eligible subscriptions.",
+   "page": "Q2"
+  },
+  {
+   "quote": "Turn off the Web search toggle.",
+   "page": "M3",
+   "in": "copilot.json"
+  },
+  {
+   "quote": "These conversations won’t access or store any personalized information.",
+   "page": "N6",
+   "in": "copilot.json"
+  },
+  {
+   "quote": "an opt-out of human review is not available",
+   "page": "M9",
+   "in": "copilot.json"
+  }
+ ],
+ "not_done": [
+  "no account connected",
+  "nothing tried",
+  "no second reader yet"
+ ]
+}

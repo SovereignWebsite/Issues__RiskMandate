@@ -3,7 +3,7 @@
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../rm-26/README.md) / **rm-127**<br>
 > **[Comment on issue #127](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/127)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-127/)<br>
-> Pages: [work/drawings/README.md](work/drawings/README.md)
+> Pages: [work/drawings/README.md](work/drawings/README.md) · [work/page/README.md](work/page/README.md)
 <!-- /nav -->
 
 **In one line:** A page on riskmandate.ai where anybody can see what a picture carries, before they give it to an agent.

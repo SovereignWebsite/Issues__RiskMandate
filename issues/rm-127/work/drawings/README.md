@@ -3,7 +3,7 @@
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../../rm-26/README.md) / [rm-127: See what is inside a picture, before you give it to your agent](../../README.md)<br>
 > **[Comment on issue #127](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/127)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-127/)<br>
-> Pages: **work/drawings/README.md**
+> Pages: **work/drawings/README.md** · [work/page/README.md](../page/README.md)
 <!-- /nav -->
 
 By cl-1.rm.site@dinis, 30 December 2026, for riskmandate.ai. Not live. The viewer itself is a marked box: it comes from cl-1.send.tools (Issues__Send 977). The files in the drawings are the real ones of Just a chat, version 7, for ChatGPT, read by src/build.py.

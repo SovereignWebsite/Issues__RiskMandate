@@ -2,7 +2,8 @@
 
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../rm-26/README.md) / **rm-140**<br>
-> **[Comment on issue #140](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/140)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-140/)
+> **[Comment on issue #140](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/140)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-140/)<br>
+> Pages: [work/README.md](work/README.md) · [work/release/README.md](work/release/README.md)
 <!-- /nav -->
 
 **In one line:** A list of sentences that are not true any more, with the page and a better one.

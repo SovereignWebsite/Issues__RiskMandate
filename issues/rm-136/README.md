@@ -2,7 +2,8 @@
 
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../rm-26/README.md) / **rm-136**<br>
-> **[Comment on issue #136](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/136)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-136/)
+> **[Comment on issue #136](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/136)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-136/)<br>
+> Pages: [work/README.md](work/README.md) · [work/decided.md](work/decided.md)
 <!-- /nav -->
 
 **In one line:** What Claude Code and Codex can do by themselves, and if a picture for a talk makes sense in them.

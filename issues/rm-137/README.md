@@ -2,7 +2,8 @@
 
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../rm-26/README.md) / **rm-137**<br>
-> **[Comment on issue #137](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/137)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-137/)
+> **[Comment on issue #137](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/137)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-137/)<br>
+> Pages: [work/README.md](work/README.md) · [work/decided.md](work/decided.md) · [work/run-1-marta.md](work/run-1-marta.md) · [work/run-2-jonas.md](work/run-2-jonas.md) · [work/run-3-ines.md](work/run-3-ines.md)
 <!-- /nav -->
 
 **In one line:** Where does somebody stop between the post and the first chat?
