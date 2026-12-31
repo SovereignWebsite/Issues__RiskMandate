@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-30T18:41Z",
+ "read_at": "2026-12-31T07:51Z",
  "issues": [
   {
    "number": 1,
@@ -672,6 +672,118 @@
    "updated_at": "2026-12-30T18:32:01Z",
    "comments": 0,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/130"
+  },
+  {
+   "number": 134,
+   "title": "Google Gemini: what it can do by itself, and its real switches",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:assessment",
+    "platform:any",
+    "ready"
+   ],
+   "updated_at": "2026-12-31T07:50:53Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/134"
+  },
+  {
+   "number": 135,
+   "title": "Microsoft Copilot: what it can do by itself, and its real switches",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:assessment",
+    "platform:any",
+    "ready"
+   ],
+   "updated_at": "2026-12-31T07:50:53Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/135"
+  },
+  {
+   "number": 136,
+   "title": "Coding agents: is \"Just a chat\" of any use there?",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:assessment",
+    "platform:any",
+    "ready"
+   ],
+   "updated_at": "2026-12-31T07:50:54Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/136"
+  },
+  {
+   "number": 137,
+   "title": "Three made-up people open riskmandate.ai/claude from a post",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "platform:claude",
+    "ready"
+   ],
+   "updated_at": "2026-12-31T07:50:55Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/137"
+  },
+  {
+   "number": 138,
+   "title": "Three made-up people open riskmandate.ai/chatgpt from a post",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "platform:chatgpt",
+    "ready"
+   ],
+   "updated_at": "2026-12-31T07:50:55Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/138"
+  },
+  {
+   "number": 139,
+   "title": "Better words for \"not needed\" and \"words, not a lock\"",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "platform:any",
+    "ready"
+   ],
+   "updated_at": "2026-12-31T07:50:56Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/139"
+  },
+  {
+   "number": 140,
+   "title": "Old or wrong sentences on riskmandate.ai, first half: the pages in the menu",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "platform:any",
+    "ready"
+   ],
+   "updated_at": "2026-12-31T07:50:57Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/140"
+  },
+  {
+   "number": 141,
+   "title": "Old or wrong sentences on riskmandate.ai, second half: the articles and the behaviour policies",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site",
+    "platform:any",
+    "ready"
+   ],
+   "updated_at": "2026-12-31T07:50:57Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/141"
   }
  ]
 }
