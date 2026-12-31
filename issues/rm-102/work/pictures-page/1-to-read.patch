@@ -30,8 +30,21 @@ index 65fe366c..2857960d 100644
 @@ -1 +1 @@
 -v1.41.34
 +v1.41.35
+diff --git a/scripts/site/apps/claude.json b/scripts/site/apps/claude.json
+index f30763fd..b4f140c0 100644
+--- a/scripts/site/apps/claude.json
++++ b/scripts/site/apps/claude.json
+@@ -6,7 +6,7 @@
+  "read": "2026-12-30",
+  "could": "search the web, look into your other chats, run programs, and read, send or change things in the accounts that you connected",
+  "card2": [["Memory", "recall other chats", "what do you know about ..."], ["Web search", "find and open pages", "search the web for ..."], ["Mail", "read, send, delete", "look in my mail for ..."], ["Cloud files", "read, change, share", "open the file ..."], ["Programs", "run code, change files", "run this code"]],
+- "first": {"title": "Open a new chat, and press + in the message box", "how": "Do you see your mail, your files or another account there? Turn off the switch of each one.", "does": "That is the real switch for each account, in this one chat. Turn off web search there too, if you see it.", "quote": "To stop Claude from using a connector in a conversation, select + in the message box and turn off the connector's toggle.", "page": "https://claude.com/docs/connectors/getting-started"},
++ "first": {"title": "Open a new chat, and press + in the message box", "how": "Do you see your mail, your files or another account there? Turn off the switch of each one.", "does": "That is the real switch for each account. Outside a project it then stays off in your new chats too, until you turn it on again. Turn off web search there too, if you see it.", "quote": "To stop Claude from using a connector in a conversation, select + in the message box and turn off the connector's toggle.", "page": "https://claude.com/docs/connectors/getting-started"},
+  "best": [
+   {"title": "Start an incognito chat", "how": "Start a new chat outside a project, and press the ghost at the upper right.", "does": "It does not use what Claude remembers of you, and it is not saved in your history.", "quote": "Starting an incognito chat won't use Claude's existing memory", "page": "https://support.claude.com/en/articles/12260368-use-incognito-chats"}
+  ],
 diff --git a/scripts/site/build-app-pages.mjs b/scripts/site/build-app-pages.mjs
-index c0eb8901..50c0826c 100644
+index c0eb8901..5507f078 100644
 --- a/scripts/site/build-app-pages.mjs
 +++ b/scripts/site/build-app-pages.mjs
 @@ -64,7 +64,7 @@ function body(a) {
@@ -39,13 +52,13 @@ index c0eb8901..50c0826c 100644
    <p><a class="ap-b" href="${FEEDBACK}" target="_blank" rel="noopener">Tell us on GitHub</a></p>
    <h2 class="ap-h">Then what next?</h2>
 -  <ul class="ap-next"><li><a href="/what-can-your-agent-do.html">Do you know what your agent can do?</a> A second picture: ${n} asks you what you want, one thing at a time. About ten minutes.</li><li><a href="/${esc(a.other[0])}">Just a chat, for ${esc(a.other[1])}</a></li></ul>
-+  <ul class="ap-next"><li><a href="/what-can-your-agent-do.html">Do you know what your agent can do?</a> A second picture: ${n} asks you what you want, one thing at a time. About ten minutes.</li><li><a href="/${esc(a.other[0])}">Just a chat, for ${esc(a.other[1])}</a></li><li><a href="/pictures.html">All our pictures</a>, in one place</li></ul>
++  <ul class="ap-next"><li><a href="/what-can-your-agent-do.html">Do you know what your agent can do?</a> A second picture: ${n} asks you what you want, one thing at a time. This takes a while.</li><li><a href="/${esc(a.other[0])}">Just a chat, for ${esc(a.other[1])}</a></li><li><a href="/pictures.html">All our pictures</a>, in one place</li></ul>
    <p class="ap-small">Free to use and to change: CC BY 4.0. Not made by, and not checked by, ${esc(a.maker)}. The names of products belong to their owners.</p>
  </div></section>
  
 diff --git a/scripts/site/build-pictures.mjs b/scripts/site/build-pictures.mjs
 new file mode 100644
-index 00000000..3b6805e9
+index 00000000..920224f5
 --- /dev/null
 +++ b/scripts/site/build-pictures.mjs
 @@ -0,0 +1,94 @@
@@ -110,7 +123,7 @@ index 00000000..3b6805e9
 +
 +<section class="pp-s"><div class="wrap">
 +  <h2>Did you try one? Tell us</h2>
-+  <p>Which picture, in which app? What did you think that you got, and where did you stop? <b>Everybody can read that page.</b> So leave out names, mail addresses, pictures of your account, and what your agent can reach.</p>
++  <p>Which picture, in which app? What did you think that you got, and where did you stop? <b>Everybody can read that page.</b> So leave out names, mail addresses, pictures of your account, and what your agent can reach. The second card of Just a chat names the services that you connected: leave it out too.</p>
 +  <p><a class="pp-b" href="https://github.com/SovereignWebsite/Issues__RiskMandate/issues/102" target="_blank" rel="noopener">Tell us on GitHub</a></p>
 +  <p class="pp-small">Free to use and to change: CC BY 4.0. Made by RiskMandate. Not made by, and not checked by, Anthropic or OpenAI. The names of products belong to their owners.</p>
 +</div></section>
@@ -197,7 +210,7 @@ index 00000000..a59c771a
 +@media(min-width:980px){.pp-hero{padding-top:44px}.pp-chats{max-width:820px}.pp-cards{grid-template-columns:repeat(3,1fr)}.pp-card{display:grid;grid-row:span 11;grid-template-rows:subgrid;gap:0;align-content:start}.pp-card .pp-b{align-self:start;justify-self:start}.pp-two{grid-template-columns:1fr 1.2fr;gap:56px}}
 diff --git a/scripts/site/pictures/pictures.json b/scripts/site/pictures/pictures.json
 new file mode 100644
-index 00000000..0dde4249
+index 00000000..cdc27c7c
 --- /dev/null
 +++ b/scripts/site/pictures/pictures.json
 @@ -0,0 +1,51 @@
@@ -231,23 +244,23 @@ index 00000000..0dde4249
 +   "say": "Show me what you could do in my day. Then ask me what I don’t want.",
 +   "tried": "New. It has not been tried in the real app yet.",
 +   "switch": {
-+    "text": "No mail in a chat at all? Press + in the message box of Claude, and turn off Gmail.",
++    "text": "No mail in a chat at all? Press + in the message box of Claude, and turn off Gmail. Outside a project it then stays off in your new chats too, until you turn it on again.",
 +    "quote": "To stop Claude from using a connector in a conversation, select + in the message box and turn off the connector's toggle.",
 +    "page": "https://claude.com/docs/connectors/getting-started",
 +    "maker": "Anthropic",
-+    "read": "2026-12-30"
++    "read": "2026-12-31"
 +   }
 +  },
 +  {
 +   "id": "one-job",
 +   "count": "one-job",
-+   "file": "/assets/pictures/one-job-v6.png",
-+   "sha256": "823fee2b15140746fd556cdfdfb29fb7518b8fda40b7356de7eaeffaaa6eff46",
++   "file": "/assets/pictures/one-job-v7.png",
++   "sha256": "e2344c4a1bdf8e92e68c884e6e2e29e2d1653260d1b2659d8176913a2036974b",
 +   "title": "I have one job for it",
 +   "for": "For every agent",
 +   "about": "It asks for the job, shows what could go wrong, and writes a behaviour policy for that job with you.",
 +   "say": "Let’s make a behaviour policy for one job. Ask me for the job, then show me what could go wrong.",
-+   "tried": "New. This version has not been tried in an app yet. An earlier one was started in Claude, and not finished: it asked for the job first, and offered boxes to tick."
++   "tried": "New. It has not been tried in a real app yet."
 +  }
 + ],
 + "debrief": "We are done. Write me a short debrief. Leave out names, addresses, keys, and what is in my mail and my files.\n1. What may you do, what do you ask me first, and what do you never do? Did I say each one myself, or did you add it?\n2. Which of these are only words, and which are held by a switch?\n3. What did you use in this chat, and did I say yes to it?\n4. What did I misunderstand, and what did you?"
@@ -361,7 +374,7 @@ index 50096906..9f60d851 100644
    document.addEventListener('click', function (e) {
      var a = e.target && e.target.closest && e.target.closest('[data-event]'); if (!a || !e.isTrusted) return
 diff --git a/site/chatgpt.html b/site/chatgpt.html
-index 20758a0f..07715ecf 100644
+index 20758a0f..feb0e493 100644
 --- a/site/chatgpt.html
 +++ b/site/chatgpt.html
 @@ -293,7 +293,7 @@ table.lv td a{color:var(--green)}
@@ -378,23 +391,26 @@ index 20758a0f..07715ecf 100644
    <p><a class="ap-b" href="https://github.com/SovereignWebsite/Issues__RiskMandate/issues/102" target="_blank" rel="noopener">Tell us on GitHub</a></p>
    <h2 class="ap-h">Then what next?</h2>
 -  <ul class="ap-next"><li><a href="/what-can-your-agent-do.html">Do you know what your agent can do?</a> A second picture: ChatGPT asks you what you want, one thing at a time. About ten minutes.</li><li><a href="/claude.html">Just a chat, for Claude</a></li></ul>
-+  <ul class="ap-next"><li><a href="/what-can-your-agent-do.html">Do you know what your agent can do?</a> A second picture: ChatGPT asks you what you want, one thing at a time. About ten minutes.</li><li><a href="/claude.html">Just a chat, for Claude</a></li><li><a href="/pictures.html">All our pictures</a>, in one place</li></ul>
++  <ul class="ap-next"><li><a href="/what-can-your-agent-do.html">Do you know what your agent can do?</a> A second picture: ChatGPT asks you what you want, one thing at a time. This takes a while.</li><li><a href="/claude.html">Just a chat, for Claude</a></li><li><a href="/pictures.html">All our pictures</a>, in one place</li></ul>
    <p class="ap-small">Free to use and to change: CC BY 4.0. Not made by, and not checked by, OpenAI. The names of products belong to their owners.</p>
  </div></section>
  
 diff --git a/site/chatgpt.md b/site/chatgpt.md
-index 9275522d..358ae93d 100644
+index 9275522d..71a2a366 100644
 --- a/site/chatgpt.md
 +++ b/site/chatgpt.md
-@@ -76,5 +76,6 @@ What did you think that you got, and where did you stop? **Everybody can read th
+@@ -74,7 +74,8 @@ What did you think that you got, and where did you stop? **Everybody can read th
  
- - [Do you know what your agent can do?](/what-can-your-agent-do.html) A second picture: ChatGPT asks you what you want, one thing at a time. About ten minutes.
+ ## Then what next?
+ 
+-- [Do you know what your agent can do?](/what-can-your-agent-do.html) A second picture: ChatGPT asks you what you want, one thing at a time. About ten minutes.
++- [Do you know what your agent can do?](/what-can-your-agent-do.html) A second picture: ChatGPT asks you what you want, one thing at a time. This takes a while.
  - [Just a chat, for Claude](/claude.html)
 +- [All our pictures](/pictures.html), in one place
  
  Free to use and to change: CC BY 4.0. Not made by, and not checked by, OpenAI. The names of products belong to their owners.
 diff --git a/site/claude.html b/site/claude.html
-index cb535eb3..4901af62 100644
+index cb535eb3..82d010a3 100644
 --- a/site/claude.html
 +++ b/site/claude.html
 @@ -293,7 +293,7 @@ table.lv td a{color:var(--green)}
@@ -406,28 +422,49 @@ index cb535eb3..4901af62 100644
      <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
    </div>
  </header>
+@@ -307,7 +307,7 @@ table.lv td a{color:var(--green)}
+     <p class="ap-lead">Claude may be able to search the web, look into your other chats, run programs, and read, send or change things in the accounts that you connected. For a talk, it needs none of that. A switch of Claude turns a part of it off. Our picture asks it to leave the rest alone, until you say so.</p>
+   </div>
+   <ol class="ap-three">
+-    <li><h2>Open a new chat, and press + in the message box</h2><p>Do you see your mail, your files or another account there? Turn off the switch of each one. <b>That is the real switch for each account, in this one chat. Turn off web search there too, if you see it.</b> <span class="ap-src">The maker says: &ldquo;To stop Claude from using a connector in a conversation, select + in the message box and turn off the connector's toggle.&rdquo; <a href="https://claude.com/docs/connectors/getting-started" target="_blank" rel="noopener">Anthropic&rsquo;s page</a>, read on 30 December 2026.</span></p></li>
++    <li><h2>Open a new chat, and press + in the message box</h2><p>Do you see your mail, your files or another account there? Turn off the switch of each one. <b>That is the real switch for each account. Outside a project it then stays off in your new chats too, until you turn it on again. Turn off web search there too, if you see it.</b> <span class="ap-src">The maker says: &ldquo;To stop Claude from using a connector in a conversation, select + in the message box and turn off the connector's toggle.&rdquo; <a href="https://claude.com/docs/connectors/getting-started" target="_blank" rel="noopener">Anthropic&rsquo;s page</a>, read on 30 December 2026.</span></p></li>
+     <li><h2>Copy the picture, and paste it there</h2>
+       <button type="button" class="ap-im" id="picture" data-event="policy.taken" data-value="chat-claude" data-src="/assets/just-a-chat/just-a-chat__claude.png"><img src="/assets/just-a-chat/claude-top.webp" width="960" height="639" alt="Copy the picture Just a chat, for Claude"><span class="ap-tip" id="tip">Copy the picture</span></button>
+       <p class="ap-small">This is the top. <a href="/assets/just-a-chat/just-a-chat__claude.png" target="_blank" rel="noopener">See the whole picture</a>. Made by RiskMandate, and not by Anthropic. If pasting does not work, as on some phones: <a href="/assets/just-a-chat/just-a-chat__claude.png" download data-event="policy.taken" data-value="chat-claude">save the file</a>, and add it to the chat.</p></li>
 @@ -343,7 +343,7 @@ table.lv td a{color:var(--green)}
    <p>What did you think that you got, and where did you stop? <b>Everybody can read that page.</b> So leave out names, mail addresses, pictures of your account, and the second card.</p>
    <p><a class="ap-b" href="https://github.com/SovereignWebsite/Issues__RiskMandate/issues/102" target="_blank" rel="noopener">Tell us on GitHub</a></p>
    <h2 class="ap-h">Then what next?</h2>
 -  <ul class="ap-next"><li><a href="/what-can-your-agent-do.html">Do you know what your agent can do?</a> A second picture: Claude asks you what you want, one thing at a time. About ten minutes.</li><li><a href="/chatgpt.html">Just a chat, for ChatGPT</a></li></ul>
-+  <ul class="ap-next"><li><a href="/what-can-your-agent-do.html">Do you know what your agent can do?</a> A second picture: Claude asks you what you want, one thing at a time. About ten minutes.</li><li><a href="/chatgpt.html">Just a chat, for ChatGPT</a></li><li><a href="/pictures.html">All our pictures</a>, in one place</li></ul>
++  <ul class="ap-next"><li><a href="/what-can-your-agent-do.html">Do you know what your agent can do?</a> A second picture: Claude asks you what you want, one thing at a time. This takes a while.</li><li><a href="/chatgpt.html">Just a chat, for ChatGPT</a></li><li><a href="/pictures.html">All our pictures</a>, in one place</li></ul>
    <p class="ap-small">Free to use and to change: CC BY 4.0. Not made by, and not checked by, Anthropic. The names of products belong to their owners.</p>
  </div></section>
  
 diff --git a/site/claude.md b/site/claude.md
-index e2c5180e..e2007f97 100644
+index e2c5180e..cd952608 100644
 --- a/site/claude.md
 +++ b/site/claude.md
-@@ -72,5 +72,6 @@ What did you think that you got, and where did you stop? **Everybody can read th
+@@ -16,7 +16,7 @@ Claude may be able to search the web, look into your other chats, run programs,
  
- - [Do you know what your agent can do?](/what-can-your-agent-do.html) A second picture: Claude asks you what you want, one thing at a time. About ten minutes.
+ ## Open a new chat, and press + in the message box
+ 
+-Do you see your mail, your files or another account there? Turn off the switch of each one. **That is the real switch for each account, in this one chat. Turn off web search there too, if you see it.** The maker says: “To stop Claude from using a connector in a conversation, select + in the message box and turn off the connector's toggle.” [Anthropic’s page](https://claude.com/docs/connectors/getting-started), read on 30 December 2026.
++Do you see your mail, your files or another account there? Turn off the switch of each one. **That is the real switch for each account. Outside a project it then stays off in your new chats too, until you turn it on again. Turn off web search there too, if you see it.** The maker says: “To stop Claude from using a connector in a conversation, select + in the message box and turn off the connector's toggle.” [Anthropic’s page](https://claude.com/docs/connectors/getting-started), read on 30 December 2026.
+ 
+ ## Copy the picture, and paste it there
+ 
+@@ -70,7 +70,8 @@ What did you think that you got, and where did you stop? **Everybody can read th
+ 
+ ## Then what next?
+ 
+-- [Do you know what your agent can do?](/what-can-your-agent-do.html) A second picture: Claude asks you what you want, one thing at a time. About ten minutes.
++- [Do you know what your agent can do?](/what-can-your-agent-do.html) A second picture: Claude asks you what you want, one thing at a time. This takes a while.
  - [Just a chat, for ChatGPT](/chatgpt.html)
 +- [All our pictures](/pictures.html), in one place
  
  Free to use and to change: CC BY 4.0. Not made by, and not checked by, Anthropic. The names of products belong to their owners.
 diff --git a/site/llms.txt b/site/llms.txt
-index 9b0cb168..f282c625 100644
+index 9b0cb168..35b23306 100644
 --- a/site/llms.txt
 +++ b/site/llms.txt
 @@ -4,7 +4,7 @@
@@ -439,14 +476,18 @@ index 9b0cb168..f282c625 100644
  index at https://riskmandate.ai/versions/index.json.
  
  ## Core concepts
-@@ -129,6 +129,7 @@ library, the scenarios — is in the page, not the twin.
+@@ -129,9 +129,10 @@ library, the scenarios — is in the page, not the twin.
  - [RiskMandate — Brand guidelines](https://riskmandate.ai/brand.html) · [md](https://riskmandate.ai/brand.md): The RiskMandate mark, colour tokens, typography and downloadable brand assets. The mark is a seal: it signals counter-signature and provenance to underwriters, risk committees and boards.
  - [RiskMandate — about: the company, who runs it, and the investor deck](https://riskmandate.ai/about.html) · [md](https://riskmandate.ai/about.md): RiskMandate is run by Dinis Cruz, co-founder. Who that is, as the investor deck states it, what the company sells and where it is going, and the deck itself, eighteen slides as presented in October 2026, read slide by slide with a note on where each number comes from.
  - [See what is inside a picture. RiskMandate](https://riskmandate.ai/see-inside.html) · [md](https://riskmandate.ai/see-inside.md): A saved picture can carry files that you do not see. Look at them here before you give it to an agent. It is read in your browser, and sent nowhere.
 +- [Pick a picture, and give it to your AI. RiskMandate](https://riskmandate.ai/pictures.html) · [md](https://riskmandate.ai/pictures.md): Our pictures, in one place. Copy one, paste it in a new chat, and your AI asks what you want it to do, and what not.
  - [Just a chat, for Claude. RiskMandate](https://riskmandate.ai/claude.html) · [md](https://riskmandate.ai/claude.md): One picture for a new chat. It asks Claude to read, think and answer, and to leave the web, your mail and your files alone until you say so.
  - [Just a chat, for ChatGPT. RiskMandate](https://riskmandate.ai/chatgpt.html) · [md](https://riskmandate.ai/chatgpt.md): One picture for a new chat. It asks ChatGPT to read, think and answer, and to leave the web, your mail and your files alone until you say so.
- - [Do you know what your agent can do? RiskMandate](https://riskmandate.ai/what-can-your-agent-do.html) · [md](https://riskmandate.ai/what-can-your-agent-do.md): Give one picture to the agent that you already use, and it interviews you: what it can reach, and what you want it to do. About ten minutes, free, with no account. A beta.
+-- [Do you know what your agent can do? RiskMandate](https://riskmandate.ai/what-can-your-agent-do.html) · [md](https://riskmandate.ai/what-can-your-agent-do.md): Give one picture to the agent that you already use, and it interviews you: what it can reach, and what you want it to do. About ten minutes, free, with no account. A beta.
++- [Do you know what your agent can do? RiskMandate](https://riskmandate.ai/what-can-your-agent-do.html) · [md](https://riskmandate.ai/what-can-your-agent-do.md): Give one picture to the agent that you already use, and it interviews you: what it can reach, and what you want it to do. It takes a while. Free, with no account. A beta.
+ - [RiskMandate — Partners](https://riskmandate.ai/partners.html) · [md](https://riskmandate.ai/partners.md): RiskMandate is the risk-acceptance and accountability layer for the agent-detection ecosystem. We complement detection and remediation — we don't compete with them.
+ - [UK support, in the open](https://riskmandate.ai/uk-support.html) · [md](https://riskmandate.ai/uk-support.md): Every UK programme, event, scheme and network a London startup could use to get in front of users, read on the official page and dated, with what RiskMandate has done about each one. Written to be forwarded and corrected.
+ - [RiskMandate — Half an hour of your advice, by voice](https://riskmandate.ai/interview-founder-marketing.html) · [md](https://riskmandate.ai/interview-founder-marketing.md): This page is for founders and operators who are good at getting into events, at marketing and promotion, at content that spreads, and at making things happen, particularly in the UK. A prompt you copy into your own assistant, which interviews you by voice for about half an hour and writes up a summary you send back. Nothing is sent by this page.
 diff --git a/site/pages.json b/site/pages.json
 index bd761690..2eac309e 100644
 --- a/site/pages.json
@@ -467,7 +508,7 @@ index bd761690..2eac309e 100644
        "label": "Just a chat, for Claude (beta)",
 diff --git a/site/pictures.html b/site/pictures.html
 new file mode 100644
-index 00000000..1adca4fa
+index 00000000..2d6dec5c
 --- /dev/null
 +++ b/site/pictures.html
 @@ -0,0 +1,768 @@
@@ -807,19 +848,19 @@ index 00000000..1adca4fa
 +      <p class="pp-said" role="status"></p>
 +      <p class="pp-tried"><b>How far we tried it.</b> New. It has not been tried in the real app yet.</p>
 +      <p class="pp-small"><a href="/assets/pictures/claude-in-gmail-v2.png" download data-event="policy.taken" data-value="gmail">Save the file</a> &middot; <a href="/assets/pictures/claude-in-gmail-v2.png" target="_blank" rel="noopener">See the whole picture</a> &middot; <a href="/see-inside.html">See what is inside</a></p>
-+      <p class="pp-small"><b>The real switch.</b> No mail in a chat at all? Press + in the message box of Claude, and turn off Gmail. The maker says: &ldquo;To stop Claude from using a connector in a conversation, select + in the message box and turn off the connector's toggle.&rdquo; <a href="https://claude.com/docs/connectors/getting-started" target="_blank" rel="noopener">Anthropic&rsquo;s page</a>, read on 30 December 2026.</p>
++      <p class="pp-small"><b>The real switch.</b> No mail in a chat at all? Press + in the message box of Claude, and turn off Gmail. Outside a project it then stays off in your new chats too, until you turn it on again. The maker says: &ldquo;To stop Claude from using a connector in a conversation, select + in the message box and turn off the connector's toggle.&rdquo; <a href="https://claude.com/docs/connectors/getting-started" target="_blank" rel="noopener">Anthropic&rsquo;s page</a>, read on 31 December 2026.</p>
 +    </li>
 +    <li class="pp-card" id="one-job">
 +      <p class="pp-for">For every agent</p>
 +      <h3>I have one job for it</h3>
 +      <p>It asks for the job, shows what could go wrong, and writes a behaviour policy for that job with you.</p>
-+      <button type="button" class="pp-im" data-src="/assets/pictures/one-job-v6.png" data-event="policy.taken" data-value="one-job"><img src="/assets/pictures/one-job-top.webp" width="720" height="673" alt="Copy the picture: I have one job for it"><span class="pp-tip">Copy the picture</span></button>
++      <button type="button" class="pp-im" data-src="/assets/pictures/one-job-v7.png" data-event="policy.taken" data-value="one-job"><img src="/assets/pictures/one-job-top.webp" width="720" height="673" alt="Copy the picture: I have one job for it"><span class="pp-tip">Copy the picture</span></button>
 +      <p class="pp-then">Paste it in a new chat. Then say:</p>
 +      <blockquote>Let’s make a behaviour policy for one job. Ask me for the job, then show me what could go wrong.</blockquote>
 +      <button type="button" class="pp-b" data-copy>Copy the words</button>
 +      <p class="pp-said" role="status"></p>
-+      <p class="pp-tried"><b>How far we tried it.</b> New. This version has not been tried in an app yet. An earlier one was started in Claude, and not finished: it asked for the job first, and offered boxes to tick.</p>
-+      <p class="pp-small"><a href="/assets/pictures/one-job-v6.png" download data-event="policy.taken" data-value="one-job">Save the file</a> &middot; <a href="/assets/pictures/one-job-v6.png" target="_blank" rel="noopener">See the whole picture</a> &middot; <a href="/see-inside.html">See what is inside</a></p>
++      <p class="pp-tried"><b>How far we tried it.</b> New. It has not been tried in a real app yet.</p>
++      <p class="pp-small"><a href="/assets/pictures/one-job-v7.png" download data-event="policy.taken" data-value="one-job">Save the file</a> &middot; <a href="/assets/pictures/one-job-v7.png" target="_blank" rel="noopener">See the whole picture</a> &middot; <a href="/see-inside.html">See what is inside</a></p>
 +    </li>
 +  </ul>
 +  <p class="pp-small">A picture that you copy brings its front, and that is enough to begin. The saved file also has small files inside, for your agent. If pasting does not work, as on some phones, save the file and add it to the chat.</p>
@@ -839,7 +880,7 @@ index 00000000..1adca4fa
 +
 +<section class="pp-s"><div class="wrap">
 +  <h2>Did you try one? Tell us</h2>
-+  <p>Which picture, in which app? What did you think that you got, and where did you stop? <b>Everybody can read that page.</b> So leave out names, mail addresses, pictures of your account, and what your agent can reach.</p>
++  <p>Which picture, in which app? What did you think that you got, and where did you stop? <b>Everybody can read that page.</b> So leave out names, mail addresses, pictures of your account, and what your agent can reach. The second card of Just a chat names the services that you connected: leave it out too.</p>
 +  <p><a class="pp-b" href="https://github.com/SovereignWebsite/Issues__RiskMandate/issues/102" target="_blank" rel="noopener">Tell us on GitHub</a></p>
 +  <p class="pp-small">Free to use and to change: CC BY 4.0. Made by RiskMandate. Not made by, and not checked by, Anthropic or OpenAI. The names of products belong to their owners.</p>
 +</div></section>
@@ -1241,7 +1282,7 @@ index 00000000..1adca4fa
 +</html>
 diff --git a/site/pictures.md b/site/pictures.md
 new file mode 100644
-index 00000000..a4367210
+index 00000000..437946dd
 --- /dev/null
 +++ b/site/pictures.md
 @@ -0,0 +1,89 @@
@@ -1297,7 +1338,7 @@ index 00000000..a4367210
 +
 +[Save the file](/assets/pictures/claude-in-gmail-v2.png) · [See the whole picture](/assets/pictures/claude-in-gmail-v2.png) · [See what is inside](/see-inside.html)
 +
-+**The real switch.** No mail in a chat at all? Press + in the message box of Claude, and turn off Gmail. The maker says: “To stop Claude from using a connector in a conversation, select + in the message box and turn off the connector's toggle.” [Anthropic’s page](https://claude.com/docs/connectors/getting-started), read on 30 December 2026.
++**The real switch.** No mail in a chat at all? Press + in the message box of Claude, and turn off Gmail. Outside a project it then stays off in your new chats too, until you turn it on again. The maker says: “To stop Claude from using a connector in a conversation, select + in the message box and turn off the connector's toggle.” [Anthropic’s page](https://claude.com/docs/connectors/getting-started), read on 31 December 2026.
 +
 +For every agent
 +
@@ -1309,9 +1350,9 @@ index 00000000..a4367210
 +
 +> Let’s make a behaviour policy for one job. Ask me for the job, then show me what could go wrong.
 +
-+**How far we tried it.** New. This version has not been tried in an app yet. An earlier one was started in Claude, and not finished: it asked for the job first, and offered boxes to tick.
++**How far we tried it.** New. It has not been tried in a real app yet.
 +
-+[Save the file](/assets/pictures/one-job-v6.png) · [See the whole picture](/assets/pictures/one-job-v6.png) · [See what is inside](/see-inside.html)
++[Save the file](/assets/pictures/one-job-v7.png) · [See the whole picture](/assets/pictures/one-job-v7.png) · [See what is inside](/see-inside.html)
 +
 +A picture that you copy brings its front, and that is enough to begin. The saved file also has small files inside, for your agent. If pasting does not work, as on some phones, save the file and add it to the chat.
 +
@@ -1329,7 +1370,7 @@ index 00000000..a4367210
 +
 +## Did you try one? Tell us
 +
-+Which picture, in which app? What did you think that you got, and where did you stop? **Everybody can read that page.** So leave out names, mail addresses, pictures of your account, and what your agent can reach.
++Which picture, in which app? What did you think that you got, and where did you stop? **Everybody can read that page.** So leave out names, mail addresses, pictures of your account, and what your agent can reach. The second card of Just a chat names the services that you connected: leave it out too.
 +
 +[Tell us on GitHub](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/102)
 +
@@ -1497,15 +1538,17 @@ index e5e9deee..bac7ff11 100644
  - **v1.41.33** · 2026-12-31 — Sentences that were not true any more
 diff --git a/site/versions/1.41.35.md b/site/versions/1.41.35.md
 new file mode 100644
-index 00000000..d46747cf
+index 00000000..3a744b62
 --- /dev/null
 +++ b/site/versions/1.41.35.md
-@@ -0,0 +1,10 @@
+@@ -0,0 +1,12 @@
 +## All our pictures, in one place
 +
 +- **The page:** [Pick a picture. Give it to your AI.](pictures.html) Copy a picture, paste it in a new chat, and say the words beside it.
 +- **Two new ones:** one for a single job, and one for Claude in Gmail. Beside each picture stands how far we tried it.
 +- **Just a chat** leads to its own pages, because the real switch comes first there.
++- **The interview** "takes a while". Our pages said ten minutes, and its list is longer than that.
++- **For Claude:** the page says now how long the switch holds. Outside a project it stays off in your new chats too, until you turn it on again.
 +- **At the end:** a question to paste, so that you can read what you agreed.
 +
 +**Counting:** when you take one of the two new pictures, that is counted too. The [privacy page](privacy.html) says so.
@@ -1532,9 +1575,27 @@ index 87213005..130511db 100644
        "version": "1.41.34",
        "date": "2026-12-31",
 diff --git a/site/what-can-your-agent-do.html b/site/what-can-your-agent-do.html
-index 19a4c584..0f5c3255 100644
+index 19a4c584..01ddf9b3 100644
 --- a/site/what-can-your-agent-do.html
 +++ b/site/what-can-your-agent-do.html
+@@ -4,7 +4,7 @@
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+ <title>Do you know what your agent can do? RiskMandate</title>
+-<meta name="description" content="Give one picture to the agent that you already use, and it interviews you: what it can reach, and what you want it to do. About ten minutes, free, with no account. A beta.">
++<meta name="description" content="Give one picture to the agent that you already use, and it interviews you: what it can reach, and what you want it to do. It takes a while. Free, with no account. A beta.">
+ <link rel="canonical" href="https://riskmandate.ai/what-can-your-agent-do.html">
+ <link rel="alternate" type="text/markdown" href="what-can-your-agent-do.md" title="This page as markdown">
+ <link rel="icon" href="assets/brand/riskmandate-favicon-32.png" sizes="32x32">
+@@ -13,7 +13,7 @@
+ <meta property="og:site_name" content="RiskMandate">
+ <meta property="og:url" content="https://riskmandate.ai/what-can-your-agent-do.html">
+ <meta property="og:title" content="Do you know what your agent can do? RiskMandate">
+-<meta property="og:description" content="Give one picture to the agent that you already use, and it interviews you: what it can reach, and what you want it to do. About ten minutes, free, with no account. A beta.">
++<meta property="og:description" content="Give one picture to the agent that you already use, and it interviews you: what it can reach, and what you want it to do. It takes a while. Free, with no account. A beta.">
+ <meta property="og:image" content="https://riskmandate.ai/assets/brand/riskmandate-lockup-light.png">
+ <meta name="twitter:card" content="summary_large_image">
+ <!-- Scaffolded by scripts/site/new-page.mjs. Hand-edited from here on — there is no build step. -->
 @@ -249,7 +249,7 @@ rm-menu{display:contents}
    <div class="wrap">
      <a class="brand" href="index.html"><span class="rm" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="17" fill="#161615"/><circle cx="32" cy="32" r="19" stroke="#1A7F5A" stroke-width="2.6" fill="none"/><circle cx="32" cy="32" r="13.5" stroke="rgba(247,246,242,.22)" stroke-width="1" fill="none"/><g stroke="#1A7F5A" stroke-width="2"><line x1="32" y1="9" x2="32" y2="14"/><line x1="32" y1="50" x2="32" y2="55"/><line x1="9" y1="32" x2="14" y2="32"/><line x1="50" y1="32" x2="55" y2="32"/></g><text x="32" y="37" text-anchor="middle" font-family="ui-monospace,SF Mono,Menlo,monospace" font-size="13" font-weight="700" fill="#F7F6F2" letter-spacing="-0.5">RM</text></svg></span> RiskMandate</a>
@@ -1544,6 +1605,15 @@ index 19a4c584..0f5c3255 100644
      <a class="demo" href="https://customers.riskmandate.ai/" data-try>Try it free</a>
    </div>
  </header>
+@@ -270,7 +270,7 @@ rm-menu{display:contents}
+   <ol class="wa-steps">
+     <li><span aria-hidden="true">1</span><div><h2>Put this picture in a new chat</h2><p>With the agent that you already use. Add it as a file. As a photo, only the front arrives.</p><p>On a phone, look for it in your downloads, and not in your photos.</p><a class="wa-pic" href="assets/starter/riskmandate-starter.png" download="riskmandate-starter.png" data-event="policy.taken" data-value="starter"><img src="assets/starter/riskmandate-starter.png" width="1080" height="2317" alt="The starter picture. Its title is: Who gave it all those keys? Press it to take it."></a></div></li>
+     <li><span aria-hidden="true">2</span><div><h2>Write this beside it</h2><div class="wa-say"><p><q id="say">Interview me with this picture: what can you do here, and what do I want you to do?</q></p><button class="wa-b2" type="button" id="copy" hidden>Copy the sentence</button></div></div></li>
+-    <li><span aria-hidden="true">3</span><div><h2>Answer yes, ask me first, never, or not needed</h2><p>As here, but about what your own agent can reach. Not needed is not never: if it is needed one day, your agent asks you. It takes about ten minutes, and you can stop when you like.</p></div></li>
++    <li><span aria-hidden="true">3</span><div><h2>Answer yes, ask me first, never, or not needed</h2><p>As here, but about what your own agent can reach. Not needed is not never: if it is needed one day, your agent asks you. It takes a while, and you can stop when you like.</p></div></li>
+     <li><span aria-hidden="true">4</span><div><h2>Keep what you decided</h2><p>You get the licence to operate of your agent, as a picture or as text. Give it to each new chat, and keep it for yourself: it says what your agent can reach.</p><p>No agent open? <a href="https://newsroom.sgit.ai/demos/riskmandate-starter/index.html">Do it on a page</a>, at our newsroom.</p></div></li>
+   </ol>
+ </section>
 @@ -471,7 +471,7 @@ rm-menu{display:contents}
        <li class="wa-tile"><span class="k">Agent Behaviour Policy</span><h3><a href="abp-vault-claude-code-cli.html">Claude Code on your machine</a></h3><p>Which files on your computer can it read?</p><span class="s">From September 2026. Being checked again.</span></li>
        <li class="wa-tile"><span class="k">Agent Behaviour Policy</span><h3><a href="abp-vault-claude-code-web.html">Claude Code on the web</a></h3><p>What can it change outside of your project?</p><span class="s">From September 2026. Being checked again.</span></li>
@@ -1554,9 +1624,27 @@ index 19a4c584..0f5c3255 100644
  </section>
  
 diff --git a/site/what-can-your-agent-do.md b/site/what-can-your-agent-do.md
-index 13476bfa..1261cf5b 100644
+index 13476bfa..a6105b60 100644
 --- a/site/what-can-your-agent-do.md
 +++ b/site/what-can-your-agent-do.md
+@@ -2,7 +2,7 @@
+ 
+ # Do you know what your agent can do? RiskMandate
+ 
+-Give one picture to the agent that you already use, and it interviews you: what it can reach, and what you want it to do. About ten minutes, free, with no account. A beta.
++Give one picture to the agent that you already use, and it interviews you: what it can reach, and what you want it to do. It takes a while. Free, with no account. A beta.
+ 
+ Source: https://riskmandate.ai/what-can-your-agent-do.html
+ 
+@@ -34,7 +34,7 @@ Interview me with this picture: what can you do here, and what do I want you to
+ 
+ ## Answer yes, ask me first, never, or not needed
+ 
+-As here, but about what your own agent can reach. Not needed is not never: if it is needed one day, your agent asks you. It takes about ten minutes, and you can stop when you like.
++As here, but about what your own agent can reach. Not needed is not never: if it is needed one day, your agent asks you. It takes a while, and you can stop when you like.
+ 
+ ## Keep what you decided
+ 
 @@ -312,7 +312,7 @@ Which files on your computer can it read?
  
  What can it change outside of your project?
