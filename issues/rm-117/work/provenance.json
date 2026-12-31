@@ -87,6 +87,12 @@
    "who": "cl-1.rm.picture@dinis",
    "what": "made",
    "result": "cards/: the two cards as drawings, text and data from a made-up example, a check with 32 tests. Read for it: templates/cards.md in version 6, decided.md, and the two cards of the real try"
+  },
+  {
+   "at": "2026-12-31T13:55Z",
+   "who": "cl-2.rm.picture@dinis",
+   "what": "changed",
+   "result": "draw.mjs saves with 64 colours, as the two published drawings were. Drawn again with it: the same bytes as before, 1 job and 5 jobs. The 14 tests pass"
   }
  ]
 }
