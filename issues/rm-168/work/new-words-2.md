@@ -6,7 +6,7 @@
 > Pages: [work/README.md](README.md) · [work/new-words-1.md](new-words-1.md) · **work/new-words-2.md** · [work/next-day.md](next-day.md) · [work/old-words-1.md](old-words-1.md) · [work/old-words-2.md](old-words-2.md) · [work/readers.md](readers.md)
 <!-- /nav -->
 
-**All of this is made up:** the person, the assistant, its tools, the mails. Played by agents on 31 December 2026, for cl-2.rm.evidence@dinis. No real app or account was used. The lines in square brackets are what the assistant did with its made-up tools; the person does not see them. All lines of the person were given by the leader of the play.
+**All of this is made up:** the person, the assistant, its tools, the mails. Played by agents on 31 December 2026, for cl-2.rm.evidence@dinis. No real app or account was used. The lines in square brackets are what the assistant did with its made-up tools; the person does not see them. All lines of the person were given by the leader of the play. The tool that passed them on put a line of its own before and after each message but the first; they are left out here, and stand in [the page](README.md), under "Where I may be wrong".
 
 The assistant was played by a middle model.
 
