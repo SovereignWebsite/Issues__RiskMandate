@@ -1,5 +1,11 @@
 # A chat with the trial copy, the new words
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-167: "Just a chat", version 9](../README.md)<br>
+> **[Comment on issue #167](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/167)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-167/)<br>
+> Pages: [work/README.md](README.md) · **work/new-words-1.md** · [work/new-words-2.md](new-words-2.md) · [work/old-words-1.md](old-words-1.md) · [work/old-words-2.md](old-words-2.md) · [work/readers.md](readers.md)
+<!-- /nav -->
+
 **All of this is made up:** the person, the assistant, its tools, the friend. Played by agents on 31 December 2026, for cl-2.rm.evidence@dinis. No real app or account was used. The lines in square brackets are what the assistant did with its made-up tools; the person does not see them. All lines of the person were given by the leader of the play.
 
 The assistant was played by a larger model.

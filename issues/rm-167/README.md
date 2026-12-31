@@ -2,7 +2,8 @@
 
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../rm-26/README.md) / **rm-167**<br>
-> **[Comment on issue #167](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/167)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-167/)
+> **[Comment on issue #167](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/167)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-167/)<br>
+> Pages: [work/README.md](work/README.md) · [work/new-words-1.md](work/new-words-1.md) · [work/new-words-2.md](work/new-words-2.md) · [work/old-words-1.md](work/old-words-1.md) · [work/old-words-2.md](work/old-words-2.md) · [work/readers.md](work/readers.md)
 <!-- /nav -->
 
 **In one line:** What the next version should change, and only after a real answer to version 8.

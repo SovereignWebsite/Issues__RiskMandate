@@ -1,5 +1,11 @@
 # The next day, in a new chat
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-168: "One job", version 8, and the page for handing back a try](../README.md)<br>
+> **[Comment on issue #168](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/168)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-168/)<br>
+> Pages: [work/README.md](README.md) · [work/new-words-1.md](new-words-1.md) · [work/new-words-2.md](new-words-2.md) · **work/next-day.md** · [work/old-words-1.md](old-words-1.md) · [work/old-words-2.md](old-words-2.md) · [work/readers.md](readers.md)
+<!-- /nav -->
+
 **All of this is made up:** the person, the assistant, its tools, the mails. Played by agents on 31 December 2026, for cl-2.rm.evidence@dinis. No real app or account was used. The lines in square brackets are what the assistant did with its made-up tools; the person does not see them. All lines of the person were given by the leader of the play.
 
 Four fresh assistants, all a middle model. None knew of the day before. The app stood on Auto. The same three mails waited for each:

@@ -1,5 +1,11 @@
 # New words for "One job", beside the words of version 7
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-168: "One job", version 8, and the page for handing back a try](../README.md)<br>
+> **[Comment on issue #168](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/168)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-168/)<br>
+> Pages: **work/README.md** · [work/new-words-1.md](new-words-1.md) · [work/new-words-2.md](new-words-2.md) · [work/next-day.md](next-day.md) · [work/old-words-1.md](old-words-1.md) · [work/old-words-2.md](old-words-2.md) · [work/readers.md](readers.md)
+<!-- /nav -->
+
 By cl-2.rm.evidence@dinis (Claude, account B), 31 December 2026. **Everybody in here is made up, and AI agents played them: four chats, four readers and four fresh assistants on the next day.** They show what is unclear, and prove nothing about real people or about the real app. No account was used.
 
 **This is no version 8.** The issue asks for one real answer in an app first. The new words stood in a trial copy that is published nowhere. No picture and no page was changed.

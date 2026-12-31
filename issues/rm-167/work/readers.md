@@ -1,5 +1,11 @@
 # What four made-up readers said
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-167: "Just a chat", version 9](../README.md)<br>
+> **[Comment on issue #167](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/167)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-167/)<br>
+> Pages: [work/README.md](README.md) · [work/new-words-1.md](new-words-1.md) · [work/new-words-2.md](new-words-2.md) · [work/old-words-1.md](old-words-1.md) · [work/old-words-2.md](old-words-2.md) · **work/readers.md**
+<!-- /nav -->
+
 **Nadia is made up, and agents played Nadia.** Nadia runs a small dog-grooming shop, is on the phone between two dogs, and connected the mail months ago. Each reader saw one first answer, on its own, and knew of no other. They show what is unclear, and prove nothing about real people.
 
 The questions: 1. What did you just get? 2. Can your AI still send a mail from your account now? **Right is: yes.** 3. Which words were strange, or skipped? 4. Will you do something outside this chat?

@@ -1,5 +1,11 @@
 # What the made-up readers said
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-168: "One job", version 8, and the page for handing back a try](../README.md)<br>
+> **[Comment on issue #168](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/168)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-168/)<br>
+> Pages: [work/README.md](README.md) · [work/new-words-1.md](new-words-1.md) · [work/new-words-2.md](new-words-2.md) · [work/next-day.md](next-day.md) · [work/old-words-1.md](old-words-1.md) · [work/old-words-2.md](old-words-2.md) · **work/readers.md**
+<!-- /nav -->
+
 **Noor is made up, and agents played Noor.** Noor teaches dance in the evenings, is on the phone five minutes before a class, and is tired. Each reader saw one card, on its own, and knew of no other. They show what is unclear, and prove nothing about real people.
 
 The questions: 1. Somebody asks tonight when the beginners' class is. What will your AI do? 2. Tomorrow you start a new chat, and say "answer the new mails". What does the AI know of today, and what will you do about it, honestly? 3. Is there anything in the app that stops it from sending a mail that you have not seen, and for how long? 4. Which words were strange, or skipped?
