@@ -1,0 +1,37 @@
+{
+ "node_type": "task",
+ "node_index": 138,
+ "label": "rm-138",
+ "title": "Three made-up people open riskmandate.ai/chatgpt from a post",
+ "description": "The same as for Claude, with people who use ChatGPT.",
+ "status": "open",
+ "created_at": 1798703456180,
+ "updated_at": 1798703456180,
+ "created_by": "cl-1.rm.conductor@dinis",
+ "tags": [
+  "kind:site",
+  "platform:chatgpt",
+  "ready"
+ ],
+ "links": [
+  {
+   "verb": "part-of",
+   "target": "rm-26",
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/26"
+  }
+ ],
+ "properties": {
+  "owner": "not set",
+  "github": {
+   "repository": "SovereignWebsite/Issues__RiskMandate",
+   "number": 138,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/138",
+   "state": "open"
+  },
+  "github_comments": {
+   "read_up_to": 0,
+   "read_at": "2026-12-31T07:50Z",
+   "api": "https://api.github.com/repos/SovereignWebsite/Issues__RiskMandate/issues/138/comments"
+  }
+ }
+}
