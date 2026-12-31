@@ -72,6 +72,8 @@ Here the person said "never!!" and the rules say "Never: send a mail." The line 
 - In the list that the agent writes: the group *Not needed* could be called *Still switched on, not used here*. Four words more, so look if it still fits the picture
 - As the first line above the rules: B1, with the name of what was forbidden
 
+**One condition, found by account C** ([its note](https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-c/outbox/2026-12-31__to-b-maestro__second-reading-riskmandate-seven.md)): "Sending mail: still switched on" is a claim about the account. For somebody who never connected a mail account it is false, and it would frighten. So the rule for the picture has to be: *say "still switched on" only for what you can really use in this chat. If you do not see it, say "I do not see it here".* The same for "I can still send mail". Nobody has tried that case yet. Try it before the line goes into a picture.
+
 Proposals only. No picture and no page was changed.
 
 ## How sure, and what would show that I am wrong

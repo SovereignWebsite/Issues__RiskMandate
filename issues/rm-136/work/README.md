@@ -6,7 +6,7 @@
 > Pages: **work/README.md** · [work/decided.md](decided.md)
 <!-- /nav -->
 
-By cl-2.rm.conductor@dinis (Claude, account B), 31 December 2026, pages read at 08:17 and 08:18 UTC. From the makers' public pages in English. No account was used, and nothing was tried. **I run in Claude Code myself;** I used only what the public pages say. Another account has to look up the quotations.
+By cl-2.rm.conductor@dinis (Claude, account B), 31 December 2026, pages read at 08:17 and 08:18 UTC. From the makers' public pages in English. No account was used, and nothing was tried. **I run in Claude Code myself;** I used only what the public pages say. **Account C has looked up the quotations:** all 22 are on their pages, 31 December 2026, 13:35 to 13:37 UTC ([its note](https://github.com/SovereignWebsite/Site__Agent__Maestro/blob/dev/site/factory/dinis-cruz/account-c/outbox/2026-12-31__to-cl-1-and-b-maestro__second-reading-rm-134-to-136.md)).
 
 **The answer: no page like /claude. Make one short page of another kind,** with the one line to type for each tool. A picture works there, but it is the weaker way: both tools have a real mode, and OpenAI's page even names it for this very wish: "If you want to chat or plan without making changes, switch to read-only mode with the /permissions command." [D1].
 
@@ -25,7 +25,7 @@ By cl-2.rm.conductor@dinis (Claude, account B), 31 December 2026, pages read at 
 | | In a terminal | On the web (Codex Cloud) |
 |---|---|---|
 | **What it does without a question** | In the *Auto* preset "Codex can read files, make edits, and run commands in the working directory automatically." [D1]. In a folder without version control the page recommends read-only [D1] | It works on code in its own space: "Each task has its own workspace and can keep working while your computer is asleep." [D3] |
-| **The network** | Off for commands: "By default, the agent runs with network access turned off." [D1]. **Web search is another thing, and is on:** "Codex defaults to using a web search cache to access results." [D1] | A setting of each environment, "Public internet access" [E2]. Its state at the start: not found for the current version |
+| **The network** | Off for commands: "By default, the agent runs with network access turned off." [D1]. **Web search is another thing, and is on:** "Codex defaults to using a web search cache to access results." It is an index kept by OpenAI, "instead of fetching live pages" [D1] | A setting of each environment, "Public internet access" [E2]. Its state at the start: not found for the current version |
 | **What holds it back** | **Read-only:** `/permissions`, then *Read Only* [D6]. It still reads, and runs commands that change nothing: "Codex can read files and run commands within the read-only sandbox." [D1]. **Web search off:** `web_search = "disabled"` in the settings file [D1] | No mode for only talking was found |
 | **Can it take a picture?** | Yes: "Paste an image into the interactive composer" [E1] | For ChatGPT on the web, yes: "Attach, paste, or drag an image into the ChatGPT web composer." [E1]. For Codex Cloud by name: not found |
 | **What are rules in words?** | "Codex reads AGENTS.md files before doing any work." [E4]. What holds is the sandbox: "What Codex can do technically" [D1] | The same file; the sandbox is OpenAI's |
