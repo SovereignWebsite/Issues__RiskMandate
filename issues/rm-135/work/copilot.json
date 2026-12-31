@@ -1,0 +1,14 @@
+{
+ "app": "Copilot", "maker": "Microsoft", "file": "copilot.html", "other": null,
+ "colour": null, "pale": null,
+ "sentences": ["Your Copilot can do more than talk. Ask it to just talk.", "Just want to chat? Tell your Copilot so.", "See what your Copilot could do, before you talk."],
+ "picture": null,
+ "read": "2026-12-31",
+ "could": "search the web, remember your other chats, make files and pictures, and, if you pay for it, read your mail and files or do whole tasks for you",
+ "card2": [["Memory", "recall other chats", "what do you know about ..."], ["Web search", "find and open pages", "search the web for ..."], ["Mail", "find and read (paid plans)", "look in my mail for ..."], ["Cloud files", "find and read (paid plans)", "open the file ..."], ["Tasks", "send mail, manage files (Premium or Pro)", "do this for me ..."]],
+ "best": [
+  {"title": "Turn off web search", "how": "Open Settings, then Personalization, and turn off Web search. It may be under Advanced, at the bottom.", "does": "Then Copilot does not search the web. It holds for every chat, until you turn it on again.", "quote": "Turn off the Web search toggle.", "page": "https://support.microsoft.com/en-us/privacy/microsoft-copilot/privacy-controls"},
+  {"title": "Start a temporary chat, if you see the button", "how": "Look at the top right of the chat page. Do it before your first message.", "does": "It does not use what Copilot remembers of you, and it is not in your history. The page of the maker does not say if a free account has it.", "quote": "These conversations won’t access or store any personalized information.", "page": "https://support.microsoft.com/en-us/microsoft-365-copilot/personalize-what-microsoft-365-copilot-remembers"}
+ ],
+ "stays": {"text": "People at Microsoft may read some chats. That was on the page for the app before August 2026, and we found no newer page that says it is over. No switch for it is named there.", "quote": "an opt-out of human review is not available", "page": "https://support.microsoft.com/en-us/microsoft-copilot/privacy-faq-for-microsoft-copilot"}
+}
