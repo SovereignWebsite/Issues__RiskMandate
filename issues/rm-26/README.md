@@ -48,6 +48,14 @@ Each release of the public pages waits for the yes of Dinis.
 - [rm-123](../rm-123/): abp.sgit.ai holds older copies of seven behaviour policies than riskmandate.ai
 - [rm-127](../rm-127/): See what is inside a picture, before you give it to your agent
 - [rm-130](../rm-130/): A page for each app: Claude and ChatGPT first, and Just a chat at the top of the home page
+- [rm-161](../rm-161/): The cell moves from account A to account B
+- [rm-162](../rm-162/): Questions that only Dinis can answer
+- [rm-163](../rm-163/): The promise of the privacy page: take out the notes of a browser within 7 days
+- [rm-164](../rm-164/): What the counting shows after the first week
+- [rm-165](../rm-165/): After the three releases: the home page, /pictures, and a card for each new app
+- [rm-166](../rm-166/): The articles and the behaviour policies, put right
+- [rm-167](../rm-167/): "Just a chat", version 9
+- [rm-168](../rm-168/): "One job", version 8, and the page for handing back a try
 - [rm-134](../rm-134/): Google Gemini: what it can do by itself, and its real switches
 - [rm-135](../rm-135/): Microsoft Copilot: what it can do by itself, and its real switches
 - [rm-136](../rm-136/): Coding agents: is "Just a chat" of any use there?

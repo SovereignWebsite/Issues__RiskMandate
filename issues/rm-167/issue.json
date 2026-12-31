@@ -1,0 +1,35 @@
+{
+ "node_type": "task",
+ "node_index": 167,
+ "label": "rm-167",
+ "title": "\"Just a chat\", version 9",
+ "description": "What the next version should change, and only after a real answer to version 8.",
+ "status": "open",
+ "created_at": 1798723722108,
+ "updated_at": 1798723722108,
+ "created_by": "cl-1.rm.conductor@dinis",
+ "tags": [
+  "kind:picture"
+ ],
+ "links": [
+  {
+   "verb": "part-of",
+   "target": "rm-26",
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/26"
+  }
+ ],
+ "properties": {
+  "owner": "not set",
+  "github": {
+   "repository": "SovereignWebsite/Issues__RiskMandate",
+   "number": 167,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/167",
+   "state": "open"
+  },
+  "github_comments": {
+   "read_up_to": 0,
+   "read_at": "2026-12-31T13:28Z",
+   "api": "https://api.github.com/repos/SovereignWebsite/Issues__RiskMandate/issues/167/comments"
+  }
+ }
+}

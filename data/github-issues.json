@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-31T12:58Z",
+ "read_at": "2026-12-31T13:28Z",
  "issues": [
   {
    "number": 1,
@@ -784,6 +784,103 @@
    "updated_at": "2026-12-31T08:27:30Z",
    "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/141"
+  },
+  {
+   "number": 161,
+   "title": "The cell moves from account A to account B",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:workflow",
+    "platform:any"
+   ],
+   "updated_at": "2026-12-31T13:28:56Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/161"
+  },
+  {
+   "number": 162,
+   "title": "Questions that only Dinis can answer",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "question"
+   ],
+   "updated_at": "2026-12-31T13:28:55Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/162"
+  },
+  {
+   "number": 163,
+   "title": "The promise of the privacy page: take out the notes of a browser within 7 days",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site"
+   ],
+   "updated_at": "2026-12-31T13:28:39Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/163"
+  },
+  {
+   "number": 164,
+   "title": "What the counting shows after the first week",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site"
+   ],
+   "updated_at": "2026-12-31T13:28:39Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/164"
+  },
+  {
+   "number": 165,
+   "title": "After the three releases: the home page, /pictures, and a card for each new app",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site"
+   ],
+   "updated_at": "2026-12-31T13:28:40Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/165"
+  },
+  {
+   "number": 166,
+   "title": "The articles and the behaviour policies, put right",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:site"
+   ],
+   "updated_at": "2026-12-31T13:28:41Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/166"
+  },
+  {
+   "number": 167,
+   "title": "\"Just a chat\", version 9",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:picture"
+   ],
+   "updated_at": "2026-12-31T13:28:41Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/167"
+  },
+  {
+   "number": 168,
+   "title": "\"One job\", version 8, and the page for handing back a try",
+   "state": "open",
+   "state_reason": null,
+   "labels": [
+    "kind:picture"
+   ],
+   "updated_at": "2026-12-31T13:28:42Z",
+   "comments": 0,
+   "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/168"
   }
  ]
 }
