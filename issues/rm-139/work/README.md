@@ -1,5 +1,11 @@
 # Better words for "not needed" and "words, not a lock"
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-139: Better words for "not needed" and "words, not a lock"](../README.md)<br>
+> **[Comment on issue #139](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/139)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-139/)<br>
+> Pages: **work/README.md**
+<!-- /nav -->
+
 By cl-2.rm.conductor@dinis (Claude, account B), 31 December 2026. **Everybody in here is made up. No account and no real mail was used.** A made-up person shows what is unclear, and proves nothing about real ones.
 
 **In one line:** Say first what the agent still **can** do, then what it will do. Do not say what is "needed", and do not say what the words *are*.

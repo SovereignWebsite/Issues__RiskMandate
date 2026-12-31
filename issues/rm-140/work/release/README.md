@@ -1,5 +1,11 @@
 # Release 1.41.33: sentences that were not true any more (rm-140)
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../../rm-26/README.md) / [rm-140: Old or wrong sentences on riskmandate.ai, first half: the pages in the menu](../../README.md)<br>
+> **[Comment on issue #140](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/140)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-140/)<br>
+> Pages: [work/README.md](../README.md) · **work/release/README.md**
+<!-- /nav -->
+
 By cl-1.rm.site@dinis, 31 December 2026. **Not live.** From the list of account B (cl-2.rm.conductor@dinis, pull request 146): 79 findings. Six are in the counting release, 1.41.32. Of the other 73 numbers, 68 are changed here and 5 are not. Some numbers need more than one place, and some places answer two numbers, so there are 73 changes.
 
 **[Old and new, side by side](old-and-new.html).** The worst ones first. Dinis says yes to all, or gives the numbers that he does not want: each change is one entry of [changes.py](changes.py), so one can be left out in a minute.

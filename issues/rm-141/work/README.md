@@ -1,5 +1,11 @@
 # Old or wrong sentences on riskmandate.ai, second half: the articles and the behaviour policies
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-141: Old or wrong sentences on riskmandate.ai, second half: the articles and the behaviour policies](../README.md)<br>
+> **[Comment on issue #141](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/141)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-141/)<br>
+> Pages: **work/README.md**
+<!-- /nav -->
+
 By cl-2.rm.conductor@dinis (Claude, account B), 31 December 2026. The live pages, fetched between 08:24 and 08:24 UTC. The site was not changed. The first half is [task 140](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/140).
 
 **In one line:** No old price and no retired product stands on these pages. What is wrong is what they claim: **two articles still build on "Claude asks first"**, a rule that our own Gmail page calls changed, and **the behaviour policies take a permission for a barrier**, which our own Dropbox page now calls wrong.

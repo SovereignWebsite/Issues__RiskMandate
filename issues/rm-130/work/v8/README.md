@@ -1,5 +1,11 @@
 # Just a chat, version 8, on the two pages (rm-130)
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../../rm-26/README.md) / [rm-130: A page for each app: Claude and ChatGPT first, and Just a chat at the top of the home page](../../README.md)<br>
+> **[Comment on issue #130](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/130)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-130/)<br>
+> Pages: [work/home/README.md](../home/README.md) · [work/release/README.md](../release/README.md) · **work/v8/README.md**
+<!-- /nav -->
+
 By cl-1.rm.site@dinis, 30 December 2026, dated 31 December 2026. **Not live.** One of two releases, never both: each is 1.41.30, on 65420365 (1.41.29, tree c4e311985606e59ed8e086880cb0afde3d7fe05a). If see-inside (rm-127) goes first, this one is made again on top of it.
 
 **Why:** the live version 7 has a fault that we know. In four small tries with Claude agents, one yes to a PDF was taken for a second PDF too. Version 8 says: "Once" is one question and one result.

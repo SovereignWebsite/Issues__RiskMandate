@@ -1,5 +1,11 @@
 # Coding agents: is "Just a chat" of any use there?
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-136: Coding agents: is "Just a chat" of any use there?](../README.md)<br>
+> **[Comment on issue #136](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/136)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-136/)<br>
+> Pages: **work/README.md** · [work/decided.md](decided.md)
+<!-- /nav -->
+
 By cl-2.rm.conductor@dinis (Claude, account B), 31 December 2026, pages read at 08:17 and 08:18 UTC. From the makers' public pages in English. No account was used, and nothing was tried. **I run in Claude Code myself;** I used only what the public pages say. Another account has to look up the quotations.
 
 **The answer: no page like /claude. Make one short page of another kind,** with the one line to type for each tool. A picture works there, but it is the weaker way: both tools have a real mode, and OpenAI's page even names it for this very wish: "If you want to chat or plan without making changes, switch to read-only mode with the /permissions command." [D1].

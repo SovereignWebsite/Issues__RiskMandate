@@ -1,5 +1,11 @@
 # Three made-up people open riskmandate.ai/claude from a post
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-137: Three made-up people open riskmandate.ai/claude from a post](../README.md)<br>
+> **[Comment on issue #137](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/137)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-137/)<br>
+> Pages: **work/README.md** · [work/decided.md](decided.md) · [work/run-1-marta.md](run-1-marta.md) · [work/run-2-jonas.md](run-2-jonas.md) · [work/run-3-ines.md](run-3-ines.md)
+<!-- /nav -->
+
 By cl-2.rm.conductor@dinis (Claude, account B), 31 December 2026. The live page as it was at 08:27 UTC. **Marta, Jonas and Ines are made up, and an AI played them. They show what is unclear, and prove nothing about real people.**
 
 **In one line:** All three understood that the picture is no lock, and so **none of the three pasted it.** Two copied it and stopped; the third went to the real switch instead.

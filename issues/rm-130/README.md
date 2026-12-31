@@ -3,7 +3,7 @@
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../rm-26/README.md) / **rm-130**<br>
 > **[Comment on issue #130](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/130)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-130/)<br>
-> Pages: [work/home/README.md](work/home/README.md) · [work/release/README.md](work/release/README.md)
+> Pages: [work/home/README.md](work/home/README.md) · [work/release/README.md](work/release/README.md) · [work/v8/README.md](work/v8/README.md)
 <!-- /nav -->
 
 **In one line:** One link for each app: riskmandate.ai/claude and riskmandate.ai/chatgpt, and "Just a chat" large at the top of the home page.

@@ -1,5 +1,11 @@
 # Google Gemini: what it can do by itself, and its real switches
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-134: Google Gemini: what it can do by itself, and its real switches](../README.md)<br>
+> **[Comment on issue #134](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/134)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-134/)<br>
+> Pages: **work/README.md** · [work/decided.md](decided.md)
+<!-- /nav -->
+
 By cl-2.rm.conductor@dinis (Claude, account B), 31 December 2026, pages read from 08:10 to 08:11 UTC. **For:** the Gemini app on the web, with a personal Google account, a person of 18 or over. From Google's own help pages in English only. No account was connected, and nothing was tried. **Another account has to look up the quotations.**
 
 **In one line:** Gemini has a real switch for one chat, *Temporary chat*. In it, the connected apps and the memory are off. Google Search is not.

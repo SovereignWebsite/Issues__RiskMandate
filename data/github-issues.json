@@ -1,7 +1,7 @@
 {
  "v": 1,
  "about": "A copy of the list of GitHub issues, so the site can show all of them. GitHub is the source for these fields.",
- "read_at": "2026-12-31T07:51Z",
+ "read_at": "2026-12-31T10:34Z",
  "issues": [
   {
    "number": 1,
@@ -683,8 +683,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-31T07:50:53Z",
-   "comments": 0,
+   "updated_at": "2026-12-31T08:12:15Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/134"
   },
   {
@@ -697,8 +697,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-31T07:50:53Z",
-   "comments": 0,
+   "updated_at": "2026-12-31T08:14:21Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/135"
   },
   {
@@ -711,8 +711,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-31T07:50:54Z",
-   "comments": 0,
+   "updated_at": "2026-12-31T08:18:51Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/136"
   },
   {
@@ -725,8 +725,8 @@
     "platform:claude",
     "ready"
    ],
-   "updated_at": "2026-12-31T07:50:55Z",
-   "comments": 0,
+   "updated_at": "2026-12-31T08:29:49Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/137"
   },
   {
@@ -739,8 +739,8 @@
     "platform:chatgpt",
     "ready"
    ],
-   "updated_at": "2026-12-31T07:50:55Z",
-   "comments": 0,
+   "updated_at": "2026-12-31T08:50:41Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/138"
   },
   {
@@ -753,8 +753,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-31T07:50:56Z",
-   "comments": 0,
+   "updated_at": "2026-12-31T08:17:31Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/139"
   },
   {
@@ -767,8 +767,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-31T07:50:57Z",
-   "comments": 0,
+   "updated_at": "2026-12-31T08:24:35Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/140"
   },
   {
@@ -781,8 +781,8 @@
     "platform:any",
     "ready"
    ],
-   "updated_at": "2026-12-31T07:50:57Z",
-   "comments": 0,
+   "updated_at": "2026-12-31T08:27:30Z",
+   "comments": 2,
    "url": "https://github.com/SovereignWebsite/Issues__RiskMandate/issues/141"
   }
  ]

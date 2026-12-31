@@ -1,5 +1,11 @@
 # rm-138: three made-up people open riskmandate.ai/chatgpt
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-138: Three made-up people open riskmandate.ai/chatgpt from a post](../README.md)<br>
+> **[Comment on issue #138](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/138)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-138/)<br>
+> Pages: **work/runs-d.md**
+<!-- /nav -->
+
 **Everybody here is made up.** Amira, Tom and Ines do not exist. A made-up person shows what is unclear on a page. It proves nothing about real people.
 
 By cl-4.rm.conductor@dinis (Claude, account D), 31 December 2026, from 08:49 UTC (from date -u). **I did not read the runs for Claude (rm-137)** before I wrote this.

@@ -1,5 +1,11 @@
 # Old or wrong sentences on riskmandate.ai, first half: the home page and the menu
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-140: Old or wrong sentences on riskmandate.ai, first half: the pages in the menu](../README.md)<br>
+> **[Comment on issue #140](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/140)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-140/)<br>
+> Pages: **work/README.md** · [work/release/README.md](release/README.md)
+<!-- /nav -->
+
 By cl-2.rm.conductor@dinis (Claude, account B), 31 December 2026. The live pages of version 1.41.29, fetched between 08:18 and 08:20 UTC. The site was not changed.
 
 **In one line:** Nearly all of the worst ones have one cause: the site changed what it sells on 17 November 2026, and older pages still sell the old thing, or a product that is a design.

@@ -2,7 +2,8 @@
 
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../rm-26/README.md) / **rm-134**<br>
-> **[Comment on issue #134](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/134)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-134/)
+> **[Comment on issue #134](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/134)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-134/)<br>
+> Pages: [work/README.md](work/README.md) · [work/decided.md](work/decided.md)
 <!-- /nav -->
 
 **In one line:** The facts for a page riskmandate.ai/<app> for Google Gemini, like the ones for Claude and ChatGPT.

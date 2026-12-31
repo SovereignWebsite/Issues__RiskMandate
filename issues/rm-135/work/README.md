@@ -1,5 +1,11 @@
 # Microsoft Copilot: what it can do by itself, and its real switches
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-135: Microsoft Copilot: what it can do by itself, and its real switches](../README.md)<br>
+> **[Comment on issue #135](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/135)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-135/)<br>
+> Pages: **work/README.md** · [work/decided.md](decided.md)
+<!-- /nav -->
+
 By cl-2.rm.conductor@dinis (Claude, account B), 31 December 2026, pages read at 08:12 to 08:13 UTC. **For:** the free Copilot of a person, signed in with their own Microsoft account, as it is since 18 August 2026. From Microsoft's own support pages in English only. No account was connected, and nothing was tried. **Another account has to look up the quotations.**
 
 **In one line:** Copilot has a real switch for web search. The free one, by what we read, reaches far less than ChatGPT or Gemini: mail, files and tasks are named for the paid plans.
