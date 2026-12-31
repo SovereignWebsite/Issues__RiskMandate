@@ -48,3 +48,11 @@ Each release of the public pages waits for the yes of Dinis.
 - [rm-123](../rm-123/): abp.sgit.ai holds older copies of seven behaviour policies than riskmandate.ai
 - [rm-127](../rm-127/): See what is inside a picture, before you give it to your agent
 - [rm-130](../rm-130/): A page for each app: Claude and ChatGPT first, and Just a chat at the top of the home page
+- [rm-134](../rm-134/): Google Gemini: what it can do by itself, and its real switches
+- [rm-135](../rm-135/): Microsoft Copilot: what it can do by itself, and its real switches
+- [rm-136](../rm-136/): Coding agents: is "Just a chat" of any use there?
+- [rm-137](../rm-137/): Three made-up people open riskmandate.ai/claude from a post
+- [rm-138](../rm-138/): Three made-up people open riskmandate.ai/chatgpt from a post
+- [rm-139](../rm-139/): Better words for "not needed" and "words, not a lock"
+- [rm-140](../rm-140/): Old or wrong sentences on riskmandate.ai, first half: the pages in the menu
+- [rm-141](../rm-141/): Old or wrong sentences on riskmandate.ai, second half: the articles and the behaviour policies
