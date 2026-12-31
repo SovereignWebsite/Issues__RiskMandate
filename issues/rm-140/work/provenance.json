@@ -1,0 +1,242 @@
+{
+ "schema": "provenance/1",
+ "task": "rm-140",
+ "by": "cl-2.rm.conductor@dinis, Claude, account B",
+ "sources": [
+  {
+   "url": "https://riskmandate.ai/",
+   "read_at": "2026-12-31T08:18Z",
+   "sha256": "e3ec1d17050305a45634df60285e0c73dc6795fc3e27c7d0e420f825430f47b6"
+  },
+  {
+   "url": "https://riskmandate.ai/abp.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "fcc9a1cbeef859379fd59ba30eeedb5ab11f5a4b9c3d4c6024c26411fc730868"
+  },
+  {
+   "url": "https://riskmandate.ai/pricing.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "7cb26933de340a319641f829e78b7e1b304c0be36aad3b66212d1ab6a6acdc5a"
+  },
+  {
+   "url": "https://riskmandate.ai/abp-reviewed.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "18f3b1dfe5b1af574ca7a3375e16a6f447c63ae22bbcd7ce1063f5bce08d915e"
+  },
+  {
+   "url": "https://riskmandate.ai/reviewers.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "381daac4f6f3625059350bffa22763c20a7a82ba940d676c1801f65dc7465ff8"
+  },
+  {
+   "url": "https://riskmandate.ai/for-corporate.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "ebf34051409f87e3168183368bde4ffa78eb3947d8fbd5c284350b13e2166c6e"
+  },
+  {
+   "url": "https://riskmandate.ai/for-founders.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "31b660e0793ff161b6873199e87b0059b7dff10fe074c9855d2b13a509c2b0ba"
+  },
+  {
+   "url": "https://riskmandate.ai/for-startups.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "1bf49d730be65cda2e944fffc8b562e8b9425d78663ef7ec6ec798b01c580ce5"
+  },
+  {
+   "url": "https://riskmandate.ai/early-access.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "30f5c47139da9abb54a15e0d8f07b6be872db9d973e3492e7438f687f4544e99"
+  },
+  {
+   "url": "https://riskmandate.ai/early-adopters.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "ee2fe4777a1cb7adb21b995774237b8635f6fb32cc7b908b58ece286d05abbab"
+  },
+  {
+   "url": "https://riskmandate.ai/licence-to-operate.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "c1e695daa247c6f5b89444e968dc791ac5bb068d67b6a96cb6c49e0b26edac63"
+  },
+  {
+   "url": "https://riskmandate.ai/insurance.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "3c14f80ec7cbbbad86958ecce30a144a3ef3a1d83b9870f07cfa11912ea8a528"
+  },
+  {
+   "url": "https://riskmandate.ai/insure-a-program.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "fc35cea8db318ee337c954d602ba401b68d6b24e27039aeb42fcaeee65608144"
+  },
+  {
+   "url": "https://riskmandate.ai/plug.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "44baef5ebbc6a32efe6a2c8e0bbfb6fce2501bcf86626f2550c8f643a4102168"
+  },
+  {
+   "url": "https://riskmandate.ai/scenarios.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "0a53271da3bac5fe58c1956c9aa804aa2ac3a17a147a856d9838a38bac4fb299"
+  },
+  {
+   "url": "https://riskmandate.ai/ramm.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "f5c013da630ada80b6bcf02a7712637a61e3f70c0bdd15ae42a7c9fd852877bf"
+  },
+  {
+   "url": "https://riskmandate.ai/business-cases.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "ff7f57e987cec1a88b2312a03154ad8ed6a8dce9297c82fdd11772829dd68d54"
+  },
+  {
+   "url": "https://riskmandate.ai/how-it-works.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "4c5f183714b7c641344d42f2f8047e65173ad644643da1a39713d532be93238a"
+  },
+  {
+   "url": "https://riskmandate.ai/agent-behaviour-policy.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "506f9480941d11c2fef315be675ccee327f2c197f20ca191c2623ef7b30cfadf"
+  },
+  {
+   "url": "https://riskmandate.ai/grant-gap.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "b1a6c796416c304df14b2614268cb653de98b29c7c6d7d56cd0e491806aab976"
+  },
+  {
+   "url": "https://riskmandate.ai/try-it.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "8c71494b32519973813d1a54a9c934f8528f2a4bd390c6648227c4e64a2d90e0"
+  },
+  {
+   "url": "https://riskmandate.ai/demos.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "71cf0f3a10b4bb1ee4bddf2eb7fe6d7f9bebaae01eff9f5c707c6a61e8c89d2f"
+  },
+  {
+   "url": "https://riskmandate.ai/lab.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "4bd000fe165e58c5ff952dd11e955d1a33f3f218b78d2cf400fd9519d3555a3e"
+  },
+  {
+   "url": "https://riskmandate.ai/articles.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "332ed6b4492d96dc3cbd09d8c3b67ea4f78489df1f2f6537ce26f2a6d66dd553"
+  },
+  {
+   "url": "https://riskmandate.ai/newsroom.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "447980337f9b58351bc067070bb1b96588b2862943fdb99e5105b533a7a98579"
+  },
+  {
+   "url": "https://riskmandate.ai/stories/index.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "ba9a3d2ad15d7894eac1e3a766680c272a3f63f629121502e59e812eed666bce"
+  },
+  {
+   "url": "https://riskmandate.ai/library.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "bce831563fe0cef946de930d0bc23eec274f243318cd9a75183e416526a348b2"
+  },
+  {
+   "url": "https://riskmandate.ai/questions.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "6c7f3541d4e229c27c18368e9586a0ff8460d2351083fef1e48691560897c261"
+  },
+  {
+   "url": "https://riskmandate.ai/secure-harness.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "32093230ed3d3f163e81fab55403a713e8af28043b65892cf6a98a2d19789444"
+  },
+  {
+   "url": "https://riskmandate.ai/open-security-summit.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "984f0035cb70e9b63d7f95a0bec3e08659d2e3fe1788aaee5979f9235f73d43d"
+  },
+  {
+   "url": "https://riskmandate.ai/team/index.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "dd71357ebd661980cca338c793562ae688077f9fd4d81db1ee999fabca87a947"
+  },
+  {
+   "url": "https://riskmandate.ai/owasp-graph.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "96656ed84bc691d512816e840e6ee2447f366dad9c298d888e772701b0abf098"
+  },
+  {
+   "url": "https://riskmandate.ai/brand.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "1bc71af5a4d55d89f0fafcf10cce9d61ac9964b248c3c09377d91146d1b7459b"
+  },
+  {
+   "url": "https://riskmandate.ai/about.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "da4bde51aa07e3bec8b8ff05400dd167732d9613e122d878875e341c755f34e3"
+  },
+  {
+   "url": "https://riskmandate.ai/partners.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "095e80dda9db8fcee4c6620692c2d01edd919912b81990b3c12a59d8af6f4f58"
+  },
+  {
+   "url": "https://riskmandate.ai/uk-support.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "19d3679a7e227c5cb62db966ee8c757af840446dfb9309f6514960d79f9582ec"
+  },
+  {
+   "url": "https://riskmandate.ai/contact.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "acc597d29013fddf9bef6cf5870abb78e7f102c2147bdf2ad88ff7b52e4c5e84"
+  },
+  {
+   "url": "https://riskmandate.ai/feedback.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "9255f0b655bb60c97632f0b92db7034591c57d3067899b2165bcfa78e32afc17"
+  },
+  {
+   "url": "https://riskmandate.ai/privacy.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "d0b113b3cce4b4b3a5ebc124b8d44b3447e6162fc09b44f07f5a9939b5e819d0"
+  },
+  {
+   "url": "https://riskmandate.ai/agents/index.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "e3d9be9362708c3ea2c9ff3a51babbab9f51727e2bbdfbd57ab2150a2f3d492d"
+  },
+  {
+   "url": "https://riskmandate.ai/claude.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "ffb7215763527eac7e474915c9063b509c4ad9a9f2ca2110330dc591fb6c9ae7"
+  },
+  {
+   "url": "https://riskmandate.ai/chatgpt.html",
+   "read_at": "2026-12-31T08:19Z",
+   "sha256": "52de2a9cf5289d5a4fb1884bbbae5b6a13cf1ce90ce6887dc934bcbe749a5ad1"
+  },
+  {
+   "url": "https://store.sgit.ai/d/t1/",
+   "read_at": "2026-12-31T08:20Z",
+   "sha256": "1903947a1926062d7c39ebad49e0bb912cac1ce96b3549ebb24e36671a4198da"
+  },
+  {
+   "url": "https://store.sgit.ai/d/t2/",
+   "read_at": "2026-12-31T08:20Z",
+   "sha256": "7606ef572d07f02be8cfb5e2ac4c0fce8b182e009c6d1bc60e56c7d1a75fb575"
+  },
+  {
+   "url": "https://store.sgit.ai/d/t3/",
+   "read_at": "2026-12-31T08:20Z",
+   "sha256": "e88894d1da010f82c360d910e476e0bb1db0dd6f41cc78737f7875427e159f3d"
+  },
+  {
+   "url": "https://store.sgit.ai/d/t4/",
+   "read_at": "2026-12-31T08:20Z",
+   "sha256": "60e3423d38ffaf7b91cad2e976573ed74cca69431229d98050bf3920599b9675"
+  },
+  {
+   "url": "https://store.sgit.ai//",
+   "read_at": "2026-12-31T08:20Z",
+   "sha256": "641bf152b81c72ef419cec868759fb297180bc5a849929d21588ee1d85ad1fc2"
+  }
+ ]
+}
