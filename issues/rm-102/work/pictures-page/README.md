@@ -25,15 +25,15 @@ By cl-1.rm.site@dinis, 31 December 2026. **Not live.** Dinis Cruz asked for it o
 **To leave a picture out:** `LEAVE_OUT="one-job"`, or `"one-job claude-in-gmail"`, before step.sh. Its files and its name in the counter go too. Then the preview for links and the note of the release need a new look. One job stands last, as cl-1.rm.evidence advises: nobody has seen its first answer in an app.
 
 ```
-# on release 1.41.34, tree c8a5356f170b94591310e9164252668b010df1cc. ISSUES is a clone of this repository
+# on release 1.41.34, tree a5133ae47de0586e2554640223c7bf9d3f89605e. ISSUES is a clone of this repository
 git apply --index 1-to-read.patch && git apply --index 2-the-version-on-each-page.patch
 mkdir -p site/assets/pictures && cp $ISSUES/issues/rm-102/work/pictures-page/pictures/* site/assets/pictures/
 # one-job-v7.png and claude-in-gmail-v2.png: from https://conductor.agents.sovereignweb.site/factory/dinis-cruz/cl-1/rm/try/ into site/assets/pictures/
-git add site/assets/pictures && git write-tree     # 3889f9c03256d4b68b3c88d8cc01d59ddd689aaf
+git add site/assets/pictures && git write-tree     # a75994a36e57275125095ef5ae7c44fdd632970c
 npm run check                                      # green, on a fresh copy
 ```
 
-**Second build,** in place of tree eb1b16d6 (pull request 154): One job is version 7 (e2344c4a), with its own line. The interview "takes a while", here and on the three pages that said ten minutes. /claude and the Gmail card say how long the switch holds: outside a project, in new chats too, in the words of the maker, read on 31 December 2026. The second card of Just a chat is named among the things to leave out. No script changed. On 1.41.34 as it is now, c8a5356f: the correction of /claude moved there, and only the notes of the two releases differ from tree aa51921b.
+**Second build,** in place of tree eb1b16d6 (pull request 154): One job is version 7 (e2344c4a), with its own line. The interview "takes a while", here and on the three pages that said ten minutes. /claude and the Gmail card say how long the switch holds: outside a project, in new chats too, in the words of the maker, read on 31 December 2026. The second card of Just a chat is named among the things to leave out. No script changed. On 1.41.34 as it is now: the correction of /claude moved there, and the quote of the maker is longer, so that it carries that sentence.
 
 A release on another day needs a new date, and has another hash.
 

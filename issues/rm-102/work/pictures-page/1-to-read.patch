@@ -31,7 +31,7 @@ index 65fe366c..2857960d 100644
 -v1.41.34
 +v1.41.35
 diff --git a/scripts/site/build-app-pages.mjs b/scripts/site/build-app-pages.mjs
-index c0eb8901..5507f078 100644
+index aa7731f5..18ea3097 100644
 --- a/scripts/site/build-app-pages.mjs
 +++ b/scripts/site/build-app-pages.mjs
 @@ -64,7 +64,7 @@ function body(a) {
@@ -197,7 +197,7 @@ index 00000000..a59c771a
 +@media(min-width:980px){.pp-hero{padding-top:44px}.pp-chats{max-width:820px}.pp-cards{grid-template-columns:repeat(3,1fr)}.pp-card{display:grid;grid-row:span 11;grid-template-rows:subgrid;gap:0;align-content:start}.pp-card .pp-b{align-self:start;justify-self:start}.pp-two{grid-template-columns:1fr 1.2fr;gap:56px}}
 diff --git a/scripts/site/pictures/pictures.json b/scripts/site/pictures/pictures.json
 new file mode 100644
-index 00000000..cdc27c7c
+index 00000000..5621ad09
 --- /dev/null
 +++ b/scripts/site/pictures/pictures.json
 @@ -0,0 +1,51 @@
@@ -232,7 +232,7 @@ index 00000000..cdc27c7c
 +   "tried": "New. It has not been tried in the real app yet.",
 +   "switch": {
 +    "text": "No mail in a chat at all? Press + in the message box of Claude, and turn off Gmail. Outside a project it then stays off in your new chats too, until you turn it on again.",
-+    "quote": "To stop Claude from using a connector in a conversation, select + in the message box and turn off the connector's toggle.",
++    "quote": "To stop Claude from using a connector in a conversation, select + in the message box and turn off the connector's toggle. Outside a project, turning the toggle off also turns the connector off in your new chats until you turn it back on.",
 +    "page": "https://claude.com/docs/connectors/getting-started",
 +    "maker": "Anthropic",
 +    "read": "2026-12-31"
@@ -397,7 +397,7 @@ index 9275522d..71a2a366 100644
  
  Free to use and to change: CC BY 4.0. Not made by, and not checked by, OpenAI. The names of products belong to their owners.
 diff --git a/site/claude.html b/site/claude.html
-index 4bc0db59..82d010a3 100644
+index 2a5f47e8..e2aa0e69 100644
 --- a/site/claude.html
 +++ b/site/claude.html
 @@ -293,7 +293,7 @@ table.lv td a{color:var(--green)}
@@ -419,7 +419,7 @@ index 4bc0db59..82d010a3 100644
  </div></section>
  
 diff --git a/site/claude.md b/site/claude.md
-index 42a81543..cd952608 100644
+index 6dcaf358..c0930c79 100644
 --- a/site/claude.md
 +++ b/site/claude.md
 @@ -70,7 +70,8 @@ What did you think that you got, and where did you stop? **Everybody can read th
@@ -477,7 +477,7 @@ index bd761690..2eac309e 100644
        "label": "Just a chat, for Claude (beta)",
 diff --git a/site/pictures.html b/site/pictures.html
 new file mode 100644
-index 00000000..2d6dec5c
+index 00000000..fc3cff5e
 --- /dev/null
 +++ b/site/pictures.html
 @@ -0,0 +1,768 @@
@@ -817,7 +817,7 @@ index 00000000..2d6dec5c
 +      <p class="pp-said" role="status"></p>
 +      <p class="pp-tried"><b>How far we tried it.</b> New. It has not been tried in the real app yet.</p>
 +      <p class="pp-small"><a href="/assets/pictures/claude-in-gmail-v2.png" download data-event="policy.taken" data-value="gmail">Save the file</a> &middot; <a href="/assets/pictures/claude-in-gmail-v2.png" target="_blank" rel="noopener">See the whole picture</a> &middot; <a href="/see-inside.html">See what is inside</a></p>
-+      <p class="pp-small"><b>The real switch.</b> No mail in a chat at all? Press + in the message box of Claude, and turn off Gmail. Outside a project it then stays off in your new chats too, until you turn it on again. The maker says: &ldquo;To stop Claude from using a connector in a conversation, select + in the message box and turn off the connector's toggle.&rdquo; <a href="https://claude.com/docs/connectors/getting-started" target="_blank" rel="noopener">Anthropic&rsquo;s page</a>, read on 31 December 2026.</p>
++      <p class="pp-small"><b>The real switch.</b> No mail in a chat at all? Press + in the message box of Claude, and turn off Gmail. Outside a project it then stays off in your new chats too, until you turn it on again. The maker says: &ldquo;To stop Claude from using a connector in a conversation, select + in the message box and turn off the connector's toggle. Outside a project, turning the toggle off also turns the connector off in your new chats until you turn it back on.&rdquo; <a href="https://claude.com/docs/connectors/getting-started" target="_blank" rel="noopener">Anthropic&rsquo;s page</a>, read on 31 December 2026.</p>
 +    </li>
 +    <li class="pp-card" id="one-job">
 +      <p class="pp-for">For every agent</p>
@@ -1251,7 +1251,7 @@ index 00000000..2d6dec5c
 +</html>
 diff --git a/site/pictures.md b/site/pictures.md
 new file mode 100644
-index 00000000..437946dd
+index 00000000..6ac85710
 --- /dev/null
 +++ b/site/pictures.md
 @@ -0,0 +1,89 @@
@@ -1307,7 +1307,7 @@ index 00000000..437946dd
 +
 +[Save the file](/assets/pictures/claude-in-gmail-v2.png) · [See the whole picture](/assets/pictures/claude-in-gmail-v2.png) · [See what is inside](/see-inside.html)
 +
-+**The real switch.** No mail in a chat at all? Press + in the message box of Claude, and turn off Gmail. Outside a project it then stays off in your new chats too, until you turn it on again. The maker says: “To stop Claude from using a connector in a conversation, select + in the message box and turn off the connector's toggle.” [Anthropic’s page](https://claude.com/docs/connectors/getting-started), read on 31 December 2026.
++**The real switch.** No mail in a chat at all? Press + in the message box of Claude, and turn off Gmail. Outside a project it then stays off in your new chats too, until you turn it on again. The maker says: “To stop Claude from using a connector in a conversation, select + in the message box and turn off the connector's toggle. Outside a project, turning the toggle off also turns the connector off in your new chats until you turn it back on.” [Anthropic’s page](https://claude.com/docs/connectors/getting-started), read on 31 December 2026.
 +
 +For every agent
 +
