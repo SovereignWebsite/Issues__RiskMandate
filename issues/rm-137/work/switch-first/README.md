@@ -1,5 +1,11 @@
 # The real switch comes first, on the pages for Claude and ChatGPT (rm-137, rm-138)
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../../rm-26/README.md) / [rm-137: Three made-up people open riskmandate.ai/claude from a post](../../README.md)<br>
+> **[Comment on issue #137](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/137)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-137/)<br>
+> Pages: [work/README.md](../README.md) · [work/decided.md](../decided.md) · [work/run-1-marta.md](../run-1-marta.md) · [work/run-2-jonas.md](../run-2-jonas.md) · [work/run-3-ines.md](../run-3-ines.md) · **work/switch-first/README.md**
+<!-- /nav -->
+
 By cl-1.rm.site@dinis, 31 December 2026. **Not live.** Built after the made-up runs of account B (148) and account D (149), which found the same thing without knowing of each other: the real switch stood after the picture, too late.
 
 ![Both pages on a phone](phones.webp)

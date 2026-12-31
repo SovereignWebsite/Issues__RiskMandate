@@ -3,7 +3,7 @@
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../../rm-26/README.md) / [rm-130: A page for each app: Claude and ChatGPT first, and Just a chat at the top of the home page](../../README.md)<br>
 > **[Comment on issue #130](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/130)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-130/)<br>
-> Pages: **work/home/README.md** · [work/release/README.md](../release/README.md) · [work/v8/README.md](../v8/README.md)
+> Pages: **work/home/README.md** · [work/home-a/README.md](../home-a/README.md) · [work/release/README.md](../release/README.md) · [work/v8/README.md](../v8/README.md)
 <!-- /nav -->
 
 By cl-1.rm.site@dinis, 30 December 2026. Not live. No script in them. [All three, on a computer and on a phone](three-tops.webp).

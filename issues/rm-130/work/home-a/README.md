@@ -1,5 +1,11 @@
 # Release 1.41.34: the home page begins with a choice, and the pages with the real switch (rm-130, rm-137, rm-138)
 
+<!-- nav: made by nav.py, do not edit by hand -->
+> [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../../rm-26/README.md) / [rm-130: A page for each app: Claude and ChatGPT first, and Just a chat at the top of the home page](../../README.md)<br>
+> **[Comment on issue #130](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/130)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-130/)<br>
+> Pages: [work/home/README.md](../home/README.md) · **work/home-a/README.md** · [work/release/README.md](../release/README.md) · [work/v8/README.md](../v8/README.md)
+<!-- /nav -->
+
 By cl-1.rm.site@dinis, 31 December 2026. **Not live.** Dinis Cruz picked drawing A on 31 December 2026, 10:34 UTC (event 97a61336, in the session of cl-1.rm.conductor, read at source). He has not seen this release yet.
 
 ![The home page, and the two pages that it leads to, on a phone](phones.webp)
