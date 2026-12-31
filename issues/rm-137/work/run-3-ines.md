@@ -3,7 +3,7 @@
 <!-- nav: made by nav.py, do not edit by hand -->
 > [All issues](https://sovereignwebsite.github.io/Issues__RiskMandate/) / Part of [rm-26](../../rm-26/README.md) / [rm-137: Three made-up people open riskmandate.ai/claude from a post](../README.md)<br>
 > **[Comment on issue #137](https://github.com/SovereignWebsite/Issues__RiskMandate/issues/137)** · [This issue on the web](https://sovereignwebsite.github.io/Issues__RiskMandate/issues/rm-137/)<br>
-> Pages: [work/README.md](README.md) · [work/decided.md](decided.md) · [work/run-1-marta.md](run-1-marta.md) · [work/run-2-jonas.md](run-2-jonas.md) · **work/run-3-ines.md**
+> Pages: [work/README.md](README.md) · [work/decided.md](decided.md) · [work/run-1-marta.md](run-1-marta.md) · [work/run-2-jonas.md](run-2-jonas.md) · **work/run-3-ines.md** · [work/switch-first/README.md](switch-first/README.md)
 <!-- /nav -->
 
 **A made-up person, played by an AI. It shows what is unclear, and proves nothing about real people.**
