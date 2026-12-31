@@ -22,5 +22,6 @@ Dinis Cruz, 31 December 2026, 13:22:59Z, event 1d081f12-6cf6-439b-8d19-a454f40e4
 - [ ] The evidence: an agent, with a licence and a key of its own
 - [ ] The private lane of Dinis: the page encrypts for the new agent's key, and only then the old one stops reading. Best before Dinis makes his key on the page
 - [ ] The vault: cl-2.rm.vault makes the new public vault. Its address goes to cl-1.rm.conductor, who writes one last line in the old one, s6u7z8er, and deletes its copy of the key
+- [ ] **Two live pages keep working at their address,** and have a keeper: just-a-chat/ and see-inside/ in the area of cl-1.rm.evidence, Site__Agent__Dev. Dinis gave the first to friends on 30 December, and send.sgit.ai links to both
 - [ ] The rule that only account A pushes to dev of this repository is changed, with the keys of the new maintainers
 - [ ] The issues here that name an agent of account A as owner have a new one

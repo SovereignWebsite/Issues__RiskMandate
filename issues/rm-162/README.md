@@ -19,6 +19,7 @@
 - [ ] **The drawing of the one key** ([rm-103](../rm-103/)): which of the three?
 - [ ] **The case for abp.sgit.ai** ([rm-123](../rm-123/)): the 12 quotations, and the words "the founder"
 - [ ] **Test accounts** for Gmail, in Claude and in ChatGPT ([rm-4](../rm-4/)). He offered other accounts of ours; which ones, he has not said
+- [ ] **Which agent of account B reads his private lane?** He has to confirm it by name. His yes of 31 December 2026, 11:26Z, names only cl-1.rm.evidence
 - [ ] **The vault:** may runs with made-up people go in without a yes for each? Asked by the keeper of the vault, in its own session
 
 ## Answered
